@@ -1,0 +1,9 @@
+prior and official [(48466104, 'ce74ac3a7c7b348fc1a3b1dc20626a2e9a68764edb4ed97e80607333a69c3a67'), (48466136, 'a287a23404106ed8d1fb16a2ad1a6e7019fc5468cd91f6a278fcb1e815138a69')]
+names, assets, asset-end, name-table [146784, 49397, 37892807, 37892815] [146785, 49397, 37892818, 37892826]
+bp_chains all parsed values agree True ranges (7296616, 7296983) (7296476, 7296843)
+bp_increasedarrowbundlesize all parsed values agree True ranges (7268715, 7269193) (7268575, 7269053)
+bp_itemcooldowndecrease all parsed values agree True ranges (7269653, 7270107) (7269513, 7269967)
+bp_misschance all parsed values agree True ranges (7273070, 7273464) (7272930, 7273324)
+bp_movespeedaura all parsed values agree True ranges (7273840, 7274252) (7273700, 7274112)
+bp_rangeddamageboost all parsed values agree True ranges (7276390, 7276826) (7276250, 7276686)
+bp_superbdamageabsorption all parsed values agree True ranges (7278062, 7278528) (7277922, 7278388)

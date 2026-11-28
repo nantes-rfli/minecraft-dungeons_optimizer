@@ -1,0 +1,27 @@
+Melee Chains 11/14 4/4 PAK chunks ['pakchunk4-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 4}
+Melee Chains 11/21 5/6 PAK chunks ['pakchunk0-WindowsNoEditor.pak', 'pakchunk5-WindowsNoEditor.pak']
+Readback methods {'archived decrypt + current stored-byte SHA-1': 1, 'direct stored/decompressed': 4}
+MISMATCH ('Dungeons/AssetRegistry.bin', False, True, ['pakchunk0-WindowsNoEditor.pak'])
+Ranged 10/31 46/46 PAK chunks ['pakchunk4-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 46}
+Artifact 11/14 4/4 PAK chunks ['pakchunk4-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 4}
+Armor 11/14 4/4 PAK chunks ['pakchunk5-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 4}
+Armor Arrows 11/23 24/25 PAK chunks ['pakchunk4-WindowsNoEditor.pak', 'pakchunk5-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 24}
+MISMATCH ('Dungeons/AssetRegistry.bin', False, True, ['pakchunk0-WindowsNoEditor.pak'])
+Armor Miss 11/23 28/29 PAK chunks ['pakchunk0-WindowsNoEditor.pak', 'pakchunk4-WindowsNoEditor.pak', 'pakchunk5-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 28}
+MISMATCH ('Dungeons/AssetRegistry.bin', False, True, ['pakchunk0-WindowsNoEditor.pak'])
+Armor DR 11/23 2/3 PAK chunks ['pakchunk5-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 2}
+MISMATCH ('Dungeons/AssetRegistry.bin', False, True, ['pakchunk0-WindowsNoEditor.pak'])
+Armor HP connection 2/2 PAK chunks ['pakchunk4-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 2}
+Armor HP final path 2/2 PAK chunks ['pakchunk4-WindowsNoEditor.pak']
+Readback methods {'direct stored/decompressed': 2}
+Artifact 11/26 31/31 PAK chunks ['pakchunk0-WindowsNoEditor.pak', 'pakchunk4-WindowsNoEditor.pak', 'pakchunk5-WindowsNoEditor.pak']
+Readback methods {'archived decrypt + current stored-byte SHA-1': 1, 'direct stored/decompressed': 30}
+Unique paths 136 confirmed 135 with previously verified indices in 3

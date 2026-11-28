@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "runtimePromotion": false,
+  "provenance": {
+    "researchCommit": "4e7d4dd817de6ab7b2c4798af516c01d179e6a9b",
+    "manifestUrl": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+    "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutableSha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "pathReportSha256": "d2fc60a80e653697b4ccf2e5b595fc2709c8fe5972ed8a79b9feef733e72c27e",
+    "packageReportSha256": "ff43b3a1620750dbeee43af99503fb0c0f3543d0241f118483ae41f4ffa4ccd2",
+    "replaySha256": "dbc9020126646b2ebf0105762a737924c211cc4b677279f8a8ec3aee775425ae",
+    "earlierReplay": "research/native/coverage-20261114/artifact-replay.json",
+    "mxcsr": "0x1f80"
+  },
+  "profiles": {
+    "boots-of-swiftness": {
+      "nativeClass": "BootsOfSwiftnessInstance",
+      "durationBaseSeconds": 1.5,
+      "durationConsumer": "self-effect-spec",
+      "durationWriterRva": "0xae6016",
+      "customDurationCapture": "positive-status-duration-on-owner",
+      "cooldownBaseSeconds": 5,
+      "cooldownContext": "ordinary-item-getter"
+    },
+    "gong-of-weakening": {
+      "nativeClass": "GongOfWeakeningInstance",
+      "durationBaseSeconds": 5,
+      "durationConsumer": "target-debuff-spec",
+      "durationWriterRva": "0xb4e424",
+      "customDurationCapture": "negative-status-duration-on-target",
+      "cooldownBaseSeconds": 20,
+      "cooldownContext": "ordinary-item-getter"
+    },
+    "shadow-shifter": {
+      "nativeClass": "ShadowSplinterInstance",
+      "durationBaseSeconds": 10,
+      "durationConsumer": "self-effect-spec",
+      "durationWriterRva": "0xb439fb",
+      "customDurationCapture": "positive-status-duration-on-owner",
+      "cooldownBaseSeconds": 5,
+      "cooldownContext": "shadow-activation-saved-candidate"
+    },
+    "enchanters-tome": {
+      "nativeClass": "EnchantersTome",
+      "durationBaseSeconds": 8,
+      "durationConsumer": "owner-maintenance-timer",
+      "durationWriterRva": "0xb007db",
+      "customDurationCapture": null,
+      "cooldownBaseSeconds": 15,
+      "cooldownContext": "ordinary-item-getter"
+    },
+    "totem-of-shielding": {
+      "nativeClass": "TotemOfShieldingInstance",
+      "durationBaseSeconds": 5,
+      "durationConsumer": "spawned-shield-actor-effect-timer",
+      "durationWriterRva": "0xb5dc0e",
+      "customDurationCapture": null,
+      "cooldownBaseSeconds": 20,
+      "cooldownContext": "ordinary-item-getter"
+    }
+  }
+}
