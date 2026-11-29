@@ -9,6 +9,7 @@ import {
   type RoadmapWorkStatus,
 } from '../data/roadmap'
 import { hrefFor } from '../app/routes'
+import { AdditionalArtifactNativeTiming } from './AdditionalArtifactNativeTiming'
 import { ArtifactRuntimeSupportSection } from './ArtifactRuntimeSupport'
 import { DataCoverageSection } from './DataCoverage'
 import { DpsRegressionPanel } from './DpsRegressionPanel'
@@ -87,6 +88,7 @@ export function MethodologyPage() {
 
       <RuntimeSupportSection />
       <ArtifactRuntimeSupportSection />
+      <AdditionalArtifactNativeTiming />
 
       <section className="method-section">
         <p className="section-label">CALCULATION FLOW</p>

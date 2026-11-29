@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "surface": "/model/evidence/details",
+  "entries": [
+    {
+      "id": "gong-of-weakening",
+      "name": "Gong of Weakening",
+      "scopeNote": "既定の Gong debuff spec と通常 cooldown getter が対象です。Custom duration には適格な対象の有効 Negative Status Duration が必要です。",
+      "outputs": {
+        "cooldownCandidate": {
+          "claimId": "artifact.gong-of-weakening.ordinary-cooldown-getter",
+          "label": "通常 cooldown getter（秒）"
+        },
+        "durationInput": {
+          "claimId": "artifact.gong-of-weakening.target-debuff-spec-duration",
+          "label": "効果 spec への入力（秒）"
+        },
+        "customDuration": {
+          "claimId": "artifact.gong-of-weakening.custom-duration",
+          "label": "Custom duration（秒）"
+        }
+      }
+    },
+    {
+      "id": "shadow-shifter",
+      "name": "Shadow Shifter",
+      "scopeNote": "Soul と自己効果の条件を満たした初回発動が対象です。Custom duration には所有者の有効 Positive Status Duration が必要です。",
+      "outputs": {
+        "cooldownCandidate": {
+          "claimId": "artifact.shadow-shifter.initial-cooldown-candidate",
+          "label": "初回保存 cooldown 候補（秒）"
+        },
+        "durationInput": {
+          "claimId": "artifact.shadow-shifter.self-effect-spec-duration",
+          "label": "効果 spec への入力（秒）"
+        },
+        "customDuration": {
+          "claimId": "artifact.shadow-shifter.custom-duration",
+          "label": "Custom duration（秒）"
+        }
+      }
+    },
+    {
+      "id": "enchanters-tome",
+      "name": "Enchanter's Tome",
+      "scopeNote": "装備者の有効な維持開始経路が対象です。authority とタイマーマネージャーの解決に成功した場合の予約間隔を計算します。",
+      "outputs": {
+        "durationInput": {
+          "claimId": "artifact.enchanters-tome.maintenance-timer-rate",
+          "label": "対象維持タイマー入力（秒）"
+        }
+      }
+    },
+    {
+      "id": "totem-of-shielding",
+      "name": "Totem of Shielding",
+      "scopeNote": "既定の通常 cooldown getter の返り値と、解決済みの既定の盾 Actor に書き込む効果時間を別々に計算します。",
+      "outputs": {
+        "durationInput": {
+          "claimId": "artifact.totem-of-shielding.shield-actor-timer-input",
+          "label": "盾 Actor 効果タイマー入力（秒）"
+        },
+        "cooldownCandidate": {
+          "claimId": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+          "label": "通常 cooldown getter（秒）"
+        }
+      }
+    }
+  ]
+}

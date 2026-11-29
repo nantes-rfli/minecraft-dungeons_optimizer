@@ -8,7 +8,7 @@ import bundles from '../research/runtime/runtime-promotion-bundles.json'
 import regressions from '../research/runtime/runtime-promotion-regression.json'
 import { readPromotionPin, requireNativeProductRegression } from '../scripts/runtime-native-promotion'
 import {
-  requireNativeContract, verifyNativeHoldout,
+  requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
   type NativeClaim, type NativeContractReview, type NativeHoldout, type NativeResult,
 } from '../src/research/deterministicNativeAdoption'
 import type { PromotionBundle } from '../src/research/runtimePromotion'
@@ -22,6 +22,13 @@ const regression = regressions.targets[1]! as Parameters<typeof requireNativePro
 const evaluate = () => { throw new Error('The mismatched evidence reached the evaluator') }
 
 describe('deterministic Native Evidence gates', () => {
+  it('rejects conflicting digests for the same source in a distribution build', () => {
+    expect(() => requireConsistentBuildSources([dossier, dossier])).not.toThrow()
+    expect(() => requireConsistentBuildSources([dossier, {
+      ...dossier, originals: { ...dossier.originals, manifest: { ...dossier.originals.manifest, sha256: '0'.repeat(64) } },
+    }])).toThrow('conflicting Native source manifest')
+  })
+
   it('requires a build match, input contract and resolved derivation parents', () => {
     expect(() => requireNativeContract(claim, { ...dossier, build: 'other' })).toThrow('source build mismatch')
     expect(() => requireNativeContract({ ...claim, contract: { ...claim.contract, inputs: [] } }, dossier)).toThrow('incomplete input contract')
@@ -42,6 +49,8 @@ describe('deterministic Native Evidence gates', () => {
 
   it('fails before evaluation if source provenance or version drifts', () => {
     expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, gameVersion: '1.16.0.0' }, review, evaluate))
+      .toThrow('oracle scope mismatch')
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, artifactId: 'totem-of-shielding' }, review, evaluate))
       .toThrow('oracle scope mismatch')
     expect(() => verifyNativeHoldout(claim, dossier, holdout, {
       ...result, sourceSha256: { ...result.sourceSha256, originalExecutable: '0'.repeat(64) },

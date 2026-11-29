@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-11-29T14:10:20.061Z",
+  "resultSha256": "6d0b024be8fdaf43a518b2131cc88575bbb2b74f8daa7e5a01336d2964579917",
+  "claims": [
+    {
+      "id": "artifact.enchanters-tome.maintenance-timer-rate",
+      "contractSha256": "dee2082415b3868c2a6e677c33b369e2a26e4a69db6613ff4623040c73497981"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "scope": "four exact matching cooked CDO streams",
+  "records": [
+    {
+      "packagePath": "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance",
+      "files": [
+        {
+          "extension": "uasset",
+          "size": 3405,
+          "sha256": "86bf405875f51eee89c5f257271cf2cb0727dff0f5ad690aa7bc49ef04757f03"
+        },
+        {
+          "extension": "uexp",
+          "size": 585,
+          "sha256": "b6a32ba0e5c63c14d5e4af3edd40f72e90d061bee4c5d23dd88c9e56ce4de961"
+        }
+      ],
+      "exportedClass": "BP_EnchantersTomeInstance_C",
+      "nativeParent": "EnchantersTome",
+      "template": "Default__EnchantersTome",
+      "cdo": "Default__BP_EnchantersTomeInstance_C",
+      "propertyStream": "terminated",
+      "propertyNames": [
+        "TomeActorClass",
+        "InventoryDropSound",
+        "ItemIdName",
+        "ActivationAnimation",
+        "ItemId",
+        "RootComponent"
+      ],
+      "selected": {
+        "ItemIdName": "EnchantersTome",
+        "TomeActorClass": "BP_TomeActor_C"
+      },
+      "unparsedByteRanges": [],
+      "diagnostics": []
+    },
+    {
+      "packagePath": "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_TomeActor",
+      "files": [
+        {
+          "extension": "uasset",
+          "size": 7917,
+          "sha256": "c80548e2f5ddcdb3dae00aa79d967698ba97584a6eb3363de6b186f475bf888a"
+        },
+        {
+          "extension": "uexp",
+          "size": 2477,
+          "sha256": "e52273974b8775fe3399aa33fecd93f4b689a54052a9332920e267d99ffa05ed"
+        }
+      ],
+      "exportedClass": "BP_TomeActor_C",
+      "nativeParent": "Actor",
+      "template": "Default__Actor",
+      "cdo": "Default__BP_TomeActor_C",
+      "propertyStream": "terminated",
+      "propertyNames": [
+        "UberGraphFrame",
+        "RotationSpeed",
+        "PrimaryActorTick",
+        "bNetLoadOnClient",
+        "bReplicates"
+      ],
+      "selected": {
+        "RotationSpeed": 100
+      },
+      "unparsedByteRanges": [],
+      "diagnostics": []
+    },
+    {
+      "packagePath": "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance",
+      "files": [
+        {
+          "extension": "uasset",
+          "size": 3804,
+          "sha256": "24a68e5e8dc8e5133cb4f0b4c309b92a878cb1292391fb3eacb5c9167f1e3e59"
+        },
+        {
+          "extension": "uexp",
+          "size": 585,
+          "sha256": "e25b74738ed86e354bbd0d5153e14e71bc8879bc35803ab26b6a3434b38ba197"
+        }
+      ],
+      "exportedClass": "BP_TotemOfShieldingInstance_C",
+      "nativeParent": "TotemOfShieldingInstance",
+      "template": "Default__TotemOfShieldingInstance",
+      "cdo": "Default__BP_TotemOfShieldingInstance_C",
+      "propertyStream": "terminated",
+      "propertyNames": [
+        "TotemClass",
+        "InventoryDropSound",
+        "ItemIdName",
+        "ActivationAnimation",
+        "ItemId",
+        "RootComponent"
+      ],
+      "selected": {
+        "ItemIdName": "TotemOfShielding",
+        "TotemClass": "BP_TotemOfShieldingShield_C"
+      },
+      "unparsedByteRanges": [],
+      "diagnostics": []
+    },
+    {
+      "packagePath": "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield",
+      "files": [
+        {
+          "extension": "uasset",
+          "size": 19037,
+          "sha256": "ae3de5877d370f3e6f7ea6934ce84fd6ad86e1d1a9e868d728667b0876de8730"
+        },
+        {
+          "extension": "uexp",
+          "size": 13777,
+          "sha256": "d8b855a57cffe00df4b5ec891466833f43c061563b26d7358fd578819a3dac20"
+        }
+      ],
+      "exportedClass": "BP_TotemOfShieldingShield_C",
+      "nativeParent": "TotemOfShielding",
+      "template": "Default__TotemOfShielding",
+      "cdo": "Default__BP_TotemOfShieldingShield_C",
+      "propertyStream": "terminated",
+      "propertyNames": [
+        "UberGraphFrame",
+        "DestroyTime",
+        "WeakenedVitalityThresholds",
+        "RemoteRole"
+      ],
+      "selected": {
+        "DestroyTime": 10
+      },
+      "unparsedByteRanges": [],
+      "diagnostics": []
+    }
+  ]
+}

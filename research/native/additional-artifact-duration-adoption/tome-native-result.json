@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "artifactId": "enchanters-tome",
+  "holdoutSha256": "a07b71624cbcab57825d947494849ef6e1275660cc46c85c1dac502d74b2c014",
+  "holdoutFrozenAt": "2026-11-29T08:02:47.591Z",
+  "oracleSha256": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a",
+  "startedAt": "2026-11-29T08:07:12.159Z",
+  "verifiedAt": "2026-11-29T08:07:16.671Z",
+  "verifier": "Codex native_promotion_merge_review",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset": "86bf405875f51eee89c5f257271cf2cb0727dff0f5ad690aa7bc49ef04757f03",
+      "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp": "b6a32ba0e5c63c14d5e4af3edd40f72e90d061bee4c5d23dd88c9e56ce4de961",
+      "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_TomeActor.uasset": "c80548e2f5ddcdb3dae00aa79d967698ba97584a6eb3363de6b186f475bf888a",
+      "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_TomeActor.uexp": "e52273974b8775fe3399aa33fecd93f4b689a54052a9332920e267d99ffa05ed"
+    }
+  },
+  "outputs": [
+    {
+      "id": "tome-native-01",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "41000000"
+    },
+    {
+      "id": "tome-native-02",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "41000000"
+    },
+    {
+      "id": "tome-native-03",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "41000000"
+    },
+    {
+      "id": "tome-native-04",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "41000000"
+    },
+    {
+      "id": "tome-native-05",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "41000000"
+    },
+    {
+      "id": "tome-native-06",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "41000000"
+    },
+    {
+      "id": "tome-native-07",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "41000000"
+    },
+    {
+      "id": "tome-native-08",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "410a15b9"
+    },
+    {
+      "id": "tome-native-09",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "4177565e"
+    },
+    {
+      "id": "tome-native-10",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "422094f1"
+    },
+    {
+      "id": "tome-native-11",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "426fffff"
+    },
+    {
+      "id": "tome-native-12",
+      "claim": "tome-maintenance-rate",
+      "terminal": "tome-maintenance-timer-rate-argument",
+      "bits": "42700000"
+    }
+  ],
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80",
+    "instructionLimit": 16000
+  }
+}

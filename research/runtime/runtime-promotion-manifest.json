@@ -85,6 +85,183 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.ordinary-cooldown-getter",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/2/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/3",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/3/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/4",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.initial-cooldown-candidate",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/4/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/5",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.enchanters-tome.maintenance-timer-rate",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/5/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/6",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.shield-actor-timer-input",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/6/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/7",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.enchanters-tome.ordinary-cooldown-getter",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/7/decision",
+      "outcome": "held",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "unknown",
+      "blockers": [
+        "missing-tome-specific-ordinary-getter-dispatch"
+      ],
+      "regression": "not-run",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/8",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": null,
+      "eligibility": {
+        "status": "ineligible",
+        "reasons": [
+          "adoption-held",
+          "value-unknown",
+          "regression-not-run",
+          "blocker:missing-tome-specific-ordinary-getter-dispatch"
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.self-effect-spec-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/8/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/9",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.custom-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/9/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/10",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.target-debuff-spec-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/10/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/11",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.custom-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/11/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/12",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -103,7 +280,7 @@
         },
         "explanation": {
           "path": "src/views/BootsNativeTiming.tsx",
-          "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
+          "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
         },
         "coverage": {
           "path": "research/runtime/artifact-native-timing-coverage.json",
@@ -134,7 +311,7 @@
         },
         "explanation": {
           "path": "src/views/BootsNativeTiming.tsx",
-          "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
+          "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
         },
         "coverage": {
           "path": "research/runtime/artifact-native-timing-coverage.json",
@@ -149,11 +326,290 @@
         "strategy": "revert-commit",
         "note": "Revert the atomic promotion together with its grant and publication. For a claim-only withdrawal, set its R3 decision to held, remove its Product grant and bundle, and revalidate the remaining surface."
       }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.ordinary-cooldown-getter",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/2/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/3/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.initial-cooldown-candidate",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/4/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.enchanters-tome.maintenance-timer-rate",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/5/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.shield-actor-timer-input",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/6/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.self-effect-spec-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/8/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.custom-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/9/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.target-debuff-spec-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/10/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.custom-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/11/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/additionalArtifactNativeTiming.ts",
+          "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+        },
+        "support-manifest": {
+          "path": "research/runtime/additional-artifact-timing-support.json",
+          "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+        },
+        "explanation": {
+          "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+          "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+        },
+        "coverage": {
+          "path": "research/runtime/additional-artifact-timing-coverage.json",
+          "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+        },
+        "regression": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
+      }
     }
   ],
   "summary": {
-    "candidates": 3,
-    "eligible": 2,
-    "promoted": 2
+    "candidates": 13,
+    "eligible": 11,
+    "promoted": 11
   }
 }

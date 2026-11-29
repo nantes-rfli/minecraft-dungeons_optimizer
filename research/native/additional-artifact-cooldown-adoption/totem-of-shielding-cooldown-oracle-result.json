@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "artifactId": "totem-of-shielding",
+  "holdoutSha256": "817535587879e62c91f5de275af74485e080b3d33435b0be14d633445fc00e48",
+  "holdoutFrozenAt": "2026-11-29T08:02:43Z",
+  "oracleSha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba",
+  "startedAt": "2026-11-29T08:06:11Z",
+  "verifiedAt": "2026-11-29T08:06:20Z",
+  "verifier": "Codex boots_native_oracle",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset": "24a68e5e8dc8e5133cb4f0b4c309b92a878cb1292391fb3eacb5c9167f1e3e59",
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp": "e25b74738ed86e354bbd0d5153e14e71bc8879bc35803ab26b6a3434b38ba197",
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uasset": "ae3de5877d370f3e6f7ea6934ce84fd6ad86e1d1a9e868d728667b0876de8730",
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uexp": "d8b855a57cffe00df4b5ec891466833f43c061563b26d7358fd578819a3dac20"
+    }
+  },
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80"
+  },
+  "method": "Authenticated Windows x64 native execution with explicit owner/registry/captured-attribute bindings",
+  "outputs": [
+    {
+      "id": "T01",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "418eb0a3"
+    },
+    {
+      "id": "T02",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "41d555dd"
+    },
+    {
+      "id": "T03",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "41828f62"
+    },
+    {
+      "id": "T04",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "3fa164c1"
+    },
+    {
+      "id": "T05",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "00000000"
+    },
+    {
+      "id": "T06",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "80000000"
+    },
+    {
+      "id": "T07",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "02a00281"
+    },
+    {
+      "id": "T08",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "00810200"
+    },
+    {
+      "id": "T09",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "7ebf2715"
+    },
+    {
+      "id": "T10",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "416fffff"
+    },
+    {
+      "id": "T11",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "41700000"
+    },
+    {
+      "id": "T12",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "41700000"
+    }
+  ]
+}

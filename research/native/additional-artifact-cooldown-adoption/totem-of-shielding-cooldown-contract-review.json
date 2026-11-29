@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex boots_native_oracle",
+  "reviewedAt": "2026-11-29T08:11:07.746Z",
+  "resultSha256": "90b3e64b076118a97091a3c425a97d19867fd18da9b9cebb19c44b8227f0d9f3",
+  "claims": [
+    {
+      "id": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+      "contractSha256": "303aaa05570df6035797f0a9d941991f88e4f3b04ce8aede1ff63b2a6d3c8674"
+    }
+  ]
+}

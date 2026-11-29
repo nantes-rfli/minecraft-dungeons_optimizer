@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "releaseIndexSha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+  "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+  "originals": {
+    "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+  },
+  "originalExecutableSha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+  "recoveredImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "reconstructionRecordSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "cookedPackages": {
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uasset": {
+      "sha256": "b3a9e4fc2f6d93f6422c2e40ca8869edbe90b624555e2be1a52b3e0575796cbd",
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "offset": 186308737,
+      "size": 1552
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uexp": {
+      "sha256": "edef76c9b77cde54705815da82c1593a5fbc83503b745bae081d6f5f588d0a45",
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "offset": 186310339,
+      "size": 129
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset": {
+      "sha256": "58663ce8fed1591c89bbec5969c4def5de59cc73c74fdc0a9793ba8bd1b7963d",
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "offset": 186310656,
+      "size": 3800
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp": {
+      "sha256": "a05451709c39f921aecc28380c766fbbc13a5737e4d0c79a92a7d5e7e6598d5e",
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "offset": 186314506,
+      "size": 672
+    },
+    "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset": {
+      "sha256": "a77f775a32568bd9106ec4297733e11e5b25e010c8ec6fbcdd31c09bf0934d4c",
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 142673920,
+      "size": 3418
+    },
+    "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp": {
+      "sha256": "c5dee720479131fb308abf8d88c87766fa06d6aa2ba40b6e304b63db67d4aea2",
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 142677388,
+      "size": 643
+    },
+    "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset": {
+      "sha256": "24a68e5e8dc8e5133cb4f0b4c309b92a878cb1292391fb3eacb5c9167f1e3e59",
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 175798272,
+      "size": 3804
+    },
+    "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp": {
+      "sha256": "e25b74738ed86e354bbd0d5153e14e71bc8879bc35803ab26b6a3434b38ba197",
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 175802126,
+      "size": 585
+    },
+    "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uasset": {
+      "sha256": "ae3de5877d370f3e6f7ea6934ce84fd6ad86e1d1a9e868d728667b0876de8730",
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 175804416,
+      "size": 19037
+    },
+    "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uexp": {
+      "sha256": "d8b855a57cffe00df4b5ec891466833f43c061563b26d7358fd578819a3dac20",
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 175823503,
+      "size": 13777
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-11-29T14:17:27.439Z",
+  "resultSha256": "6a0b0f49bcf49d3c3e257a49ab1ffe46352fbf220e0bd67dc2302b612afb3cb4",
+  "claims": [
+    {
+      "id": "artifact.gong-of-weakening.target-debuff-spec-duration",
+      "contractSha256": "17118fa14592117af3895a71d8b63de2ea980f3ec32b8b8005e6f5c68549aae1"
+    },
+    {
+      "id": "artifact.gong-of-weakening.custom-duration",
+      "contractSha256": "08ffdd1327636ec440081d9d67375a7cc7a2191a1f9d5e59abda0c2d200342bf"
+    }
+  ]
+}

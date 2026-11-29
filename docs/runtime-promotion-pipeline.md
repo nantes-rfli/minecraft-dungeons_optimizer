@@ -4,13 +4,23 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 3 · Eligible 2 · Promoted 2。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 13 · Eligible 11 · Promoted 11。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
 | defense.damage-taken-composition | mechanic | held | not-run | ineligible | adoption-held<br>regression-not-run<br>blocker:insufficient-independent-holdout:baseline<br>blocker:insufficient-independent-holdout:armor-35<br>blocker:insufficient-independent-holdout:iron-hide<br>blocker:insufficient-independent-holdout:guarding-strike<br>blocker:insufficient-independent-holdout:armor-iron<br>blocker:insufficient-independent-holdout:armor-guarding<br>blocker:insufficient-independent-holdout:iron-guarding<br>blocker:insufficient-independent-holdout:armor-iron-guarding<br>blocker:no-eligible-independent-raw-trace | [decision](../research/runtime/phase8c-limited-dr-validation.json#/adoptionDecision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/0) |
 | artifact.boots-of-swiftness.custom-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/0/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/1) |
 | artifact.boots-of-swiftness.cooldown-getter | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/1/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/2) |
+| artifact.gong-of-weakening.ordinary-cooldown-getter | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/2/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/3) |
+| artifact.totem-of-shielding.ordinary-cooldown-getter | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/3/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/4) |
+| artifact.shadow-shifter.initial-cooldown-candidate | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/4/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/5) |
+| artifact.enchanters-tome.maintenance-timer-rate | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/5/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/6) |
+| artifact.totem-of-shielding.shield-actor-timer-input | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/6/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/7) |
+| artifact.enchanters-tome.ordinary-cooldown-getter | mechanic | held | not-run | ineligible | adoption-held<br>value-unknown<br>regression-not-run<br>blocker:missing-tome-specific-ordinary-getter-dispatch | [decision](../research/runtime/deterministic-native-adoption.json#/claims/7/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/8) |
+| artifact.shadow-shifter.self-effect-spec-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/8/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/9) |
+| artifact.shadow-shifter.custom-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/9/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/10) |
+| artifact.gong-of-weakening.target-debuff-spec-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/10/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/11) |
+| artifact.gong-of-weakening.custom-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/11/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/12) |
 
 ## Independent gates
 

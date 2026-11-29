@@ -32,7 +32,7 @@ Totem の正式な参照先は `BP_TotemOfShieldingShield_C`。交差する proj
 
 計算は版・配布 build・5種類の default 経路に限定する。Power は内部 binary32 の8桁16進 bits、有限の正規値またはゼロ、0–100。表示 Power の逆算は行わない。別の数値入力は明示した JSON 数値を一度 binary32 に丸め、範囲外・非有限・非ゼロからゼロへの underflow は対象外とする。status の capture を実装したのは Boots、Gong、Shadow の正の入力。cooldown は明示した実効 multiplier と override が両方必要で、通常 getter が正の小さい override を採用する。明示した multiplier 0 の getter 出力は 0 秒になりうる。slot の cooldown GE、タグの有無や即時再使用まで意味しない。
 
-製品で採用した Boots の2出力と適用範囲は [R3 決定論的 Native Evidence](./native-deterministic-evidence.md) に記載する。この CLI は5種の研究用参照を返す。
+製品で採用した各出力と適用範囲は [R3 決定論的 Native Evidence](./native-deterministic-evidence.md) に記載する。この CLI は5種の研究用参照を返す。
 
 基準値と書き込み先は [Native Domain record](../research/domain/artifact-native-timing.json) を参照。2026-11-14 の [2,219件の再生](../research/native/coverage-20261114/artifact-replay.json) のうち、API の Power 範囲に入る Boots fixture 12件と bit 単位で比較する。後続研究 `4e7d4dd` では、公的 manifest の EXE・全47 PAK、15パッケージ、RVA と個別の算術を独立再実行済み。公式資料・局所再生・合成イベント列は出力段階ごとに扱う。[Mojang配布マニフェスト](https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json)
 

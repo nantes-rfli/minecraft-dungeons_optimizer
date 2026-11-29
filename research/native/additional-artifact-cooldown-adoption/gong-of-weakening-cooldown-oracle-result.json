@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "artifactId": "gong-of-weakening",
+  "holdoutSha256": "4a5d51ff3734f68740c709ae7795fac385861d0a76b861c8f479b0442ea278fb",
+  "holdoutFrozenAt": "2026-11-29T08:02:43Z",
+  "oracleSha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba",
+  "startedAt": "2026-11-29T08:06:11Z",
+  "verifiedAt": "2026-11-29T08:06:20Z",
+  "verifier": "Codex boots_native_oracle",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset": "a77f775a32568bd9106ec4297733e11e5b25e010c8ec6fbcdd31c09bf0934d4c",
+      "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp": "c5dee720479131fb308abf8d88c87766fa06d6aa2ba40b6e304b63db67d4aea2"
+    }
+  },
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80"
+  },
+  "method": "Authenticated Windows x64 native execution with explicit owner/registry/captured-attribute bindings",
+  "outputs": [
+    {
+      "id": "G01",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "413f3334"
+    },
+    {
+      "id": "G02",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "41baaaaa"
+    },
+    {
+      "id": "G03",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "417ab852"
+    },
+    {
+      "id": "G04",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "4004dd2f"
+    },
+    {
+      "id": "G05",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "00000000"
+    },
+    {
+      "id": "G06",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "80000000"
+    },
+    {
+      "id": "G07",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "02a00000"
+    },
+    {
+      "id": "G08",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "00800000"
+    },
+    {
+      "id": "G09",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "7f192b60"
+    },
+    {
+      "id": "G10",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "418bffff"
+    },
+    {
+      "id": "G11",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "418c0000"
+    },
+    {
+      "id": "G12",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "418c0000"
+    }
+  ]
+}

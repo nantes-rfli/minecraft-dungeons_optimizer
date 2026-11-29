@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-11-29T08:11:30.641Z",
+  "resultSha256": "aa6ca918f916c6b14e36fd3dc90325b4db5f695e4da187d72aa23e6c421632cc",
+  "claims": [
+    {
+      "id": "artifact.totem-of-shielding.shield-actor-timer-input",
+      "contractSha256": "5e8f7fde8239e8fb5b65799f0210339e7773ba46e34c927b7b77fe6130412203"
+    }
+  ]
+}
