@@ -1,11 +1,12 @@
 import { ARTIFACT_RUNTIME_SUPPORT, artifactRuntimeSupportSummaryText } from '../core/artifactRuntimeSupport'
+import { BootsNativeTiming } from './BootsNativeTiming'
 
 export function ArtifactRuntimeSupportSection() {
   const runtime = ARTIFACT_RUNTIME_SUPPORT.entries.filter((entry) => entry.supportLevel !== 'research-only')
   return <section className="panel" aria-labelledby="artifact-runtime-heading">
     <h2 id="artifact-runtime-heading">Artifacts — Runtime Support</h2>
     <p>{artifactRuntimeSupportSummaryText()}</p>
-    <p>近接Enchantとは別の母集団です。現在の計算対象は次の3種。Research-onlyを0点の候補として登録しません。</p>
+    <p>装備カタログで評価できるArtifactは次の3種です。Research-onlyを0点の候補として登録しません。</p>
     <ul>{runtime.map((entry) => <li key={entry.id}>{entry.name}: {entry.supportLevel === 'full' ? 'Full' : 'Limited'} / {entry.mechanicFamily}</li>)}</ul>
     <details>
       <summary>Artifact監査の範囲</summary>
@@ -15,5 +16,6 @@ export function ArtifactRuntimeSupportSection() {
       <p>Shock PowderはPower 12〜262の公開4点間だけを区分線形補間し、CD 15秒、1copy限定、対象・免疫割合を編集可能なhard Controlとして実装。Fishing RodとGongはduration/stateの根拠不足でResearch-onlyです。</p>
       <p>根拠: <a href="https://www.dungeons.tools/artifacts" target="_blank" rel="noreferrer">dungeons.toolsのArtifact一覧</a> / <a href="https://minecraft.wiki/w/Dungeons:Corrupted_Seeds" target="_blank" rel="noreferrer">Corrupted Seeds</a></p>
     </details>
+    <BootsNativeTiming />
   </section>
 }

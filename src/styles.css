@@ -218,6 +218,14 @@ h1 { max-width: 800px; margin: 0; font-size: clamp(44px, 7vw, 82px); line-height
 .method-card { min-height: 250px; border: 1px solid #263029; padding: 26px; background: rgba(17, 25, 19, .86); }
 .method-card h2, .method-section h2, .status-section h2, .warning-panel h2 { margin: 0 0 14px; font-size: 22px; letter-spacing: -.025em; }
 .method-card p:not(.section-label), .warning-panel p { color: #929f94; font-size: 13px; line-height: 1.8; }
+.boots-native-timing { margin-top: 18px; min-height: auto; }
+.boots-native-timing h3 { margin-top: 0; overflow-wrap: anywhere; }
+.boots-native-timing p:not(.section-label) { font-size: .9rem; overflow-wrap: anywhere; }
+.boots-native-timing > label { display: inline-flex; align-items: start; gap: 8px; font-size: .9rem; }
+.boots-native-timing-fields { margin-top: 14px; gap: 18px; }
+.boots-native-timing-fields label { display: grid; gap: 5px; margin-bottom: 10px; font-size: .9rem; }
+.boots-native-timing-fields input { min-width: 0; width: 100%; }
+.boots-native-timing-fields output { font-weight: 650; color: var(--text); }
 .formula { display: block; margin-top: 22px; border-left: 2px solid #d8ff73; padding: 10px 12px; color: #d8ff73; background: #101711; font: 12px/1.6 'DM Mono', monospace; }
 .method-section, .status-section, .warning-panel { margin-top: 32px; border: 1px solid #263029; padding: 30px; background: rgba(17, 25, 19, .86); }
 .support-columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }

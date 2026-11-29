@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "builds": [
+    {
+      "path": "research/native/boots-timing-adoption/authenticated-build.json",
+      "sha256": "aa867a0a71de4ba9344fa7ac7031925fbeeef1b647a622a93f1c3ffb79beed78"
+    }
+  ],
+  "claims": [
+    {
+      "id": "artifact.boots-of-swiftness.custom-duration",
+      "kind": "deterministic-native",
+      "contract": {
+        "scope": {
+          "artifactId": "boots-of-swiftness",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uexp"
+        ],
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "eight hexadecimal digits encoding binary32",
+            "unit": "dimensionless",
+            "range": "[0, 100]; normal or signed zero; internal ItemPower"
+          },
+          {
+            "name": "statusDurationMagnitude",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "strictly positive finite normal; effective owner Positive Status Duration; the result must remain finite positive normal"
+          }
+        ],
+        "terminal": "status-duration-mod-calculation-return",
+        "path": [
+          "Cooked Boots instance CDO inherits the Native 1.5 s base and points to the Boots effect CDO; no Cooked numeric override",
+          "Boots activation calls the spec writer at 0xae6016 using the native Power callback 0xae5fe1 → 0xb903e0 → 0xa7a3a0 → 0xb8a5f0",
+          "0x6df400 reads the initialized duration; 0xae6016 → 0x3ca070 writes the scaled duration in seconds to the SetByCaller entry",
+          "StatusDurationModCalculation 0x7b0ab0 selects the positive status tag, reads the owner capture and multiplies by the SetByCaller value; 0x7b0ce8 returns XMM0 lower 32"
+        ],
+        "branches": [
+          "Power scale clamps at zero, including exact threshold and both adjacent representable values",
+          "Boots effect resolves the positive tag and the SetByCaller key; negative-status and missing-entry fallbacks are outside the declared route",
+          "The evaluator classifies missing or invalid owner capture and out-of-range results using the declared guard states."
+        ],
+        "externalDependencies": [
+          "Resolved Boot instance, owner ASC, gameplay effect spec and tag/name contracts; no real apply event is evaluated",
+          "Effective owner Positive Status Duration already computed by the caller; independently observed if a future Product supplies it",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; no external CRT math for this path"
+        ],
+        "consumer": {
+          "module": "src/core/bootsNativeTiming.ts",
+          "exportName": "calculateBootsTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "customDuration"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing internal ItemPower or effective owner capture"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "non-finite, subnormal or out-of-range contract values",
+          "non-positive capture, out-of-range product or malformed ItemPower bits"
+        ]
+      },
+      "holdoutGroup": "A",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated release, resolved default bindings and bit-exact independent Native holdout at the declared return. Review only covers the checked input contract.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-29T02:15:36Z",
+        "holdout": {
+          "path": "research/native/boots-timing-adoption/boots-native-holdout.json",
+          "sha256": "58efc9665c9f3e4b2adf9474a147cbe52f5659a5cb7fccf0eebb0ac951caa5fb"
+        },
+        "oracle": {
+          "path": "research/native/boots-timing-adoption/boots-native-oracle.py",
+          "sha256": "bff3c36d8a36173f66bc4d60d2909ac4c3d812ef94598d5c7ca27e7f93d8bb25"
+        },
+        "result": {
+          "path": "research/native/boots-timing-adoption/boots-native-oracle-result.json",
+          "sha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1"
+        },
+        "evaluator": [
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "contractReview": {
+          "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
+          "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
+        }
+      }
+    },
+    {
+      "id": "artifact.boots-of-swiftness.cooldown-getter",
+      "kind": "deterministic-native",
+      "contract": {
+        "scope": {
+          "artifactId": "boots-of-swiftness",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uexp"
+        ],
+        "inputs": [
+          {
+            "name": "cooldown.multiplier",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "nonnegative finite normal or signed zero; 5 times this input must remain finite"
+          },
+          {
+            "name": "cooldown.overrideSeconds",
+            "format": "JSON number rounded once to binary32",
+            "unit": "seconds",
+            "range": "finite normal or signed zero; supplied even if intentionally zero"
+          }
+        ],
+        "terminal": "ordinary-item-cooldown-getter-return",
+        "path": [
+          "Cooked Boots instance CDO inherits the Native 5 s base and ordinary item type; no Cooked numeric override",
+          "Common activation caller 0xae8ce3 checks +0x489; when unset, 0xae8d0d calls the ordinary getter 0xaecae0, which resolves the non-Potion item type and owner ASC.",
+          "0xaecbdb and 0xaecbf2 select and read effective multiplier and override; native base read 0x6df440 and multiplication 0xaecc56 form the binary32 candidate.",
+          "0xaecc5f..0xaecc70 compare positive override with that candidate; 0xaecc7c returns XMM0 lower 32."
+        ],
+        "branches": [
+          "Caller bypass (+0x489 set), Potion attribute selection and absent owner or ASC fallbacks are outside the declared ordinary route.",
+          "Only strictly positive override below the rounded product is selected; negative, signed zero, equal and greater override return the product",
+          "Explicit signed-zero multiplier yields the signed zero returned by the Native getter; no subsequent GE is evaluated"
+        ],
+        "externalDependencies": [
+          "Resolved ordinary Boots item, owner ASC, type registry and attribute selectors",
+          "Effective multiplier and override supplied by the caller; no inference from armor, enchantments or equipped configuration",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; no external CRT math for this path"
+        ],
+        "consumer": {
+          "module": "src/core/bootsNativeTiming.ts",
+          "exportName": "calculateBootsTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "cooldownGetter"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing effective multiplier or override"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "non-finite, subnormal or out-of-range contract values",
+          "negative multiplier or overflow of the unoverridden product"
+        ]
+      },
+      "holdoutGroup": "B",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated release, resolved default bindings and bit-exact independent Native holdout at the declared return. Review only covers the checked input contract.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-29T02:15:36Z",
+        "holdout": {
+          "path": "research/native/boots-timing-adoption/boots-native-holdout.json",
+          "sha256": "58efc9665c9f3e4b2adf9474a147cbe52f5659a5cb7fccf0eebb0ac951caa5fb"
+        },
+        "oracle": {
+          "path": "research/native/boots-timing-adoption/boots-native-oracle.py",
+          "sha256": "bff3c36d8a36173f66bc4d60d2909ac4c3d812ef94598d5c7ca27e7f93d8bb25"
+        },
+        "result": {
+          "path": "research/native/boots-timing-adoption/boots-native-oracle-result.json",
+          "sha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1"
+        },
+        "evaluator": [
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "contractReview": {
+          "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
+          "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
+        }
+      }
+    }
+  ]
+}

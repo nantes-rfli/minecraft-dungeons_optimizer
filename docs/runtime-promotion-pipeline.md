@@ -4,13 +4,17 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 1 · Eligible 0 · Promoted 0。現在は昇格可能な対象がないため、runtime値・support level・Optimizer候補・Gap closureは変更しない。
+Candidate 3 · Eligible 2 · Promoted 2。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
 | defense.damage-taken-composition | mechanic | held | not-run | ineligible | adoption-held<br>regression-not-run<br>blocker:insufficient-independent-holdout:baseline<br>blocker:insufficient-independent-holdout:armor-35<br>blocker:insufficient-independent-holdout:iron-hide<br>blocker:insufficient-independent-holdout:guarding-strike<br>blocker:insufficient-independent-holdout:armor-iron<br>blocker:insufficient-independent-holdout:armor-guarding<br>blocker:insufficient-independent-holdout:iron-guarding<br>blocker:insufficient-independent-holdout:armor-iron-guarding<br>blocker:no-eligible-independent-raw-trace | [decision](../research/runtime/phase8c-limited-dr-validation.json#/adoptionDecision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/0) |
+| artifact.boots-of-swiftness.custom-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/0/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/1) |
+| artifact.boots-of-swiftness.cooldown-getter | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/1/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/2) |
 
 ## Independent gates
+
+[決定論的 Native Evidence](./native-deterministic-evidence.md) は明示入力と終端ごとのR3採否を用いる。独立oracle・holdout・認証資料と現行evaluatorの一致は別に監査する。
 
 Research AdoptionDecisionとProduct Regressionは独立したgateであり、acceptedになっただけではeligibleにならない。AdoptionDecisionがaccepted、対象版が一致、値が既知、Research blockerが空、独立したProduct regression sourceがpassedの場合だけeligibleになる。
 

@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "holdoutSha256": "58efc9665c9f3e4b2adf9474a147cbe52f5659a5cb7fccf0eebb0ac951caa5fb",
+  "holdoutFrozenAt": "2026-11-29T02:15:36Z",
+  "oracleSha256": "bff3c36d8a36173f66bc4d60d2909ac4c3d812ef94598d5c7ca27e7f93d8bb25",
+  "startedAt": "2026-11-29T02:19:04Z",
+  "verifiedAt": "2026-11-29T02:19:09Z",
+  "verifier": "Codex boots_native_oracle",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset": "c46ec372c2d7d09f9ad8356af58da32871caca0328532c67adda2fa21e1bdf6d",
+      "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp": "b4441d73c8b449cb806368d1e6200119939f45157577664b7f3d5d11af79577f",
+      "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uasset": "9eead4c5cf4c3625fc6d5bbf3d42f79e550a77e9cf2728e85f3caeaf54aecc00",
+      "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uexp": "f687377ae42debf844640348a0bbaf3719cfac094f77a58f149fdab7a5b91818"
+    }
+  },
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80"
+  },
+  "method": "Authenticated Windows x64 native execution with synthetic object and explicit captured-attribute bindings",
+  "outputs": [
+    {
+      "id": "A01",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "3ff99999"
+    },
+    {
+      "id": "A02",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "3fbc28f6"
+    },
+    {
+      "id": "A03",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "3ff5c28f"
+    },
+    {
+      "id": "A04",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "3fc7ae14"
+    },
+    {
+      "id": "A05",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "3f9ed170"
+    },
+    {
+      "id": "A06",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "3ffd70a4"
+    },
+    {
+      "id": "A07",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "3ffd70a4"
+    },
+    {
+      "id": "A08",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "4066db96"
+    },
+    {
+      "id": "A09",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "40929670"
+    },
+    {
+      "id": "A10",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "411f0899"
+    },
+    {
+      "id": "A11",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "4163570a"
+    },
+    {
+      "id": "A12",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "00c00000"
+    },
+    {
+      "id": "A13",
+      "claim": "A",
+      "terminal": "status-duration-mod-calculation-return",
+      "bits": "7ec00000"
+    },
+    {
+      "id": "B01",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "40366666"
+    },
+    {
+      "id": "B02",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "40cacccd"
+    },
+    {
+      "id": "B03",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "408ccccd"
+    },
+    {
+      "id": "B04",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "3f59999a"
+    },
+    {
+      "id": "B05",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "4047ffff"
+    },
+    {
+      "id": "B06",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "40480000"
+    },
+    {
+      "id": "B07",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "40480000"
+    },
+    {
+      "id": "B08",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "4037e324"
+    },
+    {
+      "id": "B09",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "00000000"
+    },
+    {
+      "id": "B10",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "80000000"
+    },
+    {
+      "id": "B11",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "01a00000"
+    },
+    {
+      "id": "B12",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "00800000"
+    },
+    {
+      "id": "B13",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "7ee6b6aa"
+    },
+    {
+      "id": "B14",
+      "claim": "B",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "bits": "40848f5c"
+    }
+  ]
+}

@@ -13,11 +13,13 @@ const artifacts = Object.fromEntries(PROMOTION_ARTIFACT_KINDS.map((kind) => [kin
 const bundle: PromotionBundle = { targetId: accepted.targetId, decisionRef: accepted.decisionRef, supportLevel: 'limited', artifacts, rollback: { strategy: 'revert-commit', note: 'Revert the fixture promotion commit.' } }
 
 describe('P3 runtime promotion pipeline', () => {
-  it('represents the current zero-eligible state without promoting held evidence', () => {
+  it('keeps empirical DR held while bundling both independently accepted Boots outputs', () => {
     const manifest = buildCurrentRuntimePromotionManifest()
-    expect(manifest.summary).toEqual({ candidates: 1, eligible: 0, promoted: 0 })
-    expect(manifest.candidates[0]).toMatchObject({ outcome: 'held', regression: 'not-run', eligibility: { status: 'ineligible' } })
-    expect(manifest.promotions).toEqual([])
+    expect(manifest.candidates.find(({ targetId }) => targetId === 'defense.damage-taken-composition'))
+      .toMatchObject({ outcome: 'held', regression: 'not-run', eligibility: { status: 'ineligible' } })
+    const boots = ['artifact.boots-of-swiftness.custom-duration', 'artifact.boots-of-swiftness.cooldown-getter']
+    expect(manifest.promotions.map(({ targetId }) => targetId)).toEqual(expect.arrayContaining(boots))
+    expect(manifest.promotions.some(({ targetId }) => targetId === 'defense.damage-taken-composition')).toBe(false)
   })
 
   it('does not infer a regression pass from accepted adoption', () => {

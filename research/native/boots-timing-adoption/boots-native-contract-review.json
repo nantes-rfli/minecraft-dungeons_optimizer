@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex boots_native_oracle",
+  "reviewedAt": "2026-11-29T02:31:27.051Z",
+  "resultSha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1",
+  "claims": [
+    {
+      "id": "artifact.boots-of-swiftness.custom-duration",
+      "contractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29"
+    },
+    {
+      "id": "artifact.boots-of-swiftness.cooldown-getter",
+      "contractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28"
+    }
+  ]
+}

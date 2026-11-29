@@ -17,6 +17,7 @@ For normal development and current project decisions:
 - [Runtime Promotion Pipeline](runtime-promotion-pipeline.md) — adoption-to-runtime contract
 - [Personal Research Quest](phase7-personal-research-quest.md) — evidence acquisition workflow
 - [Evidence intake and validation](phase8-evidence-intake.md) — Evidence repository / validation flow
+- [Deterministic Native Evidence](native-deterministic-evidence.md) — R3 claim scope and independent Native verification
 - [Changes](changes.md) — curated meaningful changes; Git history is the detailed source of truth
 - [Research artifact layout](../research/README.md) — classification and future migration rules for machine-readable research artifacts
 - [Raw package snapshots — Step 3A](game-data-raw-package-snapshot.md) — generated pre-semantic snapshots for six focused logical packages

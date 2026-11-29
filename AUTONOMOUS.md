@@ -37,6 +37,7 @@ Applicationが信頼して利用できるGame Domainをsource-backed / fail-clos
 - [Value](docs/formal-value-availability-v2.md): configured serialized valueはeffective behaviorではない。unknown / unsupported / parse-failed / not-extractedを保持する。実際にdecodedされた `0` / `false` / `[]` はknownであり、欠損の代替値とは区別する。
 - [Relation](docs/formal-serialized-relation-v2.md): serialized target known、Structural解決、full Raw検証、gameplay semantic knownは別々。relation existenceはruntime effectを証明しない。
 - [Model alignment](docs/game-data-model-alignment.md): source identity・configured値・effective semanticsを混ぜない。過去のPhaseや件数は現在の優先順位として使わない。
+- [Deterministic Native Evidence](docs/native-deterministic-evidence.md): 認証済みbuild・明示入力・経路・終端・独立holdoutでR3のclaimを判定する。実ゲーム依存の出力は独立実ゲームEvidenceを要する。Product regressionとP3Bは別に通す。
 
 判定条件・schema・provenance形式はリンク先を正本とし、ここで緩和・再定義しない。
 

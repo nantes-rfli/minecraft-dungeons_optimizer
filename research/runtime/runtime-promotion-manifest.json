@@ -20,10 +20,6 @@
       "outcome": "held",
       "gameVersion": "1.17.0.0",
       "valueStatus": "known",
-      "regression": "not-run",
-      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/0",
-      "regressionGameVersion": "1.17.0.0",
-      "regressionSourceRef": null,
       "blockers": [
         "insufficient-independent-holdout:baseline",
         "insufficient-independent-holdout:armor-35",
@@ -35,6 +31,10 @@
         "insufficient-independent-holdout:armor-iron-guarding",
         "no-eligible-independent-raw-trace"
       ],
+      "regression": "not-run",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/0",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": null,
       "eligibility": {
         "status": "ineligible",
         "reasons": [
@@ -51,12 +51,109 @@
           "blocker:no-eligible-independent-raw-trace"
         ]
       }
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.custom-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/0/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/1",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/boots-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.cooldown-getter",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/1/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/2",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/boots-native-timing.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
-  "promotions": [],
+  "promotions": [
+    {
+      "targetId": "artifact.boots-of-swiftness.custom-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/0/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/bootsNativeTiming.ts",
+          "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+        },
+        "support-manifest": {
+          "path": "research/runtime/artifact-native-timing-support.json",
+          "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+        },
+        "explanation": {
+          "path": "src/views/BootsNativeTiming.tsx",
+          "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
+        },
+        "coverage": {
+          "path": "research/runtime/artifact-native-timing-coverage.json",
+          "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+        },
+        "regression": {
+          "path": "e2e/boots-native-timing.spec.ts",
+          "sha256": "e5e1cbc4e2d998a7bd9e3bb54bd5e5ffa6060314debb2d78d429f9ba89b7bc3d"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion together with its grant and publication. For a claim-only withdrawal, set its R3 decision to held, remove its Product grant and bundle, and revalidate the remaining surface."
+      }
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.cooldown-getter",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/1/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/bootsNativeTiming.ts",
+          "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+        },
+        "support-manifest": {
+          "path": "research/runtime/artifact-native-timing-support.json",
+          "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+        },
+        "explanation": {
+          "path": "src/views/BootsNativeTiming.tsx",
+          "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
+        },
+        "coverage": {
+          "path": "research/runtime/artifact-native-timing-coverage.json",
+          "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+        },
+        "regression": {
+          "path": "e2e/boots-native-timing.spec.ts",
+          "sha256": "e5e1cbc4e2d998a7bd9e3bb54bd5e5ffa6060314debb2d78d429f9ba89b7bc3d"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion together with its grant and publication. For a claim-only withdrawal, set its R3 decision to held, remove its Product grant and bundle, and revalidate the remaining surface."
+      }
+    }
+  ],
   "summary": {
-    "candidates": 1,
-    "eligible": 0,
-    "promoted": 0
+    "candidates": 3,
+    "eligible": 2,
+    "promoted": 2
   }
 }
