@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "shadow-shifter",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "holdoutSha256": "53dd1a2e29807e8812ff00c568942f7c1b94792d08b1d477d9a6daf7015a730a",
+  "holdoutFrozenAt": "2026-11-29T08:10:34.008Z",
+  "oracleSha256": "e82f617a28d298c1c95b8bc92ffc966fc2b264355d1a33ef3f98bf73ecf1fc87",
+  "startedAt": "2026-11-29T08:12:42.425Z",
+  "verifiedAt": "2026-11-29T08:12:47.796Z",
+  "verifier": "Codex native_promotion_merge_review",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uasset": "b3a9e4fc2f6d93f6422c2e40ca8869edbe90b624555e2be1a52b3e0575796cbd",
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uexp": "edef76c9b77cde54705815da82c1593a5fbc83503b745bae081d6f5f588d0a45",
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset": "58663ce8fed1591c89bbec5969c4def5de59cc73c74fdc0a9793ba8bd1b7963d",
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp": "a05451709c39f921aecc28380c766fbbc13a5737e4d0c79a92a7d5e7e6598d5e"
+    }
+  },
+  "oracleDependencies": {
+    "artifact-duration-oracle.py": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a"
+  },
+  "outputs": [
+    {
+      "id": "shadow-native-0-01",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-0-02",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-0-03",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-0-04",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-0-05",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-0-06",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-0-07",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-0-08",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "412cb60b"
+    },
+    {
+      "id": "shadow-native-0-09",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "4187bab2"
+    },
+    {
+      "id": "shadow-native-0-10",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "41f9f8c2"
+    },
+    {
+      "id": "shadow-native-0-11",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "4295ffff"
+    },
+    {
+      "id": "shadow-native-0-12",
+      "claim": "shadow-self-effect-spec-duration",
+      "terminal": "shadow-self-effect-spec-duration",
+      "bits": "42960000"
+    },
+    {
+      "id": "shadow-native-1-01",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "40f6e9e1"
+    },
+    {
+      "id": "shadow-native-1-02",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "416ccccd"
+    },
+    {
+      "id": "shadow-native-1-03",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "41826666"
+    },
+    {
+      "id": "shadow-native-1-04",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "40900000"
+    },
+    {
+      "id": "shadow-native-1-05",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "41200000"
+    },
+    {
+      "id": "shadow-native-1-06",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "41033333"
+    },
+    {
+      "id": "shadow-native-1-07",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "4159999a"
+    },
+    {
+      "id": "shadow-native-1-08",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "40eae319"
+    },
+    {
+      "id": "shadow-native-1-09",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "420043a0"
+    },
+    {
+      "id": "shadow-native-1-10",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "4233faca"
+    },
+    {
+      "id": "shadow-native-1-11",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "42413332"
+    },
+    {
+      "id": "shadow-native-1-12",
+      "claim": "shadow-positive-custom-duration-return",
+      "terminal": "shadow-positive-custom-duration-return",
+      "bits": "42a38000"
+    }
+  ],
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80",
+    "instructionLimit": 16000
+  }
+}

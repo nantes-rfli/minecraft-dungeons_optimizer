@@ -4,9 +4,14 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { BOOTS_TIMING_SCOPE, calculateBootsNativeTiming } from '../src/domain/bootsNativeTiming.ts'
+import {
+  ADDITIONAL_ARTIFACT_TIMING_IDS, ADDITIONAL_ARTIFACT_TIMING_RESULTS, ADDITIONAL_ARTIFACT_TIMING_SCOPE,
+  calculateAdditionalArtifactNativeTiming,
+} from '../src/domain/additionalArtifactNativeTiming.ts'
+import { ADDITIONAL_ARTIFACT_TIMING_GRANTS } from '../src/core/additionalArtifactNativeTiming.ts'
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
-  nativeContractSha256, requireNativeContract, verifyNativeHoldout,
+  nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
   type BuildEvidence, type NativeClaim, type NativeContractReview, type NativeHoldout, type NativeResult, type ObservedNativeOutput,
 } from '../src/research/deterministicNativeAdoption.ts'
 import type { PromotionArtifact, PromotionBundle, PromotionRegressionResult } from '../src/research/runtimePromotion.ts'
@@ -14,8 +19,10 @@ import type { PromotionArtifact, PromotionBundle, PromotionRegressionResult } fr
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)))
 export const nativeRegistryPath = 'research/runtime/deterministic-native-adoption.json'
 const bootsModule = 'src/core/bootsNativeTiming.ts'
-const promotionScopePath = 'research/runtime/artifact-native-timing-support.json'
-const bootsEvaluatorFiles = ['src/domain/bootsNativeTiming.ts', 'src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
+const additionalModule = 'src/core/additionalArtifactNativeTiming.ts'
+const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
+const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
+const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
 
 interface NativeAdoptionRegistry {
   readonly schemaVersion: 1
@@ -51,36 +58,73 @@ function fromBinary32(bits: string | undefined) {
   return Buffer.from(bits, 'hex').readFloatBE()
 }
 
-function evaluateBoots(claim: NativeClaim, input: Readonly<Partial<Record<string, string>>>): ObservedNativeOutput {
-  assert(claim.contract.consumer.module === bootsModule && claim.contract.consumer.exportName === 'calculateBootsTiming', `${claim.id}: no audited consumer adapter`)
+type HoldoutInput = Readonly<Partial<Record<string, string>>>
+
+function timingRequest(claim: NativeClaim, input: HoldoutInput) {
   assert(claim.contract.output.format === 'binary32' && claim.contract.output.unit === 'seconds', `${claim.id}: output type or unit mismatch`)
-  const request = {
+  const numeric = ['internalPowerBits', 'statusDurationMagnitudeBits', 'statusDurationMagnitude', 'multiplierBits', 'multiplier', 'overrideSecondsBits', 'overrideSeconds']
+  assert(Object.keys(input).every((name) => Object.hasOwn(BOOTS_TIMING_SCOPE, name) || numeric.includes(name)), 'Unrecognized holdout input')
+  const decode = (field: string) => {
+    const bits = `${field}Bits`
+    assert(!(Object.hasOwn(input, field) && Object.hasOwn(input, bits)), `${claim.id}: duplicate holdout encoding for ${field}`)
+    return Object.hasOwn(input, field) ? input[field] : fromBinary32(input[bits])
+  }
+  return {
     ...claim.contract.scope,
     ...Object.fromEntries(Object.keys(BOOTS_TIMING_SCOPE)
       .filter((name) => Object.hasOwn(input, name)).map((name) => [name, input[name]])),
     internalPowerBits: input.internalPowerBits,
-    statusDurationMagnitude: fromBinary32(input.statusDurationMagnitudeBits),
-    cooldown: { multiplier: fromBinary32(input.multiplierBits), overrideSeconds: fromBinary32(input.overrideSecondsBits) },
+    statusDurationMagnitude: decode('statusDurationMagnitude'),
+    cooldown: { multiplier: decode('multiplier'), overrideSeconds: decode('overrideSeconds') },
   }
-  assert(Object.keys(input).every((name) => Object.hasOwn(BOOTS_TIMING_SCOPE, name)
-    || ['internalPowerBits', 'statusDurationMagnitudeBits', 'multiplierBits', 'overrideSecondsBits'].includes(name)), 'Unrecognized holdout input')
-  const result = calculateBootsNativeTiming(request)
-  const key = claim.contract.consumer.resultKey
-  assert(key === 'customDuration' || key === 'cooldownGetter', `${claim.id}: unknown consumer result`)
-  const fields = key === 'customDuration' ? ['internalPowerBits', 'statusDurationMagnitude'] : ['cooldown.multiplier', 'cooldown.overrideSeconds']
-  assert.deepEqual(claim.contract.inputs.map(({ name }) => name), fields, `${claim.id}: input names or order mismatch`)
-  const output = result[key]
+}
+
+type TimingOutput = ReturnType<typeof calculateBootsNativeTiming>['customDuration'] | ReturnType<typeof calculateAdditionalArtifactNativeTiming>['durationInput']
+
+function observedTiming(claim: NativeClaim, output: TimingOutput, terminals: Readonly<Record<string, string>>): ObservedNativeOutput {
   if (output.state !== 'known') return { state: output.state }
   const bits = Buffer.alloc(4)
   bits.writeFloatBE(output.seconds)
   assert('consumer' in output, `${claim.id}: Application result has no terminal`)
-  const terminals = {
-    'positive-status-duration-on-owner': 'status-duration-mod-calculation-return',
-    'ordinary-item-getter': 'ordinary-item-cooldown-getter-return',
-  } as const
-  const terminal = terminals[output.consumer as keyof typeof terminals]
+  const terminal = terminals[output.consumer]
   assert(terminal, `${claim.id}: unmapped Application terminal ${output.consumer}`)
   return { state: 'known', terminal, bits: bits.toString('hex') }
+}
+
+const inputFields = {
+  durationInput: ['internalPowerBits'],
+  customDuration: ['internalPowerBits', 'statusDurationMagnitude'],
+  cooldownCandidate: ['cooldown.multiplier', 'cooldown.overrideSeconds'],
+}
+
+function evaluateBoots(claim: NativeClaim, input: HoldoutInput) {
+  const { resultKey, exportName } = claim.contract.consumer
+  assert(exportName === 'calculateBootsTiming' && (resultKey === 'customDuration' || resultKey === 'cooldownGetter'), `${claim.id}: unknown consumer result`)
+  assert.deepEqual(claim.contract.inputs.map(({ name }) => name),
+    inputFields[resultKey === 'cooldownGetter' ? 'cooldownCandidate' : resultKey], `${claim.id}: input names or order mismatch`)
+  return observedTiming(claim, calculateBootsNativeTiming(timingRequest(claim, input))[resultKey], {
+    'positive-status-duration-on-owner': 'status-duration-mod-calculation-return',
+    'ordinary-item-getter': 'ordinary-item-cooldown-getter-return',
+  })
+}
+
+function evaluateAdditionalArtifact(claim: NativeClaim, input: HoldoutInput) {
+  const { resultKey, exportName } = claim.contract.consumer
+  const key = ADDITIONAL_ARTIFACT_TIMING_RESULTS.find((candidate) => candidate === resultKey)
+  assert(key && exportName === 'calculateAdditionalArtifactTiming', `${claim.id}: unknown consumer result`)
+  assert.deepEqual(claim.contract.inputs.map(({ name }) => name), inputFields[key], `${claim.id}: input names or order mismatch`)
+  const request = timingRequest(claim, input)
+  if (request.artifactId !== claim.contract.scope.artifactId) return { state: 'unsupported' as const }
+  return observedTiming(claim, calculateAdditionalArtifactNativeTiming(request)[key], {
+    'ordinary-item-getter': 'ordinary-item-cooldown-getter-return',
+    'shadow-activation-saved-candidate': 'shadow-initial-cooldown-candidate-store',
+    'self-effect-spec': 'shadow-self-effect-spec-duration',
+    'positive-status-duration-on-owner': 'shadow-positive-custom-duration-return',
+    'target-debuff-spec': 'gong-target-debuff-spec-duration',
+    'negative-status-duration-on-target': 'gong-negative-custom-duration-return',
+    'owner-maintenance-timer': 'tome-maintenance-timer-rate-argument',
+    'spawned-shield-actor-effect-timer': 'shield-actor-duration-write',
+  })
 }
 
 export function requireNativeProductRegression(claim: NativeClaim, regression: ProductRegression, bundle?: PromotionBundle) {
@@ -115,42 +159,80 @@ export function requireNativeProductRegression(claim: NativeClaim, regression: P
 }
 
 function requireBootsGrant(claim: NativeClaim, bundle: PromotionBundle) {
-  assert(bundle.artifacts['support-manifest'].path === promotionScopePath, `${claim.id}: Boots support manifest mismatch`)
+  assert(bundle.artifacts['support-manifest'].path === bootsSupportPath, `${claim.id}: Boots support manifest mismatch`)
   const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
   assert(support.schemaVersion === 1 && Object.keys(BOOTS_TIMING_SCOPE).every((key) => Object.hasOwn(support, key)
     && support[key] === claim.contract.scope[key as keyof typeof BOOTS_TIMING_SCOPE])
     && support.surface === claim.contract.consumer.surface && support.claims[claim.contract.consumer.resultKey] === claim.id,
     `${claim.id}: support manifest binding mismatch`)
-  const coverage = JSON.parse(readPromotionPin(bundle.artifacts.coverage).toString())
-  assert(coverage.schemaVersion === 1 && coverage.surface === claim.contract.consumer.surface
-    && coverage.claims.includes(claim.id) && coverage.catalogEquipmentAdded === 0 && coverage.observedInputsRemoved === 0,
-    `${claim.id}: claim coverage must stay within the conditional calculator`)
+  requireTimingCoverage(claim, bundle, Object.values(bootSupport.claims))
 }
 
-const adapters = new Map([[bootsModule, {
-  evaluate: evaluateBoots,
-  evaluatorFiles: bootsEvaluatorFiles,
-  requireGrant: requireBootsGrant,
-}]])
+function requireTimingCoverage(claim: NativeClaim, bundle: PromotionBundle, granted: readonly string[]) {
+  const coverage = JSON.parse(readPromotionPin(bundle.artifacts.coverage).toString())
+  assert(coverage.schemaVersion === 1 && coverage.surface === claim.contract.consumer.surface
+    && Array.isArray(coverage.claims) && coverage.catalogEquipmentAdded === 0 && coverage.observedInputsRemoved === 0,
+    `${claim.id}: claim coverage must stay within the conditional calculator`)
+  assert.deepEqual([...coverage.claims].sort(), [...granted].sort(), `${claim.id}: coverage and granted claims disagree`)
+}
+
+function requireAdditionalArtifactGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === additionalSupportPath, `${claim.id}: Artifact timing support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  const key = claim.contract.consumer.resultKey
+  const scope = claim.contract.scope
+  const matching = ADDITIONAL_ARTIFACT_TIMING_GRANTS.find((entry) => entry.id === scope.artifactId)
+  const grantKey = ADDITIONAL_ARTIFACT_TIMING_RESULTS.find((candidate) => candidate === key)
+  assert(support.schemaVersion === 1 && Object.keys(ADDITIONAL_ARTIFACT_TIMING_SCOPE)
+    .every((name) => support[name] === scope[name as keyof typeof ADDITIONAL_ARTIFACT_TIMING_SCOPE])
+    && support.surface === claim.contract.consumer.surface && grantKey && matching?.outputs[grantKey]?.claimId === claim.id,
+  `${claim.id}: support manifest binding mismatch`)
+  requireTimingCoverage(claim, bundle, ADDITIONAL_ARTIFACT_TIMING_GRANTS.flatMap((entry) =>
+    Object.values(entry.outputs).map((output) => output.claimId)))
+}
+
+const adapters = new Map([
+  [bootsModule, { evaluate: evaluateBoots, evaluatorFiles: ['src/domain/bootsNativeTiming.ts', ...referenceFiles], requireGrant: requireBootsGrant }],
+  [additionalModule, {
+    evaluate: evaluateAdditionalArtifact,
+    evaluatorFiles: ['src/domain/additionalArtifactNativeTiming.ts', ...referenceFiles],
+    requireGrant: requireAdditionalArtifactGrant,
+  }],
+])
 
 export function loadNativeAdoptions(regressions: readonly ProductRegression[], promotions: readonly PromotionBundle[]) {
   const registry = JSON.parse(fs.readFileSync(path.join(root, nativeRegistryPath), 'utf8')) as NativeAdoptionRegistry
   assert.equal(registry.schemaVersion, 1)
   assert.equal(new Set(registry.claims.map((claim) => claim.id)).size, registry.claims.length, 'Duplicate deterministic Native claim')
-  const activeBootsGrants = Object.entries(bootSupport.claims)
-  for (const [resultKey, id] of activeBootsGrants) {
+  const activeBootsGrants = Object.entries(bootSupport.claims).map(([resultKey, id]) => ({ resultKey, id, module: bootsModule, artifactId: bootSupport.artifactId }))
+  const artifactIds = ADDITIONAL_ARTIFACT_TIMING_GRANTS.map(({ id }) => id)
+  assert(new Set(artifactIds).size === artifactIds.length && artifactIds.every((id) => ADDITIONAL_ARTIFACT_TIMING_IDS.includes(id)),
+    'Invalid or duplicate Artifact timing grant')
+  const additionalGrants = ADDITIONAL_ARTIFACT_TIMING_GRANTS.flatMap((entry) => {
+    const outputs = Object.entries(entry.outputs)
+    assert(entry.name.trim() && entry.scopeNote.trim() && outputs.length, `${entry.id}: Artifact grant needs a name, scope and at least one output`)
+    return outputs.map(([resultKey, output]) => {
+      assert(ADDITIONAL_ARTIFACT_TIMING_RESULTS.some((key) => key === resultKey) && output.label.trim(), `${entry.id}: invalid Artifact output`)
+      return { resultKey, id: output.claimId, module: additionalModule, artifactId: entry.id }
+    })
+  })
+  for (const { resultKey, id, module, artifactId } of [...activeBootsGrants, ...additionalGrants]) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
-      && claim.contract.consumer.module === bootsModule) && promotions.some((item) => item.targetId === id), `${id}: active Product grant lacks a Native promotion`)
+      && claim.contract.scope.artifactId === artifactId && claim.contract.consumer.module === module)
+      && promotions.some((item) => item.targetId === id), `${id}: active Product grant lacks a Native promotion`)
   }
   const builds = registry.builds.map((pin) => {
     const source = JSON.parse(readPromotionPin(pin).toString()) as BuildEvidence
     assert(source.records.length, 'Authenticated release requires provenance records')
     for (const record of source.records) readPromotionPin(record)
-    return source
+    return { ...source, path: pin.path }
   })
+  assert.equal(new Set(builds.map((build) => build.path)).size, builds.length, 'Duplicate Native source record')
+  requireConsistentBuildSources(builds)
   return registry.claims.map((claim, index) => {
     const scope = claim.contract.scope
-    const matchingBuilds = builds.filter((build) => build.gameVersion === scope.gameVersion && build.build === scope.build && build.platform === scope.platform)
+    const matchingBuilds = builds.filter((build) => build.path === claim.buildSource && build.gameVersion === scope.gameVersion
+      && build.build === scope.build && build.platform === scope.platform)
     assert(matchingBuilds.length === 1 && matchingBuilds[0], `${claim.id}: missing or ambiguous authenticated release`)
     const source = matchingBuilds[0]
     requireNativeContract(claim, source)
@@ -162,6 +244,9 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       readPromotionPin(claim.evidence.oracle)
       const holdout = JSON.parse(readPromotionPin(claim.evidence.holdout).toString()) as NativeHoldout
       const result = JSON.parse(readPromotionPin(claim.evidence.result).toString()) as NativeResult
+      if (adapter.evaluate === evaluateAdditionalArtifact) {
+        assert(result.artifactId === scope.artifactId, `${claim.id}: missing or mismatched artifact in Native result`)
+      }
       const review = JSON.parse(readPromotionPin(claim.evidence.contractReview).toString()) as NativeContractReview
       verifyNativeHoldout(claim, source, holdout, result, review, (input) => adapter.evaluate(claim, input))
     }

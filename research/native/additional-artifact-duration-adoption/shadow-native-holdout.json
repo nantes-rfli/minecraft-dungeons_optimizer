@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "shadow-shifter",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "criteria": {
+    "native": "Compare actual binary32 bits to the authentic Shadow Native SetByCaller duration write or the Positive StatusDurationModCalculation at its real return. The Native writer must reach the named 0xb439fb SetByCaller call and mutate the Duration entry. Custom multiplication must consume that same entry through the Native Positive branch and return at 0x7b0ce8.",
+    "guards": "Missing input is Unknown; malformed/negative/subnormal/nonfinite or outside range, other artifact/role/route/platform/build, nonpositive owner capture, or overflowing custom result is Unsupported; guards never supply a numeric result or enter the oracle."
+  },
+  "nativeCases": [
+    {
+      "id": "shadow-native-0-01",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "positive-zero",
+      "input": {
+        "internalPowerBits": "00000000"
+      }
+    },
+    {
+      "id": "shadow-native-0-02",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "negative-zero",
+      "input": {
+        "internalPowerBits": "80000000"
+      }
+    },
+    {
+      "id": "shadow-native-0-03",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "smallest-normal",
+      "input": {
+        "internalPowerBits": "00800000"
+      }
+    },
+    {
+      "id": "shadow-native-0-04",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "near-lower-bound",
+      "input": {
+        "internalPowerBits": "3f0ccccd"
+      }
+    },
+    {
+      "id": "shadow-native-0-05",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "clamp-predecessor",
+      "input": {
+        "internalPowerBits": "3f7fffff"
+      }
+    },
+    {
+      "id": "shadow-native-0-06",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "clamp-boundary",
+      "input": {
+        "internalPowerBits": "3f800000"
+      }
+    },
+    {
+      "id": "shadow-native-0-07",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "clamp-successor",
+      "input": {
+        "internalPowerBits": "3f800001"
+      }
+    },
+    {
+      "id": "shadow-native-0-08",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "nontrivial-scalar-a",
+      "input": {
+        "internalPowerBits": "400d70a4"
+      }
+    },
+    {
+      "id": "shadow-native-0-09",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "nontrivial-scalar-b",
+      "input": {
+        "internalPowerBits": "4139c28f"
+      }
+    },
+    {
+      "id": "shadow-native-0-10",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "nontrivial-scalar-c",
+      "input": {
+        "internalPowerBits": "420570a4"
+      }
+    },
+    {
+      "id": "shadow-native-0-11",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "max-predecessor",
+      "input": {
+        "internalPowerBits": "42c7ffff"
+      }
+    },
+    {
+      "id": "shadow-native-0-12",
+      "claim": "shadow-self-effect-spec-duration",
+      "boundary": "max-inclusive",
+      "input": {
+        "internalPowerBits": "42c80000"
+      }
+    },
+    {
+      "id": "shadow-native-1-01",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "positive-zero",
+      "input": {
+        "internalPowerBits": "00000000",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-native-1-02",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "negative-zero",
+      "input": {
+        "internalPowerBits": "80000000",
+        "statusDurationMagnitudeBits": "3fbd70a4"
+      }
+    },
+    {
+      "id": "shadow-native-1-03",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "smallest-normal",
+      "input": {
+        "internalPowerBits": "00800000",
+        "statusDurationMagnitudeBits": "3fd0a3d7"
+      }
+    },
+    {
+      "id": "shadow-native-1-04",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "near-lower-bound",
+      "input": {
+        "internalPowerBits": "3f0ccccd",
+        "statusDurationMagnitudeBits": "3ee66666"
+      }
+    },
+    {
+      "id": "shadow-native-1-05",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "clamp-predecessor",
+      "input": {
+        "internalPowerBits": "3f7fffff",
+        "statusDurationMagnitudeBits": "3f800000"
+      }
+    },
+    {
+      "id": "shadow-native-1-06",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "clamp-boundary",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "3f51eb85"
+      }
+    },
+    {
+      "id": "shadow-native-1-07",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "clamp-successor",
+      "input": {
+        "internalPowerBits": "3f800001",
+        "statusDurationMagnitudeBits": "3fae147b"
+      }
+    },
+    {
+      "id": "shadow-native-1-08",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "nontrivial-scalar-a",
+      "input": {
+        "internalPowerBits": "400d70a4",
+        "statusDurationMagnitudeBits": "3f2e147b"
+      }
+    },
+    {
+      "id": "shadow-native-1-09",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "nontrivial-scalar-b",
+      "input": {
+        "internalPowerBits": "4139c28f",
+        "statusDurationMagnitudeBits": "3ff1eb85"
+      }
+    },
+    {
+      "id": "shadow-native-1-10",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "nontrivial-scalar-c",
+      "input": {
+        "internalPowerBits": "420570a4",
+        "statusDurationMagnitudeBits": "3fb851ec"
+      }
+    },
+    {
+      "id": "shadow-native-1-11",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "max-predecessor",
+      "input": {
+        "internalPowerBits": "42c7ffff",
+        "statusDurationMagnitudeBits": "3f24dd2f"
+      }
+    },
+    {
+      "id": "shadow-native-1-12",
+      "claim": "shadow-positive-custom-duration-return",
+      "boundary": "max-inclusive",
+      "input": {
+        "internalPowerBits": "42c80000",
+        "statusDurationMagnitudeBits": "3f8b851f"
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "shadow-guard-0-01",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unknown",
+      "input": {}
+    },
+    {
+      "id": "shadow-guard-0-02",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "254"
+      }
+    },
+    {
+      "id": "shadow-guard-0-03",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "00000001"
+      }
+    },
+    {
+      "id": "shadow-guard-0-04",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "bf800000"
+      }
+    },
+    {
+      "id": "shadow-guard-0-05",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80001"
+      }
+    },
+    {
+      "id": "shadow-guard-0-06",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7f800000"
+      }
+    },
+    {
+      "id": "shadow-guard-0-07",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7fc00000"
+      }
+    },
+    {
+      "id": "shadow-guard-0-08",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "platform": "nintendo-switch"
+      }
+    },
+    {
+      "id": "shadow-guard-0-09",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "build": "different-build"
+      }
+    },
+    {
+      "id": "shadow-guard-0-10",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "context": "direct-unvalidated-activation"
+      }
+    },
+    {
+      "id": "shadow-guard-0-11",
+      "claim": "shadow-self-effect-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "artifactId": "boots-of-swiftness"
+      }
+    },
+    {
+      "id": "shadow-guard-1-01",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unknown",
+      "input": {
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-02",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "254",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-03",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "00000001",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-04",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "bf800000",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-05",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80001",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-06",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7f800000",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-07",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7fc00000",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-08",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "platform": "nintendo-switch",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-09",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "build": "different-build",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-10",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "context": "direct-unvalidated-activation",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-11",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "artifactId": "boots-of-swiftness",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "shadow-guard-1-12",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unknown",
+      "input": {
+        "internalPowerBits": "41400000"
+      }
+    },
+    {
+      "id": "shadow-guard-1-13",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "00000000"
+      }
+    },
+    {
+      "id": "shadow-guard-1-14",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "bf000000"
+      }
+    },
+    {
+      "id": "shadow-guard-1-15",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "00000001"
+      }
+    },
+    {
+      "id": "shadow-guard-1-16",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "7f800000"
+      }
+    },
+    {
+      "id": "shadow-guard-1-17",
+      "claim": "shadow-positive-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80000",
+        "statusDurationMagnitudeBits": "7f7fffff"
+      }
+    }
+  ]
+}

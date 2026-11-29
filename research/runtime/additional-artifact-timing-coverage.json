@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "surface": "/model/evidence/details",
+  "claims": [
+    "artifact.gong-of-weakening.ordinary-cooldown-getter",
+    "artifact.shadow-shifter.initial-cooldown-candidate",
+    "artifact.enchanters-tome.maintenance-timer-rate",
+    "artifact.totem-of-shielding.shield-actor-timer-input",
+    "artifact.totem-of-shielding.ordinary-cooldown-getter",
+    "artifact.shadow-shifter.self-effect-spec-duration",
+    "artifact.shadow-shifter.custom-duration",
+    "artifact.gong-of-weakening.target-debuff-spec-duration",
+    "artifact.gong-of-weakening.custom-duration"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "totem-of-shielding",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "criteria": {
+    "native": "Each admissible case must reach ordinary-item-cooldown-getter-return. Compare implementation and oracle seconds as identical binary32 bits, including the sign of zero; any mismatch fails.",
+    "guards": "Requests outside the contract never enter the oracle. The implementation must report the listed Unknown or Unsupported classification without a numeric output."
+  },
+  "nativeCases": [
+    {
+      "id": "T01",
+      "claim": "B",
+      "boundary": "negative-override",
+      "input": {
+        "multiplierBits": "3f644dd2",
+        "overrideSecondsBits": "c0a4dd2f"
+      }
+    },
+    {
+      "id": "T02",
+      "claim": "B",
+      "boundary": "negative-zero-override",
+      "input": {
+        "multiplierBits": "3faaab17",
+        "overrideSecondsBits": "80000000"
+      }
+    },
+    {
+      "id": "T03",
+      "claim": "B",
+      "boundary": "zero-override",
+      "input": {
+        "multiplierBits": "3f50e56a",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "T04",
+      "claim": "B",
+      "boundary": "lower-positive-override",
+      "input": {
+        "multiplierBits": "3f97aee6",
+        "overrideSecondsBits": "3fa164c1"
+      }
+    },
+    {
+      "id": "T05",
+      "claim": "B",
+      "boundary": "positive-override-with-zero-multiplier",
+      "input": {
+        "multiplierBits": "00000000",
+        "overrideSecondsBits": "411e6666"
+      }
+    },
+    {
+      "id": "T06",
+      "claim": "B",
+      "boundary": "positive-override-with-negative-zero-multiplier",
+      "input": {
+        "multiplierBits": "80000000",
+        "overrideSecondsBits": "4149999a"
+      }
+    },
+    {
+      "id": "T07",
+      "claim": "B",
+      "boundary": "normal-minimum-boundary-multiplier",
+      "input": {
+        "multiplierBits": "00800201",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "T08",
+      "claim": "B",
+      "boundary": "normal-minimum-boundary-override",
+      "input": {
+        "multiplierBits": "3fb17a89",
+        "overrideSecondsBits": "00810200"
+      }
+    },
+    {
+      "id": "T09",
+      "claim": "B",
+      "boundary": "large-finite-rounded-product",
+      "input": {
+        "multiplierBits": "7c98ec11",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "T10",
+      "claim": "B",
+      "boundary": "override-predecessor",
+      "input": {
+        "multiplierBits": "3f400000",
+        "overrideSecondsBits": "416fffff"
+      }
+    },
+    {
+      "id": "T11",
+      "claim": "B",
+      "boundary": "override-equality",
+      "input": {
+        "multiplierBits": "3f400000",
+        "overrideSecondsBits": "41700000"
+      }
+    },
+    {
+      "id": "T12",
+      "claim": "B",
+      "boundary": "override-successor",
+      "input": {
+        "multiplierBits": "3f400000",
+        "overrideSecondsBits": "41700001"
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "GT01",
+      "claim": "B",
+      "state": "unknown",
+      "input": {
+        "overrideSecondsBits": "3f13b33a"
+      }
+    },
+    {
+      "id": "GT02",
+      "claim": "B",
+      "state": "unknown",
+      "input": {
+        "multiplierBits": "3f89f825"
+      }
+    },
+    {
+      "id": "GT03",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "bf2c718a",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "GT04",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "00000010",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "GT05",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f54511e",
+        "overrideSecondsBits": "00000001"
+      }
+    },
+    {
+      "id": "GT06",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f77fa18",
+        "overrideSecondsBits": "7fc00000"
+      }
+    },
+    {
+      "id": "GT07",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "7f7fffff",
+        "overrideSecondsBits": "3f4dd2f2"
+      }
+    },
+    {
+      "id": "GT08",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f400012",
+        "overrideSeconds": "3.5"
+      }
+    },
+    {
+      "id": "GT09",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f400012",
+        "overrideSecondsBits": "00000000",
+        "gameVersion": "1.16.2.0"
+      }
+    },
+    {
+      "id": "GT10",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f402012",
+        "overrideSecondsBits": "00000000",
+        "platform": "switch"
+      }
+    },
+    {
+      "id": "GT11",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f410012",
+        "overrideSecondsBits": "00000000",
+        "context": "unsupported-artifact-path"
+      }
+    },
+    {
+      "id": "GT12",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f412012",
+        "overrideSecondsBits": "00000000",
+        "artifactId": "tome-of-duplication"
+      }
+    },
+    {
+      "id": "GT13",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f413012",
+        "overrideSecondsBits": "00000000",
+        "build": "unknown-other-build"
+      }
+    }
+  ]
+}

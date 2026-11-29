@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "enchanters-tome",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "criteria": {
+    "native": "Binary32 bit equality at 0xb007db XMM3, entry to 0x2312c00, handle item +0x500; the emulator must execute authentic Power arithmetic and route to the named terminal without substituting any arithmetic. At zero and the clamp threshold the same native path applies; nontrivial scale and the upper bound use input bits, not display Power.",
+    "guards": "Missing Power is Unknown. Malformed, subnormal, negative, nonfinite, out-of-range, wrong artifact, alternate route, or other build/platform is Unsupported. No numerical result, and guard inputs never enter the Native oracle."
+  },
+  "nativeCases": [
+    {
+      "id": "tome-native-01",
+      "claim": "tome-maintenance-rate",
+      "boundary": "positive-zero",
+      "input": {
+        "internalPowerBits": "00000000"
+      }
+    },
+    {
+      "id": "tome-native-02",
+      "claim": "tome-maintenance-rate",
+      "boundary": "negative-zero",
+      "input": {
+        "internalPowerBits": "80000000"
+      }
+    },
+    {
+      "id": "tome-native-03",
+      "claim": "tome-maintenance-rate",
+      "boundary": "min-normal",
+      "input": {
+        "internalPowerBits": "00800000"
+      }
+    },
+    {
+      "id": "tome-native-04",
+      "claim": "tome-maintenance-rate",
+      "boundary": "clamp-predecessor",
+      "input": {
+        "internalPowerBits": "3f7fffff"
+      }
+    },
+    {
+      "id": "tome-native-05",
+      "claim": "tome-maintenance-rate",
+      "boundary": "clamp-boundary",
+      "input": {
+        "internalPowerBits": "3f800000"
+      }
+    },
+    {
+      "id": "tome-native-06",
+      "claim": "tome-maintenance-rate",
+      "boundary": "clamp-successor",
+      "input": {
+        "internalPowerBits": "3f800001"
+      }
+    },
+    {
+      "id": "tome-native-07",
+      "claim": "tome-maintenance-rate",
+      "boundary": "nontrivial-scale-sequence-1",
+      "input": {
+        "internalPowerBits": "3e99999a"
+      }
+    },
+    {
+      "id": "tome-native-08",
+      "claim": "tome-maintenance-rate",
+      "boundary": "nontrivial-scale-sequence-2",
+      "input": {
+        "internalPowerBits": "400ccccd"
+      }
+    },
+    {
+      "id": "tome-native-09",
+      "claim": "tome-maintenance-rate",
+      "boundary": "nontrivial-scale-sequence-3",
+      "input": {
+        "internalPowerBits": "41733333"
+      }
+    },
+    {
+      "id": "tome-native-10",
+      "claim": "tome-maintenance-rate",
+      "boundary": "nontrivial-scale-sequence-4",
+      "input": {
+        "internalPowerBits": "4278cccc"
+      }
+    },
+    {
+      "id": "tome-native-11",
+      "claim": "tome-maintenance-rate",
+      "boundary": "max-predecessor",
+      "input": {
+        "internalPowerBits": "42c7ffff"
+      }
+    },
+    {
+      "id": "tome-native-12",
+      "claim": "tome-maintenance-rate",
+      "boundary": "max-inclusive",
+      "input": {
+        "internalPowerBits": "42c80000"
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "tome-guard-01",
+      "claim": "tome-maintenance-rate",
+      "state": "unknown",
+      "input": {}
+    },
+    {
+      "id": "tome-guard-02",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "251"
+      }
+    },
+    {
+      "id": "tome-guard-03",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "xyzxyzxx"
+      }
+    },
+    {
+      "id": "tome-guard-04",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "00000001"
+      }
+    },
+    {
+      "id": "tome-guard-05",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "bf800000"
+      }
+    },
+    {
+      "id": "tome-guard-06",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80001"
+      }
+    },
+    {
+      "id": "tome-guard-07",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7f800000"
+      }
+    },
+    {
+      "id": "tome-guard-08",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7fc00001"
+      }
+    },
+    {
+      "id": "tome-guard-09",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "platform": "nintendo-switch"
+      }
+    },
+    {
+      "id": "tome-guard-10",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "build": "different-build"
+      }
+    },
+    {
+      "id": "tome-guard-11",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "context": "alternate-artifact-path"
+      }
+    },
+    {
+      "id": "tome-guard-12",
+      "claim": "tome-maintenance-rate",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "artifactId": "boots-of-swiftness"
+      }
+    }
+  ]
+}

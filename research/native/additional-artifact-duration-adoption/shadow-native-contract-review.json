@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-11-29T14:12:49.570Z",
+  "resultSha256": "0be9e933c71408c289a4a75abb0fa371637c9795aaf04f1f63f5ff14d8e45544",
+  "claims": [
+    {
+      "id": "artifact.shadow-shifter.self-effect-spec-duration",
+      "contractSha256": "5f26c97e37c16d8a6768f7cb7c06fa752bf080e01d9c158e7282b45b5e46b4a2"
+    },
+    {
+      "id": "artifact.shadow-shifter.custom-duration",
+      "contractSha256": "7de05fd825f6375e84495409248b72d7e09f264a541f56c639f1633e719ca4e1"
+    }
+  ]
+}

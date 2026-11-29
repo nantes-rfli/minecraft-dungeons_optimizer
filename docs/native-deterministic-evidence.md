@@ -27,3 +27,18 @@ R3 accepted だけで Product grant は開かない。別担当が、研究の�
 [Native oracle の独立検証記録](../research/native/boots-timing-adoption/boots-native-verification.md) は Windows x64 1.17.0.0 の同一 build について、Custom duration と通常 Cooldown getter を別々に追跡している。固定 holdout は A 13件、B 14件で、指定終端の binary32 が全件一致した。入力境界21件は別で検査する。[独立契約レビュー](../research/native/boots-timing-adoption/boots-native-contract-review.json) が入力・終端・consumer の契約をこの run と結ぶ。
 
 製品の「計算ロジックと実装状況」ページで、Windows 既定経路を選び、確認済みの内部 ItemPower、有効な Positive Status Duration、cooldown multiplier、override を入力できる。各欄の秒数は Native 関数の返り値。実際の効果終了、再使用可能時刻、uptime、移動距離、装備構成からの有効属性は追加 Evidence が必要。装備単位の Runtime coverage と観測入力はこの2 claimで変化しない。
+
+## Artifact の終端別計算
+
+同じページの「その他の Artifact の条件付き時間計算」から、次の終端に限り秒数を計算できる。装備の選択を変えると、経路の確認と入力をクリアする。
+
+| Artifact | 採用した終端と入力 |
+| --- | --- |
+| Gong of Weakening | 通常 cooldown getter の返り値。確認済みの有効 multiplier と秒単位の override。debuff spec の Duration には内部 ItemPower、Negative 側の Custom duration には適格な対象の有効属性も必要。 |
+| Shadow Shifter | 初回発動で保存する cooldown 候補。確認済みの有効 multiplier と override。自己効果 spec の Duration は内部 ItemPower、Positive 側の Custom duration はそれに加えて所有者の有効属性が必要。 |
+| Enchanter's Tome | 権限とタイマーマネージャーを確認できた維持開始経路のタイマー引数。内部 ItemPower。 |
+| Totem of Shielding | 通常 cooldown getter の返り値と、解決済みの盾 Actor の効果タイマー入力。前者は有効倍率と override、後者は内部 ItemPower。 |
+
+Gong と Totem の cooldown、Shadow の保存値の実行範囲は [独立 cooldown 照合](../research/native/additional-artifact-cooldown-adoption/artifact-cooldown-verification.md) を参照。Tome と Totem のタイマーは [独立 duration 照合](../research/native/additional-artifact-duration-adoption/artifact-duration-verification.md)、Gong と Shadow の spec と Custom duration は [独立 Status Duration 照合](../research/native/additional-artifact-duration-adoption/artifact-status-duration-verification.md) を参照。各 claim は個別の認証資料記録と Native 結果を参照する。同一 build の同じ資料で digest が矛盾した場合は監査で拒否する。Tome の通常 cooldown は、固有イベントから getter へ到達する経路の確認待ち。
+
+実効終了、再使用、対象・命中、最終ダメージ、稼働率は別の Evidence を要する。追加した終端の計算結果は装備単位の Runtime coverage、Optimizer の採点、保存データに使用しない。

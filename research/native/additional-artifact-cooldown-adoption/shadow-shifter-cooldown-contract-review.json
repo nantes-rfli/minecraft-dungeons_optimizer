@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex boots_native_oracle",
+  "reviewedAt": "2026-11-29T08:11:07.746Z",
+  "resultSha256": "e78bf3d2089896d22f988b925061b0002b8f3e5ff72d7ec1266270f16412e6f9",
+  "claims": [
+    {
+      "id": "artifact.shadow-shifter.initial-cooldown-candidate",
+      "contractSha256": "2eceeb181aa7e58dee5d907de51b18ad1686d6b745cde665c73f76b84994a1d0"
+    }
+  ]
+}

@@ -4,6 +4,22 @@
     {
       "path": "research/native/boots-timing-adoption/authenticated-build.json",
       "sha256": "aa867a0a71de4ba9344fa7ac7031925fbeeef1b647a622a93f1c3ffb79beed78"
+    },
+    {
+      "path": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "sha256": "86575711cb109880e2fa167a4724115e2fdaa1b18156fbca190f306a4bea5cd8"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-build.json",
+      "sha256": "1c9b6bc2ab335800d319e24ce23ccdee8cbd947581aa1d853def3efb81c3f6d1"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-shadow-build.json",
+      "sha256": "ad8274b086fe8ef2932def7c3a03d676127eb738ac0e3b29ed05681f6c79d31d"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-gong-build.json",
+      "sha256": "a93f834599e52b740fa4e483fd8f4d6382ff59c2730b574ff0dd409ce47d4ef1"
     }
   ],
   "claims": [
@@ -122,7 +138,8 @@
           "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
           "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
         }
-      }
+      },
+      "buildSource": "research/native/boots-timing-adoption/authenticated-build.json"
     },
     {
       "id": "artifact.boots-of-swiftness.cooldown-getter",
@@ -238,6 +255,1112 @@
         "contractReview": {
           "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
           "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
+        }
+      },
+      "buildSource": "research/native/boots-timing-adoption/authenticated-build.json"
+    },
+    {
+      "id": "artifact.gong-of-weakening.ordinary-cooldown-getter",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "gong-of-weakening",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "cooldown.multiplier",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "nonnegative finite normal or signed zero; the initialized base times this input must remain finite"
+          },
+          {
+            "name": "cooldown.overrideSeconds",
+            "format": "JSON number rounded once to binary32",
+            "unit": "seconds",
+            "range": "finite normal or signed zero; explicitly supplied even when zero"
+          }
+        ],
+        "terminal": "ordinary-item-cooldown-getter-return",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Gong CDO resolves native vtable 0x32f8f88 and the ordinary 20-second base via catalog 0x15f4c4; the Cooked CDO inherits Native item identity without an override of base cooldown, subtype or the immediate-path flag.",
+          "The catalog base/subtype at +0xa8/+0x99 travel through native builder 0xb6501b..0xb65023 and 0xb6504c..0xb65053, then 0xb1b5ab..0xb1b5bb and 0xb1b575..0xb1b57c to ItemType +0x98/+0x89.",
+          "Gong activation vtable +0x6d8 points to 0xb41260. After the declared target service boundary, native tail 0xb41318 enters common activation 0xae8c90.",
+          "Common activation caller 0xae8ce3 checks +0x489; when zero it calls ordinary getter 0xaecae0 via 0xae8d0d.",
+          "The getter resolves native ordinary item subtype 0x0e and owner ASC, reads effective multiplier and override at 0xaecbdb and 0xaecbf2, and reads the artifact base at 0x6df440.",
+          "0xaecc56 multiplies the base and multiplier, then 0xaecc5f..0xaecc70 apply a strictly smaller positive override; 0xaecc7c returns the lower binary32 of XMM0."
+        ],
+        "branches": [
+          "Positive override strictly below the binary32 product is selected; negative, signed zero, equal and greater override return the product.",
+          "An explicit signed-zero multiplier yields the signed zero returned by the Native getter.",
+          "Potion attributes, missing owner/ASC and alternate activation branches fall outside the declared reachable route."
+        ],
+        "externalDependencies": [
+          "Resolved authorized owner, ASC, Cooked item identity, native ordinary type registry and expected default activation occurrence. External target or effect services are preconditions.",
+          "Effective cooldown attributes supplied by the caller. Equipment-based attribute derivation and game event success are outside this configuration.",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; verified Native math uses no external CRT."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "cooldownCandidate"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing effective multiplier or override"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, non-finite or subnormal input",
+          "negative multiplier or overflow of the unoverridden product"
+        ]
+      },
+      "holdoutGroup": "B",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated current Cooked and native bindings, bit-exact independent Native holdout at the named terminal, and independent contract review.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-29T08:02:43Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-cooldown-adoption/gong-of-weakening-cooldown-holdout.json",
+          "sha256": "4a5d51ff3734f68740c709ae7795fac385861d0a76b861c8f479b0442ea278fb"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+          "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-cooldown-adoption/gong-of-weakening-cooldown-oracle-result.json",
+          "sha256": "21b7a0b458072f8e15d2730e51485457d2b5cf514e8a8c6b4fd91a23567f66b5"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-cooldown-adoption/gong-of-weakening-cooldown-contract-review.json",
+          "sha256": "a619cd246ff66a713f4523f73e9afa5d7ff4d2bd486a1ec1ac743c629ae59816"
+        }
+      }
+    },
+    {
+      "id": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "totem-of-shielding",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "cooldown.multiplier",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "nonnegative finite normal or signed zero; the initialized base times this input must remain finite"
+          },
+          {
+            "name": "cooldown.overrideSeconds",
+            "format": "JSON number rounded once to binary32",
+            "unit": "seconds",
+            "range": "finite normal or signed zero; explicitly supplied even when zero"
+          }
+        ],
+        "terminal": "ordinary-item-cooldown-getter-return",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Totem CDO resolves native vtable 0x330bf08 and the ordinary 20-second base via catalog 0x179125; the Cooked CDO inherits Native item identity without an override of base cooldown, subtype or the immediate-path flag.",
+          "The catalog base/subtype at +0xa8/+0x99 travel through native builder 0xb6501b..0xb65023 and 0xb6504c..0xb65053, then 0xb1b5ab..0xb1b5bb and 0xb1b575..0xb1b57c to ItemType +0x98/+0x89.",
+          "Totem activation vtable +0x6d8 points to 0xb44ee0, with direct call 0xb44eed to common activation 0xae8c90.",
+          "Common activation caller 0xae8ce3 checks +0x489; when zero it calls ordinary getter 0xaecae0 via 0xae8d0d.",
+          "The getter resolves native ordinary item subtype 0x0e and owner ASC, reads effective multiplier and override at 0xaecbdb and 0xaecbf2, and reads the artifact base at 0x6df440.",
+          "0xaecc56 multiplies the base and multiplier, then 0xaecc5f..0xaecc70 apply a strictly smaller positive override; 0xaecc7c returns the lower binary32 of XMM0."
+        ],
+        "branches": [
+          "Positive override strictly below the binary32 product is selected; negative, signed zero, equal and greater override return the product.",
+          "An explicit signed-zero multiplier yields the signed zero returned by the Native getter.",
+          "Potion attributes, missing owner/ASC and alternate activation branches fall outside the declared reachable route."
+        ],
+        "externalDependencies": [
+          "Resolved authorized owner, ASC, Cooked item identity, native ordinary type registry and expected default activation occurrence. External target or effect services are preconditions.",
+          "Effective cooldown attributes supplied by the caller. Equipment-based attribute derivation and game event success are outside this configuration.",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; verified Native math uses no external CRT."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "cooldownCandidate"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing effective multiplier or override"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, non-finite or subnormal input",
+          "negative multiplier or overflow of the unoverridden product"
+        ]
+      },
+      "holdoutGroup": "B",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated current Cooked and native bindings, bit-exact independent Native holdout at the named terminal, and independent contract review.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-29T08:02:43Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-cooldown-adoption/totem-of-shielding-cooldown-holdout.json",
+          "sha256": "817535587879e62c91f5de275af74485e080b3d33435b0be14d633445fc00e48"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+          "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-cooldown-adoption/totem-of-shielding-cooldown-oracle-result.json",
+          "sha256": "90b3e64b076118a97091a3c425a97d19867fd18da9b9cebb19c44b8227f0d9f3"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-cooldown-adoption/totem-of-shielding-cooldown-contract-review.json",
+          "sha256": "eb6c9fde0ad576f07be7551994c0bd101362e2cfbd41fa0ed08471de8001624a"
+        }
+      }
+    },
+    {
+      "id": "artifact.shadow-shifter.initial-cooldown-candidate",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "shadow-shifter",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "cooldown.multiplier",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "nonnegative finite normal or signed zero; the initialized base times this input must remain finite"
+          },
+          {
+            "name": "cooldown.overrideSeconds",
+            "format": "JSON number rounded once to binary32",
+            "unit": "seconds",
+            "range": "finite normal or signed zero; explicitly supplied even when zero"
+          }
+        ],
+        "terminal": "shadow-initial-cooldown-candidate-store",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Shadow CDO inherits the Native item type with 5-second catalog base via 0x16e908. Constructor 0xb1981b sets +0x489 and bypasses the common immediate route.",
+          "The catalog base/subtype at +0xa8/+0x99 travel through native builder 0xb6501b..0xb65023 and 0xb6504c..0xb65053, then 0xb1b5ab..0xb1b5bb and 0xb1b575..0xb1b57c to ItemType +0x98/+0x89.",
+          "The initial vtable 0x3302058 +0x6d8 path enters 0xb437d0. After accepted owner/Soul and the self-effect call 0xb43a5b, native 0xb43a73 reaches getter via 0xb43a76.",
+          "The getter resolves native ordinary item subtype 0x0e and owner ASC, reads effective multiplier and override at 0xaecbdb and 0xaecbf2, and reads the artifact base at 0x6df440.",
+          "0xaecc56 multiplies the base and multiplier, then 0xaecc5f..0xaecc70 apply a strictly smaller positive override; 0xaecc7c returns the lower binary32 of XMM0.",
+          "Native instruction 0xb43a7b saves XMM0 lower binary32 at item+0x538. The verified output ends at this store."
+        ],
+        "branches": [
+          "Positive override strictly below the binary32 product is selected; negative, signed zero, equal and greater override return the product.",
+          "An explicit signed-zero multiplier yields the signed zero returned by the Native getter.",
+          "Potion attributes, missing owner/ASC and alternate activation branches fall outside the declared reachable route."
+        ],
+        "externalDependencies": [
+          "Resolved authorized owner, ASC, Cooked item identity, native ordinary type registry and expected default activation occurrence. External target or effect services are preconditions.",
+          "Effective cooldown attributes supplied by the caller. Equipment-based attribute derivation and game event success are outside this configuration.",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; verified Native math uses no external CRT."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uexp",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "cooldownCandidate"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing effective multiplier or override"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, non-finite or subnormal input",
+          "negative multiplier or overflow of the unoverridden product"
+        ]
+      },
+      "holdoutGroup": "B",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated current Cooked and native bindings, bit-exact independent Native holdout at the named terminal, and independent contract review.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-29T08:02:43Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-cooldown-adoption/shadow-shifter-cooldown-holdout.json",
+          "sha256": "747f9f6e54fa547320152d928fe89937c4d162daf6e918d355f881fc1fcee67c"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+          "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-cooldown-adoption/shadow-shifter-cooldown-oracle-result.json",
+          "sha256": "e78bf3d2089896d22f988b925061b0002b8f3e5ff72d7ec1266270f16412e6f9"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-cooldown-adoption/shadow-shifter-cooldown-contract-review.json",
+          "sha256": "bfeacfa4326a58817d2af92fa06603e9230ac63e6981356acb930b889572f730"
+        }
+      }
+    },
+    {
+      "id": "artifact.enchanters-tome.maintenance-timer-rate",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-duration-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "enchanters-tome",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "eight hexadecimal digits encoding binary32",
+            "unit": "dimensionless",
+            "range": "[0, 100]; normal or signed zero; internal ItemPower"
+          }
+        ],
+        "terminal": "tome-maintenance-timer-rate-argument",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Enchanter’s Tome instance binds its inherited native item type and the 8-second base selected in its Native catalog definition at 0x158c54..0x158c5e.",
+          "Activation vtable 0x32c9760 +0x6d8 enters 0x833a80, toggles +0x4f1 and delegates to 0xb06830; the on branch enters maintenance setup 0xb00650.",
+          "After authority at 0xb00697 and a resolved World at 0xb006c5, Native Power dispatch, catalog duration lookup, timer manager selection at 0xb006ff..0xb00714 and delegate setup compute or transport the rate.",
+          "0xb007d1 puts the rate in XMM3. Native 0xb007db calls 0x2312c00 and 0x2312c30 accepts the binary32 rate. The verified output ends at that argument."
+        ],
+        "branches": [
+          "The scoped path is the on branch with accepted authority and a resolved timer manager; the oracle exercises the GameInstance manager and world fallback.",
+          "The negative Power-derived increment is clamped to zero before forming the duration multiplier. Off toggle, absent timer manager and non-authority bypass are out of scope.",
+          "The maintained target effect has a separate Infinite lifetime policy; the interval argument determines no actual expiry or selected target."
+        ],
+        "externalDependencies": [
+          "Resolved owner, active maintenance path, authority role, world and a timer manager supplied as stated preconditions; actual callback delivery is outside this contract.",
+          "Resolved referenced Cooked identity and prerequisite delegate setup. Native Power arithmetic uses x64 SSE binary32 with MXCSR 0x1f80 and no external CRT."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_TomeActor.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_TomeActor.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "durationInput"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing internal ItemPower"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, non-finite, subnormal or out-of-range internal ItemPower"
+        ]
+      },
+      "holdoutGroup": "tome-maintenance-rate",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated inherited native timing path, exact independent Native execution at the named terminal and independent contract approval.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-29T08:02:47.591Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-duration-adoption/tome-native-holdout.json",
+          "sha256": "a07b71624cbcab57825d947494849ef6e1275660cc46c85c1dac502d74b2c014"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-duration-adoption/artifact-duration-oracle.py",
+          "sha256": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-duration-adoption/tome-native-result.json",
+          "sha256": "6d0b024be8fdaf43a518b2131cc88575bbb2b74f8daa7e5a01336d2964579917"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-duration-adoption/tome-native-contract-review.json",
+          "sha256": "4def7ef65dda3bbace498b289ca158e40b60b075657834ab1ad37591156250a9"
+        }
+      }
+    },
+    {
+      "id": "artifact.totem-of-shielding.shield-actor-timer-input",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-duration-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "totem-of-shielding",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "eight hexadecimal digits encoding binary32",
+            "unit": "dimensionless",
+            "range": "[0, 100]; normal or signed zero; internal ItemPower"
+          }
+        ],
+        "terminal": "shield-actor-duration-write",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Totem instance CDO binds TotemClass to the authenticated BP_TotemOfShieldingShield_C. The catalog duration base is 5 seconds; no Cooked override of that base.",
+          "The normal spawn route 0xb44f26 enters 0xb60ae0. Once the expected spawned shield Actor is resolved, 0xb60cf2 dispatches +0x700 to 0xb5db90.",
+          "The writer checks the actor/class chain, copies internal ItemPower to the shield and follows Native Power multiplication and base lookup.",
+          "Native 0xb5dc0e writes the effect-timer input to the resolved shield Actor +0x37c. The verified output is the stored binary32 at writer return."
+        ],
+        "branches": [
+          "Missing or wrong-type actor produces no write; the claim assumes the successful class match. Power clamp and scaling remain part of the evaluated writer.",
+          "The destruction timer and projectile impacts have separate paths and do not change the meaning of this field."
+        ],
+        "externalDependencies": [
+          "Spawn already succeeded and produced the resolved default shield Actor. Actor delivery and projectile impact are outside the contract.",
+          "Resolved Cooked actor class and Native catalog/type bindings. Native Power arithmetic uses x64 SSE binary32 with MXCSR 0x1f80 and no external CRT."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "durationInput"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing internal ItemPower"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, non-finite, subnormal or out-of-range internal ItemPower"
+        ]
+      },
+      "holdoutGroup": "shield-actor-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated inherited native timing path, exact independent Native execution at the named terminal and independent contract approval.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-29T08:02:47.591Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-duration-adoption/totem-native-holdout.json",
+          "sha256": "23781eb5f47fabd5840827f175ae23312964e300caf2821b39aa56c5fa643779"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-duration-adoption/artifact-duration-oracle.py",
+          "sha256": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-duration-adoption/totem-native-result.json",
+          "sha256": "aa6ca918f916c6b14e36fd3dc90325b4db5f695e4da187d72aa23e6c421632cc"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-duration-adoption/totem-native-contract-review.json",
+          "sha256": "24e3cfe764f694fa0fe6ace3233dfa2a638720614d02d46c3a16a087b11d743e"
+        }
+      }
+    },
+    {
+      "id": "artifact.enchanters-tome.ordinary-cooldown-getter",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-duration-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "enchanters-tome",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_TomeActor.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_TomeActor.uexp"
+        ],
+        "inputs": [
+          {
+            "name": "cooldown.multiplier",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "nonnegative finite normal or signed zero; the initialized base times this input must remain finite"
+          },
+          {
+            "name": "cooldown.overrideSeconds",
+            "format": "JSON number rounded once to binary32",
+            "unit": "seconds",
+            "range": "finite normal or signed zero; explicitly supplied even when zero"
+          }
+        ],
+        "terminal": "ordinary-item-cooldown-getter-return",
+        "path": [
+          "Authenticated Tome CDO and Native catalog establish a configured 15-second base.",
+          "The paired Tome-specific activation/toggle-to-getter dispatch has not been established."
+        ],
+        "branches": [
+          "Tome on/off toggle is distinct from common ready-item activation."
+        ],
+        "externalDependencies": [
+          "Effective owner cooldown captures are explicit inputs if the dispatch is established."
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "cooldownCandidate"
+        },
+        "unknown": [
+          "Tome-specific event and ordinary getter dispatch link unresolved"
+        ],
+        "unsupported": [
+          "wrong build, item, platform or getter path"
+        ]
+      },
+      "holdoutGroup": "B",
+      "decision": {
+        "outcome": "held",
+        "blockers": [
+          "missing-tome-specific-ordinary-getter-dispatch"
+        ],
+        "basis": "Catalog cooldown alone leaves the eligible caller and ordinary getter reachability unproven.",
+        "conflict": "clear"
+      },
+      "evidence": null
+    },
+    {
+      "id": "artifact.shadow-shifter.self-effect-spec-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-duration-adoption/authenticated-shadow-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "shadow-shifter",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "eight hexadecimal digits encoding binary32",
+            "unit": "dimensionless",
+            "range": "[0, 100]; normal or signed zero; internal ItemPower"
+          }
+        ],
+        "terminal": "shadow-self-effect-spec-duration",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Shadow instance inherits the Native Shadow type with 10-second catalog duration at 0x16e912 and points to the authenticated self-effect Cooked class.",
+          "Native activation vtable +0x6d8 enters 0xb437d0. On the initial self-effect path after affinity, owner and Soul preconditions, the declared spec entry begins at 0xb439bf.",
+          "Actual ItemPower and duration lookup at 0xaf7440, 0xaf74cc, 0xb903e0, 0xb8a5f0 and 0xaf6440 compute the float32 duration. 0xb439fb calls the Native 0x3ca070 SetByCaller writer.",
+          "The same Duration key is written in the self-effect spec; the SetByCaller map contains the binary32 output at 0xb43a00 after the native writer returns."
+        ],
+        "branches": [
+          "The negative Power-derived increment clamps to zero before forming the duration multiplier.",
+          "The preconditions select the initial self-effect duration writer. The separate cooldown/cancellation timers are outside the claim."
+        ],
+        "externalDependencies": [
+          "Resolved owner, accepted initial use, real Shadow effect identity and matching bound SetByCaller name/slot; target/effect delivery is outside this operation.",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; no external CRT."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uexp",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "durationInput"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing internal ItemPower"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, out-of-range, non-finite or subnormal input or product"
+        ]
+      },
+      "holdoutGroup": "shadow-self-effect-spec-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated inherited native timing path, exact independent Native execution at the named terminal and independent contract approval.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-29T08:10:34.008Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-native-holdout.json",
+          "sha256": "53dd1a2e29807e8812ff00c568942f7c1b94792d08b1d477d9a6daf7015a730a"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-duration-oracle.py",
+          "sha256": "e82f617a28d298c1c95b8bc92ffc966fc2b264355d1a33ef3f98bf73ecf1fc87"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-native-result.json",
+          "sha256": "0be9e933c71408c289a4a75abb0fa371637c9795aaf04f1f63f5ff14d8e45544"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-native-contract-review.json",
+          "sha256": "71cd3e1c351d78b90cdf17b7fd0c0f21d2725448f7d74aed26aa495db32e8c32"
+        }
+      }
+    },
+    {
+      "id": "artifact.shadow-shifter.custom-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-duration-adoption/authenticated-shadow-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "shadow-shifter",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "eight hexadecimal digits encoding binary32",
+            "unit": "dimensionless",
+            "range": "[0, 100]; normal or signed zero; internal ItemPower"
+          },
+          {
+            "name": "statusDurationMagnitude",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "strictly positive finite normal; effective owner Positive Status Duration; resulting seconds must remain positive finite normal"
+          }
+        ],
+        "terminal": "shadow-positive-custom-duration-return",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Shadow instance inherits the Native Shadow type with 10-second catalog duration at 0x16e912 and points to the authenticated self-effect Cooked class.",
+          "Native activation vtable +0x6d8 enters 0xb437d0. On the initial self-effect path after affinity, owner and Soul preconditions, the declared spec entry begins at 0xb439bf.",
+          "Actual ItemPower and duration lookup at 0xaf7440, 0xaf74cc, 0xb903e0, 0xb8a5f0 and 0xaf6440 compute the float32 duration. 0xb439fb calls the Native 0x3ca070 SetByCaller writer.",
+          "The same Duration key is written in the self-effect spec; the SetByCaller map contains the binary32 output at 0xb43a00 after the native writer returns.",
+          "0x7b0ab0 reads the same Duration entry, selects the Positive status tag and uses the effective owner capture. 0x7b0ca7 multiplies, then 0x7b0ce8 returns XMM0 lower binary32."
+        ],
+        "branches": [
+          "The negative Power-derived increment clamps to zero before forming the duration multiplier.",
+          "The preconditions select the initial self-effect duration writer. The separate cooldown/cancellation timers are outside the claim.",
+          "The selected Positive branch uses a strictly positive bound capture. Negative-tag, no-capture and missing-tag fallbacks are outside the named route."
+        ],
+        "externalDependencies": [
+          "Resolved owner, accepted initial use, real Shadow effect identity and matching bound SetByCaller name/slot; target/effect delivery is outside this operation.",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; no external CRT.",
+          "The already evaluated owner Positive Status Duration is supplied explicitly; equipment-based attribute derivation is outside the contract."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uexp",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "customDuration"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing internal ItemPower",
+          "missing effective owner Positive Status Duration"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, out-of-range, non-finite or subnormal input or product"
+        ]
+      },
+      "holdoutGroup": "shadow-positive-custom-duration-return",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated inherited native timing path, exact independent Native execution at the named terminal and independent contract approval.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-29T08:10:34.008Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-native-holdout.json",
+          "sha256": "53dd1a2e29807e8812ff00c568942f7c1b94792d08b1d477d9a6daf7015a730a"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-duration-oracle.py",
+          "sha256": "e82f617a28d298c1c95b8bc92ffc966fc2b264355d1a33ef3f98bf73ecf1fc87"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-native-result.json",
+          "sha256": "0be9e933c71408c289a4a75abb0fa371637c9795aaf04f1f63f5ff14d8e45544"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-duration-adoption/shadow-native-contract-review.json",
+          "sha256": "71cd3e1c351d78b90cdf17b7fd0c0f21d2725448f7d74aed26aa495db32e8c32"
+        }
+      }
+    },
+    {
+      "id": "artifact.gong-of-weakening.target-debuff-spec-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-duration-adoption/authenticated-gong-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "gong-of-weakening",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "eight hexadecimal digits encoding binary32",
+            "unit": "dimensionless",
+            "range": "[0, 100]; normal or signed zero; internal ItemPower"
+          }
+        ],
+        "terminal": "gong-target-debuff-spec-duration",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Gong CDO identifies the GongOfWeakening item and inherits GongOfWeakeningInstance. The Native class selects the Weaken effect; the Native catalog initializes the 5-second duration at 0x15f4ce.",
+          "At 0xb4e2c0 the declared Gong spec route computes duration from explicit internal ItemPower through the Native Power callback.",
+          "The native effect class and the spec-pointer binding are checked before the Gong writer. General engine spec allocation at 0x3a0ba0 is an explicit resolved-spec prerequisite.",
+          "0xb4e424 calls the actual SetByCaller writer and 0xb4e429 leaves a binary32 Duration entry on the target-debuff spec, before target query and application."
+        ],
+        "branches": [
+          "The negative Power-derived increment clamps to zero before forming the duration multiplier.",
+          "The eligible Gong native effect class with a resolved spec is the scoped path. Wrong class, failed construction and later target selection are outside this contract."
+        ],
+        "externalDependencies": [
+          "Resolved source ASC, native Gong effect class and an already resolved target-debuff spec with the matching bound Duration slot.",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; no external CRT."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "durationInput"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing internal ItemPower"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, out-of-range, non-finite or subnormal input or product"
+        ]
+      },
+      "holdoutGroup": "gong-target-debuff-spec-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated source and resolved Gong spec binding; bit-exact independent Native processing and independent review at the named terminal.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-29T14:12:23.671Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-native-holdout.json",
+          "sha256": "51de089679864b071eb3d8f4e1fb555111a40a4d861199f6728814e492a1a184"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-duration-oracle.py",
+          "sha256": "05eef0eb220ffe29a1bc48080d511de17af47a6549e1337393a828736c4557f9"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-native-result.json",
+          "sha256": "6a0b0f49bcf49d3c3e257a49ab1ffe46352fbf220e0bd67dc2302b612afb3cb4"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-native-contract-review.json",
+          "sha256": "6c8c088842f397f959c3d105ca00091f9c2ab26cb04531001ffdaebfc1be81bd"
+        }
+      }
+    },
+    {
+      "id": "artifact.gong-of-weakening.custom-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-duration-adoption/authenticated-gong-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "gong-of-weakening",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-default-artifact-path"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "eight hexadecimal digits encoding binary32",
+            "unit": "dimensionless",
+            "range": "[0, 100]; normal or signed zero; internal ItemPower"
+          },
+          {
+            "name": "statusDurationMagnitude",
+            "format": "JSON number rounded once to binary32",
+            "unit": "dimensionless multiplier",
+            "range": "strictly positive finite normal; effective target Negative Status Duration; resulting seconds must remain positive finite normal"
+          }
+        ],
+        "terminal": "gong-negative-custom-duration-return",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cooked Gong CDO identifies the GongOfWeakening item and inherits GongOfWeakeningInstance. The Native class selects the Weaken effect; the Native catalog initializes the 5-second duration at 0x15f4ce.",
+          "At 0xb4e2c0 the declared Gong spec route computes duration from explicit internal ItemPower through the Native Power callback.",
+          "The native effect class and the spec-pointer binding are checked before the Gong writer. General engine spec allocation at 0x3a0ba0 is an explicit resolved-spec prerequisite.",
+          "0xb4e424 calls the actual SetByCaller writer and 0xb4e429 leaves a binary32 Duration entry on the target-debuff spec, before target query and application.",
+          "Native 0x7b0af0 reads the Duration key; the Negative branch obtains the explicit target capture at 0x7b0bae, multiplies at 0x7b0ca7, and returns XMM0 lower binary32 at 0x7b0ce8."
+        ],
+        "branches": [
+          "The negative Power-derived increment clamps to zero before forming the duration multiplier.",
+          "The eligible Gong native effect class with a resolved spec is the scoped path. Wrong class, failed construction and later target selection are outside this contract.",
+          "The Negative-tag selector and effective target capture are the scoped route; Positive, missing tag and missing capture fallbacks are outside it."
+        ],
+        "externalDependencies": [
+          "Resolved source ASC, native Gong effect class and an already resolved target-debuff spec with the matching bound Duration slot.",
+          "Windows x64 SSE binary32 round-to-nearest ties-to-even, MXCSR 0x1f80; no external CRT.",
+          "Eligible target and already evaluated target Negative Status Duration are explicit preconditions and inputs. Target selection and lifetime are outside this route."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/additionalArtifactNativeTiming.ts",
+          "exportName": "calculateAdditionalArtifactTiming",
+          "surface": "/model/evidence/details",
+          "resultKey": "customDuration"
+        },
+        "unknown": [
+          "input scope not established",
+          "missing internal ItemPower",
+          "missing effective target Negative Status Duration"
+        ],
+        "unsupported": [
+          "different artifact, build, platform or route",
+          "malformed, out-of-range, non-finite or subnormal input or product"
+        ]
+      },
+      "holdoutGroup": "gong-negative-custom-duration-return",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated source and resolved Gong spec binding; bit-exact independent Native processing and independent review at the named terminal.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-29T14:12:23.671Z",
+        "evaluator": [
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-native-holdout.json",
+          "sha256": "51de089679864b071eb3d8f4e1fb555111a40a4d861199f6728814e492a1a184"
+        },
+        "oracle": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-duration-oracle.py",
+          "sha256": "05eef0eb220ffe29a1bc48080d511de17af47a6549e1337393a828736c4557f9"
+        },
+        "result": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-native-result.json",
+          "sha256": "6a0b0f49bcf49d3c3e257a49ab1ffe46352fbf220e0bd67dc2302b612afb3cb4"
+        },
+        "contractReview": {
+          "path": "research/native/additional-artifact-duration-adoption/gong-native-contract-review.json",
+          "sha256": "6c8c088842f397f959c3d105ca00091f9c2ab26cb04531001ffdaebfc1be81bd"
         }
       }
     }

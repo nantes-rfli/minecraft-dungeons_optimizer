@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "artifactId": "gong-of-weakening",
+  "criteria": {
+    "native": "Direct Native execution of the Gong-specific power arithmetic and SetByCaller writer at 0xb4e424. Compare exact binary32 holder bits in the attributed Gong target spec. For the custom end, the same Duration entry must be consumed by the Native Negative capture branch and return at 0x7b0ce8.",
+    "guards": "Out-of-domain request returns Unsupported and missing prerequisites are Unknown. No guard accepts a numeric output."
+  },
+  "nativeCases": [
+    {
+      "id": "gong-native-0-01",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "positive-zero",
+      "input": {
+        "internalPowerBits": "00000000"
+      }
+    },
+    {
+      "id": "gong-native-0-02",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "negative-zero",
+      "input": {
+        "internalPowerBits": "80000000"
+      }
+    },
+    {
+      "id": "gong-native-0-03",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "smallest-normal",
+      "input": {
+        "internalPowerBits": "00800000"
+      }
+    },
+    {
+      "id": "gong-native-0-04",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "near-lower-bound",
+      "input": {
+        "internalPowerBits": "3ed9999a"
+      }
+    },
+    {
+      "id": "gong-native-0-05",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "clamp-predecessor",
+      "input": {
+        "internalPowerBits": "3f7fffff"
+      }
+    },
+    {
+      "id": "gong-native-0-06",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "clamp-boundary",
+      "input": {
+        "internalPowerBits": "3f800000"
+      }
+    },
+    {
+      "id": "gong-native-0-07",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "clamp-successor",
+      "input": {
+        "internalPowerBits": "3f800001"
+      }
+    },
+    {
+      "id": "gong-native-0-08",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "nontrivial-scalar-a",
+      "input": {
+        "internalPowerBits": "409851ec"
+      }
+    },
+    {
+      "id": "gong-native-0-09",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "nontrivial-scalar-b",
+      "input": {
+        "internalPowerBits": "41533333"
+      }
+    },
+    {
+      "id": "gong-native-0-10",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "nontrivial-scalar-c",
+      "input": {
+        "internalPowerBits": "421a6666"
+      }
+    },
+    {
+      "id": "gong-native-0-11",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "max-predecessor",
+      "input": {
+        "internalPowerBits": "42c7ffff"
+      }
+    },
+    {
+      "id": "gong-native-0-12",
+      "claim": "gong-target-debuff-spec-duration",
+      "boundary": "max-inclusive",
+      "input": {
+        "internalPowerBits": "42c80000"
+      }
+    },
+    {
+      "id": "gong-native-1-01",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "positive-zero",
+      "input": {
+        "internalPowerBits": "00000000",
+        "statusDurationMagnitudeBits": "3f54fdf4"
+      }
+    },
+    {
+      "id": "gong-native-1-02",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "negative-zero",
+      "input": {
+        "internalPowerBits": "80000000",
+        "statusDurationMagnitudeBits": "3fc66666"
+      }
+    },
+    {
+      "id": "gong-native-1-03",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "smallest-normal",
+      "input": {
+        "internalPowerBits": "00800000",
+        "statusDurationMagnitudeBits": "3fd47ae1"
+      }
+    },
+    {
+      "id": "gong-native-1-04",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "near-lower-bound",
+      "input": {
+        "internalPowerBits": "3ed9999a",
+        "statusDurationMagnitudeBits": "3ee147ae"
+      }
+    },
+    {
+      "id": "gong-native-1-05",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "clamp-predecessor",
+      "input": {
+        "internalPowerBits": "3f7fffff",
+        "statusDurationMagnitudeBits": "3f800000"
+      }
+    },
+    {
+      "id": "gong-native-1-06",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "clamp-boundary",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "3f6b851f"
+      }
+    },
+    {
+      "id": "gong-native-1-07",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "clamp-successor",
+      "input": {
+        "internalPowerBits": "3f800001",
+        "statusDurationMagnitudeBits": "3fb0a3d7"
+      }
+    },
+    {
+      "id": "gong-native-1-08",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "nontrivial-scalar-a",
+      "input": {
+        "internalPowerBits": "409851ec",
+        "statusDurationMagnitudeBits": "3f3d70a4"
+      }
+    },
+    {
+      "id": "gong-native-1-09",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "nontrivial-scalar-b",
+      "input": {
+        "internalPowerBits": "41533333",
+        "statusDurationMagnitudeBits": "3ffe147b"
+      }
+    },
+    {
+      "id": "gong-native-1-10",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "nontrivial-scalar-c",
+      "input": {
+        "internalPowerBits": "421a6666",
+        "statusDurationMagnitudeBits": "3fc28f5c"
+      }
+    },
+    {
+      "id": "gong-native-1-11",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "max-predecessor",
+      "input": {
+        "internalPowerBits": "42c7ffff",
+        "statusDurationMagnitudeBits": "3f3e147b"
+      }
+    },
+    {
+      "id": "gong-native-1-12",
+      "claim": "gong-negative-custom-duration-return",
+      "boundary": "max-inclusive",
+      "input": {
+        "internalPowerBits": "42c80000",
+        "statusDurationMagnitudeBits": "3f96a7f0"
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "gong-guard-0-01",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unknown",
+      "input": {}
+    },
+    {
+      "id": "gong-guard-0-02",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "254"
+      }
+    },
+    {
+      "id": "gong-guard-0-03",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "00000001"
+      }
+    },
+    {
+      "id": "gong-guard-0-04",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "bf800000"
+      }
+    },
+    {
+      "id": "gong-guard-0-05",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80001"
+      }
+    },
+    {
+      "id": "gong-guard-0-06",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7f800000"
+      }
+    },
+    {
+      "id": "gong-guard-0-07",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7fc00000"
+      }
+    },
+    {
+      "id": "gong-guard-0-08",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "platform": "nintendo-switch"
+      }
+    },
+    {
+      "id": "gong-guard-0-09",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "build": "different-build"
+      }
+    },
+    {
+      "id": "gong-guard-0-10",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "context": "direct-unvalidated-activation"
+      }
+    },
+    {
+      "id": "gong-guard-0-11",
+      "claim": "gong-target-debuff-spec-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "artifactId": "boots-of-swiftness"
+      }
+    },
+    {
+      "id": "gong-guard-1-01",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unknown",
+      "input": {
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-02",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "254",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-03",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "00000001",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-04",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "bf800000",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-05",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80001",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-06",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7f800000",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-07",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7fc00000",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-08",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "platform": "nintendo-switch",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-09",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "build": "different-build",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-10",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "context": "direct-unvalidated-activation",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-11",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "artifactId": "boots-of-swiftness",
+        "statusDurationMagnitudeBits": "3f4587e7"
+      }
+    },
+    {
+      "id": "gong-guard-1-12",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unknown",
+      "input": {
+        "internalPowerBits": "41400000"
+      }
+    },
+    {
+      "id": "gong-guard-1-13",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "00000000"
+      }
+    },
+    {
+      "id": "gong-guard-1-14",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "bf000000"
+      }
+    },
+    {
+      "id": "gong-guard-1-15",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "00000001"
+      }
+    },
+    {
+      "id": "gong-guard-1-16",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41400000",
+        "statusDurationMagnitudeBits": "7f800000"
+      }
+    },
+    {
+      "id": "gong-guard-1-17",
+      "claim": "gong-negative-custom-duration-return",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80000",
+        "statusDurationMagnitudeBits": "7f7fffff"
+      }
+    }
+  ]
+}

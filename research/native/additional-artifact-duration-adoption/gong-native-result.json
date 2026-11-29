@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "gong-of-weakening",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "holdoutSha256": "51de089679864b071eb3d8f4e1fb555111a40a4d861199f6728814e492a1a184",
+  "holdoutFrozenAt": "2026-11-29T14:12:23.671Z",
+  "oracleSha256": "05eef0eb220ffe29a1bc48080d511de17af47a6549e1337393a828736c4557f9",
+  "startedAt": "2026-11-29T14:14:15.967Z",
+  "verifiedAt": "2026-11-29T14:14:20.653Z",
+  "verifier": "Codex native_promotion_merge_review",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset": "a77f775a32568bd9106ec4297733e11e5b25e010c8ec6fbcdd31c09bf0934d4c",
+      "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp": "c5dee720479131fb308abf8d88c87766fa06d6aa2ba40b6e304b63db67d4aea2"
+    }
+  },
+  "oracleDependencies": {
+    "artifact-duration-oracle.py": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a"
+  },
+  "outputs": [
+    {
+      "id": "gong-native-0-01",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-0-02",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-0-03",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-0-04",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-0-05",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-0-06",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-0-07",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-0-08",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "40c77fbe"
+    },
+    {
+      "id": "gong-native-0-09",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "411014b0"
+    },
+    {
+      "id": "gong-native-0-10",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "418abf5a"
+    },
+    {
+      "id": "gong-native-0-11",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "4215ffff"
+    },
+    {
+      "id": "gong-native-0-12",
+      "claim": "gong-target-debuff-spec-duration",
+      "terminal": "gong-target-debuff-spec-duration",
+      "bits": "42160000"
+    },
+    {
+      "id": "gong-native-1-01",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "40851eb8"
+    },
+    {
+      "id": "gong-native-1-02",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "40f80000"
+    },
+    {
+      "id": "gong-native-1-03",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "4104cccd"
+    },
+    {
+      "id": "gong-native-1-04",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "400ccccd"
+    },
+    {
+      "id": "gong-native-1-05",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "40a00000"
+    },
+    {
+      "id": "gong-native-1-06",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "40933333"
+    },
+    {
+      "id": "gong-native-1-07",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "40dccccd"
+    },
+    {
+      "id": "gong-native-1-08",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "4093a117"
+    },
+    {
+      "id": "gong-native-1-09",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "418f000d"
+    },
+    {
+      "id": "gong-native-1-10",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "41d2e56a"
+    },
+    {
+      "id": "gong-native-1-11",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "41debfff"
+    },
+    {
+      "id": "gong-native-1-12",
+      "claim": "gong-negative-custom-duration-return",
+      "terminal": "gong-negative-custom-duration-return",
+      "bits": "42308ccd"
+    }
+  ],
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80",
+    "instructionLimit": 16000
+  }
+}

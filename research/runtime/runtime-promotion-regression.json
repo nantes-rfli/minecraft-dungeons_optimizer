@@ -16,7 +16,7 @@
       "native": {
         "claimContractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-29T02:31:51Z",
+        "passedAt": "2026-11-29T14:17:46Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
@@ -41,7 +41,7 @@
           },
           {
             "path": "src/views/BootsNativeTiming.tsx",
-            "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
           },
           {
             "path": "src/views/ArtifactRuntimeSupport.tsx",
@@ -58,6 +58,14 @@
           {
             "path": "research/runtime/artifact-native-timing-coverage.json",
             "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
           }
         ],
         "harness": "playwright"
@@ -71,7 +79,7 @@
       "native": {
         "claimContractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-29T02:31:51Z",
+        "passedAt": "2026-11-29T14:17:46Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
@@ -96,7 +104,7 @@
           },
           {
             "path": "src/views/BootsNativeTiming.tsx",
-            "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
           },
           {
             "path": "src/views/ArtifactRuntimeSupport.tsx",
@@ -113,9 +121,770 @@
           {
             "path": "research/runtime/artifact-native-timing-coverage.json",
             "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
           }
         ],
         "harness": "playwright"
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.ordinary-cooldown-getter",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "24531a4fede8852785c1ac8aa97f2d1bf7930733629a06edff9f804d9ea453da",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "303aaa05570df6035797f0a9d941991f88e4f3b04ce8aede1ff63b2a6d3c8674",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.initial-cooldown-candidate",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "2eceeb181aa7e58dee5d907de51b18ad1686d6b745cde665c73f76b84994a1d0",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.enchanters-tome.maintenance-timer-rate",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "dee2082415b3868c2a6e677c33b369e2a26e4a69db6613ff4623040c73497981",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.shield-actor-timer-input",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "5e8f7fde8239e8fb5b65799f0210339e7773ba46e34c927b7b77fe6130412203",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.enchanters-tome.ordinary-cooldown-getter",
+      "status": "not-run",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": null
+    },
+    {
+      "targetId": "artifact.shadow-shifter.self-effect-spec-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "5f26c97e37c16d8a6768f7cb7c06fa752bf080e01d9c158e7282b45b5e46b4a2",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.custom-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "7de05fd825f6375e84495409248b72d7e09f264a541f56c639f1633e719ca4e1",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.target-debuff-spec-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "17118fa14592117af3895a71d8b63de2ea980f3ec32b8b8005e6f5c68549aae1",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.custom-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/additional-artifact-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "08ffdd1327636ec440081d9d67375a7cc7a2191a1f9d5e59abda0c2d200342bf",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-29T14:17:46Z",
+        "testsPassed": 8,
+        "spec": {
+          "path": "e2e/additional-artifact-native-timing.spec.ts",
+          "sha256": "ce1d29d04bab6a14e9e5f4502e966ff4e0e52d2abb6b95214cabebeb37dc2058"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/views/AdditionalArtifactNativeTiming.tsx",
+            "sha256": "9a87e3b901dbd3c668bf6800443fc493d5212e70cd5bb17bb7a5faa452f1355f"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "2f60d7b41d4413ed28f9d7db7da4d881edda04651af07405f26784732c7726b8"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "6387d384fe0cce02dc99163a6b4743bc1c3f81a894c80e87e6ece5c39f6b8360"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-coverage.json",
+            "sha256": "d80807a23f04bc994894cc1fb4df550d7e2cb45c50b7dbb60d68a680f5816a10"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          }
+        ]
       }
     }
   ]

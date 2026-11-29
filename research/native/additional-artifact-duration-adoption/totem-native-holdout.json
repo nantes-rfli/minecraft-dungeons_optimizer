@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "totem-of-shielding",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "criteria": {
+    "native": "Binary32 bit equality at native write 0xb5dc0e to once-spawned Shield Actor +0x37c, observed after the write; the emulator must execute authentic Power arithmetic and route to the named terminal without substituting any arithmetic. At zero and the clamp threshold the same native path applies; nontrivial scale and the upper bound use input bits, not display Power.",
+    "guards": "Missing Power is Unknown. Malformed, subnormal, negative, nonfinite, out-of-range, wrong artifact, alternate route, or other build/platform is Unsupported. No numerical result, and guard inputs never enter the Native oracle."
+  },
+  "nativeCases": [
+    {
+      "id": "totem-native-01",
+      "claim": "shield-actor-duration",
+      "boundary": "positive-zero",
+      "input": {
+        "internalPowerBits": "00000000"
+      }
+    },
+    {
+      "id": "totem-native-02",
+      "claim": "shield-actor-duration",
+      "boundary": "negative-zero",
+      "input": {
+        "internalPowerBits": "80000000"
+      }
+    },
+    {
+      "id": "totem-native-03",
+      "claim": "shield-actor-duration",
+      "boundary": "min-normal",
+      "input": {
+        "internalPowerBits": "00800000"
+      }
+    },
+    {
+      "id": "totem-native-04",
+      "claim": "shield-actor-duration",
+      "boundary": "clamp-predecessor",
+      "input": {
+        "internalPowerBits": "3f7fffff"
+      }
+    },
+    {
+      "id": "totem-native-05",
+      "claim": "shield-actor-duration",
+      "boundary": "clamp-boundary",
+      "input": {
+        "internalPowerBits": "3f800000"
+      }
+    },
+    {
+      "id": "totem-native-06",
+      "claim": "shield-actor-duration",
+      "boundary": "clamp-successor",
+      "input": {
+        "internalPowerBits": "3f800001"
+      }
+    },
+    {
+      "id": "totem-native-07",
+      "claim": "shield-actor-duration",
+      "boundary": "nontrivial-scale-sequence-1",
+      "input": {
+        "internalPowerBits": "3ee66666"
+      }
+    },
+    {
+      "id": "totem-native-08",
+      "claim": "shield-actor-duration",
+      "boundary": "nontrivial-scale-sequence-2",
+      "input": {
+        "internalPowerBits": "40a66666"
+      }
+    },
+    {
+      "id": "totem-native-09",
+      "claim": "shield-actor-duration",
+      "boundary": "nontrivial-scale-sequence-3",
+      "input": {
+        "internalPowerBits": "41b73333"
+      }
+    },
+    {
+      "id": "totem-native-10",
+      "claim": "shield-actor-duration",
+      "boundary": "nontrivial-scale-sequence-4",
+      "input": {
+        "internalPowerBits": "4290cccc"
+      }
+    },
+    {
+      "id": "totem-native-11",
+      "claim": "shield-actor-duration",
+      "boundary": "max-predecessor",
+      "input": {
+        "internalPowerBits": "42c7ffff"
+      }
+    },
+    {
+      "id": "totem-native-12",
+      "claim": "shield-actor-duration",
+      "boundary": "max-inclusive",
+      "input": {
+        "internalPowerBits": "42c80000"
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "totem-guard-01",
+      "claim": "shield-actor-duration",
+      "state": "unknown",
+      "input": {}
+    },
+    {
+      "id": "totem-guard-02",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "251"
+      }
+    },
+    {
+      "id": "totem-guard-03",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "xyzxyzxx"
+      }
+    },
+    {
+      "id": "totem-guard-04",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "00000001"
+      }
+    },
+    {
+      "id": "totem-guard-05",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "bf800000"
+      }
+    },
+    {
+      "id": "totem-guard-06",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80001"
+      }
+    },
+    {
+      "id": "totem-guard-07",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7f800000"
+      }
+    },
+    {
+      "id": "totem-guard-08",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "7fc00001"
+      }
+    },
+    {
+      "id": "totem-guard-09",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "platform": "nintendo-switch"
+      }
+    },
+    {
+      "id": "totem-guard-10",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "build": "different-build"
+      }
+    },
+    {
+      "id": "totem-guard-11",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "context": "alternate-artifact-path"
+      }
+    },
+    {
+      "id": "totem-guard-12",
+      "claim": "shield-actor-duration",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "41500000",
+        "artifactId": "boots-of-swiftness"
+      }
+    }
+  ]
+}

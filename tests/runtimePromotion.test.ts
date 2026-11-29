@@ -20,6 +20,8 @@ describe('P3 runtime promotion pipeline', () => {
     const boots = ['artifact.boots-of-swiftness.custom-duration', 'artifact.boots-of-swiftness.cooldown-getter']
     expect(manifest.promotions.map(({ targetId }) => targetId)).toEqual(expect.arrayContaining(boots))
     expect(manifest.promotions.some(({ targetId }) => targetId === 'defense.damage-taken-composition')).toBe(false)
+    expect(manifest.candidates.find(({ targetId }) => targetId === 'artifact.enchanters-tome.ordinary-cooldown-getter'))
+      .toMatchObject({ outcome: 'held', eligibility: { status: 'ineligible' } })
   })
 
   it('does not infer a regression pass from accepted adoption', () => {
