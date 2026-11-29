@@ -7,7 +7,7 @@ import { BOOTS_TIMING_SCOPE, calculateBootsNativeTiming } from '../src/domain/bo
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
   nativeContractSha256, requireNativeContract, verifyNativeHoldout,
-  type BuildEvidence, type NativeClaim, type NativeHoldout, type NativeResult, type ObservedNativeOutput,
+  type BuildEvidence, type NativeClaim, type NativeContractReview, type NativeHoldout, type NativeResult, type ObservedNativeOutput,
 } from '../src/research/deterministicNativeAdoption.ts'
 import type { PromotionArtifact, PromotionBundle, PromotionRegressionResult } from '../src/research/runtimePromotion.ts'
 
@@ -27,6 +27,7 @@ interface ProductRegression extends PromotionRegressionResult {
   readonly native?: {
     readonly claimContractSha256: string
     readonly author: string
+    readonly harness: 'playwright'
     readonly passedAt: string
     readonly testsPassed: number
     readonly spec: PromotionArtifact
@@ -96,10 +97,12 @@ export function requireNativeProductRegression(claim: NativeClaim, regression: P
     `${claim.id}: Product regression must have independent authorship`)
   assert(Number.isFinite(Date.parse(record.passedAt)) && Number.isInteger(record.testsPassed) && record.testsPassed > 0,
     `${claim.id}: Product regression has no run result`)
-  assert(regression.sourceRef === record.spec.path && record.spec.path !== evidence.oracle.path
-    && record.spec.path !== evidence.holdout.path && record.spec.path !== evidence.result.path
-    && ![evidence.oracle.sha256, evidence.holdout.sha256, evidence.result.sha256].includes(record.spec.sha256),
+  const researchArtifacts = [evidence.oracle, evidence.holdout, evidence.result, evidence.contractReview, ...evidence.evaluator]
+  assert(regression.sourceRef === record.spec.path
+    && researchArtifacts.every((pin) => record.spec.path !== pin.path && record.spec.sha256 !== pin.sha256),
     `${claim.id}: Product regression reuses Native validation evidence`)
+  assert(record.harness === 'playwright' && /^e2e\/[a-z0-9][\w.-]*\.spec\.ts$/.test(record.spec.path),
+    `${claim.id}: Product regression must be a Playwright e2e spec`)
   assert.deepEqual(bundle.artifacts.regression, record.spec, `${claim.id}: regression bundle pin mismatch`)
   assert(bundle.artifacts.runtime.path === claim.contract.consumer.module, `${claim.id}: Product consumer bundle mismatch`)
   const productArtifacts = [bundle.artifacts.runtime, bundle.artifacts['support-manifest'], bundle.artifacts.explanation, bundle.artifacts.coverage]
@@ -159,7 +162,8 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       readPromotionPin(claim.evidence.oracle)
       const holdout = JSON.parse(readPromotionPin(claim.evidence.holdout).toString()) as NativeHoldout
       const result = JSON.parse(readPromotionPin(claim.evidence.result).toString()) as NativeResult
-      verifyNativeHoldout(claim, source, holdout, result, (input) => adapter.evaluate(claim, input))
+      const review = JSON.parse(readPromotionPin(claim.evidence.contractReview).toString()) as NativeContractReview
+      verifyNativeHoldout(claim, source, holdout, result, review, (input) => adapter.evaluate(claim, input))
     }
     const regression = regressions.find((record) => record.targetId === claim.id)
     assert(regression, `${claim.id}: regression result missing`)

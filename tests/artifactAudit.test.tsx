@@ -107,7 +107,10 @@ describe('generated coverage, conditional shortlist and UI', () => {
   it('shows separate counts and three runtime rows without selectable research items', () => {
     const html = renderToStaticMarkup(<ArtifactRuntimeSupportSection />)
     for (const text of ['Full 2', 'Limited 1', 'Research-only 42', 'Death Cap Mushroom', 'Iron Hide Amulet', 'Shock Powder', 'Corrupted Seeds', 'Artifact監査の範囲']) expect(html).toContain(text)
-    expect(html).not.toMatch(/<input|<option/)
+    const runtimeList = html.match(/<ul>[\s\S]*?<\/ul>/)?.[0]
+    expect(runtimeList).toBeDefined()
+    expect(runtimeList).not.toMatch(/<input|<option|Boots of Swiftness/)
+    expect(html).toContain('Boots of Swiftness の条件付き時間計算')
     expect(html).not.toContain('Powershaker')
   })
   it('keeps generated summaries, valid links and historical phase state synchronized', () => {

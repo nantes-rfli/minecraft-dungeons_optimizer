@@ -14,13 +14,13 @@
       "gameVersion": "1.17.0.0",
       "sourceRef": "e2e/boots-native-timing.spec.ts",
       "native": {
-        "claimContractSha256": "d744a6401629c31eb0e20d9169429b0100ae6800e51f2b2ed09fda42ba9ab6a4",
+        "claimContractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-29T02:25:57Z",
-        "testsPassed": 3,
+        "passedAt": "2026-11-29T02:31:51Z",
+        "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
-          "sha256": "fea29ca22188a6d7efb585d11c148f767ffa8b079827d0f4d7e64b8e4a0b3def"
+          "sha256": "e5e1cbc4e2d998a7bd9e3bb54bd5e5ffa6060314debb2d78d429f9ba89b7bc3d"
         },
         "testedArtifacts": [
           {
@@ -41,7 +41,7 @@
           },
           {
             "path": "src/views/BootsNativeTiming.tsx",
-            "sha256": "dafd3253ce502c83dbce760330d9c9a0efbc0e5b1cdcc3db37826deab1d4e0b4"
+            "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
           },
           {
             "path": "src/views/ArtifactRuntimeSupport.tsx",
@@ -59,7 +59,8 @@
             "path": "research/runtime/artifact-native-timing-coverage.json",
             "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
           }
-        ]
+        ],
+        "harness": "playwright"
       }
     },
     {
@@ -68,13 +69,13 @@
       "gameVersion": "1.17.0.0",
       "sourceRef": "e2e/boots-native-timing.spec.ts",
       "native": {
-        "claimContractSha256": "570a9babffcbcf2daa17e12128c7b3ad2f0418d430c6c81a16024122d89d644d",
+        "claimContractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-29T02:25:57Z",
-        "testsPassed": 3,
+        "passedAt": "2026-11-29T02:31:51Z",
+        "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
-          "sha256": "fea29ca22188a6d7efb585d11c148f767ffa8b079827d0f4d7e64b8e4a0b3def"
+          "sha256": "e5e1cbc4e2d998a7bd9e3bb54bd5e5ffa6060314debb2d78d429f9ba89b7bc3d"
         },
         "testedArtifacts": [
           {
@@ -95,7 +96,7 @@
           },
           {
             "path": "src/views/BootsNativeTiming.tsx",
-            "sha256": "dafd3253ce502c83dbce760330d9c9a0efbc0e5b1cdcc3db37826deab1d4e0b4"
+            "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
           },
           {
             "path": "src/views/ArtifactRuntimeSupport.tsx",
@@ -113,7 +114,8 @@
             "path": "research/runtime/artifact-native-timing-coverage.json",
             "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
           }
-        ]
+        ],
+        "harness": "playwright"
       }
     }
   ]

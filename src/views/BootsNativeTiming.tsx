@@ -4,7 +4,11 @@ import { BOOTS_TIMING_SCOPE, calculateBootsTiming } from '../core/bootsNativeTim
 function decimalInput(value: string): number | undefined {
   const text = value.trim()
   if (text === '') return undefined
-  return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(text) ? Number(text) : Number.NaN
+  const decimal = /^([+-]?(?:\d+(?:\.\d*)?|\.\d+))(?:e[+-]?\d+)?$/i.exec(text)
+  if (!decimal) return Number.NaN
+  const parsed = Number(text)
+  if (parsed === 0 && /[1-9]/.test(decimal[1] ?? '')) return Number.NaN
+  return parsed
 }
 
 function display(result: ReturnType<typeof calculateBootsTiming>['customDuration']) {

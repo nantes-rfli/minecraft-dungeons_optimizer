@@ -16,7 +16,7 @@ R3 は claim ごとに採否を記録する。決定論的 Native 処理の採�
 4. 別担当が認証した原本を読み、独立評価実装または指定終端まで実行する Native oracle を使う。開発に用いたケースと起源を分け、実行前に入力・比較方法・合否を固定する。境界内の bit/値比較、境界外の拒否、欠損入力を検証する。研究の期待値の転記、同じ evaluator の多重実行、意味のある分岐や計算を置換した stub は採用証拠として扱わない。外部サービスを fixture に固定する場合は、置換範囲と明示入力を記録する。
 5. Unknown は成立条件や入力が未確認の場合に返す。Unsupported は版、入力値、対象、経路が契約外の場合に返す。矛盾、出典の撤回、版や内容の drift が出たら採否を held に戻し、下流の promotion と対応表示を撤回する。原因が未解決の期間は数値結果を公開しない。
 
-[機械可読 AdoptionDecision](../research/runtime/deterministic-native-adoption.json) は認証済み build の証跡、claim と scope、独立 holdout・oracle・検証結果、実装の pin を固定する。CI の `npm run audit:runtime-promotion` は独立 oracle の保存結果と現行 evaluator を再照合する。認証と Native oracle の再実行には管理された原本が必要で、CI と配信物は SHA-256、合成入力、照合結果のみを扱う。
+[機械可読 AdoptionDecision](../research/runtime/deterministic-native-adoption.json) は認証済み build の証跡、claim と scope、独立 holdout・oracle・検証結果と契約レビュー、実装の pin を固定する。Native 契約の SHA-256 は Native 検証担当が結果の digest と共に承認する。検証 artifact が evaluator と同じパスまたは digest を持つ場合は拒否する。CI の `npm run audit:runtime-promotion` は独立 oracle の保存結果と現行 evaluator を再照合する。認証と Native oracle の再実行には管理された原本が必要で、CI と配信物は SHA-256、合成入力、照合結果のみを扱う。
 
 ## Product への採用
 
@@ -24,6 +24,6 @@ R3 accepted だけで Product grant は開かない。別担当が、研究の�
 
 ## Boots of Swiftness
 
-[Native oracle の独立検証記録](../research/native/boots-timing-adoption/boots-native-verification.md) は Windows x64 1.17.0.0 の同一 build について、Custom duration と通常 Cooldown getter を別々に追跡している。固定 holdout は A 13件、B 14件で、指定終端の binary32 が全件一致した。入力境界21件は別で検査する。
+[Native oracle の独立検証記録](../research/native/boots-timing-adoption/boots-native-verification.md) は Windows x64 1.17.0.0 の同一 build について、Custom duration と通常 Cooldown getter を別々に追跡している。固定 holdout は A 13件、B 14件で、指定終端の binary32 が全件一致した。入力境界21件は別で検査する。[独立契約レビュー](../research/native/boots-timing-adoption/boots-native-contract-review.json) が入力・終端・consumer の契約をこの run と結ぶ。
 
 製品の「計算ロジックと実装状況」ページで、Windows 既定経路を選び、確認済みの内部 ItemPower、有効な Positive Status Duration、cooldown multiplier、override を入力できる。各欄の秒数は Native 関数の返り値。実際の効果終了、再使用可能時刻、uptime、移動距離、装備構成からの有効属性は追加 Evidence が必要。装備単位の Runtime coverage と観測入力はこの2 claimで変化しない。

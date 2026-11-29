@@ -128,3 +128,27 @@ test('Boots calculations leave imported inventory, runtime coverage, and current
   await expect(timing.cooldownResult).toContainText(/\bUnknown\b/i)
   expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(saved)
 })
+
+test('Boots distinguishes an explicitly zero cooldown operand from decimal underflow', async ({ page }) => {
+  const timing = await openTimingCalculator(page)
+  await timing.confirmed.check()
+  await timing.override.fill('2.5')
+  for (const value of ['1e-600', '+1e-600', '-1e-600']) {
+    await timing.multiplier.fill(value)
+    await expect(timing.cooldownResult).toContainText(/\bUnsupported\b/i)
+  }
+  for (const value of ['0', '-0']) {
+    await timing.multiplier.fill(value)
+    await expectSeconds(timing.cooldownResult, '0')
+  }
+
+  await timing.multiplier.fill('0.75')
+  for (const value of ['1e-600', '+1e-600', '-1e-600']) {
+    await timing.override.fill(value)
+    await expect(timing.cooldownResult).toContainText(/\bUnsupported\b/i)
+  }
+  for (const value of ['0', '-0']) {
+    await timing.override.fill(value)
+    await expectSeconds(timing.cooldownResult, '3.75')
+  }
+})

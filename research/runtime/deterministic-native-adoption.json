@@ -57,7 +57,7 @@
         "branches": [
           "Power scale clamps at zero, including exact threshold and both adjacent representable values",
           "Boots effect resolves the positive tag and the SetByCaller key; negative-status and missing-entry fallbacks are outside the declared route",
-          "Missing or invalid owner capture and non-finite results produce the declared guard state"
+          "The evaluator classifies missing or invalid owner capture and out-of-range results using the declared guard states."
         ],
         "externalDependencies": [
           "Resolved Boot instance, owner ASC, gameplay effect spec and tag/name contracts; no real apply event is evaluated",
@@ -117,7 +117,11 @@
             "path": "research/domain/artifact-native-timing.json",
             "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
           }
-        ]
+        ],
+        "contractReview": {
+          "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
+          "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
+        }
       }
     },
     {
@@ -163,12 +167,12 @@
         "terminal": "ordinary-item-cooldown-getter-return",
         "path": [
           "Cooked Boots instance CDO inherits the Native 5 s base and ordinary item type; no Cooked numeric override",
-          "Native item getter 0xaecae0 with cached flag +0x489 unset reads the ordinary non-Potion item type and owner ASC",
-          "0xaecbdb and 0xaecbf2 select and read effective multiplier and override; native base read 0x6df440 and IEEE binary32 multiplication form the candidate",
-          "0xaecc56 compares positive override with that candidate and 0xaecc7c returns XMM0 lower 32"
+          "Common activation caller 0xae8ce3 checks +0x489; when unset, 0xae8d0d calls the ordinary getter 0xaecae0, which resolves the non-Potion item type and owner ASC.",
+          "0xaecbdb and 0xaecbf2 select and read effective multiplier and override; native base read 0x6df440 and multiplication 0xaecc56 form the binary32 candidate.",
+          "0xaecc5f..0xaecc70 compare positive override with that candidate; 0xaecc7c returns XMM0 lower 32."
         ],
         "branches": [
-          "Cached getter, Potion attribute selection and absent owner/ASC are outside the declared ordinary route",
+          "Caller bypass (+0x489 set), Potion attribute selection and absent owner or ASC fallbacks are outside the declared ordinary route.",
           "Only strictly positive override below the rounded product is selected; negative, signed zero, equal and greater override return the product",
           "Explicit signed-zero multiplier yields the signed zero returned by the Native getter; no subsequent GE is evaluated"
         ],
@@ -230,7 +234,11 @@
             "path": "research/domain/artifact-native-timing.json",
             "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
           }
-        ]
+        ],
+        "contractReview": {
+          "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
+          "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
+        }
       }
     }
   ]

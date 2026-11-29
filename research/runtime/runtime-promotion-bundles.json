@@ -14,7 +14,7 @@
       },
       "explanation": {
         "path": "src/views/BootsNativeTiming.tsx",
-        "sha256": "dafd3253ce502c83dbce760330d9c9a0efbc0e5b1cdcc3db37826deab1d4e0b4"
+        "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
       },
       "coverage": {
         "path": "research/runtime/artifact-native-timing-coverage.json",
@@ -22,7 +22,7 @@
       },
       "regression": {
         "path": "e2e/boots-native-timing.spec.ts",
-        "sha256": "fea29ca22188a6d7efb585d11c148f767ffa8b079827d0f4d7e64b8e4a0b3def"
+        "sha256": "e5e1cbc4e2d998a7bd9e3bb54bd5e5ffa6060314debb2d78d429f9ba89b7bc3d"
       }
     },
     "rollback": {
@@ -45,7 +45,7 @@
       },
       "explanation": {
         "path": "src/views/BootsNativeTiming.tsx",
-        "sha256": "dafd3253ce502c83dbce760330d9c9a0efbc0e5b1cdcc3db37826deab1d4e0b4"
+        "sha256": "6caf1f0719534052cc347cf8d2017900765cf271c44feda11b118c08ff922f71"
       },
       "coverage": {
         "path": "research/runtime/artifact-native-timing-coverage.json",
@@ -53,7 +53,7 @@
       },
       "regression": {
         "path": "e2e/boots-native-timing.spec.ts",
-        "sha256": "fea29ca22188a6d7efb585d11c148f767ffa8b079827d0f4d7e64b8e4a0b3def"
+        "sha256": "e5e1cbc4e2d998a7bd9e3bb54bd5e5ffa6060314debb2d78d429f9ba89b7bc3d"
       }
     },
     "rollback": {

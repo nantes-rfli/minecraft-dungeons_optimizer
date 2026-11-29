@@ -2,19 +2,21 @@ import { describe, expect, it } from 'vitest'
 import dossier from '../research/native/boots-timing-adoption/authenticated-build.json'
 import fixture from '../research/native/boots-timing-adoption/boots-native-holdout.json'
 import nativeRun from '../research/native/boots-timing-adoption/boots-native-oracle-result.json'
+import nativeContractReview from '../research/native/boots-timing-adoption/boots-native-contract-review.json'
 import registry from '../research/runtime/deterministic-native-adoption.json'
 import bundles from '../research/runtime/runtime-promotion-bundles.json'
 import regressions from '../research/runtime/runtime-promotion-regression.json'
 import { readPromotionPin, requireNativeProductRegression } from '../scripts/runtime-native-promotion'
 import {
   requireNativeContract, verifyNativeHoldout,
-  type NativeClaim, type NativeHoldout, type NativeResult,
+  type NativeClaim, type NativeContractReview, type NativeHoldout, type NativeResult,
 } from '../src/research/deterministicNativeAdoption'
 import type { PromotionBundle } from '../src/research/runtimePromotion'
 
 const claim = registry.claims[0]! as NativeClaim
 const holdout = fixture as NativeHoldout
 const result = nativeRun as NativeResult
+const review = nativeContractReview as NativeContractReview
 const bundle = bundles[0]! as PromotionBundle
 const regression = regressions.targets[1]! as Parameters<typeof requireNativeProductRegression>[1]
 const evaluate = () => { throw new Error('The mismatched evidence reached the evaluator') }
@@ -39,29 +41,52 @@ describe('deterministic Native Evidence gates', () => {
   })
 
   it('fails before evaluation if source provenance or version drifts', () => {
-    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, gameVersion: '1.16.0.0' }, evaluate))
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, gameVersion: '1.16.0.0' }, review, evaluate))
       .toThrow('oracle scope mismatch')
     expect(() => verifyNativeHoldout(claim, dossier, holdout, {
       ...result, sourceSha256: { ...result.sourceSha256, originalExecutable: '0'.repeat(64) },
-    }, evaluate)).toThrow('oracle source drift')
+    }, review, evaluate)).toThrow('oracle source drift')
   })
 
   it('rejects copied or late holdouts and a changed oracle', () => {
-    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, holdoutSha256: '0'.repeat(64) }, evaluate))
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, holdoutSha256: '0'.repeat(64) }, review, evaluate))
       .toThrow('oracle or holdout mismatch')
-    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, startedAt: result.holdoutFrozenAt }, evaluate))
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, startedAt: result.holdoutFrozenAt }, review, evaluate))
       .toThrow('frozen before verification')
     expect(() => verifyNativeHoldout({
       ...claim, evidence: { ...claim.evidence!, verifier: claim.evidence!.implementer },
-    }, dossier, holdout, { ...result, verifier: claim.evidence!.implementer }, evaluate))
+    }, dossier, holdout, { ...result, verifier: claim.evidence!.implementer }, review, evaluate))
       .toThrow('independent verifier required')
+  })
+
+  it('rejects an oracle that reuses an evaluator by path or by content', () => {
+    const evidence = claim.evidence!
+    const evaluator = evidence.evaluator[0]!
+    const samePath = { ...evidence.oracle, path: evaluator.path }
+    const sameContent = { ...evidence.oracle, sha256: evaluator.sha256 }
+    for (const oracle of [samePath, sameContent]) {
+      expect(() => verifyNativeHoldout(
+        { ...claim, evidence: { ...evidence, oracle } }, dossier, holdout,
+        { ...result, oracleSha256: oracle.sha256 }, review, evaluate,
+      )).toThrow('oracle or holdout mismatch')
+    }
+  })
+
+  it('rejects an input contract change even when the holdout and Product accept the old input cases', () => {
+    const [power, ...rest] = claim.contract.inputs
+    const changed = { ...claim, contract: {
+      ...claim.contract,
+      inputs: [{ ...power!, format: 'decimal integer', range: 'all uint32 values' }, ...rest],
+    } }
+    expect(() => verifyNativeHoldout(changed, dossier, holdout, result, review, evaluate))
+      .toThrow('independent Native contract review mismatch')
   })
 
   it('rejects output bits from a different Native terminal or result drift', () => {
     const wrongTerminal = result.outputs.map((item, index) => index === 0 ? { ...item, terminal: 'unrelated' } : item)
-    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, outputs: wrongTerminal }, evaluate))
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, outputs: wrongTerminal }, review, evaluate))
       .toThrow('oracle terminal or bits mismatch')
-    expect(() => verifyNativeHoldout(claim, dossier, holdout, result, () => ({
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, result, review, () => ({
       state: 'known', terminal: claim.contract.terminal, bits: '00000000',
     }))).toThrow('Native output mismatch')
   })
@@ -73,6 +98,15 @@ describe('deterministic Native Evidence gates', () => {
     expect(() => requireNativeProductRegression(claim, {
       ...regression, native: { ...regression.native!, author: result.verifier },
     }, bundle)).toThrow('independent authorship')
+    const spec = claim.evidence!.evaluator[0]!
+    expect(() => requireNativeProductRegression(claim, {
+      ...regression, sourceRef: spec.path, native: { ...regression.native!, spec },
+    }, { ...bundle, artifacts: { ...bundle.artifacts, regression: spec } })).toThrow('reuses Native validation evidence')
+    expect(() => requireNativeProductRegression(claim, {
+      ...regression, sourceRef: 'not-a-suite.ts', native: {
+        ...regression.native!, spec: { ...regression.native!.spec, path: 'not-a-suite.ts' },
+      },
+    }, bundle)).toThrow('must be a Playwright e2e spec')
     expect(() => requireNativeProductRegression(claim, {
       ...regression, native: { ...regression.native!, testedArtifacts: [] },
     }, bundle)).toThrow('tested Product artifacts mismatch')

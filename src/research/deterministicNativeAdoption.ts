@@ -44,6 +44,7 @@ export interface NativeClaim {
     readonly holdout: PromotionArtifact
     readonly oracle: PromotionArtifact
     readonly result: PromotionArtifact
+    readonly contractReview: PromotionArtifact
   } | null
 }
 
@@ -83,6 +84,14 @@ export interface NativeResult {
   readonly oracleSha256: string
   readonly sourceSha256: Readonly<Record<string, string | Readonly<Record<string, string>>>>
   readonly outputs: readonly { readonly id: string; readonly claim: string; readonly terminal: string; readonly bits: string }[]
+}
+
+export interface NativeContractReview {
+  readonly schemaVersion: 1
+  readonly verifier: string
+  readonly reviewedAt: string
+  readonly resultSha256: string
+  readonly claims: readonly { readonly id: string; readonly contractSha256: string }[]
 }
 
 export type ObservedNativeOutput =
@@ -140,7 +149,7 @@ export function requireNativeContract(claim: NativeClaim, sources: BuildEvidence
 }
 
 export function verifyNativeHoldout(
-  claim: NativeClaim, sources: BuildEvidence, holdout: NativeHoldout, result: NativeResult,
+  claim: NativeClaim, sources: BuildEvidence, holdout: NativeHoldout, result: NativeResult, review: NativeContractReview,
   evaluate: (input: HoldoutCase['input']) => ObservedNativeOutput,
 ) {
   requireNativeContract(claim, sources)
@@ -148,14 +157,21 @@ export function verifyNativeHoldout(
   assert(evidence && ['native-oracle', 'independent-evaluator'].includes(evidence.method)
     && text(evidence.implementer) && text(evidence.verifier) && evidence.implementer !== evidence.verifier
     && evidence.verifier === result.verifier, `${claim.id}: independent verifier required`)
-  assert(new Set([evidence.holdout.path, evidence.oracle.path, evidence.result.path, claim.contract.consumer.module]).size === 4
-    && new Set([evidence.holdout.sha256, evidence.oracle.sha256, evidence.result.sha256]).size === 3
+  const independent = [evidence.holdout, evidence.oracle, evidence.result, evidence.contractReview]
+  assert(new Set([...independent.map(({ path }) => path), claim.contract.consumer.module]).size === independent.length + 1
+    && new Set(independent.map(({ sha256 }) => sha256)).size === independent.length
+    && evidence.evaluator.length > 0
+    && evidence.evaluator.every((pin) => independent.every((record) => pin.path !== record.path && pin.sha256 !== record.sha256))
     && result.holdoutSha256 === evidence.holdout.sha256 && result.oracleSha256 === evidence.oracle.sha256, `${claim.id}: oracle or holdout mismatch`)
   const frozen = Date.parse(evidence.frozenAt)
   const started = Date.parse(result.startedAt)
   const verified = Date.parse(result.verifiedAt)
   assert(evidence.frozenAt === result.holdoutFrozenAt && frozen < started && started <= verified
     && text(holdout.criteria.native) && text(holdout.criteria.guards), `${claim.id}: holdout criteria must be frozen before verification`)
+  assert(review.schemaVersion === 1 && review.verifier === evidence.verifier && Date.parse(review.reviewedAt) >= verified
+    && review.resultSha256 === evidence.result.sha256 && entries(review.claims.map(({ id }) => id))
+    && review.claims.find(({ id }) => id === claim.id)?.contractSha256 === nativeContractSha256(claim.contract),
+  `${claim.id}: independent Native contract review mismatch`)
   assert(holdout.schemaVersion === 1 && result.schemaVersion === 1
     && sameScope(claim.contract.scope, holdout) && sameRelease(claim.contract.scope, result)
     && claim.contract.scope.context === result.context, `${claim.id}: holdout or oracle scope mismatch`)
