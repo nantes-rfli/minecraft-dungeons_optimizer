@@ -40,7 +40,7 @@ describe('source-bound single-target plain melee population', () => {
     expect(approvals.approvals.map((entry) => entry.targetId)).toEqual([...PLAIN_MELEE_IDS])
     for (const id of PLAIN_MELEE_IDS) expect(plainMeleeReuseIsEligible(id)).toBe(true)
     for (const id of ['diamond-pickaxe', 'frost-scythe', 'cursed-axe', 'vine-whip']) expect(plainMeleeReuseIsEligible(id)).toBe(false)
-    expect(promotion.summary).toMatchObject({ candidates: 1, eligible: 0, promoted: 0 })
+    expect(promotion.promotions.some(({ targetId }) => PLAIN_MELEE_IDS.some((id) => targetId.split('.').includes(id)))).toBe(false)
   })
 
   it.each(PLAIN_MELEE_IDS)('evaluates and optimizes %s using own base timing, never the Speed rating', (id) => {

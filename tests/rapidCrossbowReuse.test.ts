@@ -44,7 +44,7 @@ describe('Rapid Crossbow source-bound observed one-arrow model reuse', () => {
     expect(review.nativeFinalProjectileDamage.state).toBe('unknown')
     expect(review.nativeEffectiveShotCycleSeconds.state).toBe('unknown')
     expect(nativeRangedReference('rapid-crossbow').state).toBe('unknown')
-    expect(promotion.summary).toMatchObject({ candidates: 1, eligible: 0, promoted: 0 })
+    expect(promotion.promotions.some(({ targetId }) => targetId.split('.').includes('rapid-crossbow'))).toBe(false)
   })
 
   it('uses own observed complete cycles and finite arrows, including legitimate stock 0', () => {

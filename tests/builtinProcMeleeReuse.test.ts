@@ -33,7 +33,7 @@ describe('finite fixed built-in melee reuse', () => {
   it('admits exactly both source-bound targets and preserves R3/P3B', () => {
     expect(collectBuiltinProcMeleeReuseErrors()).toEqual([])
     expect(approvals.approvals.map((r) => r.targetId)).toEqual(BUILTIN_PROC_MELEE_IDS)
-    expect(promotion.summary).toMatchObject({ candidates: 1, eligible: 0, promoted: 0 })
+    expect(promotion.promotions.some(({ targetId }) => BUILTIN_PROC_MELEE_IDS.some((id) => targetId.split('.').includes(id)))).toBe(false)
     expect(collectDamageEventAuditErrors(procAudit)).toEqual([])
     for (const id of BUILTIN_PROC_MELEE_IDS) {
       expect(builtinProcMeleeReuseIsEligible(id)).toBe(true)

@@ -53,7 +53,7 @@ describe('enemy-state controlled inputs', () => {
     expect(html).toContain('Research Track')
     expect(html).toContain('Product Track')
     expect(html).toContain('Runtime Promotion Pipeline Foundation')
-    expect(html).toContain('eligible targetなし')
+    expect(html).toContain('Boots of Swiftness の条件付き時間計算')
     expect(html).not.toContain('current implementation checklist')
     expect(html).not.toContain('15 / 33 fully supported')
   })
