@@ -7,6 +7,114 @@
       "status": "not-run",
       "gameVersion": "1.17.0.0",
       "sourceRef": null
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.custom-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/boots-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "d744a6401629c31eb0e20d9169429b0100ae6800e51f2b2ed09fda42ba9ab6a4",
+        "author": "Codex pr252_independent_review",
+        "passedAt": "2026-11-29T02:25:57Z",
+        "testsPassed": 3,
+        "spec": {
+          "path": "e2e/boots-native-timing.spec.ts",
+          "sha256": "fea29ca22188a6d7efb585d11c148f767ffa8b079827d0f4d7e64b8e4a0b3def"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "dafd3253ce502c83dbce760330d9c9a0efbc0e5b1cdcc3db37826deab1d4e0b4"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.cooldown-getter",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/boots-native-timing.spec.ts",
+      "native": {
+        "claimContractSha256": "570a9babffcbcf2daa17e12128c7b3ad2f0418d430c6c81a16024122d89d644d",
+        "author": "Codex pr252_independent_review",
+        "passedAt": "2026-11-29T02:25:57Z",
+        "testsPassed": 3,
+        "spec": {
+          "path": "e2e/boots-native-timing.spec.ts",
+          "sha256": "fea29ca22188a6d7efb585d11c148f767ffa8b079827d0f4d7e64b8e4a0b3def"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/views/BootsNativeTiming.tsx",
+            "sha256": "dafd3253ce502c83dbce760330d9c9a0efbc0e5b1cdcc3db37826deab1d4e0b4"
+          },
+          {
+            "path": "src/views/ArtifactRuntimeSupport.tsx",
+            "sha256": "6a117782c336e3e30a3fd6fda2f2514b43b8055fe1c86968030ea2b35a6a4c4d"
+          },
+          {
+            "path": "src/styles.css",
+            "sha256": "d939d2af2506aa8fd3526cfe665ce049af72b698b4b0193dba63ce4886b95558"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-coverage.json",
+            "sha256": "0b4e10bcbc2853e3db8d09350d1ba9e19ae6a6e6e0d8e0bfd0a681a1bf769116"
+          }
+        ]
+      }
     }
   ]
 }

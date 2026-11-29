@@ -1,0 +1,79 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Official Mojang HTTPS release index. Select the unique build row by version name and manifest URL."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Length and SHA-1 agree with the official release row. Store a separate SHA-256 identity."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Verified raw length and SHA-1 against the authenticated Mojang manifest."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Verified raw length and SHA-1 against the authenticated Mojang manifest."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Replay of executable entry and private mapped-image reconstruction. The independent Native runner rehashed the retained image before evaluation."
+    },
+    "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset | Default__ export and template/super",
+      "sha256": "c46ec372c2d7d09f9ad8356af58da32871caca0328532c67adda2fa21e1bdf6d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the named PAK entry, verify its size and SHA-1, recompute SHA-256, and connect only the matching Cooked package."
+    },
+    "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp | Default__ export and template/super",
+      "sha256": "b4441d73c8b449cb806368d1e6200119939f45157577664b7f3d5d11af79577f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the named PAK entry, verify its size and SHA-1, recompute SHA-256, and connect only the matching Cooked package."
+    },
+    "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uasset | Default__ export and template/super",
+      "sha256": "9eead4c5cf4c3625fc6d5bbf3d42f79e550a77e9cf2728e85f3caeaf54aecc00",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the named PAK entry, verify its size and SHA-1, recompute SHA-256, and connect only the matching Cooked package."
+    },
+    "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uexp | Default__ export and template/super",
+      "sha256": "f687377ae42debf844640348a0bbaf3719cfac094f77a58f149fdab7a5b91818",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the named PAK entry, verify its size and SHA-1, recompute SHA-256, and connect only the matching Cooked package."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/boots-timing-adoption/boots-cdo-provenance.json",
+      "sha256": "932ee52c957d0397b3b04f1877973926c80147a57ae5a091fead7ff9e2c6c5a8"
+    },
+    {
+      "path": "research/native/boots-timing-adoption/boots-native-verification.md",
+      "sha256": "e586ae4e9fcd013407b88b084e6b99c10a583eb210edb5fa0d6e7ac783e6376a"
+    }
+  ]
+}

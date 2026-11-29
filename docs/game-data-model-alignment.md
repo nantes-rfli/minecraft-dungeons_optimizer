@@ -36,7 +36,7 @@ Every retained fact is reviewed, including all baseline game-only facts: {"add-c
 
 ## Runtime-only / empirical-only and source authority
 
-Power scaling and health curves are runtime-required; effective cadence, ownership, stacking and interaction require original empirical protocols. Public sources remain necessary for history, runtime behavior, cross-checks and interpretation. No final damage scalar, reciprocal AttackRateSeconds, or GameplayEffect magnitude is adopted.
+Effective cadence, applied ownership, stacking and interaction depend on game state and require original empirical protocols. Fixed effect ownership can be established through the existing Formal source route. A separate [R3 Native claim](./native-deterministic-evidence.md) can adopt a deterministic transformation at a named terminal with authenticated provenance and independent verification. The model-alignment pass recorded here adopted no final damage scalar, reciprocal AttackRateSeconds, or GameplayEffect magnitude.
 
 ## Gap reconciliation impact
 

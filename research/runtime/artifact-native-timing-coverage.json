@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "surface": "/model/evidence/details",
+  "claims": [
+    "artifact.boots-of-swiftness.custom-duration",
+    "artifact.boots-of-swiftness.cooldown-getter"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

@@ -2,6 +2,12 @@
 
 # Phase 8A / 8B — Evidence Intake and Limited DR Reassessment
 
+## Evidence の受け入れ先
+
+実ゲーム観測は下記の intake で origin、版、観測条件、calibration / holdout を管理する。認証済み build における決定論的な写像は [Native Evidence 契約](./native-deterministic-evidence.md) に従い、明示入力からの終端出力を claim 単位で審査する。公式資料の Identity、設定値、参照には既存の Formal 契約を適用する。DR の実測基準は [Phase 8C](./phase8c-limited-dr-validation.md) に従う。
+
+## Phase 8A / 8B の実施記録
+
 調査日: 2026-09-10。Phase 8Aの受入・保存・検証基盤を実装し、Phase 8Bの最初の単位として35% Armor + Iron Hide + Guarding Strike（direct mob attack）を再評価した。runtime昇格・Gap closeは0。8Cは未実施。
 
 ## 8A

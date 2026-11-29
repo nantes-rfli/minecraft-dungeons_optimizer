@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "boots-of-swiftness",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-default-artifact-path",
+  "criteria": {
+    "native": "Each admissible case must reach the named native return. Compare the implementation and oracle seconds as identical binary32 bits, including the sign of zero; any mismatch fails.",
+    "guards": "Requests outside the contract never enter the oracle. The implementation must report the listed Unknown or Unsupported classification without a numeric output."
+  },
+  "nativeCases": [
+    {
+      "id": "A01",
+      "claim": "A",
+      "boundary": "lower-bound-zero",
+      "input": {
+        "internalPowerBits": "00000000",
+        "statusDurationMagnitudeBits": "3fa66666"
+      }
+    },
+    {
+      "id": "A02",
+      "claim": "A",
+      "boundary": "lower-bound-negative-zero",
+      "input": {
+        "internalPowerBits": "80000000",
+        "statusDurationMagnitudeBits": "3f7ae148"
+      }
+    },
+    {
+      "id": "A03",
+      "claim": "A",
+      "boundary": "minimum-positive-normal",
+      "input": {
+        "internalPowerBits": "00800000",
+        "statusDurationMagnitudeBits": "3fa3d70a"
+      }
+    },
+    {
+      "id": "A04",
+      "claim": "A",
+      "boundary": "clamp-negative",
+      "input": {
+        "internalPowerBits": "3f2e147b",
+        "statusDurationMagnitudeBits": "3f851eb8"
+      }
+    },
+    {
+      "id": "A05",
+      "claim": "A",
+      "boundary": "clamp-predecessor",
+      "input": {
+        "internalPowerBits": "3f7fffff",
+        "statusDurationMagnitudeBits": "3f53c1ea"
+      }
+    },
+    {
+      "id": "A06",
+      "claim": "A",
+      "boundary": "clamp-equality",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "3fa8f5c3"
+      }
+    },
+    {
+      "id": "A07",
+      "claim": "A",
+      "boundary": "clamp-successor",
+      "input": {
+        "internalPowerBits": "3f800001",
+        "statusDurationMagnitudeBits": "3fa8f5c3"
+      }
+    },
+    {
+      "id": "A08",
+      "claim": "A",
+      "boundary": "nontrivial-scale",
+      "input": {
+        "internalPowerBits": "414c28f6",
+        "statusDurationMagnitudeBits": "3fadb22d"
+      }
+    },
+    {
+      "id": "A09",
+      "claim": "A",
+      "boundary": "nontrivial-scale",
+      "input": {
+        "internalPowerBits": "423e28f6",
+        "statusDurationMagnitudeBits": "3f40c49c"
+      }
+    },
+    {
+      "id": "A10",
+      "claim": "A",
+      "boundary": "maximum-predecessor",
+      "input": {
+        "internalPowerBits": "42c7ffff",
+        "statusDurationMagnitudeBits": "3f622e5e"
+      }
+    },
+    {
+      "id": "A11",
+      "claim": "A",
+      "boundary": "inclusive-maximum",
+      "input": {
+        "internalPowerBits": "42c80000",
+        "statusDurationMagnitudeBits": "3fa1a9fc"
+      }
+    },
+    {
+      "id": "A12",
+      "claim": "A",
+      "boundary": "minimum-positive-capture",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "00800000"
+      }
+    },
+    {
+      "id": "A13",
+      "claim": "A",
+      "boundary": "large-finite-capture",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "7e800000"
+      }
+    },
+    {
+      "id": "B01",
+      "claim": "B",
+      "boundary": "negative-override",
+      "input": {
+        "multiplierBits": "3f11eb85",
+        "overrideSecondsBits": "bf87ae14"
+      }
+    },
+    {
+      "id": "B02",
+      "claim": "B",
+      "boundary": "negative-zero-override",
+      "input": {
+        "multiplierBits": "3fa23d71",
+        "overrideSecondsBits": "80000000"
+      }
+    },
+    {
+      "id": "B03",
+      "claim": "B",
+      "boundary": "zero-override",
+      "input": {
+        "multiplierBits": "3f6147ae",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "B04",
+      "claim": "B",
+      "boundary": "smaller-positive-override",
+      "input": {
+        "multiplierBits": "3fa00000",
+        "overrideSecondsBits": "3f59999a"
+      }
+    },
+    {
+      "id": "B05",
+      "claim": "B",
+      "boundary": "override-predecessor",
+      "input": {
+        "multiplierBits": "3f200000",
+        "overrideSecondsBits": "4047ffff"
+      }
+    },
+    {
+      "id": "B06",
+      "claim": "B",
+      "boundary": "override-equality",
+      "input": {
+        "multiplierBits": "3f200000",
+        "overrideSecondsBits": "40480000"
+      }
+    },
+    {
+      "id": "B07",
+      "claim": "B",
+      "boundary": "override-successor",
+      "input": {
+        "multiplierBits": "3f200000",
+        "overrideSecondsBits": "40480001"
+      }
+    },
+    {
+      "id": "B08",
+      "claim": "B",
+      "boundary": "greater-positive-override",
+      "input": {
+        "multiplierBits": "3f131c1d",
+        "overrideSecondsBits": "410fae14"
+      }
+    },
+    {
+      "id": "B09",
+      "claim": "B",
+      "boundary": "zero-multiplier-positive-override",
+      "input": {
+        "multiplierBits": "00000000",
+        "overrideSecondsBits": "3f6a7efa"
+      }
+    },
+    {
+      "id": "B10",
+      "claim": "B",
+      "boundary": "negative-zero-multiplier-negative-override",
+      "input": {
+        "multiplierBits": "80000000",
+        "overrideSecondsBits": "c0400000"
+      }
+    },
+    {
+      "id": "B11",
+      "claim": "B",
+      "boundary": "minimum-normal-multiplier",
+      "input": {
+        "multiplierBits": "00800000",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "B12",
+      "claim": "B",
+      "boundary": "minimum-normal-override",
+      "input": {
+        "multiplierBits": "3f5425af",
+        "overrideSecondsBits": "00800000"
+      }
+    },
+    {
+      "id": "B13",
+      "claim": "B",
+      "boundary": "large-finite-multiplier",
+      "input": {
+        "multiplierBits": "7db89222",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "B14",
+      "claim": "B",
+      "boundary": "large-negative-override",
+      "input": {
+        "multiplierBits": "3f541893",
+        "overrideSecondsBits": "ff7fffff"
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "GA01",
+      "claim": "A",
+      "state": "unknown",
+      "input": {
+        "internalPowerBits": "3f800000"
+      }
+    },
+    {
+      "id": "GA02",
+      "claim": "A",
+      "state": "unknown",
+      "input": {
+        "statusDurationMagnitudeBits": "3f3ae148"
+      }
+    },
+    {
+      "id": "GA03",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "bad",
+        "statusDurationMagnitudeBits": "3f84dd2f"
+      }
+    },
+    {
+      "id": "GA04",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80001",
+        "statusDurationMagnitudeBits": "3f84dd2f"
+      }
+    },
+    {
+      "id": "GA05",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "80000001",
+        "statusDurationMagnitudeBits": "3f84dd2f"
+      }
+    },
+    {
+      "id": "GA06",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "80000000"
+      }
+    },
+    {
+      "id": "GA07",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "00000001"
+      }
+    },
+    {
+      "id": "GA08",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "bf7e76c9"
+      }
+    },
+    {
+      "id": "GA09",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "statusDurationMagnitudeBits": "7fc00000"
+      }
+    },
+    {
+      "id": "GA10",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "42c80000",
+        "statusDurationMagnitudeBits": "7f7fffff"
+      }
+    },
+    {
+      "id": "GB01",
+      "claim": "B",
+      "state": "unknown",
+      "input": {
+        "overrideSecondsBits": "3f0346dc"
+      }
+    },
+    {
+      "id": "GB02",
+      "claim": "B",
+      "state": "unknown",
+      "input": {
+        "multiplierBits": "3f6346dc"
+      }
+    },
+    {
+      "id": "GB03",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "bf6346dc",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "GB04",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "00000001",
+        "overrideSecondsBits": "00000000"
+      }
+    },
+    {
+      "id": "GB05",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f6346dc",
+        "overrideSecondsBits": "7f800000"
+      }
+    },
+    {
+      "id": "GB06",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "7f7fffff",
+        "overrideSecondsBits": "3f79db23"
+      }
+    },
+    {
+      "id": "GC01",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "414c28f6",
+        "statusDurationMagnitudeBits": "3fadb22d",
+        "gameVersion": "1.16.2.0"
+      }
+    },
+    {
+      "id": "GC02",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f6346dc",
+        "overrideSecondsBits": "00000000",
+        "platform": "switch"
+      }
+    },
+    {
+      "id": "GC03",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f6346dc",
+        "overrideSecondsBits": "00000000",
+        "context": "cached-item-getter"
+      }
+    },
+    {
+      "id": "GC04",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "414c28f6",
+        "statusDurationMagnitudeBits": "3fadb22d",
+        "artifactId": "gong-of-weakening"
+      }
+    },
+    {
+      "id": "GC05",
+      "claim": "B",
+      "state": "unsupported",
+      "input": {
+        "multiplierBits": "3f6346dc",
+        "overrideSecondsBits": "00000000",
+        "build": "unknown-other-build"
+      }
+    }
+  ]
+}

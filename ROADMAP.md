@@ -51,7 +51,7 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
 
 #### Next
 
-- **R3 — Evidence Validation / Adoption**: 取得済みEvidenceをsemantic / version / conflict / holdout gateで評価し、parameter単位のAdoptionDecisionを確定する。
+- **R3 — Evidence Validation / Adoption**: 実ゲーム観測または認証済み決定論的Native Evidenceをsemantic / version / conflict / holdout gateで評価し、claim単位のAdoptionDecisionを確定する。
   - Depends on: R2
   - Entry condition: 対象parameter / mechanicについて独立Evidenceが取得済み
   - Unlocks: P3B
@@ -96,6 +96,13 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
   - Unlocks: P3B, P4
   - Completion: 未検証値を昇格せず、対象0件を表現し、最初のeligible単位にatomic bundleと内容hashを必須化して安全に受け入れられる。
 
+- **P3B — First Eligible Runtime Promotion**: R3でacceptedになった最初の1 parameter / mechanicをEnd-to-Endで昇格し、reference implementationにする。
+  - Depends on: P3, R3
+  - Entry condition: 対象parameter / mechanicがR3でaccepted
+  - Unlocks: P4
+  - Completion: 同一変更でruntime、manifest、説明、coverage、regressionが同期し、既存挙動を保護する。
+  - Next: Boots of Swiftnessの2つの条件付き終端計算をreference implementationとし、追加claimを個別に審査する。
+
 #### Current
 
 - **P5 — Recommendation / Optimizer Quality**: available runtime scope内でobjective、scoring、推薦品質、説明を改善する。Researchやruntime coverage全体の完了は待たない。
@@ -109,15 +116,6 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
   - Depends on: P3
   - Entry condition: A（新規式・未採用値・未検証interaction）: 対象のR3 accepted/P3B/独立Product regression/atomic bundle必須。B（既存Limitedモデル再利用）: Identity、対象parameterのsource・version、channel/scope/inheritance、非継承とinteraction拒否、個別Evidence宣言、manifest、正負・保存テストを承認済み。適用範囲外はAに戻す。
   - Completion: 両経路ともsourceからruntime・support manifest・説明・coverage・regressionを一致させ、Unknown/Unclassifiedを数値化せず、LimitedをVerifiedへ自動変更しない。
-
-#### Blocked
-
-- **P3B — First Eligible Runtime Promotion**: R3でacceptedになった最初の1 parameter / mechanicをEnd-to-Endで昇格し、reference implementationにする。
-  - Depends on: P3, R3
-  - Entry condition: 対象parameter / mechanicがR3でaccepted
-  - Unlocks: P4
-  - Completion: 同一変更でruntime、manifest、説明、coverage、regressionが同期し、既存挙動を保護する。
-  - Next: eligible targetなし。P3の基盤整備を継続し、acceptedな対象を待つ。
 
 #### Later
 
