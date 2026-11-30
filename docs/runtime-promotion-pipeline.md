@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 13 · Eligible 11 · Promoted 11。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 16 · Eligible 14 · Promoted 14。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,9 @@ Candidate 13 · Eligible 11 · Promoted 11。各対象のcoverageはatomic bundl
 | artifact.shadow-shifter.custom-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/9/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/10) |
 | artifact.gong-of-weakening.target-debuff-spec-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/10/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/11) |
 | artifact.gong-of-weakening.custom-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/11/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/12) |
+| armor.hunter-s-armor.ordinary-arrow-pickup-bonus | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/12/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/13) |
+| armor.guard-s-armor.ordinary-arrow-pickup-bonus | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/13/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/14) |
+| armor.archer-s-armor.ordinary-arrow-pickup-bonus | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/14/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/15) |
 
 ## Independent gates
 

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex boots_native_oracle",
+  "reviewedAt": "2026-11-30T00:44:41.032Z",
+  "resultSha256": "4334559f888af42d96e509e6a16b5613a298eceb830271aabed47aaeecee3beb",
+  "claims": [
+    {
+      "id": "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+      "contractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458"
+    }
+  ]
+}

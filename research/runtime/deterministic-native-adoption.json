@@ -20,6 +20,14 @@
     {
       "path": "research/native/additional-artifact-duration-adoption/authenticated-gong-build.json",
       "sha256": "a93f834599e52b740fa4e483fd8f4d6382ff59c2730b574ff0dd409ce47d4ef1"
+    },
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/authenticated-build.json",
+      "sha256": "e07ed7eb32bda440c2b97179a20cce18de115536619dd4c6e4a93208e671e4b2"
+    },
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/authenticated-archer-build.json",
+      "sha256": "bc22a2bd805cf29ea0f1db6cfcb0dff64b7c92629f49d1feb0323e7dd69d385a"
     }
   ],
   "claims": [
@@ -1361,6 +1369,350 @@
         "contractReview": {
           "path": "research/native/additional-artifact-duration-adoption/gong-native-contract-review.json",
           "sha256": "6c8c088842f397f959c3d105ca00091f9c2ab26cb04531001ffdaebfc1be81bd"
+        }
+      }
+    },
+    {
+      "id": "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-arrow-pickup-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "hunter-s-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-accepted-ordinary-arrow-pickup"
+        },
+        "inputs": [
+          {
+            "name": "afterBaseBeforeBonus",
+            "format": "JSON number, signed 32-bit integer",
+            "unit": "arrows",
+            "range": "[0, 2147483637]; equipped regular Arrow slot 1 stock at 0xb5099e after the accepted base write and its refresh, before a single armor bonus"
+          }
+        ],
+        "terminal": "ordinary-arrow-bonus-current-stock-store",
+        "output": {
+          "format": "int32",
+          "unit": "arrows"
+        },
+        "path": [
+          "ArchersStrappings uses fixed Armor Property ID 8 from Native catalog 0x149c84; the authenticated individual Cooked class and selected Registry record bind IncreasedArrowBundleSize.",
+          "The active property 0x935ee0 registers its delegate for the equipped regular Arrow slot 1. The entry is a successful physical source 0 pickup after its base stock write and immediate refresh.",
+          "Native 0xb5099e follows the source 0 notification via 0x63ba60, native validity check 0x37fc00 and delegate 0x3735c0 into 0x940560. Owner/class and role 3 checks lead to the active property.",
+          "0x940684 calls Native 0xb1abe0 to construct the same Arrow record, 0x94068a sets source 1 and 0x94068d reads the Cooked effect count at +0x128 (10). 0x94069a calls 0xaf13e0.",
+          "0xaf14a0 reaches 0xb50870. Same-identity comparison 0xb28260 precedes the integer addition and current stock write at 0xb50992, slot+0x1fc."
+        ],
+        "branches": [
+          "Current count zero is valid on an already equipped same-identity slot. Source 0 notifications are eligible only after the accepted base write.",
+          "No history record is present in the reviewed path. The source 1 bonus keeps the updated stock and does not notify the delegate again.",
+          "No clamp to conversion capacity is applied at the verified store. The supported sum is bounded to signed 32-bit range."
+        ],
+        "externalDependencies": [
+          "Resolved same owner and equipped regular Arrow identity, one live matching slot-1 delegate and owner authority, with no history record. Acceptance and completion of the initial base write and immediate refresh are explicit preconditions.",
+          "The supplied bindings come from the authenticated Armor, accepted normal Arrow route and selected IncreasedArrowBundleSize record. The bound external services are weak-reference and registry resolution plus slot class descriptor resolver 0xea2e80."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "officialArrowRegistryRecord",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uexp",
+          "Dungeons/Content/Actors/Items/BP_BaseStorable.uasset",
+          "Dungeons/Content/Actors/Items/BP_BaseStorable.uexp",
+          "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uasset",
+          "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorArrowPickup.ts",
+          "exportName": "calculateArmorArrowPickup",
+          "surface": "/model/evidence/details",
+          "resultKey": "arrows"
+        },
+        "unknown": [
+          "reviewed accepted pickup conditions not established",
+          "missing current stock after the base pickup write"
+        ],
+        "unsupported": [
+          "different armor, build, platform or route",
+          "negative, invalid, fractional or overflowing stock",
+          "wrong slot, rejected/repeated pickup, source 1 direct grant, or inactive delegate"
+        ]
+      },
+      "holdoutGroup": "A",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated armor, normal Arrow and modifier binding. Independent Native replay of the accepted source-0 notification to the verified store and independent contract review.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-30T00:38:03Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorArrowPickup.ts",
+            "sha256": "f388bf71e1fe9e2fc3a7ab695e0e07de30e49e25f254babc8d1ab5d985c22a99"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-arrow-pickup-adoption/hunter-s-armor-arrow-bonus-holdout.json",
+          "sha256": "536f4364dc6954ef5e88168bc592586c0dbbd77d3aa5f5f843f9768f0e6aa717"
+        },
+        "oracle": {
+          "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-oracle.py",
+          "sha256": "79b66faac895e274164f3aa3ab8b071b2f594d54a5810b205ea24a1739d5f505"
+        },
+        "result": {
+          "path": "research/native/armor-arrow-pickup-adoption/hunter-s-armor-arrow-bonus-oracle-result.json",
+          "sha256": "4334559f888af42d96e509e6a16b5613a298eceb830271aabed47aaeecee3beb"
+        },
+        "contractReview": {
+          "path": "research/native/armor-arrow-pickup-adoption/hunter-s-armor-arrow-bonus-contract-review.json",
+          "sha256": "32a9ace23f4402a713a8e5bbc2d7a1fd9d916b9205b9f07699fbf17f99ee6fab"
+        }
+      }
+    },
+    {
+      "id": "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-arrow-pickup-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "guard-s-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-accepted-ordinary-arrow-pickup"
+        },
+        "inputs": [
+          {
+            "name": "afterBaseBeforeBonus",
+            "format": "JSON number, signed 32-bit integer",
+            "unit": "arrows",
+            "range": "[0, 2147483637]; equipped regular Arrow slot 1 stock at 0xb5099e after the accepted base write and its refresh, before a single armor bonus"
+          }
+        ],
+        "terminal": "ordinary-arrow-bonus-current-stock-store",
+        "output": {
+          "format": "int32",
+          "unit": "arrows"
+        },
+        "path": [
+          "CowardsArmor uses fixed Armor Property ID 8 from Native catalog 0x153364; the authenticated individual Cooked class and selected Registry record bind IncreasedArrowBundleSize.",
+          "The active property 0x935ee0 registers its delegate for the equipped regular Arrow slot 1. The entry is a successful physical source 0 pickup after its base stock write and immediate refresh.",
+          "Native 0xb5099e follows the source 0 notification via 0x63ba60, native validity check 0x37fc00 and delegate 0x3735c0 into 0x940560. Owner/class and role 3 checks lead to the active property.",
+          "0x940684 calls Native 0xb1abe0 to construct the same Arrow record, 0x94068a sets source 1 and 0x94068d reads the Cooked effect count at +0x128 (10). 0x94069a calls 0xaf13e0.",
+          "0xaf14a0 reaches 0xb50870. Same-identity comparison 0xb28260 precedes the integer addition and current stock write at 0xb50992, slot+0x1fc."
+        ],
+        "branches": [
+          "Current count zero is valid on an already equipped same-identity slot. Source 0 notifications are eligible only after the accepted base write.",
+          "No history record is present in the reviewed path. The source 1 bonus keeps the updated stock and does not notify the delegate again.",
+          "No clamp to conversion capacity is applied at the verified store. The supported sum is bounded to signed 32-bit range."
+        ],
+        "externalDependencies": [
+          "Resolved same owner and equipped regular Arrow identity, one live matching slot-1 delegate and owner authority, with no history record. Acceptance and completion of the initial base write and immediate refresh are explicit preconditions.",
+          "The supplied bindings come from the authenticated Armor, accepted normal Arrow route and selected IncreasedArrowBundleSize record. The bound external services are weak-reference and registry resolution plus slot class descriptor resolver 0xea2e80."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "officialArrowRegistryRecord",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uexp",
+          "Dungeons/Content/Actors/Items/BP_BaseStorable.uasset",
+          "Dungeons/Content/Actors/Items/BP_BaseStorable.uexp",
+          "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uasset",
+          "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorArrowPickup.ts",
+          "exportName": "calculateArmorArrowPickup",
+          "surface": "/model/evidence/details",
+          "resultKey": "arrows"
+        },
+        "unknown": [
+          "reviewed accepted pickup conditions not established",
+          "missing current stock after the base pickup write"
+        ],
+        "unsupported": [
+          "different armor, build, platform or route",
+          "negative, invalid, fractional or overflowing stock",
+          "wrong slot, rejected/repeated pickup, source 1 direct grant, or inactive delegate"
+        ]
+      },
+      "holdoutGroup": "A",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Authenticated armor, normal Arrow and modifier binding. Independent Native replay of the accepted source-0 notification to the verified store and independent contract review.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-30T00:38:03Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorArrowPickup.ts",
+            "sha256": "f388bf71e1fe9e2fc3a7ab695e0e07de30e49e25f254babc8d1ab5d985c22a99"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-arrow-pickup-adoption/guard-s-armor-arrow-bonus-holdout.json",
+          "sha256": "ecb403ea24b73c7ccc03c8b2d8e6aa4c307bd146a2146d4ce7857fd14bb26867"
+        },
+        "oracle": {
+          "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-oracle.py",
+          "sha256": "79b66faac895e274164f3aa3ab8b071b2f594d54a5810b205ea24a1739d5f505"
+        },
+        "result": {
+          "path": "research/native/armor-arrow-pickup-adoption/guard-s-armor-arrow-bonus-oracle-result.json",
+          "sha256": "51e456cb152e105c0c4ddd14ceb450e2648cf041018aaddde235a02643adf1cc"
+        },
+        "contractReview": {
+          "path": "research/native/armor-arrow-pickup-adoption/guard-s-armor-arrow-bonus-contract-review.json",
+          "sha256": "a71c619e61214c0a4eb56d8993608d2ca6eaad138bcb009cf00a50402ed36123"
+        }
+      }
+    },
+    {
+      "id": "armor.archer-s-armor.ordinary-arrow-pickup-bonus",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-arrow-pickup-adoption/authenticated-archer-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "archer-s-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-reviewed-accepted-ordinary-arrow-pickup"
+        },
+        "inputs": [
+          {
+            "name": "afterBaseBeforeBonus",
+            "format": "JSON number, signed 32-bit integer",
+            "unit": "arrows",
+            "range": "[0, 2147483637]; equipped regular Arrow slot 1 stock at 0xb5099e after the accepted base write and its refresh, before a single armor bonus"
+          }
+        ],
+        "terminal": "ordinary-arrow-bonus-current-stock-store",
+        "output": {
+          "format": "int32",
+          "unit": "arrows"
+        },
+        "path": [
+          "The individually authenticated Archer Cooked CDO identifies ArchersStrappings_Unique1, with a distinct native own property 13. Its native catalog passes the authenticated ArchersStrappings parent at 0x149fc5.",
+          "The parent fixed pair at 0x149c84 is materialized by 0xb648a0/0x91a270. The child inherits the parent records via 0xb64ad8 → 0xb65f70 and appends them via 0xb64ae4; the oracle verifies child properties 13, 8 and 11.",
+          "The inherited ID8 Arrow binding on the child uses the authenticated IncreasedArrowBundleSize Cooked class and the selected official Registry record.",
+          "The active property 0x935ee0 registers its delegate for the equipped regular Arrow slot 1. The entry is a successful physical source 0 pickup after its base stock write and immediate refresh.",
+          "Native 0xb5099e follows the source 0 notification via 0x63ba60, native validity check 0x37fc00 and delegate 0x3735c0 into 0x940560. Owner/class and role 3 checks lead to the active property.",
+          "0x940684 calls Native 0xb1abe0 to construct the same Arrow record, 0x94068a sets source 1 and 0x94068d reads the Cooked effect count at +0x128 (10). 0x94069a calls 0xaf13e0.",
+          "0xaf14a0 reaches 0xb50870. Same-identity comparison 0xb28260 precedes the integer addition and current stock write at 0xb50992, slot+0x1fc."
+        ],
+        "branches": [
+          "The child keeps its own ID13 and inherits ID8 and ID11; only the independently bound ID8 ordinary arrow notification is evaluated.",
+          "Current count zero is valid on an already equipped same-identity slot. Source 0 notifications are eligible only after the accepted base write.",
+          "No history record is present in the reviewed path. The source 1 bonus keeps the updated stock and does not notify the delegate again.",
+          "No clamp to conversion capacity is applied at the verified store. The supported sum is bounded to signed 32-bit range."
+        ],
+        "externalDependencies": [
+          "Resolved same owner and equipped regular Arrow identity, one live matching slot-1 delegate and owner authority, with no history record. Acceptance and completion of the initial base write and immediate refresh are explicit preconditions.",
+          "The supplied bindings come from the authenticated Armor, accepted normal Arrow route and selected IncreasedArrowBundleSize record. The bound external services are weak-reference and registry resolution plus slot class descriptor resolver 0xea2e80."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "officialArrowRegistryRecord",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uexp",
+          "Dungeons/Content/Actors/Items/BP_BaseStorable.uasset",
+          "Dungeons/Content/Actors/Items/BP_BaseStorable.uexp",
+          "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uasset",
+          "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorArrowPickup.ts",
+          "exportName": "calculateArmorArrowPickup",
+          "surface": "/model/evidence/details",
+          "resultKey": "arrows"
+        },
+        "unknown": [
+          "reviewed accepted pickup conditions not established",
+          "missing current stock after the base pickup write"
+        ],
+        "unsupported": [
+          "different armor, build, platform or route",
+          "negative, invalid, fractional or overflowing stock",
+          "wrong slot, rejected/repeated pickup, source 1 direct grant, or inactive delegate"
+        ]
+      },
+      "holdoutGroup": "A",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "basis": "Independent Native execution verifies Archer-specific parent ID8 inheritance and the ordinary current-stock store. The separate contract reviewer replayed and bound the result.",
+        "conflict": "clear"
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex promotion implementer",
+        "verifier": "Codex boots_native_oracle",
+        "frozenAt": "2026-11-30T00:47:46Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorArrowPickup.ts",
+            "sha256": "f388bf71e1fe9e2fc3a7ab695e0e07de30e49e25f254babc8d1ab5d985c22a99"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-arrow-pickup-adoption/archer-s-armor-arrow-bonus-holdout.json",
+          "sha256": "5604c983445b8f00211dc03f067f189311e80d32a0b3b9d5f10a3a63048480ea"
+        },
+        "oracle": {
+          "path": "research/native/armor-arrow-pickup-adoption/archer-arrow-bonus-oracle.py",
+          "sha256": "ab371f7881420b6ed872fba9891da86e2db8286b534b1c22af0e4b0a49b5e380"
+        },
+        "result": {
+          "path": "research/native/armor-arrow-pickup-adoption/archer-s-armor-arrow-bonus-oracle-result.json",
+          "sha256": "59d9b3e682c37eb2eaf513aabcf248b0ea1c8f9501642d18f15fd90466bab8b3"
+        },
+        "contractReview": {
+          "path": "research/native/armor-arrow-pickup-adoption/archer-s-armor-arrow-bonus-contract-review.json",
+          "sha256": "d8b6df6bb2fc0a6350ad26cc83d9166e37a9c7be4b300372339139203f20dabb"
         }
       }
     }

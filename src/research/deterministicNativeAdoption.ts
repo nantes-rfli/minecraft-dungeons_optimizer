@@ -2,13 +2,17 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import type { AdoptionOutcome, PromotionArtifact } from './runtimePromotion.ts'
 
-export interface NativeScope {
-  readonly artifactId: string
+interface NativeBuildScope {
   readonly gameVersion: string
   readonly build: string
   readonly platform: string
   readonly context: string
 }
+
+export type NativeScope = NativeBuildScope & (
+  | { readonly artifactId: string; readonly armorId?: never }
+  | { readonly armorId: string; readonly artifactId?: never }
+)
 
 export interface NativeContract {
   readonly scope: NativeScope
@@ -61,10 +65,10 @@ export interface BuildEvidence {
 interface HoldoutCase {
   readonly id: string
   readonly claim: string
-  readonly input: Readonly<Partial<Record<string, string>>>
+  readonly input: Readonly<Partial<Record<string, unknown>>>
 }
 
-export interface NativeHoldout extends NativeScope {
+export type NativeHoldout = NativeScope & {
   readonly schemaVersion: 1
   readonly criteria: { readonly native: string; readonly guards: string }
   readonly nativeCases: readonly (HoldoutCase & { readonly boundary: string })[]
@@ -74,6 +78,7 @@ export interface NativeHoldout extends NativeScope {
 export interface NativeResult {
   readonly schemaVersion: 1
   readonly artifactId?: string
+  readonly armorId?: string
   readonly gameVersion: string
   readonly build: string
   readonly platform: string
@@ -105,7 +110,7 @@ export function nativeContractSha256(contract: NativeContract): string {
 }
 
 const sha256 = /^[a-f0-9]{64}$/
-const floatBits = /^[a-f0-9]{8}$/
+const wordBits = /^[a-f0-9]{8}$/
 const text = (value: unknown): value is string => typeof value === 'string' && Boolean(value.trim())
 const entries = (values: readonly string[]) => values.length > 0 && values.every(text) && new Set(values).size === values.length
 
@@ -116,7 +121,8 @@ function sameRelease(expected: ReleaseScope, actual: ReleaseScope) {
 }
 
 function sameScope(expected: NativeScope, actual: NativeScope) {
-  return sameRelease(expected, actual) && expected.artifactId === actual.artifactId && expected.context === actual.context
+  return sameRelease(expected, actual) && expected.artifactId === actual.artifactId
+    && expected.armorId === actual.armorId && expected.context === actual.context
 }
 
 export function requireConsistentBuildSources(builds: readonly BuildEvidence[]) {
@@ -139,6 +145,7 @@ export function requireNativeContract(claim: NativeClaim, sources: BuildEvidence
   const contract = claim.contract
   assert(claim.kind === 'deterministic-native' && /^[a-z0-9]+(?:[.-][a-z0-9]+)+$/.test(claim.id) && text(claim.buildSource), 'Invalid Native claim ID, kind or source reference')
   assert(Object.values(contract.scope).length === 5 && Object.values(contract.scope).every(text) && sameRelease(contract.scope, sources), `${claim.id}: source build mismatch`)
+  assert(text(contract.scope.artifactId) !== text(contract.scope.armorId), `${claim.id}: one equipment identity is required`)
   assert(contract.inputs.length && entries(contract.inputs.map((input) => input.name))
     && contract.inputs.every((input) => [input.format, input.unit, input.range].every(text)), `${claim.id}: incomplete input contract`)
   assert(text(contract.terminal) && text(contract.output.format) && text(contract.output.unit)
@@ -186,13 +193,15 @@ export function verifyNativeHoldout(
   const verified = Date.parse(result.verifiedAt)
   assert(evidence.frozenAt === result.holdoutFrozenAt && frozen < started && started <= verified
     && text(holdout.criteria.native) && text(holdout.criteria.guards), `${claim.id}: holdout criteria must be frozen before verification`)
-  assert(review.schemaVersion === 1 && review.verifier === evidence.verifier && Date.parse(review.reviewedAt) >= verified
+  assert(review.schemaVersion === 1 && text(review.verifier) && review.verifier !== evidence.implementer
+    && Date.parse(review.reviewedAt) >= verified
     && review.resultSha256 === evidence.result.sha256 && entries(review.claims.map(({ id }) => id))
     && review.claims.find(({ id }) => id === claim.id)?.contractSha256 === nativeContractSha256(claim.contract),
   `${claim.id}: independent Native contract review mismatch`)
   assert(holdout.schemaVersion === 1 && result.schemaVersion === 1
     && sameScope(claim.contract.scope, holdout) && sameRelease(claim.contract.scope, result)
     && (result.artifactId === undefined || result.artifactId === claim.contract.scope.artifactId)
+    && (result.armorId === undefined || result.armorId === claim.contract.scope.armorId)
     && claim.contract.scope.context === result.context, `${claim.id}: holdout or oracle scope mismatch`)
   const digests = Object.entries(result.sourceSha256)
     .flatMap(([id, digest]) => typeof digest === 'string' ? [[id, digest] as const] : Object.entries(digest))
@@ -211,7 +220,7 @@ export function verifyNativeHoldout(
     && guardCases.some((row) => row.state === 'unknown') && guardCases.some((row) => row.state === 'unsupported'), `${claim.id}: incomplete holdout across output and boundary cases`)
   for (const row of nativeCases) {
     const output = outputs.find((item) => item.id === row.id)
-    assert(output?.terminal === claim.contract.terminal && floatBits.test(output.bits), `${claim.id}/${row.id}: oracle terminal or bits mismatch`)
+    assert(output?.terminal === claim.contract.terminal && wordBits.test(output.bits), `${claim.id}/${row.id}: oracle terminal or bits mismatch`)
     assert.deepEqual(evaluate(row.input), { state: 'known', terminal: output.terminal, bits: output.bits }, `${claim.id}/${row.id}: Native output mismatch`)
   }
   for (const row of guardCases) {

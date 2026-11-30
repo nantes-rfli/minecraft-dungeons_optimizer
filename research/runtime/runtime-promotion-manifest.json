@@ -262,6 +262,57 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/12/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/13",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-arrow-pickup.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/13/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/14",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-arrow-pickup.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "armor.archer-s-armor.ordinary-arrow-pickup-bonus",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/14/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/15",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-arrow-pickup.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -605,11 +656,104 @@
         "strategy": "revert-commit",
         "note": "Revert the atomic promotion with its Product grant. A claim-only withdrawal needs updated support, coverage and independent regression for the remaining public surface."
       }
+    },
+    {
+      "targetId": "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/12/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorArrowPickup.ts",
+          "sha256": "1c90884d9ab83deedee88274be14203981294233ba68e1804a5fb162005ca886"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-arrow-pickup-support.json",
+          "sha256": "877632517338be7e4614bd733e03b76b7e98df5e99a3f6778816e8f8b3809fcb"
+        },
+        "explanation": {
+          "path": "src/views/ArmorArrowPickup.tsx",
+          "sha256": "36297896770b5651846c097a1be55cf018c7f8245315d605b60655716105c21b"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-arrow-pickup-coverage.json",
+          "sha256": "ebebff4a2d5a9bcecce8ff2c331068677008f0369c3a236edfb055cf00be9b3d"
+        },
+        "regression": {
+          "path": "e2e/armor-arrow-pickup.spec.ts",
+          "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with the grant. A single claim withdrawal requires coverage, support and Product regression updates together."
+      }
+    },
+    {
+      "targetId": "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/13/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorArrowPickup.ts",
+          "sha256": "1c90884d9ab83deedee88274be14203981294233ba68e1804a5fb162005ca886"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-arrow-pickup-support.json",
+          "sha256": "877632517338be7e4614bd733e03b76b7e98df5e99a3f6778816e8f8b3809fcb"
+        },
+        "explanation": {
+          "path": "src/views/ArmorArrowPickup.tsx",
+          "sha256": "36297896770b5651846c097a1be55cf018c7f8245315d605b60655716105c21b"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-arrow-pickup-coverage.json",
+          "sha256": "ebebff4a2d5a9bcecce8ff2c331068677008f0369c3a236edfb055cf00be9b3d"
+        },
+        "regression": {
+          "path": "e2e/armor-arrow-pickup.spec.ts",
+          "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with the grant. A single claim withdrawal requires coverage, support and Product regression updates together."
+      }
+    },
+    {
+      "targetId": "armor.archer-s-armor.ordinary-arrow-pickup-bonus",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/14/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorArrowPickup.ts",
+          "sha256": "1c90884d9ab83deedee88274be14203981294233ba68e1804a5fb162005ca886"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-arrow-pickup-support.json",
+          "sha256": "877632517338be7e4614bd733e03b76b7e98df5e99a3f6778816e8f8b3809fcb"
+        },
+        "explanation": {
+          "path": "src/views/ArmorArrowPickup.tsx",
+          "sha256": "36297896770b5651846c097a1be55cf018c7f8245315d605b60655716105c21b"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-arrow-pickup-coverage.json",
+          "sha256": "ebebff4a2d5a9bcecce8ff2c331068677008f0369c3a236edfb055cf00be9b3d"
+        },
+        "regression": {
+          "path": "e2e/armor-arrow-pickup.spec.ts",
+          "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the atomic promotion with the grant. A single claim withdrawal requires coverage, support and Product regression updates together."
+      }
     }
   ],
   "summary": {
-    "candidates": 13,
-    "eligible": 11,
-    "promoted": 11
+    "candidates": 16,
+    "eligible": 14,
+    "promoted": 14
   }
 }

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex boots_native_oracle",
+  "reviewedAt": "2026-11-30T00:44:41.032Z",
+  "resultSha256": "51e456cb152e105c0c4ddd14ceb450e2648cf041018aaddde235a02643adf1cc",
+  "claims": [
+    {
+      "id": "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+      "contractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd"
+    }
+  ]
+}

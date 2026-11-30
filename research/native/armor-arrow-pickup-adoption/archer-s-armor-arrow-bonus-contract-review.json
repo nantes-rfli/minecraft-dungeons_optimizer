@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-11-30T00:54:32.104Z",
+  "resultSha256": "59d9b3e682c37eb2eaf513aabcf248b0ea1c8f9501642d18f15fd90466bab8b3",
+  "claims": [
+    {
+      "id": "armor.archer-s-armor.ordinary-arrow-pickup-bonus",
+      "contractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b"
+    }
+  ]
+}

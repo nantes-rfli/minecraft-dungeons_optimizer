@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "surface": "/model/evidence/details",
+  "claims": [
+    "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+    "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+    "armor.archer-s-armor.ordinary-arrow-pickup-bonus"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}
