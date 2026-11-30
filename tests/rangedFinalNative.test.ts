@@ -87,6 +87,10 @@ describe('conditional Native Ranged domain, no runtime adoption', () => {
     expect(rangedNativeReadiness(observed, bound).damageSource).toBe('user-observed-unmodified-projectile')
     expect(rangedWeaponUnsupportedReason(observed)).toBeNull()
     expect(contract.runtimeAdoption.newCalculableRuntimeEquipment).toBe(0)
-    expect(promotion.promotions.some(({ targetId }) => targetId.startsWith('ranged.') && Object.values(ids).some((id) => targetId.split('.').includes(id)))).toBe(false)
+    const rangedGrants = promotion.promotions
+      .map(({ targetId }) => targetId)
+      .filter((id) => id.startsWith('ranged.'))
+      .sort()
+    expect(rangedGrants).toEqual(Object.values(ids).map((id) => `ranged.${id}.single-projectile-custom-magnitude`).sort())
   })
 })

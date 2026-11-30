@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-ranged-single-projectile-custom-magnitude",
+  "surface": "/model/evidence/details",
+  "entries": [
+    { "id": "bow", "name": "Bow", "modes": ["uncharged", "charged"], "claimId": "ranged.bow.single-projectile-custom-magnitude" },
+    { "id": "shortbow", "name": "Shortbow", "modes": ["uncharged", "charged"], "claimId": "ranged.shortbow.single-projectile-custom-magnitude" },
+    { "id": "longbow", "name": "Longbow", "modes": ["uncharged", "charged"], "claimId": "ranged.longbow.single-projectile-custom-magnitude" },
+    { "id": "power-bow", "name": "Power Bow", "modes": ["uncharged", "charged"], "claimId": "ranged.power-bow.single-projectile-custom-magnitude" },
+    { "id": "heavy-crossbow", "name": "Heavy Crossbow", "modes": ["single"], "claimId": "ranged.heavy-crossbow.single-projectile-custom-magnitude" }
+  ]
+}

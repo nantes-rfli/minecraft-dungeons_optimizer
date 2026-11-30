@@ -139,6 +139,8 @@ describe('snapshot-bound Bow save Power, conditional transport only', () => {
     expect(failed.remainingRuntimeInputs).toEqual([])
     expect(rangedWeaponUnsupportedReason(observed)).toBeNull()
     expect(observed.observation.projectileDamage).toBe(17)
-    expect(promotion.promotions.some(({ targetId }) => targetId.startsWith('ranged.') && targetId.split('.').includes('bow'))).toBe(false)
+    expect(promotion.promotions
+      .map(({ targetId }) => targetId)
+      .filter((id) => id.startsWith('ranged.bow.'))).toEqual(['ranged.bow.single-projectile-custom-magnitude'])
   })
 })

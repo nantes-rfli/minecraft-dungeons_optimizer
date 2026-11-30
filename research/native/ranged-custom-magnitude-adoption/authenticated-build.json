@@ -1,0 +1,453 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Official Mojang HTTPS release index pinned in the previously authenticated Windows build."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Publisher release index selects exactly this build and pins manifest size and SHA-1."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Whole raw size and SHA-1 compared with the official manifest, plus independent SHA-256."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Whole raw size and SHA-1 compared with the official manifest, plus independent SHA-256."
+    },
+    "referenceUcrt": {
+      "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/ucrtbase.dll",
+      "sha256": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+      "authentication": "Independent bounded HTTPS readback of the selected ZIP member from Microsoft.Windows.SDK.CPP 10.0.22621.1 on NuGet. Member CRC32, size, and SHA-256 verified. Reference SDK provider only."
+    },
+    "referenceCrtForwarder": {
+      "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/api-ms-win-crt-math-l1-1-0.dll",
+      "sha256": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+      "authentication": "Independent bounded HTTPS readback of the selected ZIP member from Microsoft.Windows.SDK.CPP 10.0.22621.1 on NuGet. Member CRC32, size, and SHA-256 verified. Reference SDK provider only."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Mapped game image and original/recovered digest correspondence verified against the retained continuous-run record."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 88444928",
+      "sha256": "dae14e2aadda482116821f94a8fd2577d065abb1181871810f02ec35e02750dc",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 88453174",
+      "sha256": "c881c282b17305e742ba6ce0e4c663f743591eafc9c60e24ffcc38d28d6c15d5",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86018048",
+      "sha256": "76868e5d9cc842842f8a45f5b9f4012027d4cc3e90b649876cf6385da733b3a1",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86026193",
+      "sha256": "da74f42c2199caa98a52eff60d3ae74817cb8f52695d5d5fd39316ee46c991f6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86038528",
+      "sha256": "5eb412f6940fe0164c30862faa1c432a79c561d95e81208a612ed650895b068f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86046277",
+      "sha256": "f1443404e67e0669901a8fef94b8a137d28067a8d998adc1cb4f6e60ca56b472",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86050816",
+      "sha256": "d76b0406234db03a8ba2759358329c656d97fe310657ebacb50a66ae4663712b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86056758",
+      "sha256": "cdadefb52493639c71bf00591268897c85573df496449aa648d575b3c283fe7b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 94119936",
+      "sha256": "68470a4cc22ff43dfef8500f10b9198ba73645654d1f82a31baacbabdc1d8248",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 94127831",
+      "sha256": "d1e8accf6f947a292d9a542cb1a2ab6e7db3559fc223b1c3ca3ebc300c5ac305",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 94154752",
+      "sha256": "5ffcee2d6b1ac92b8b480aa58de7e899e83526d9669c3606ffabeca6b1eb396b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 94161017",
+      "sha256": "eb02271dfbc78833ec01c68b704d431866d3b1b8ea09ef99798e788e4ebf9d6c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 94140416",
+      "sha256": "c023c3b862d6ea994cb6550f1c7aafa310fe27c06e28f07aff14fb4fd800d764",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 94149040",
+      "sha256": "e70d8c2da591c11d20cef3d1dcfb8c04ccbe5fa1acf79cf6c8bf2fcd4b53a84d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 99450880",
+      "sha256": "bfc175cbda3704cc9830b0fe8d26d97d634cc5dc7eec2e4e036dcb6f07682338",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 99458992",
+      "sha256": "7124f89c9f05ca8b4e6b4ee08d9e07c7f3f7b17e7f34e9baf5f4d48aadad9bd0",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 99430400",
+      "sha256": "92e5ba9af4d22e3b9aedbd5a413193b1fc6b44a015b729b78ccd36c14a85b7d1",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 99438349",
+      "sha256": "78d7f23a155b2e3b90c0000c4e4d394fe0a5512740df0fb79f2f8553ad86196c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 99463168",
+      "sha256": "35ed5c2cf1a851cb226d4fe0a8e81fe9a0778f0f8be95a724ac285701c13dbf8",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 99469079",
+      "sha256": "9e301fbb386d5c7ec672771a7d1fdb44b89e6ce1f3635080fdd5bc95a1ad0e3c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101789747",
+      "sha256": "2cca316b434af772010b12c82f4a8da9ac3692940e56e2d6e183cd5700f7d7bd",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101790944",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101791744",
+      "sha256": "8be7c089f812c16deebbd764dc5834efe0a263d38faa8bf7d1539fb7b528df49",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101792929",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101793792",
+      "sha256": "e4d022416dd50db0da7f35f396b585b9f67cf14c329227eeba24f4935a0722e7",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101794989",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101795840",
+      "sha256": "f11bdc6d798c7cd5db2d6025d561e0c8aaf5b65f25c86cc9dfb9c1c6ee514743",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101798342",
+      "sha256": "e667895fe267004c58791b9e42b0abc079bdd873d1ec6f091f265eed90540bf5",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101798704",
+      "sha256": "f9d0be9be0a14fa6c8b7d6f8b77f3c4911e43bdf66245d5eff8c037401b39227",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101799883",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101804032",
+      "sha256": "79da09fcadf5c385fa6677b5ff1c748a671f67808ad0481ec0fe951cf3e3138f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101812277",
+      "sha256": "9798e97b83cc68734b18c38e4d87d13505c2c99720e8c1ae7a83bed1df00a70b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101816320",
+      "sha256": "618d7f76032e2de9c26556545486e7691d7d1bf9ee3b585c5b377d1fc020c190",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101824301",
+      "sha256": "55a23b7844a30f563af7e1e3afa30a11e05cdc6c62a6e655472dcf21f6a9c65a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101836800",
+      "sha256": "8d457d96ca0b9f70c2ee2cf9238c7c019528f4092519ad9eef830f08eef9dc47",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 101843255",
+      "sha256": "3030daf3131f8e60555c9a27830cf2e4654b3091a45b19b4e7f85603ec31e9eb",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 110761984",
+      "sha256": "90818f21c0d5b642247aa06473d17f576fe84e6a4b2a66a096027434f3eda15e",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 110770102",
+      "sha256": "2a2d8bbe7f270806dde44b55d35a87d5715c2d9821ea041207bfc94ad4b1ab85",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 110741504",
+      "sha256": "0623465c17404986b0024593c02586de3787152b1ca0bc45b95d5073a5160c4b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 110749275",
+      "sha256": "9add58f724b131496cc72574ab4626be20bcdfd48d6fd35c26ae14ab1b5a2ac4",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 110774272",
+      "sha256": "2df3cf0aff60747ebdc05af619127bfb8f07cb4d9fbce206df38c8c75d8eddc6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 110779058",
+      "sha256": "880121870e6275f0852c66304f9953058944c08bdb8bf9e2244d34204e4d619b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 125214720",
+      "sha256": "2c9220047c60d2b3b4fcdd439b8c602d02a4a14f03a3675b891dcc59b1fbd984",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 125238890",
+      "sha256": "3a0e168cc5da88f721f139ec817ed08630665c3d5cffd2d52af5c2a5c9c4389c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 125292544",
+      "sha256": "731416c11cf17b20894d591c557c142a940d299d8f2beb9f1d85101efe702846",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 125305483",
+      "sha256": "34a70c62a46602d49ec9761242f6f5e5053d875a8fb078d95f5d4f49fab8e520",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Read the individual unencrypted Cooked member; verified the local header, stored SHA-1, expanded size and extracted SHA-256."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/ranged-20261031/raw-evidence.json",
+      "sha256": "3bb7561ef594dee747f21a3f1e4c0f760867934687aedb5256258346b28c1ddf"
+    },
+    {
+      "path": "research/native/ranged-20261031/blueprint-review.json",
+      "sha256": "f0f5ae92cd3b875042b02e6a1f7c9def36b66e01a0480d86c3f3a17805e22ccc"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/crt-download.json",
+      "sha256": "7e72ea46211b59feea6f088f5f1543fc2adb7179a5d7887b18a96174d939719c"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/evidence.json",
+      "sha256": "f7a0e28f70e79125d7d34d4fcd3f3fe8ec45ca370938f0128fa3bd69ca288294"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/pe_math.py",
+      "sha256": "05c657cd5a1f73577fdaaaa6ab25e5fe9bf9070b9cc88970c95095658c6f9a2d"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/fetch_crt.py",
+      "sha256": "d41f5975aa08d8915f98f44696c187bfee188cac61b800dcfc3b3eb18c7d75f1"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/verification.json",
+      "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-sources.py",
+      "sha256": "7f3d8b3d86496b39e9487a4c9f4ad7ddcdd20c2a3d3c8214e2247d72737f7745"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-source-read.json",
+      "sha256": "08b0986529763cbb9ba9276c89b773a4fcf8062ea2d622d41520efe9c83265c0"
+    }
+  ]
+}

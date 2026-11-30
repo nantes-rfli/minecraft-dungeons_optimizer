@@ -52,6 +52,8 @@ describe('deterministic Native Evidence gates', () => {
       .toThrow('oracle scope mismatch')
     expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, artifactId: 'totem-of-shielding' }, review, evaluate))
       .toThrow('oracle scope mismatch')
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, { ...result, rangedId: 'bow' }, review, evaluate))
+      .toThrow('oracle scope mismatch')
     expect(() => verifyNativeHoldout(claim, dossier, holdout, {
       ...result, sourceSha256: { ...result.sourceSha256, originalExecutable: '0'.repeat(64) },
     }, review, evaluate)).toThrow('oracle source drift')

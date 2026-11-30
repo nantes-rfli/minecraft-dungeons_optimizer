@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "surface": "/model/evidence/details",
+  "claims": [
+    "ranged.bow.single-projectile-custom-magnitude",
+    "ranged.shortbow.single-projectile-custom-magnitude",
+    "ranged.longbow.single-projectile-custom-magnitude",
+    "ranged.power-bow.single-projectile-custom-magnitude",
+    "ranged.heavy-crossbow.single-projectile-custom-magnitude"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

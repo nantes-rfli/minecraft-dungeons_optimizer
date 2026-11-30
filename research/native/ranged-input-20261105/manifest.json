@@ -10,6 +10,6 @@
     "src/core/rangedNativeReadiness.ts": "5ed3acff62700064850f87637a0c36a99802aa1a815c4286296f11e5139a7747",
     "src/domain/rangedEffectiveAttributes.ts": "5b1b21846ab17c3fc810bcde8213b9f02f4c1f95f32a56f29e0a9c50b27e11b5",
     "src/inventory/rangedSavePower.ts": "48168961ac08372427d583147c41e7ef0fe406bda9cedbe4366c3c676026b33a",
-    "tests/rangedSavePower.test.ts": "34d16cbfea29ae395ad36ffe002d00dcd31b736c9f8d3d6ae8885c025f8387aa"
+    "tests/rangedSavePower.test.ts": "c1957d626e206215c8fa1f276ce81b99d55647f103ab615beae90d36d5bdd208"
   }
 }

@@ -1,0 +1,377 @@
+{
+  "sourceVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "mappedImageReceiptSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "pakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "pakFooterIndexSha1": "6a9dd0741f1ff7a165c87bfcedbbd802b6fcbcd3",
+  "cooked": {
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset": {
+      "offset": 88444928,
+      "bytes": 8196,
+      "storedSha1": "b6c0d76d6528602f85bef42aa5485d67cab8d3d3",
+      "sha256": "dae14e2aadda482116821f94a8fd2577d065abb1181871810f02ec35e02750dc",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp": {
+      "offset": 88453174,
+      "bytes": 1159,
+      "storedSha1": "31cface8f36e4318fbdf2fb1af0e4270eb9de4a1",
+      "sha256": "c881c282b17305e742ba6ce0e4c663f743591eafc9c60e24ffcc38d28d6c15d5",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset": {
+      "offset": 86018048,
+      "bytes": 8095,
+      "storedSha1": "3204e81a5b5f6aee8a9590680061744a9cdf58d6",
+      "sha256": "76868e5d9cc842842f8a45f5b9f4012027d4cc3e90b649876cf6385da733b3a1",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp": {
+      "offset": 86026193,
+      "bytes": 11454,
+      "storedSha1": "6969126f164860d575fdaf0bbae7aa387e6fda73",
+      "sha256": "da74f42c2199caa98a52eff60d3ae74817cb8f52695d5d5fd39316ee46c991f6",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset": {
+      "offset": 86038528,
+      "bytes": 7699,
+      "storedSha1": "343d4a13a71198c271fc310f068ebda5092e01e3",
+      "sha256": "5eb412f6940fe0164c30862faa1c432a79c561d95e81208a612ed650895b068f",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp": {
+      "offset": 86046277,
+      "bytes": 4020,
+      "storedSha1": "ea2c50b7ea06f2ed5341c5a0bceafcf9f3247bb4",
+      "sha256": "f1443404e67e0669901a8fef94b8a137d28067a8d998adc1cb4f6e60ca56b472",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset": {
+      "offset": 86050816,
+      "bytes": 5892,
+      "storedSha1": "b193858e695af93e6a3d3e5040419055d983526e",
+      "sha256": "d76b0406234db03a8ba2759358329c656d97fe310657ebacb50a66ae4663712b",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp": {
+      "offset": 86056758,
+      "bytes": 1869,
+      "storedSha1": "30ded860e5a07a43d897ba5c1a5362d9e917869d",
+      "sha256": "cdadefb52493639c71bf00591268897c85573df496449aa648d575b3c283fe7b",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset": {
+      "offset": 94119936,
+      "bytes": 7845,
+      "storedSha1": "25195a7334ba121f7d029f3cb06e1c7826797119",
+      "sha256": "68470a4cc22ff43dfef8500f10b9198ba73645654d1f82a31baacbabdc1d8248",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp": {
+      "offset": 94127831,
+      "bytes": 11725,
+      "storedSha1": "f689dbe6c9cbaa54bc76af53482a5be52c8325ff",
+      "sha256": "d1e8accf6f947a292d9a542cb1a2ab6e7db3559fc223b1c3ca3ebc300c5ac305",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset": {
+      "offset": 94154752,
+      "bytes": 6215,
+      "storedSha1": "9948453ec7bedd2b61551c1b2a4e0370423b0ee1",
+      "sha256": "5ffcee2d6b1ac92b8b480aa58de7e899e83526d9669c3606ffabeca6b1eb396b",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp": {
+      "offset": 94161017,
+      "bytes": 1869,
+      "storedSha1": "e1fd29840de9f4cec4572ae133e2fd465c13a657",
+      "sha256": "eb02271dfbc78833ec01c68b704d431866d3b1b8ea09ef99798e788e4ebf9d6c",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset": {
+      "offset": 94140416,
+      "bytes": 8574,
+      "storedSha1": "7eae4ca89a90219093028dda758efd3984578140",
+      "sha256": "c023c3b862d6ea994cb6550f1c7aafa310fe27c06e28f07aff14fb4fd800d764",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp": {
+      "offset": 94149040,
+      "bytes": 3765,
+      "storedSha1": "bc38a68c29f5a2e3278e9e5fd21d6f7e4d0a8987",
+      "sha256": "e70d8c2da591c11d20cef3d1dcfb8c04ccbe5fa1acf79cf6c8bf2fcd4b53a84d",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset": {
+      "offset": 99450880,
+      "bytes": 8062,
+      "storedSha1": "baf1f7ee4611a609e65014d39cb3146deb666818",
+      "sha256": "bfc175cbda3704cc9830b0fe8d26d97d634cc5dc7eec2e4e036dcb6f07682338",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp": {
+      "offset": 99458992,
+      "bytes": 4004,
+      "storedSha1": "d08a769f04bb9d1ae739b1e9ebf4c08293f001bb",
+      "sha256": "7124f89c9f05ca8b4e6b4ee08d9e07c7f3f7b17e7f34e9baf5f4d48aadad9bd0",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset": {
+      "offset": 99430400,
+      "bytes": 7899,
+      "storedSha1": "873c87266931792a85eb85f3e3093bed2d654782",
+      "sha256": "92e5ba9af4d22e3b9aedbd5a413193b1fc6b44a015b729b78ccd36c14a85b7d1",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp": {
+      "offset": 99438349,
+      "bytes": 11782,
+      "storedSha1": "1d8cd4cbb14cb4062e7b9a42926f1b72f531c5fb",
+      "sha256": "78d7f23a155b2e3b90c0000c4e4d394fe0a5512740df0fb79f2f8553ad86196c",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset": {
+      "offset": 99463168,
+      "bytes": 5861,
+      "storedSha1": "ec353d68487419f2680205876f65eaeb967bf963",
+      "sha256": "35ed5c2cf1a851cb226d4fe0a8e81fe9a0778f0f8be95a724ac285701c13dbf8",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp": {
+      "offset": 99469079,
+      "bytes": 1927,
+      "storedSha1": "3505bb51cc4bf15598b15c78a6808b32dd02d20e",
+      "sha256": "9e301fbb386d5c7ec672771a7d1fdb44b89e6ce1f3635080fdd5bc95a1ad0e3c",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset": {
+      "offset": 101789747,
+      "bytes": 1147,
+      "storedSha1": "f33dab4155ddfd58d8fbb1c59bd797c35a8313e7",
+      "sha256": "2cca316b434af772010b12c82f4a8da9ac3692940e56e2d6e183cd5700f7d7bd",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp": {
+      "offset": 101790944,
+      "bytes": 88,
+      "storedSha1": "5f41bbb2d41f9657617e42424aa524e5d2d59abd",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset": {
+      "offset": 101791744,
+      "bytes": 1135,
+      "storedSha1": "d6f6644647b2c15487d59f99a795c30047054902",
+      "sha256": "8be7c089f812c16deebbd764dc5834efe0a263d38faa8bf7d1539fb7b528df49",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp": {
+      "offset": 101792929,
+      "bytes": 88,
+      "storedSha1": "5f41bbb2d41f9657617e42424aa524e5d2d59abd",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset": {
+      "offset": 101793792,
+      "bytes": 1147,
+      "storedSha1": "3de88c96e21b62ee466d4f5be3eb0730d48ac953",
+      "sha256": "e4d022416dd50db0da7f35f396b585b9f67cf14c329227eeba24f4935a0722e7",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp": {
+      "offset": 101794989,
+      "bytes": 88,
+      "storedSha1": "5f41bbb2d41f9657617e42424aa524e5d2d59abd",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset": {
+      "offset": 101795840,
+      "bytes": 2452,
+      "storedSha1": "af925bf93e84a8ed469941d0f33488b4f709ed80",
+      "sha256": "f11bdc6d798c7cd5db2d6025d561e0c8aaf5b65f25c86cc9dfb9c1c6ee514743",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp": {
+      "offset": 101798342,
+      "bytes": 312,
+      "storedSha1": "7b1c76c408992dfe9e5142eff9d7ace307ff7c55",
+      "sha256": "e667895fe267004c58791b9e42b0abc079bdd873d1ec6f091f265eed90540bf5",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset": {
+      "offset": 101798704,
+      "bytes": 1129,
+      "storedSha1": "6a7ad245e1b1e6de0ef2ca3a41d5ccca6ba27bd3",
+      "sha256": "f9d0be9be0a14fa6c8b7d6f8b77f3c4911e43bdf66245d5eff8c037401b39227",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp": {
+      "offset": 101799883,
+      "bytes": 88,
+      "storedSha1": "5f41bbb2d41f9657617e42424aa524e5d2d59abd",
+      "sha256": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset": {
+      "offset": 101804032,
+      "bytes": 8195,
+      "storedSha1": "45966920797f4c8db625527eae7b17735ce3c395",
+      "sha256": "79da09fcadf5c385fa6677b5ff1c748a671f67808ad0481ec0fe951cf3e3138f",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp": {
+      "offset": 101812277,
+      "bytes": 3636,
+      "storedSha1": "1f6f540756692881e5d1ac50522ec68d11b91bc7",
+      "sha256": "9798e97b83cc68734b18c38e4d87d13505c2c99720e8c1ae7a83bed1df00a70b",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset": {
+      "offset": 101816320,
+      "bytes": 7931,
+      "storedSha1": "5512a44a21f799422fbb9d05ea2430403a628135",
+      "sha256": "618d7f76032e2de9c26556545486e7691d7d1bf9ee3b585c5b377d1fc020c190",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp": {
+      "offset": 101824301,
+      "bytes": 11823,
+      "storedSha1": "29da8a3bab6b8c8566eff6ddda2319fa795055fd",
+      "sha256": "55a23b7844a30f563af7e1e3afa30a11e05cdc6c62a6e655472dcf21f6a9c65a",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset": {
+      "offset": 101836800,
+      "bytes": 6405,
+      "storedSha1": "d68aa2ddd4ad2578ba9d4238af650728383c2337",
+      "sha256": "8d457d96ca0b9f70c2ee2cf9238c7c019528f4092519ad9eef830f08eef9dc47",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp": {
+      "offset": 101843255,
+      "bytes": 2017,
+      "storedSha1": "51ceac091f989fc6364e132d625efe2f13bf482d",
+      "sha256": "3030daf3131f8e60555c9a27830cf2e4654b3091a45b19b4e7f85603ec31e9eb",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset": {
+      "offset": 110761984,
+      "bytes": 8068,
+      "storedSha1": "25feacd58a3dd3335b7b9a830bc8940c669dce62",
+      "sha256": "90818f21c0d5b642247aa06473d17f576fe84e6a4b2a66a096027434f3eda15e",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp": {
+      "offset": 110770102,
+      "bytes": 4004,
+      "storedSha1": "c437888c01d024af1ca0ae3f186ecb0a4903c344",
+      "sha256": "2a2d8bbe7f270806dde44b55d35a87d5715c2d9821ea041207bfc94ad4b1ab85",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset": {
+      "offset": 110741504,
+      "bytes": 7721,
+      "storedSha1": "09afc226809ab68134e93d4b0ec9c8e2d22ffcb3",
+      "sha256": "0623465c17404986b0024593c02586de3787152b1ca0bc45b95d5073a5160c4b",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp": {
+      "offset": 110749275,
+      "bytes": 11696,
+      "storedSha1": "fc1d5db57c8ca4df5a9c513128a23ddd8f30c914",
+      "sha256": "9add58f724b131496cc72574ab4626be20bcdfd48d6fd35c26ae14ab1b5a2ac4",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset": {
+      "offset": 110774272,
+      "bytes": 4736,
+      "storedSha1": "ec9e8538a4e67ca341aa0f0b666eba0b99e5f4a7",
+      "sha256": "2df3cf0aff60747ebdc05af619127bfb8f07cb4d9fbce206df38c8c75d8eddc6",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp": {
+      "offset": 110779058,
+      "bytes": 1200,
+      "storedSha1": "51ddc37f330f9b038b410156e838f4c96784c790",
+      "sha256": "880121870e6275f0852c66304f9953058944c08bdb8bf9e2244d34204e4d619b",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset": {
+      "offset": 125214720,
+      "bytes": 24120,
+      "storedSha1": "55be5e44cb0108b02a094795794b9e8abf295fb6",
+      "sha256": "2c9220047c60d2b3b4fcdd439b8c602d02a4a14f03a3675b891dcc59b1fbd984",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp": {
+      "offset": 125238890,
+      "bytes": 9886,
+      "storedSha1": "cd4fc68447e43322bf2d60a2b525776d7fcf6e36",
+      "sha256": "3a0e168cc5da88f721f139ec817ed08630665c3d5cffd2d52af5c2a5c9c4389c",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset": {
+      "offset": 125292544,
+      "bytes": 12889,
+      "storedSha1": "cf1e0ad3705b47b07a8fd110d058047636af0a29",
+      "sha256": "731416c11cf17b20894d591c557c142a940d299d8f2beb9f1d85101efe702846",
+      "compression": 0
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp": {
+      "offset": 125305483,
+      "bytes": 4738,
+      "storedSha1": "35318c78ee889fbc217f3f95ee3d95228a209229",
+      "sha256": "34a70c62a46602d49ec9761242f6f5e5053d875a8fb078d95f5d4f49fab8e520",
+      "compression": 0
+    }
+  },
+  "resolvedSourceBits": {
+    "bow": {
+      "projectileBaseDamage": "42480000",
+      "projectileDamageFactor": "3f800000",
+      "chargeDamageMultiplier": "40200000",
+      "modes": [
+        "uncharged",
+        "charged"
+      ]
+    },
+    "shortbow": {
+      "projectileBaseDamage": "42480000",
+      "projectileDamageFactor": "3f400000",
+      "chargeDamageMultiplier": "3fd33333",
+      "modes": [
+        "uncharged",
+        "charged"
+      ]
+    },
+    "longbow": {
+      "projectileBaseDamage": "42480000",
+      "projectileDamageFactor": "3f99999a",
+      "chargeDamageMultiplier": "40400000",
+      "modes": [
+        "uncharged",
+        "charged"
+      ]
+    },
+    "power-bow": {
+      "projectileBaseDamage": "42480000",
+      "projectileDamageFactor": "40000000",
+      "chargeDamageMultiplier": "40400000",
+      "modes": [
+        "uncharged",
+        "charged"
+      ]
+    },
+    "heavy-crossbow": {
+      "projectileBaseDamage": "42480000",
+      "projectileDamageFactor": "402ccccd",
+      "chargeDamageMultiplier": "3f800000",
+      "modes": [
+        "single"
+      ]
+    }
+  }
+}

@@ -15,6 +15,7 @@ import { ArtifactRuntimeSupportSection } from './ArtifactRuntimeSupport'
 import { DataCoverageSection } from './DataCoverage'
 import { DpsRegressionPanel } from './DpsRegressionPanel'
 import { QualifiedItemCooldown } from './QualifiedItemCooldown'
+import { RangedCustomMagnitude } from './RangedCustomMagnitude'
 import { RuntimeSupportSection } from './RuntimeSupport'
 
 const Formula = ({ children }: { children: string }) => <code className="formula">{children}</code>
@@ -93,6 +94,7 @@ export function MethodologyPage() {
       <AdditionalArtifactNativeTiming />
       <QualifiedItemCooldown />
       <ArmorArrowPickup />
+      <RangedCustomMagnitude />
 
       <section className="method-section">
         <p className="section-label">CALCULATION FLOW</p>

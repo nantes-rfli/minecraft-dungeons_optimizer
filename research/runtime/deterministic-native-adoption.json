@@ -28,6 +28,10 @@
     {
       "path": "research/native/armor-arrow-pickup-adoption/authenticated-archer-build.json",
       "sha256": "bc22a2bd805cf29ea0f1db6cfcb0dff64b7c92629f49d1feb0323e7dd69d385a"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/authenticated-build.json",
+      "sha256": "9cc36dca5f5ea47a4cdc44e6d17f05148828ad550f17f03d2d84aebff3a05f2d"
     }
   ],
   "claims": [
@@ -2203,6 +2207,1001 @@
         "contractReview": {
           "path": "research/native/qualified-item-cooldown-division-adoption/shadow-shifter-division-contract-review.json",
           "sha256": "383008e19dac978f53749c71a50a63f928ad48c7ba4eb4c892f5cddb45bc827d"
+        }
+      }
+    },
+    {
+      "id": "ranged.bow.single-projectile-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/ranged-custom-magnitude-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "rangedId": "bow",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-ranged-single-projectile-custom-magnitude"
+        },
+        "inputs": [
+          {
+            "name": "mode",
+            "format": "string enum",
+            "unit": "reviewed shot mode",
+            "range": "uncharged or charged"
+          },
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Nonnegative finite normal or signed zero in [0,40], exact key in the pinned reference table with 268 distinct words. Displayed Power and nearest-row substitution are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: original Microsoft Windows SDK CPP 10.0.22621.1 UCRT, powf, SSE2 dispatch 0, MXCSR 0x1f80. A pinned reference execution."
+          },
+          {
+            "name": "projectile",
+            "format": "string literal",
+            "unit": "resolved projectile and event scope",
+            "range": "normal-single-arrow-land-G1-no-event-changes. Only the reviewed target-independent baseline of this same weapon and mode is admitted as the post-event magnitude H; one normal projectile on land, G=1, no event damage rewrite."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power aggregation scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults. Qualified Multiplicative modifier, one stack, channel base 1, Custom pre=0/coefficient=1/post=0/no final lookup."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "RangedAttackDamageIncrease in damage and six multipliers dimensionless",
+            "range": "Explicit RangedAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, RangedAttackDamageMultipler, TakeRangeDamageMultiplier from the declared source or target capture. Every word is nonnegative finite normal or signed zero."
+          }
+        ],
+        "terminal": "ranged-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Bind this weapon own reviewed Cooked projectile and mode and inherited default path. The selected single-projectile H is provided to the same Native set-by-caller key at 0x82f7d1/0x3ca070 under the explicit post-event contract.",
+          "Execute the internal ItemPower calculation 0xb88f20 through the resolved SDK powf export at 0x34630. Use the reviewed default Custom configuration and execute stack helper 0x3d2510 then channel evaluator 0x3d30e0 for the sole qualified Multiplicative Power modifier. The resulting Q is the effective RangedAttackItemPowerFactor capture.",
+          "Enter the native Ranged calculation vtable 0x31b9648 +0x240 (0x7b0370). Follow 0x7af740, 0x7aef10 and 0x7af4b0. The supplied effective capture boundary uses the actual 0x3d4120 descriptor reads and out pointer. 0x7cf380 executes the Increase sign and 0x3b5140 uses the same set-by-caller key.",
+          "Execute the original ordered binary32 sum and Take at 0x7af56b/0x7af56f, general Damage at 0x7af061, Deal at 0x7af0cf, and Difficulty at 0x7af81a.",
+          "Execute the final ordered Power, Ranged, and TakeRange products at 0x7b044b/0x7b044f/0x7b0454. Observe signed XMM0 at the original Native function return 0x7b04c1 before any Health application."
+        ],
+        "branches": [
+          "Select the authenticated per-weapon ordinary shot profile and only the stated mode. Preserve the Cooked parent and per-mode binary32 value; Heavy Crossbow has a single mode.",
+          "Power executes clamp and genuine SDK implementation, then reviewed single qualified effect reduction, with exact-bit keys and no interpolation.",
+          "All seven effective attributes are explicitly present. An actual ordered binary32 zero, including the signed-zero branch or a value rounded to zero, is a known calculation. Any nonzero subnormal or nonfinite intermediate/result is outside the supported scope.",
+          "Water, special or additional projectiles, event damage rewrites, missing set-by-caller, capture failure, different mode or qualification, and later Health application are not the successful route declared here."
+        ],
+        "externalDependencies": [
+          "The original Windows executable and authenticated same-build individually read PakChunk4 Cooked files. Mojang distribution and separate Microsoft SDK provider digests are bound independently.",
+          "Genuine Microsoft reference powf with fixed SSE2 dispatch/MXCSR. The game process provider/FP environment is not selected or inferred.",
+          "Projected already-resolved damage captures and event, owner, target and projectile state are external inputs. Source/target descriptor identity and native data flow stay bound; actual mutable state and target acceptance are not computed."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/rangedCustomMagnitude.ts",
+          "exportName": "calculateRangedCustomMagnitude",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, mode, ItemPower, provider, projectile or Power effect confirmation, or any of the seven effective captures.",
+          "Actual loaded provider, capture writers, real target HP loss, accepted damage, shot cadence and combat DPS remain unevaluated."
+        ],
+        "unsupported": [
+          "Different version/build/platform/weapon/mode, unresolved special projectile or event conditions, different math or Power aggregation, malformed or out-of-range words, or unmapped internal Power bits.",
+          "Negative nonzero inputs, nonzero subnormal or nonfinite binary32 values and intermediate/result overflow."
+        ]
+      },
+      "holdoutGroup": "ranged.bow.single-projectile-custom-magnitude",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Individually authenticated same-build Cooked files and Windows executable, separately authenticated genuine SDK reference provider, explicit full set of captures, and pre-frozen native terminal comparisons for the selected weapon and modes."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T06:22:51Z",
+        "evaluator": [
+          {
+            "path": "src/domain/rangedCustomMagnitude.ts",
+            "sha256": "35c95b16788011fa7391e01d8eb5e8c6e04de0c0e665f1ad8cc3f26672e94823"
+          },
+          {
+            "path": "src/domain/rangedFinalNative.ts",
+            "sha256": "400f460243b8854ed47014c189198e88d3857a9d975b3eb67abcf167cd6def13"
+          },
+          {
+            "path": "src/domain/rangedNative.ts",
+            "sha256": "225030c1061c379cdf3edf06f83377e693976e057f4d8e5e6c85eccac1d487d0"
+          },
+          {
+            "path": "research/domain/ranged-final-native-model.json",
+            "sha256": "01ed79a54ec5e5153f5637c8fb28af8c8b9a1785c025cf93b96e2ec6c29f4664"
+          },
+          {
+            "path": "research/domain/ranged-native-model.json",
+            "sha256": "1d40633237450ed2f7f248e5553023ded0a5629187d40b0a83d3da487555075b"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/ranged-custom-magnitude-adoption/bow-magnitude-holdout.json",
+          "sha256": "1167a63aabf18b674f3dca230a7e0c86f42eeacff59782b2b1b142055cc7d359"
+        },
+        "oracle": {
+          "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+          "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+        },
+        "result": {
+          "path": "research/native/ranged-custom-magnitude-adoption/bow-magnitude-oracle-result.json",
+          "sha256": "61b07668e9bd0fbf361bab979e8d07af1b74f9bca37eca8b4014cbc8996e7dca"
+        },
+        "contractReview": {
+          "path": "research/native/ranged-custom-magnitude-adoption/bow-magnitude-contract-review.json",
+          "sha256": "d0e536f03821511f65209515d832e7afbf6afd978a43b9608513a33e602fe284"
+        }
+      }
+    },
+    {
+      "id": "ranged.shortbow.single-projectile-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/ranged-custom-magnitude-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "rangedId": "shortbow",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-ranged-single-projectile-custom-magnitude"
+        },
+        "inputs": [
+          {
+            "name": "mode",
+            "format": "string enum",
+            "unit": "reviewed shot mode",
+            "range": "uncharged or charged"
+          },
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Nonnegative finite normal or signed zero in [0,40], exact key in the pinned reference table with 268 distinct words. Displayed Power and nearest-row substitution are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: original Microsoft Windows SDK CPP 10.0.22621.1 UCRT, powf, SSE2 dispatch 0, MXCSR 0x1f80. A pinned reference execution."
+          },
+          {
+            "name": "projectile",
+            "format": "string literal",
+            "unit": "resolved projectile and event scope",
+            "range": "normal-single-arrow-land-G1-no-event-changes. Only the reviewed target-independent baseline of this same weapon and mode is admitted as the post-event magnitude H; one normal projectile on land, G=1, no event damage rewrite."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power aggregation scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults. Qualified Multiplicative modifier, one stack, channel base 1, Custom pre=0/coefficient=1/post=0/no final lookup."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "RangedAttackDamageIncrease in damage and six multipliers dimensionless",
+            "range": "Explicit RangedAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, RangedAttackDamageMultipler, TakeRangeDamageMultiplier from the declared source or target capture. Every word is nonnegative finite normal or signed zero."
+          }
+        ],
+        "terminal": "ranged-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Bind this weapon own reviewed Cooked projectile and mode and inherited default path. The selected single-projectile H is provided to the same Native set-by-caller key at 0x82f7d1/0x3ca070 under the explicit post-event contract.",
+          "Execute the internal ItemPower calculation 0xb88f20 through the resolved SDK powf export at 0x34630. Use the reviewed default Custom configuration and execute stack helper 0x3d2510 then channel evaluator 0x3d30e0 for the sole qualified Multiplicative Power modifier. The resulting Q is the effective RangedAttackItemPowerFactor capture.",
+          "Enter the native Ranged calculation vtable 0x31b9648 +0x240 (0x7b0370). Follow 0x7af740, 0x7aef10 and 0x7af4b0. The supplied effective capture boundary uses the actual 0x3d4120 descriptor reads and out pointer. 0x7cf380 executes the Increase sign and 0x3b5140 uses the same set-by-caller key.",
+          "Execute the original ordered binary32 sum and Take at 0x7af56b/0x7af56f, general Damage at 0x7af061, Deal at 0x7af0cf, and Difficulty at 0x7af81a.",
+          "Execute the final ordered Power, Ranged, and TakeRange products at 0x7b044b/0x7b044f/0x7b0454. Observe signed XMM0 at the original Native function return 0x7b04c1 before any Health application."
+        ],
+        "branches": [
+          "Select the authenticated per-weapon ordinary shot profile and only the stated mode. Preserve the Cooked parent and per-mode binary32 value; Heavy Crossbow has a single mode.",
+          "Power executes clamp and genuine SDK implementation, then reviewed single qualified effect reduction, with exact-bit keys and no interpolation.",
+          "All seven effective attributes are explicitly present. An actual ordered binary32 zero, including the signed-zero branch or a value rounded to zero, is a known calculation. Any nonzero subnormal or nonfinite intermediate/result is outside the supported scope.",
+          "Water, special or additional projectiles, event damage rewrites, missing set-by-caller, capture failure, different mode or qualification, and later Health application are not the successful route declared here."
+        ],
+        "externalDependencies": [
+          "The original Windows executable and authenticated same-build individually read PakChunk4 Cooked files. Mojang distribution and separate Microsoft SDK provider digests are bound independently.",
+          "Genuine Microsoft reference powf with fixed SSE2 dispatch/MXCSR. The game process provider/FP environment is not selected or inferred.",
+          "Projected already-resolved damage captures and event, owner, target and projectile state are external inputs. Source/target descriptor identity and native data flow stay bound; actual mutable state and target acceptance are not computed."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/rangedCustomMagnitude.ts",
+          "exportName": "calculateRangedCustomMagnitude",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, mode, ItemPower, provider, projectile or Power effect confirmation, or any of the seven effective captures.",
+          "Actual loaded provider, capture writers, real target HP loss, accepted damage, shot cadence and combat DPS remain unevaluated."
+        ],
+        "unsupported": [
+          "Different version/build/platform/weapon/mode, unresolved special projectile or event conditions, different math or Power aggregation, malformed or out-of-range words, or unmapped internal Power bits.",
+          "Negative nonzero inputs, nonzero subnormal or nonfinite binary32 values and intermediate/result overflow."
+        ]
+      },
+      "holdoutGroup": "ranged.shortbow.single-projectile-custom-magnitude",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Individually authenticated same-build Cooked files and Windows executable, separately authenticated genuine SDK reference provider, explicit full set of captures, and pre-frozen native terminal comparisons for the selected weapon and modes."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T06:22:51Z",
+        "evaluator": [
+          {
+            "path": "src/domain/rangedCustomMagnitude.ts",
+            "sha256": "35c95b16788011fa7391e01d8eb5e8c6e04de0c0e665f1ad8cc3f26672e94823"
+          },
+          {
+            "path": "src/domain/rangedFinalNative.ts",
+            "sha256": "400f460243b8854ed47014c189198e88d3857a9d975b3eb67abcf167cd6def13"
+          },
+          {
+            "path": "src/domain/rangedNative.ts",
+            "sha256": "225030c1061c379cdf3edf06f83377e693976e057f4d8e5e6c85eccac1d487d0"
+          },
+          {
+            "path": "research/domain/ranged-final-native-model.json",
+            "sha256": "01ed79a54ec5e5153f5637c8fb28af8c8b9a1785c025cf93b96e2ec6c29f4664"
+          },
+          {
+            "path": "research/domain/ranged-native-model.json",
+            "sha256": "1d40633237450ed2f7f248e5553023ded0a5629187d40b0a83d3da487555075b"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/ranged-custom-magnitude-adoption/shortbow-magnitude-holdout.json",
+          "sha256": "d3c5cc0fa2106c7697e83867844ea256ccf81a5fb06a14b90408b9931958a394"
+        },
+        "oracle": {
+          "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+          "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+        },
+        "result": {
+          "path": "research/native/ranged-custom-magnitude-adoption/shortbow-magnitude-oracle-result.json",
+          "sha256": "a1db678b9ed94d59cd10efdb2cd010f65628ae3dca358281b810de206f02010c"
+        },
+        "contractReview": {
+          "path": "research/native/ranged-custom-magnitude-adoption/shortbow-magnitude-contract-review.json",
+          "sha256": "63e426be6288860a6a81b77037ebe621871aa7c7c6b93f1a09bb248ed33b5e59"
+        }
+      }
+    },
+    {
+      "id": "ranged.longbow.single-projectile-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/ranged-custom-magnitude-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "rangedId": "longbow",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-ranged-single-projectile-custom-magnitude"
+        },
+        "inputs": [
+          {
+            "name": "mode",
+            "format": "string enum",
+            "unit": "reviewed shot mode",
+            "range": "uncharged or charged"
+          },
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Nonnegative finite normal or signed zero in [0,40], exact key in the pinned reference table with 268 distinct words. Displayed Power and nearest-row substitution are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: original Microsoft Windows SDK CPP 10.0.22621.1 UCRT, powf, SSE2 dispatch 0, MXCSR 0x1f80. A pinned reference execution."
+          },
+          {
+            "name": "projectile",
+            "format": "string literal",
+            "unit": "resolved projectile and event scope",
+            "range": "normal-single-arrow-land-G1-no-event-changes. Only the reviewed target-independent baseline of this same weapon and mode is admitted as the post-event magnitude H; one normal projectile on land, G=1, no event damage rewrite."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power aggregation scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults. Qualified Multiplicative modifier, one stack, channel base 1, Custom pre=0/coefficient=1/post=0/no final lookup."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "RangedAttackDamageIncrease in damage and six multipliers dimensionless",
+            "range": "Explicit RangedAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, RangedAttackDamageMultipler, TakeRangeDamageMultiplier from the declared source or target capture. Every word is nonnegative finite normal or signed zero."
+          }
+        ],
+        "terminal": "ranged-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Bind this weapon own reviewed Cooked projectile and mode and inherited default path. The selected single-projectile H is provided to the same Native set-by-caller key at 0x82f7d1/0x3ca070 under the explicit post-event contract.",
+          "Execute the internal ItemPower calculation 0xb88f20 through the resolved SDK powf export at 0x34630. Use the reviewed default Custom configuration and execute stack helper 0x3d2510 then channel evaluator 0x3d30e0 for the sole qualified Multiplicative Power modifier. The resulting Q is the effective RangedAttackItemPowerFactor capture.",
+          "Enter the native Ranged calculation vtable 0x31b9648 +0x240 (0x7b0370). Follow 0x7af740, 0x7aef10 and 0x7af4b0. The supplied effective capture boundary uses the actual 0x3d4120 descriptor reads and out pointer. 0x7cf380 executes the Increase sign and 0x3b5140 uses the same set-by-caller key.",
+          "Execute the original ordered binary32 sum and Take at 0x7af56b/0x7af56f, general Damage at 0x7af061, Deal at 0x7af0cf, and Difficulty at 0x7af81a.",
+          "Execute the final ordered Power, Ranged, and TakeRange products at 0x7b044b/0x7b044f/0x7b0454. Observe signed XMM0 at the original Native function return 0x7b04c1 before any Health application."
+        ],
+        "branches": [
+          "Select the authenticated per-weapon ordinary shot profile and only the stated mode. Preserve the Cooked parent and per-mode binary32 value; Heavy Crossbow has a single mode.",
+          "Power executes clamp and genuine SDK implementation, then reviewed single qualified effect reduction, with exact-bit keys and no interpolation.",
+          "All seven effective attributes are explicitly present. An actual ordered binary32 zero, including the signed-zero branch or a value rounded to zero, is a known calculation. Any nonzero subnormal or nonfinite intermediate/result is outside the supported scope.",
+          "Water, special or additional projectiles, event damage rewrites, missing set-by-caller, capture failure, different mode or qualification, and later Health application are not the successful route declared here."
+        ],
+        "externalDependencies": [
+          "The original Windows executable and authenticated same-build individually read PakChunk4 Cooked files. Mojang distribution and separate Microsoft SDK provider digests are bound independently.",
+          "Genuine Microsoft reference powf with fixed SSE2 dispatch/MXCSR. The game process provider/FP environment is not selected or inferred.",
+          "Projected already-resolved damage captures and event, owner, target and projectile state are external inputs. Source/target descriptor identity and native data flow stay bound; actual mutable state and target acceptance are not computed."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/rangedCustomMagnitude.ts",
+          "exportName": "calculateRangedCustomMagnitude",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, mode, ItemPower, provider, projectile or Power effect confirmation, or any of the seven effective captures.",
+          "Actual loaded provider, capture writers, real target HP loss, accepted damage, shot cadence and combat DPS remain unevaluated."
+        ],
+        "unsupported": [
+          "Different version/build/platform/weapon/mode, unresolved special projectile or event conditions, different math or Power aggregation, malformed or out-of-range words, or unmapped internal Power bits.",
+          "Negative nonzero inputs, nonzero subnormal or nonfinite binary32 values and intermediate/result overflow."
+        ]
+      },
+      "holdoutGroup": "ranged.longbow.single-projectile-custom-magnitude",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Individually authenticated same-build Cooked files and Windows executable, separately authenticated genuine SDK reference provider, explicit full set of captures, and pre-frozen native terminal comparisons for the selected weapon and modes."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T06:22:51Z",
+        "evaluator": [
+          {
+            "path": "src/domain/rangedCustomMagnitude.ts",
+            "sha256": "35c95b16788011fa7391e01d8eb5e8c6e04de0c0e665f1ad8cc3f26672e94823"
+          },
+          {
+            "path": "src/domain/rangedFinalNative.ts",
+            "sha256": "400f460243b8854ed47014c189198e88d3857a9d975b3eb67abcf167cd6def13"
+          },
+          {
+            "path": "src/domain/rangedNative.ts",
+            "sha256": "225030c1061c379cdf3edf06f83377e693976e057f4d8e5e6c85eccac1d487d0"
+          },
+          {
+            "path": "research/domain/ranged-final-native-model.json",
+            "sha256": "01ed79a54ec5e5153f5637c8fb28af8c8b9a1785c025cf93b96e2ec6c29f4664"
+          },
+          {
+            "path": "research/domain/ranged-native-model.json",
+            "sha256": "1d40633237450ed2f7f248e5553023ded0a5629187d40b0a83d3da487555075b"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/ranged-custom-magnitude-adoption/longbow-magnitude-holdout.json",
+          "sha256": "5539c04b23fc699e21366147d774df9b07c6ab22638a5bae022ed95a43e94ea0"
+        },
+        "oracle": {
+          "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+          "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+        },
+        "result": {
+          "path": "research/native/ranged-custom-magnitude-adoption/longbow-magnitude-oracle-result.json",
+          "sha256": "a42f08ed6571ccee597a310fbe61e092910ee79853b3020845a41d67395e24b3"
+        },
+        "contractReview": {
+          "path": "research/native/ranged-custom-magnitude-adoption/longbow-magnitude-contract-review.json",
+          "sha256": "f2be1866a5236503bffe2189602791665739695d55200cdae3e544dd2f27d39d"
+        }
+      }
+    },
+    {
+      "id": "ranged.power-bow.single-projectile-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/ranged-custom-magnitude-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "rangedId": "power-bow",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-ranged-single-projectile-custom-magnitude"
+        },
+        "inputs": [
+          {
+            "name": "mode",
+            "format": "string enum",
+            "unit": "reviewed shot mode",
+            "range": "uncharged or charged"
+          },
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Nonnegative finite normal or signed zero in [0,40], exact key in the pinned reference table with 268 distinct words. Displayed Power and nearest-row substitution are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: original Microsoft Windows SDK CPP 10.0.22621.1 UCRT, powf, SSE2 dispatch 0, MXCSR 0x1f80. A pinned reference execution."
+          },
+          {
+            "name": "projectile",
+            "format": "string literal",
+            "unit": "resolved projectile and event scope",
+            "range": "normal-single-arrow-land-G1-no-event-changes. Only the reviewed target-independent baseline of this same weapon and mode is admitted as the post-event magnitude H; one normal projectile on land, G=1, no event damage rewrite."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power aggregation scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults. Qualified Multiplicative modifier, one stack, channel base 1, Custom pre=0/coefficient=1/post=0/no final lookup."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "RangedAttackDamageIncrease in damage and six multipliers dimensionless",
+            "range": "Explicit RangedAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, RangedAttackDamageMultipler, TakeRangeDamageMultiplier from the declared source or target capture. Every word is nonnegative finite normal or signed zero."
+          }
+        ],
+        "terminal": "ranged-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Bind this weapon own reviewed Cooked projectile and mode and inherited default path. The selected single-projectile H is provided to the same Native set-by-caller key at 0x82f7d1/0x3ca070 under the explicit post-event contract.",
+          "Execute the internal ItemPower calculation 0xb88f20 through the resolved SDK powf export at 0x34630. Use the reviewed default Custom configuration and execute stack helper 0x3d2510 then channel evaluator 0x3d30e0 for the sole qualified Multiplicative Power modifier. The resulting Q is the effective RangedAttackItemPowerFactor capture.",
+          "Enter the native Ranged calculation vtable 0x31b9648 +0x240 (0x7b0370). Follow 0x7af740, 0x7aef10 and 0x7af4b0. The supplied effective capture boundary uses the actual 0x3d4120 descriptor reads and out pointer. 0x7cf380 executes the Increase sign and 0x3b5140 uses the same set-by-caller key.",
+          "Execute the original ordered binary32 sum and Take at 0x7af56b/0x7af56f, general Damage at 0x7af061, Deal at 0x7af0cf, and Difficulty at 0x7af81a.",
+          "Execute the final ordered Power, Ranged, and TakeRange products at 0x7b044b/0x7b044f/0x7b0454. Observe signed XMM0 at the original Native function return 0x7b04c1 before any Health application."
+        ],
+        "branches": [
+          "Select the authenticated per-weapon ordinary shot profile and only the stated mode. Preserve the Cooked parent and per-mode binary32 value; Heavy Crossbow has a single mode.",
+          "Power executes clamp and genuine SDK implementation, then reviewed single qualified effect reduction, with exact-bit keys and no interpolation.",
+          "All seven effective attributes are explicitly present. An actual ordered binary32 zero, including the signed-zero branch or a value rounded to zero, is a known calculation. Any nonzero subnormal or nonfinite intermediate/result is outside the supported scope.",
+          "Water, special or additional projectiles, event damage rewrites, missing set-by-caller, capture failure, different mode or qualification, and later Health application are not the successful route declared here."
+        ],
+        "externalDependencies": [
+          "The original Windows executable and authenticated same-build individually read PakChunk4 Cooked files. Mojang distribution and separate Microsoft SDK provider digests are bound independently.",
+          "Genuine Microsoft reference powf with fixed SSE2 dispatch/MXCSR. The game process provider/FP environment is not selected or inferred.",
+          "Projected already-resolved damage captures and event, owner, target and projectile state are external inputs. Source/target descriptor identity and native data flow stay bound; actual mutable state and target acceptance are not computed."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/rangedCustomMagnitude.ts",
+          "exportName": "calculateRangedCustomMagnitude",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, mode, ItemPower, provider, projectile or Power effect confirmation, or any of the seven effective captures.",
+          "Actual loaded provider, capture writers, real target HP loss, accepted damage, shot cadence and combat DPS remain unevaluated."
+        ],
+        "unsupported": [
+          "Different version/build/platform/weapon/mode, unresolved special projectile or event conditions, different math or Power aggregation, malformed or out-of-range words, or unmapped internal Power bits.",
+          "Negative nonzero inputs, nonzero subnormal or nonfinite binary32 values and intermediate/result overflow."
+        ]
+      },
+      "holdoutGroup": "ranged.power-bow.single-projectile-custom-magnitude",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Individually authenticated same-build Cooked files and Windows executable, separately authenticated genuine SDK reference provider, explicit full set of captures, and pre-frozen native terminal comparisons for the selected weapon and modes."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T06:22:51Z",
+        "evaluator": [
+          {
+            "path": "src/domain/rangedCustomMagnitude.ts",
+            "sha256": "35c95b16788011fa7391e01d8eb5e8c6e04de0c0e665f1ad8cc3f26672e94823"
+          },
+          {
+            "path": "src/domain/rangedFinalNative.ts",
+            "sha256": "400f460243b8854ed47014c189198e88d3857a9d975b3eb67abcf167cd6def13"
+          },
+          {
+            "path": "src/domain/rangedNative.ts",
+            "sha256": "225030c1061c379cdf3edf06f83377e693976e057f4d8e5e6c85eccac1d487d0"
+          },
+          {
+            "path": "research/domain/ranged-final-native-model.json",
+            "sha256": "01ed79a54ec5e5153f5637c8fb28af8c8b9a1785c025cf93b96e2ec6c29f4664"
+          },
+          {
+            "path": "research/domain/ranged-native-model.json",
+            "sha256": "1d40633237450ed2f7f248e5553023ded0a5629187d40b0a83d3da487555075b"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/ranged-custom-magnitude-adoption/power-bow-magnitude-holdout.json",
+          "sha256": "112be6b0645bb621553f6cfbf9fa2eaa29790f4314b44853ddc0438da4a8683d"
+        },
+        "oracle": {
+          "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+          "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+        },
+        "result": {
+          "path": "research/native/ranged-custom-magnitude-adoption/power-bow-magnitude-oracle-result.json",
+          "sha256": "10cb4fe5cafbb87651aba47170d2bfcd51e9aaed1f437d06e9011ddb8618618a"
+        },
+        "contractReview": {
+          "path": "research/native/ranged-custom-magnitude-adoption/power-bow-magnitude-contract-review.json",
+          "sha256": "b72df8d3dced17b5c1ca98a9cee64ede67271e6bbe657ae15f849ba92178da60"
+        }
+      }
+    },
+    {
+      "id": "ranged.heavy-crossbow.single-projectile-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/ranged-custom-magnitude-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "rangedId": "heavy-crossbow",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-ranged-single-projectile-custom-magnitude"
+        },
+        "inputs": [
+          {
+            "name": "mode",
+            "format": "string enum",
+            "unit": "reviewed shot mode",
+            "range": "single"
+          },
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Nonnegative finite normal or signed zero in [0,40], exact key in the pinned reference table with 268 distinct words. Displayed Power and nearest-row substitution are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: original Microsoft Windows SDK CPP 10.0.22621.1 UCRT, powf, SSE2 dispatch 0, MXCSR 0x1f80. A pinned reference execution."
+          },
+          {
+            "name": "projectile",
+            "format": "string literal",
+            "unit": "resolved projectile and event scope",
+            "range": "normal-single-arrow-land-G1-no-event-changes. Only the reviewed target-independent baseline of this same weapon and mode is admitted as the post-event magnitude H; one normal projectile on land, G=1, no event damage rewrite."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power aggregation scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults. Qualified Multiplicative modifier, one stack, channel base 1, Custom pre=0/coefficient=1/post=0/no final lookup."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "RangedAttackDamageIncrease in damage and six multipliers dimensionless",
+            "range": "Explicit RangedAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, RangedAttackDamageMultipler, TakeRangeDamageMultiplier from the declared source or target capture. Every word is nonnegative finite normal or signed zero."
+          }
+        ],
+        "terminal": "ranged-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Bind this weapon own reviewed Cooked projectile and mode and inherited default path. The selected single-projectile H is provided to the same Native set-by-caller key at 0x82f7d1/0x3ca070 under the explicit post-event contract.",
+          "Execute the internal ItemPower calculation 0xb88f20 through the resolved SDK powf export at 0x34630. Use the reviewed default Custom configuration and execute stack helper 0x3d2510 then channel evaluator 0x3d30e0 for the sole qualified Multiplicative Power modifier. The resulting Q is the effective RangedAttackItemPowerFactor capture.",
+          "Enter the native Ranged calculation vtable 0x31b9648 +0x240 (0x7b0370). Follow 0x7af740, 0x7aef10 and 0x7af4b0. The supplied effective capture boundary uses the actual 0x3d4120 descriptor reads and out pointer. 0x7cf380 executes the Increase sign and 0x3b5140 uses the same set-by-caller key.",
+          "Execute the original ordered binary32 sum and Take at 0x7af56b/0x7af56f, general Damage at 0x7af061, Deal at 0x7af0cf, and Difficulty at 0x7af81a.",
+          "Execute the final ordered Power, Ranged, and TakeRange products at 0x7b044b/0x7b044f/0x7b0454. Observe signed XMM0 at the original Native function return 0x7b04c1 before any Health application."
+        ],
+        "branches": [
+          "Select the authenticated per-weapon ordinary shot profile and only the stated mode. Preserve the Cooked parent and per-mode binary32 value; Heavy Crossbow has a single mode.",
+          "Power executes clamp and genuine SDK implementation, then reviewed single qualified effect reduction, with exact-bit keys and no interpolation.",
+          "All seven effective attributes are explicitly present. An actual ordered binary32 zero, including the signed-zero branch or a value rounded to zero, is a known calculation. Any nonzero subnormal or nonfinite intermediate/result is outside the supported scope.",
+          "Water, special or additional projectiles, event damage rewrites, missing set-by-caller, capture failure, different mode or qualification, and later Health application are not the successful route declared here."
+        ],
+        "externalDependencies": [
+          "The original Windows executable and authenticated same-build individually read PakChunk4 Cooked files. Mojang distribution and separate Microsoft SDK provider digests are bound independently.",
+          "Genuine Microsoft reference powf with fixed SSE2 dispatch/MXCSR. The game process provider/FP environment is not selected or inferred.",
+          "Projected already-resolved damage captures and event, owner, target and projectile state are external inputs. Source/target descriptor identity and native data flow stay bound; actual mutable state and target acceptance are not computed."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/rangedCustomMagnitude.ts",
+          "exportName": "calculateRangedCustomMagnitude",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, mode, ItemPower, provider, projectile or Power effect confirmation, or any of the seven effective captures.",
+          "Actual loaded provider, capture writers, real target HP loss, accepted damage, shot cadence and combat DPS remain unevaluated."
+        ],
+        "unsupported": [
+          "Different version/build/platform/weapon/mode, unresolved special projectile or event conditions, different math or Power aggregation, malformed or out-of-range words, or unmapped internal Power bits.",
+          "Negative nonzero inputs, nonzero subnormal or nonfinite binary32 values and intermediate/result overflow."
+        ]
+      },
+      "holdoutGroup": "ranged.heavy-crossbow.single-projectile-custom-magnitude",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Individually authenticated same-build Cooked files and Windows executable, separately authenticated genuine SDK reference provider, explicit full set of captures, and pre-frozen native terminal comparisons for the selected weapon and modes."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T06:22:51Z",
+        "evaluator": [
+          {
+            "path": "src/domain/rangedCustomMagnitude.ts",
+            "sha256": "35c95b16788011fa7391e01d8eb5e8c6e04de0c0e665f1ad8cc3f26672e94823"
+          },
+          {
+            "path": "src/domain/rangedFinalNative.ts",
+            "sha256": "400f460243b8854ed47014c189198e88d3857a9d975b3eb67abcf167cd6def13"
+          },
+          {
+            "path": "src/domain/rangedNative.ts",
+            "sha256": "225030c1061c379cdf3edf06f83377e693976e057f4d8e5e6c85eccac1d487d0"
+          },
+          {
+            "path": "research/domain/ranged-final-native-model.json",
+            "sha256": "01ed79a54ec5e5153f5637c8fb28af8c8b9a1785c025cf93b96e2ec6c29f4664"
+          },
+          {
+            "path": "research/domain/ranged-native-model.json",
+            "sha256": "1d40633237450ed2f7f248e5553023ded0a5629187d40b0a83d3da487555075b"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/ranged-custom-magnitude-adoption/heavy-crossbow-magnitude-holdout.json",
+          "sha256": "90afd3695e5646f4b25b33b5e3ac0172a10bf96cc9b2e28d8f1abb0a2371b6bb"
+        },
+        "oracle": {
+          "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+          "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+        },
+        "result": {
+          "path": "research/native/ranged-custom-magnitude-adoption/heavy-crossbow-magnitude-oracle-result.json",
+          "sha256": "17ef5b51d472b83dd0601770360e23ee2a2e81b48689139a85a8c046d5a60c3e"
+        },
+        "contractReview": {
+          "path": "research/native/ranged-custom-magnitude-adoption/heavy-crossbow-magnitude-contract-review.json",
+          "sha256": "9df565824ccd8e1854b1b35a71ef47e9826181604db51363ac8c7ac18e5a8ce6"
         }
       }
     }

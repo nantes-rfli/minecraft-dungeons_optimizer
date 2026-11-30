@@ -60,3 +60,13 @@ Native は分母を1から始め、適格なレコードごとに加算と減算
 明示の0本は有効。現在在庫と結果は非負の signed 32-bit 整数で扱う。受理、同一スロット・弾種、権限、有効な delegate、対象経路が未確認の場合は Unknown。別のスロット、初期・直接付与、履歴のある経路、入力範囲外は Unsupported。初期在庫・元束換算・実戦中の射撃可能数は個別の claim として扱う。Optimizer の矢数観測や保存データは従来の契約を適用する。
 
 原資料の認証と個別 Cooked、公式 PAK 内の該当 Registry レコード、事前固定した独立 Native 実行は [通常矢の独立照合](../research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-verification.md) を参照。 Archer の固有 ID 13 と親から継承した ID 8・11 の照合、登録済み ID 8 通知の再実行は [Archer の独立再検証](../research/native/armor-arrow-pickup-adoption/archer-arrow-bonus-independent-review.md) を参照。
+
+## 遠隔武器の条件付き単発 damage
+
+同じ製品ページで、Bow、Shortbow、Longbow、Power Bow の非チャージ・チャージと Heavy Crossbow の単射を計算できる。通常矢1本、陸上、`G=1`、イベントによるダメージ変更なしの経路で、装備と射撃モードの確認済み基準値を使う。
+
+内部 ItemPower は参照 CRT で照合した268種類の binary32 ビット列を指定する。参照環境は Microsoft Windows SDK CPP 10.0.22621.1 の UCRT、SSE2、MXCSR `0x1f80`。Power 効果は基準1、既定 Custom 設定、単一チャネル・単一スタック・適格な乗算 modifier 1件を確認する。威力加算と6倍率の有効属性も、確認済みの binary32 ビット列を各欄に入力する。
+
+返す値は Health 適用前の符号付き custom magnitude。既知の0はビット列の符号とともに表示する。欠損は Unknown、未収録の Power、別条件、不正な入力や非ゼロの非正規中間値は Unsupported。実際にロードされた CRT、対象の被弾適用・HP 減少、発射周期・DPS には別の Evidence が必要。Optimizer の観測値や保存契約はこの結果を使用しない。[参照計算と既存観測の境界](./ranged-final-native-integration.md)
+
+独立検証では、単発計算の事前固定51件、適用範囲145件、SDK の内部 Power 268ビット列を照合した。公式 PAK 内の Cooked 46ファイルと、Microsoft 参照 SDK の2ファイルを個別に認証した。[独立 Native 照合](../research/native/ranged-custom-magnitude-adoption/ranged-magnitude-verification.md)
