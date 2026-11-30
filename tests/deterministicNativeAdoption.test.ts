@@ -89,6 +89,9 @@ describe('deterministic Native Evidence gates', () => {
     } }
     expect(() => verifyNativeHoldout(changed, dossier, holdout, result, review, evaluate))
       .toThrow('independent Native contract review mismatch')
+    expect(() => verifyNativeHoldout(claim, dossier, holdout, result, {
+      ...review, verifier: claim.evidence!.implementer,
+    }, evaluate)).toThrow('independent Native contract review mismatch')
   })
 
   it('rejects output bits from a different Native terminal or result drift', () => {

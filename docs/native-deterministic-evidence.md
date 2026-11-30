@@ -16,7 +16,7 @@ R3 は claim ごとに採否を記録する。決定論的 Native 処理の採�
 4. 別担当が認証した原本を読み、独立評価実装または指定終端まで実行する Native oracle を使う。開発に用いたケースと起源を分け、実行前に入力・比較方法・合否を固定する。境界内の bit/値比較、境界外の拒否、欠損入力を検証する。研究の期待値の転記、同じ evaluator の多重実行、意味のある分岐や計算を置換した stub は採用証拠として扱わない。外部サービスを fixture に固定する場合は、置換範囲と明示入力を記録する。
 5. Unknown は成立条件や入力が未確認の場合に返す。Unsupported は版、入力値、対象、経路が契約外の場合に返す。矛盾、出典の撤回、版や内容の drift が出たら採否を held に戻し、下流の promotion と対応表示を撤回する。原因が未解決の期間は数値結果を公開しない。
 
-[機械可読 AdoptionDecision](../research/runtime/deterministic-native-adoption.json) は認証済み build の証跡、claim と scope、独立 holdout・oracle・検証結果と契約レビュー、実装の pin を固定する。Native 契約の SHA-256 は Native 検証担当が結果の digest と共に承認する。検証 artifact が evaluator と同じパスまたは digest を持つ場合は拒否する。CI の `npm run audit:runtime-promotion` は独立 oracle の保存結果と現行 evaluator を再照合する。認証と Native oracle の再実行には管理された原本が必要で、CI と配信物は SHA-256、合成入力、照合結果のみを扱う。
+[機械可読 AdoptionDecision](../research/runtime/deterministic-native-adoption.json) は認証済み build の証跡、claim と scope、独立 holdout・oracle・検証結果と契約レビュー、実装の pin を固定する。Native 契約の SHA-256 は独立した契約レビュアーが Native 結果の digest と共に承認する。契約レビュアーと Native 実行者はそれぞれ記録し、実装者・Product 回帰担当から独立させる。検証 artifact が evaluator と同じパスまたは digest を持つ場合は拒否する。CI の `npm run audit:runtime-promotion` は独立 oracle の保存結果と現行 evaluator を再照合する。認証と Native oracle の再実行には管理された原本が必要で、CI と配信物は SHA-256、合成入力、照合結果のみを扱う。
 
 ## Product への採用
 
@@ -42,3 +42,11 @@ R3 accepted だけで Product grant は開かない。別担当が、研究の�
 Gong と Totem の cooldown、Shadow の保存値の実行範囲は [独立 cooldown 照合](../research/native/additional-artifact-cooldown-adoption/artifact-cooldown-verification.md) を参照。Tome と Totem のタイマーは [独立 duration 照合](../research/native/additional-artifact-duration-adoption/artifact-duration-verification.md)、Gong と Shadow の spec と Custom duration は [独立 Status Duration 照合](../research/native/additional-artifact-duration-adoption/artifact-status-duration-verification.md) を参照。各 claim は個別の認証資料記録と Native 結果を参照する。同一 build の同じ資料で digest が矛盾した場合は監査で拒否する。Tome の通常 cooldown は、固有イベントから getter へ到達する経路の確認待ち。
 
 実効終了、再使用、対象・命中、最終ダメージ、稼働率は別の Evidence を要する。追加した終端の計算結果は装備単位の Runtime coverage、Optimizer の採点、保存データに使用しない。
+
+## 受理済み通常矢の拾得ボーナス
+
+同じ製品ページで Hunter's Armor、Guard's Armor、Archer's Armor を選び、有効な単一ボーナス通知がある既定経路の在庫を計算できる。入力は通常矢スロット1に同一弾が装着され、物理拾得の元束書き込みと直後の更新が完了した時点の矢数。ボーナス書き込み前の中間値を入力する。条件を確認できる場合に、10本加算後の現在在庫を本数で返す。
+
+明示の0本は有効。現在在庫と結果は非負の signed 32-bit 整数で扱う。受理、同一スロット・弾種、権限、有効な delegate、対象経路が未確認の場合は Unknown。別のスロット、初期・直接付与、履歴のある経路、入力範囲外は Unsupported。初期在庫・元束換算・実戦中の射撃可能数は個別の claim として扱う。Optimizer の矢数観測や保存データは従来の契約を適用する。
+
+原資料の認証と個別 Cooked、公式 PAK 内の該当 Registry レコード、事前固定した独立 Native 実行は [通常矢の独立照合](../research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-verification.md) を参照。 Archer の固有 ID 13 と親から継承した ID 8・11 の照合、登録済み ID 8 通知の再実行は [Archer の独立再検証](../research/native/armor-arrow-pickup-adoption/archer-arrow-bonus-independent-review.md) を参照。

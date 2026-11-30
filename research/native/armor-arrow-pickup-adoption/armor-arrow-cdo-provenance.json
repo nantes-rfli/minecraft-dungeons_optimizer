@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "stem": "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter",
+      "kind": "slot-template",
+      "templateName": "ArrowItemSlot_GEN_VARIABLE",
+      "klass": "ArrowItemSlot",
+      "slotType": "ESlotType::Arrow",
+      "exportRange": {
+        "start": 71292,
+        "end": 71396
+      },
+      "slotTypeRange": {
+        "start": 12913,
+        "end": 12921
+      },
+      "readLimit": "one local property stream verified without diagnostics",
+      "packageWideDiagnostics": 3
+    },
+    {
+      "stem": "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance",
+      "kind": "class-default",
+      "cdo": "Default__BP_ArchersStrappingsInstance_C",
+      "parent": {
+        "rawPackageIndex": -6,
+        "kind": "import",
+        "index": 5,
+        "objectName": "ArmorGearItemInstance",
+        "className": "Class"
+      },
+      "exportRange": {
+        "start": 2513,
+        "end": 2617
+      },
+      "property": {
+        "field": "ItemIdName",
+        "value": "ArchersStrappings",
+        "range": {
+          "start": 196,
+          "end": 204
+        }
+      },
+      "cdoTermination": "terminated",
+      "unparsedByteRanges": []
+    },
+    {
+      "stem": "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance",
+      "kind": "class-default",
+      "cdo": "Default__BP_CowardsArmorInstance_C",
+      "parent": {
+        "rawPackageIndex": -6,
+        "kind": "import",
+        "index": 5,
+        "objectName": "ArmorGearItemInstance",
+        "className": "Class"
+      },
+      "exportRange": {
+        "start": 2629,
+        "end": 2733
+      },
+      "property": {
+        "field": "ItemIdName",
+        "value": "CowardsArmor",
+        "range": {
+          "start": 196,
+          "end": 204
+        }
+      },
+      "cdoTermination": "terminated",
+      "unparsedByteRanges": []
+    },
+    {
+      "stem": "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable",
+      "kind": "class-default",
+      "cdo": "Default__BP_ArrowStorable_C",
+      "parent": {
+        "rawPackageIndex": -4,
+        "kind": "import",
+        "index": 3,
+        "objectName": "BP_BaseStorable_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "exportRange": {
+        "start": 4769,
+        "end": 4873
+      },
+      "property": {
+        "field": "ItemIdName",
+        "value": "Arrow",
+        "range": {
+          "start": 369,
+          "end": 377
+        }
+      },
+      "cdoTermination": "terminated",
+      "unparsedByteRanges": []
+    },
+    {
+      "stem": "Dungeons/Content/Actors/Items/BP_BaseStorable",
+      "kind": "class-default",
+      "cdo": "Default__BP_BaseStorable_C",
+      "parent": {
+        "rawPackageIndex": -49,
+        "kind": "import",
+        "index": 48,
+        "objectName": "StorableItem",
+        "className": "Class"
+      },
+      "exportRange": {
+        "start": 18746,
+        "end": 18850
+      },
+      "property": {
+        "field": "ItemIdName",
+        "value": "HealthPotion",
+        "range": {
+          "start": 746,
+          "end": 754
+        }
+      },
+      "cdoTermination": "terminated",
+      "unparsedByteRanges": []
+    },
+    {
+      "stem": "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize",
+      "kind": "class-default",
+      "cdo": "Default__BP_IncreasedArrowBundleSize_C",
+      "parent": {
+        "rawPackageIndex": -3,
+        "kind": "import",
+        "index": 2,
+        "objectName": "IncreasedArrowBundleSize",
+        "className": "Class"
+      },
+      "exportRange": {
+        "start": 1059,
+        "end": 1163
+      },
+      "property": {
+        "field": "ArrowIncreaseAmount",
+        "value": 10,
+        "range": {
+          "start": 101,
+          "end": 105
+        }
+      },
+      "cdoTermination": "terminated",
+      "unparsedByteRanges": []
+    }
+  ]
+}

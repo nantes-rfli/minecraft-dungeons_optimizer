@@ -9,6 +9,8 @@ import {
   calculateAdditionalArtifactNativeTiming,
 } from '../src/domain/additionalArtifactNativeTiming.ts'
 import { ADDITIONAL_ARTIFACT_TIMING_GRANTS } from '../src/core/additionalArtifactNativeTiming.ts'
+import { ARMOR_ARROW_PICKUP_IDS, ARMOR_ARROW_PICKUP_SCOPE, calculateArmorArrowPickupNative } from '../src/domain/armorArrowPickup.ts'
+import { ARMOR_ARROW_PICKUP_GRANTS } from '../src/core/armorArrowPickup.ts'
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
   nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
@@ -20,8 +22,10 @@ const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)))
 export const nativeRegistryPath = 'research/runtime/deterministic-native-adoption.json'
 const bootsModule = 'src/core/bootsNativeTiming.ts'
 const additionalModule = 'src/core/additionalArtifactNativeTiming.ts'
+const armorArrowModule = 'src/core/armorArrowPickup.ts'
 const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
 const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
+const armorArrowSupportPath = 'research/runtime/armor-arrow-pickup-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
 
 interface NativeAdoptionRegistry {
@@ -52,15 +56,16 @@ export function readPromotionPin(pin: PromotionArtifact): Buffer {
   return contents
 }
 
-function fromBinary32(bits: string | undefined) {
+function fromBinary32(bits: unknown) {
   if (bits === undefined) return undefined
-  assert(/^[a-f0-9]{8}$/.test(bits), 'Invalid holdout binary32 encoding')
+  assert(typeof bits === 'string' && /^[a-f0-9]{8}$/.test(bits), 'Invalid holdout binary32 encoding')
   return Buffer.from(bits, 'hex').readFloatBE()
 }
 
-type HoldoutInput = Readonly<Partial<Record<string, string>>>
+type HoldoutInput = Readonly<Partial<Record<string, unknown>>>
 
 function timingRequest(claim: NativeClaim, input: HoldoutInput) {
+  assert(claim.contract.scope.artifactId, `${claim.id}: Artifact identity is required`)
   assert(claim.contract.output.format === 'binary32' && claim.contract.output.unit === 'seconds', `${claim.id}: output type or unit mismatch`)
   const numeric = ['internalPowerBits', 'statusDurationMagnitudeBits', 'statusDurationMagnitude', 'multiplierBits', 'multiplier', 'overrideSecondsBits', 'overrideSeconds']
   assert(Object.keys(input).every((name) => Object.hasOwn(BOOTS_TIMING_SCOPE, name) || numeric.includes(name)), 'Unrecognized holdout input')
@@ -127,6 +132,22 @@ function evaluateAdditionalArtifact(claim: NativeClaim, input: HoldoutInput) {
   })
 }
 
+function evaluateArmorArrowPickup(claim: NativeClaim, input: HoldoutInput): ObservedNativeOutput {
+  const { contract } = claim
+  assert(contract.scope.armorId && contract.consumer.exportName === 'calculateArmorArrowPickup'
+    && contract.consumer.resultKey === 'arrows' && contract.output.format === 'int32' && contract.output.unit === 'arrows',
+  `${claim.id}: unknown Armor pickup consumer or output`)
+  assert.deepEqual(contract.inputs.map(({ name }) => name), ['afterBaseBeforeBonus'], `${claim.id}: input names or order mismatch`)
+  assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name) || name === 'afterBaseBeforeBonus'), 'Unrecognized holdout input')
+  const request = { ...contract.scope, ...input }
+  if (request.armorId !== contract.scope.armorId) return { state: 'unsupported' }
+  const output = calculateArmorArrowPickupNative(request)
+  if (output.state !== 'known') return { state: output.state }
+  const bits = Buffer.alloc(4)
+  bits.writeInt32BE(output.arrows)
+  return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
+}
+
 export function requireNativeProductRegression(claim: NativeClaim, regression: ProductRegression, bundle?: PromotionBundle) {
   if (regression.status !== 'passed') {
     assert(!regression.native && !bundle, `${claim.id}: unpassed Product regression cannot carry a promotion`)
@@ -137,7 +158,8 @@ export function requireNativeProductRegression(claim: NativeClaim, regression: P
   const record = regression.native
   assert(record && regression.targetId === claim.id && regression.gameVersion === claim.contract.scope.gameVersion
     && record.claimContractSha256 === nativeContractSha256(claim.contract), `${claim.id}: Product regression contract mismatch`)
-  assert(record.author.trim() && record.author !== evidence.implementer && record.author !== evidence.verifier,
+  const contractReview = JSON.parse(readPromotionPin(evidence.contractReview).toString()) as NativeContractReview
+  assert(record.author.trim() && ![evidence.implementer, evidence.verifier, contractReview.verifier].includes(record.author),
     `${claim.id}: Product regression must have independent authorship`)
   assert(Number.isFinite(Date.parse(record.passedAt)) && Number.isInteger(record.testsPassed) && record.testsPassed > 0,
     `${claim.id}: Product regression has no run result`)
@@ -165,10 +187,10 @@ function requireBootsGrant(claim: NativeClaim, bundle: PromotionBundle) {
     && support[key] === claim.contract.scope[key as keyof typeof BOOTS_TIMING_SCOPE])
     && support.surface === claim.contract.consumer.surface && support.claims[claim.contract.consumer.resultKey] === claim.id,
     `${claim.id}: support manifest binding mismatch`)
-  requireTimingCoverage(claim, bundle, Object.values(bootSupport.claims))
+  requireConditionalCoverage(claim, bundle, Object.values(bootSupport.claims))
 }
 
-function requireTimingCoverage(claim: NativeClaim, bundle: PromotionBundle, granted: readonly string[]) {
+function requireConditionalCoverage(claim: NativeClaim, bundle: PromotionBundle, granted: readonly string[]) {
   const coverage = JSON.parse(readPromotionPin(bundle.artifacts.coverage).toString())
   assert(coverage.schemaVersion === 1 && coverage.surface === claim.contract.consumer.surface
     && Array.isArray(coverage.claims) && coverage.catalogEquipmentAdded === 0 && coverage.observedInputsRemoved === 0,
@@ -187,8 +209,20 @@ function requireAdditionalArtifactGrant(claim: NativeClaim, bundle: PromotionBun
     .every((name) => support[name] === scope[name as keyof typeof ADDITIONAL_ARTIFACT_TIMING_SCOPE])
     && support.surface === claim.contract.consumer.surface && grantKey && matching?.outputs[grantKey]?.claimId === claim.id,
   `${claim.id}: support manifest binding mismatch`)
-  requireTimingCoverage(claim, bundle, ADDITIONAL_ARTIFACT_TIMING_GRANTS.flatMap((entry) =>
+  requireConditionalCoverage(claim, bundle, ADDITIONAL_ARTIFACT_TIMING_GRANTS.flatMap((entry) =>
     Object.values(entry.outputs).map((output) => output.claimId)))
+}
+
+function requireArmorArrowGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === armorArrowSupportPath, `${claim.id}: Armor pickup support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  const scope = claim.contract.scope
+  assert(support.schemaVersion === 1 && Object.keys(ARMOR_ARROW_PICKUP_SCOPE)
+    .every((key) => support[key] === scope[key as keyof typeof ARMOR_ARROW_PICKUP_SCOPE])
+    && support.surface === claim.contract.consumer.surface
+    && ARMOR_ARROW_PICKUP_GRANTS.some((grant) => grant.id === scope.armorId && grant.claimId === claim.id),
+  `${claim.id}: Armor pickup support manifest binding mismatch`)
+  requireConditionalCoverage(claim, bundle, ARMOR_ARROW_PICKUP_GRANTS.map(({ claimId }) => claimId))
 }
 
 const adapters = new Map([
@@ -198,13 +232,19 @@ const adapters = new Map([
     evaluatorFiles: ['src/domain/additionalArtifactNativeTiming.ts', ...referenceFiles],
     requireGrant: requireAdditionalArtifactGrant,
   }],
+  [armorArrowModule, {
+    evaluate: evaluateArmorArrowPickup,
+    evaluatorFiles: ['src/domain/armorArrowPickup.ts'],
+    requireGrant: requireArmorArrowGrant,
+  }],
 ])
 
 export function loadNativeAdoptions(regressions: readonly ProductRegression[], promotions: readonly PromotionBundle[]) {
   const registry = JSON.parse(fs.readFileSync(path.join(root, nativeRegistryPath), 'utf8')) as NativeAdoptionRegistry
   assert.equal(registry.schemaVersion, 1)
   assert.equal(new Set(registry.claims.map((claim) => claim.id)).size, registry.claims.length, 'Duplicate deterministic Native claim')
-  const activeBootsGrants = Object.entries(bootSupport.claims).map(([resultKey, id]) => ({ resultKey, id, module: bootsModule, artifactId: bootSupport.artifactId }))
+  const activeBootsGrants = Object.entries(bootSupport.claims).map(([resultKey, id]) =>
+    ({ resultKey, id, module: bootsModule, identity: bootSupport.artifactId, key: 'artifactId' as const }))
   const artifactIds = ADDITIONAL_ARTIFACT_TIMING_GRANTS.map(({ id }) => id)
   assert(new Set(artifactIds).size === artifactIds.length && artifactIds.every((id) => ADDITIONAL_ARTIFACT_TIMING_IDS.includes(id)),
     'Invalid or duplicate Artifact timing grant')
@@ -213,12 +253,18 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     assert(entry.name.trim() && entry.scopeNote.trim() && outputs.length, `${entry.id}: Artifact grant needs a name, scope and at least one output`)
     return outputs.map(([resultKey, output]) => {
       assert(ADDITIONAL_ARTIFACT_TIMING_RESULTS.some((key) => key === resultKey) && output.label.trim(), `${entry.id}: invalid Artifact output`)
-      return { resultKey, id: output.claimId, module: additionalModule, artifactId: entry.id }
+      return { resultKey, id: output.claimId, module: additionalModule, identity: entry.id, key: 'artifactId' as const }
     })
   })
-  for (const { resultKey, id, module, artifactId } of [...activeBootsGrants, ...additionalGrants]) {
+  const armorIds = ARMOR_ARROW_PICKUP_GRANTS.map(({ id }) => id)
+  assert(new Set(armorIds).size === armorIds.length, 'Duplicate Armor pickup grant')
+  const armorGrants = ARMOR_ARROW_PICKUP_GRANTS.map((entry) => {
+    assert(ARMOR_ARROW_PICKUP_IDS.includes(entry.id) && entry.name.trim(), 'Invalid Armor pickup grant')
+    return { resultKey: 'arrows', id: entry.claimId, module: armorArrowModule, identity: entry.id, key: 'armorId' as const }
+  })
+  for (const { resultKey, id, module, identity, key } of [...activeBootsGrants, ...additionalGrants, ...armorGrants]) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
-      && claim.contract.scope.artifactId === artifactId && claim.contract.consumer.module === module)
+      && claim.contract.scope[key] === identity && claim.contract.consumer.module === module)
       && promotions.some((item) => item.targetId === id), `${id}: active Product grant lacks a Native promotion`)
   }
   const builds = registry.builds.map((pin) => {
@@ -246,6 +292,9 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       const result = JSON.parse(readPromotionPin(claim.evidence.result).toString()) as NativeResult
       if (adapter.evaluate === evaluateAdditionalArtifact) {
         assert(result.artifactId === scope.artifactId, `${claim.id}: missing or mismatched artifact in Native result`)
+      }
+      if (adapter.evaluate === evaluateArmorArrowPickup) {
+        assert(result.armorId === scope.armorId, `${claim.id}: missing or mismatched armor in Native result`)
       }
       const review = JSON.parse(readPromotionPin(claim.evidence.contractReview).toString()) as NativeContractReview
       verifyNativeHoldout(claim, source, holdout, result, review, (input) => adapter.evaluate(claim, input))

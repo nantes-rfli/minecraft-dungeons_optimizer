@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "releaseIndexSha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+  "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+  "originalExecutableSha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+  "recoveredImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "reconstructionRecordSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "originalPak": {
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3"
+  },
+  "cookedPackages": {
+    "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 13733888,
+      "size": 135660,
+      "sha256": "0c14207ee5a89f266070a9d9c5a1672603ef4e0be7e492602e6ea69f01c9adcf"
+    },
+    "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 13869598,
+      "size": 54720,
+      "sha256": "ece66dcd474572208383ada98b59ee9af1dcd4614b5ceb2d9cfca8f0410a1ac3"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 19150848,
+      "size": 3149,
+      "sha256": "df628e072cbd987571036700f12a098b378fdb8f5e20b09596d06a68048fa341"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 19154047,
+      "size": 556,
+      "sha256": "7daa9297e9c5e652ea5a0ba6088582f4aee3ec6a41df4ea87323ed7d4a428627"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 24672256,
+      "size": 3265,
+      "sha256": "cfe675e65c49ba86d44518cff6fc3916e6c1614ece938685477c8211bbd3aa6c"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 24675571,
+      "size": 556,
+      "sha256": "1a12dc421bd2deb4c4ca6d4a02f8006396f4f395aa26e3a81b04520229ef7216"
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 125270016,
+      "size": 6457,
+      "sha256": "59132c2085c23f9f890df84795ebda24d51e30f7f66a650f973ddc0b5abb87df"
+    },
+    "Dungeons/Content/Actors/Items/Arrow/BP_ArrowStorable.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 125276523,
+      "size": 2511,
+      "sha256": "b6988598e0f7ed5f91aee8514040279d184bc12eefba8bf3327efe436adb1284"
+    },
+    "Dungeons/Content/Actors/Items/BP_BaseStorable.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 127004672,
+      "size": 30478,
+      "sha256": "8f8b803597f20ab2dc7307bdce1fc8d359ab4bbb11db3388b1808b0ac4846f25"
+    },
+    "Dungeons/Content/Actors/Items/BP_BaseStorable.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 127035200,
+      "size": 13890,
+      "sha256": "5a9302afe4847e2d94ea439960df2802f77e905582edcfa03195289ce078e855"
+    },
+    "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 178176,
+      "size": 1307,
+      "sha256": "45cb3c2ce969aa121b5504414f828cfc19a79a6dc4029369caafd58b002a80c7"
+    },
+    "Dungeons/Content/Components/ArmorProperties/IncreasedArrowBundleSize/BP_IncreasedArrowBundleSize.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 179533,
+      "size": 268,
+      "sha256": "7baf496e79e23872ae2511a8f17f0f5888f3bb67ae07771f4029c6a74d8897d8"
+    }
+  },
+  "officialArrowRegistryRecord": {
+    "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+    "offset": 5138432,
+    "officialSha256": "a287a23404106ed8d1fb16a2ad1a6e7019fc5468cd91f6a278fcb1e815138a69",
+    "historicalSha256": "ce74ac3a7c7b348fc1a3b1dc20626a2e9a68764edb4ed97e80607333a69c3a67",
+    "recordSha256": "65faccba94238878251155944d2edec587566fe7df039c6d59ee1c94d80b0c75",
+    "officialRange": [
+      7268575,
+      7269053
+    ],
+    "historicalRange": [
+      7268715,
+      7269193
+    ],
+    "binding": "/Game/Components/ArmorProperties/IncreasedArrowBundleSize/BP_INcreasedArrowBundleSize.BP_IncreasedArrowBundleSize",
+    "generatedClass": "BlueprintGeneratedClass'/Game/Components/ArmorProperties/IncreasedArrowBundleSize/BP_INcreasedArrowBundleSize.BP_IncreasedArrowBundleSize_C'",
+    "nativeParent": "Class'/Script/Dungeons.IncreasedArrowBundleSize'"
+  },
+  "bonusCdoValue": 10
+}

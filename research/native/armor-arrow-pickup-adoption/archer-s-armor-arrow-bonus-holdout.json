@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "armorId": "archer-s-armor",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-accepted-ordinary-arrow-pickup",
+  "criteria": {
+    "native": "Require the authenticated Archer child catalog to retain its own ID 13 and inherit the parent ID 8. The real notification must then execute the active ID 8 handler and store the new same-slot stock. Compare the signed int32 bits exactly.",
+    "guards": "Missing evidence or count is Unknown. Explicitly out-of-scope values are Unsupported. Neither produces a count."
+  },
+  "nativeCases": [
+    {
+      "id": "R01",
+      "claim": "A",
+      "boundary": "equipped-zero-count",
+      "input": {
+        "afterBaseBeforeBonus": 0
+      }
+    },
+    {
+      "id": "R02",
+      "claim": "A",
+      "boundary": "small-positive-stock",
+      "input": {
+        "afterBaseBeforeBonus": 2
+      }
+    },
+    {
+      "id": "R03",
+      "claim": "A",
+      "boundary": "ordinary-stock",
+      "input": {
+        "afterBaseBeforeBonus": 43
+      }
+    },
+    {
+      "id": "R04",
+      "claim": "A",
+      "boundary": "stock-above-conversion-parameter",
+      "input": {
+        "afterBaseBeforeBonus": 192
+      }
+    },
+    {
+      "id": "R05",
+      "claim": "A",
+      "boundary": "next-after-binary32-exact-lower-bound",
+      "input": {
+        "afterBaseBeforeBonus": 16777217
+      }
+    },
+    {
+      "id": "R06",
+      "claim": "A",
+      "boundary": "large-int32-without-float-rounding",
+      "input": {
+        "afterBaseBeforeBonus": 1073741825
+      }
+    },
+    {
+      "id": "R07",
+      "claim": "A",
+      "boundary": "inclusive-maximum-input",
+      "input": {
+        "afterBaseBeforeBonus": 2147483637
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "GR01",
+      "claim": "A",
+      "state": "unknown",
+      "input": {}
+    },
+    {
+      "id": "GR02",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": -2
+      }
+    },
+    {
+      "id": "GR03",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 15.5
+      }
+    },
+    {
+      "id": "GR04",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": null
+      }
+    },
+    {
+      "id": "GR05",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": "29"
+      }
+    },
+    {
+      "id": "GR06",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 2147483641
+      }
+    },
+    {
+      "id": "GR07",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 2147483650
+      }
+    },
+    {
+      "id": "GR08",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "armorId": "elite-phantom-armor",
+        "afterBaseBeforeBonus": 37
+      }
+    },
+    {
+      "id": "GR09",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "platform": "switch",
+        "afterBaseBeforeBonus": 37
+      }
+    },
+    {
+      "id": "GR10",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "gameVersion": "1.16.0.0",
+        "afterBaseBeforeBonus": 37
+      }
+    },
+    {
+      "id": "GR11",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "build": "another-build",
+        "afterBaseBeforeBonus": 37
+      }
+    },
+    {
+      "id": "GR12",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "context": "windows-x64-accepted-burning-arrow-slot2",
+        "afterBaseBeforeBonus": 37
+      }
+    },
+    {
+      "id": "GR13",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "context": "windows-x64-inactive-delegate",
+        "afterBaseBeforeBonus": 37
+      }
+    },
+    {
+      "id": "GR14",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "context": "windows-x64-direct-arrow-grant-source1",
+        "afterBaseBeforeBonus": 37
+      }
+    }
+  ]
+}

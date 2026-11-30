@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "armorId": "guard-s-armor",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-reviewed-accepted-ordinary-arrow-pickup",
+  "criteria": {
+    "native": "The authenticated Native pickup notification must dispatch via the active single ID 8 delegate and perform the bonus write to the same ordinary Arrow slot. Compare the exact stored signed int32 bits. Any mismatch fails.",
+    "guards": "Requests outside this reviewed context or count domain do not enter the oracle and must return the declared Unknown or Unsupported state without numeric output."
+  },
+  "nativeCases": [
+    {
+      "id": "G01",
+      "claim": "A",
+      "boundary": "equipped-zero-stock",
+      "input": {
+        "afterBaseBeforeBonus": 0
+      }
+    },
+    {
+      "id": "G02",
+      "claim": "A",
+      "boundary": "small-positive-stock",
+      "input": {
+        "afterBaseBeforeBonus": 3
+      }
+    },
+    {
+      "id": "G03",
+      "claim": "A",
+      "boundary": "ordinary-stock",
+      "input": {
+        "afterBaseBeforeBonus": 31
+      }
+    },
+    {
+      "id": "G04",
+      "claim": "A",
+      "boundary": "above-conversion-capacity",
+      "input": {
+        "afterBaseBeforeBonus": 89
+      }
+    },
+    {
+      "id": "G05",
+      "claim": "A",
+      "boundary": "large-i32-non-binary32-exact",
+      "input": {
+        "afterBaseBeforeBonus": 16777221
+      }
+    },
+    {
+      "id": "G06",
+      "claim": "A",
+      "boundary": "near-upper-bound",
+      "input": {
+        "afterBaseBeforeBonus": 2147483629
+      }
+    },
+    {
+      "id": "G07",
+      "claim": "A",
+      "boundary": "inclusive-upper-bound",
+      "input": {
+        "afterBaseBeforeBonus": 2147483637
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "GG01",
+      "claim": "A",
+      "state": "unknown",
+      "input": {}
+    },
+    {
+      "id": "GG02",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": -1
+      }
+    },
+    {
+      "id": "GG03",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 4.75
+      }
+    },
+    {
+      "id": "GG04",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": "27"
+      }
+    },
+    {
+      "id": "GG05",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": null
+      }
+    },
+    {
+      "id": "GG06",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 2147483638
+      }
+    },
+    {
+      "id": "GG07",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 2147483648
+      }
+    },
+    {
+      "id": "GG08",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 29,
+        "armorId": "archer-s-armor"
+      }
+    },
+    {
+      "id": "GG09",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 29,
+        "gameVersion": "1.16.2.0"
+      }
+    },
+    {
+      "id": "GG10",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 29,
+        "build": "another-build"
+      }
+    },
+    {
+      "id": "GG11",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 29,
+        "platform": "switch"
+      }
+    },
+    {
+      "id": "GG12",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 29,
+        "context": "windows-x64-initial-or-direct-arrow-grant"
+      }
+    },
+    {
+      "id": "GG13",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 29,
+        "context": "windows-x64-accepted-harpoon-slot5"
+      }
+    },
+    {
+      "id": "GG14",
+      "claim": "A",
+      "state": "unsupported",
+      "input": {
+        "afterBaseBeforeBonus": 29,
+        "context": "windows-x64-accepted-arrow-pickup-unknown-owner"
+      }
+    }
+  ]
+}
