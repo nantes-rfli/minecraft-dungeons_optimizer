@@ -16,7 +16,7 @@
       "native": {
         "claimContractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
@@ -65,7 +65,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           }
         ],
         "harness": "playwright"
@@ -79,7 +79,7 @@
       "native": {
         "claimContractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
@@ -128,7 +128,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           }
         ],
         "harness": "playwright"
@@ -143,7 +143,7 @@
         "claimContractSha256": "24531a4fede8852785c1ac8aa97f2d1bf7930733629a06edff9f804d9ea453da",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -168,7 +168,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -226,7 +226,7 @@
         "claimContractSha256": "303aaa05570df6035797f0a9d941991f88e4f3b04ce8aede1ff63b2a6d3c8674",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -251,7 +251,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -309,7 +309,7 @@
         "claimContractSha256": "2eceeb181aa7e58dee5d907de51b18ad1686d6b745cde665c73f76b84994a1d0",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -334,7 +334,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -392,7 +392,7 @@
         "claimContractSha256": "dee2082415b3868c2a6e677c33b369e2a26e4a69db6613ff4623040c73497981",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -417,7 +417,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -475,7 +475,7 @@
         "claimContractSha256": "5e8f7fde8239e8fb5b65799f0210339e7773ba46e34c927b7b77fe6130412203",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -500,7 +500,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -564,7 +564,7 @@
         "claimContractSha256": "5f26c97e37c16d8a6768f7cb7c06fa752bf080e01d9c158e7282b45b5e46b4a2",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -589,7 +589,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -647,7 +647,7 @@
         "claimContractSha256": "7de05fd825f6375e84495409248b72d7e09f264a541f56c639f1633e719ca4e1",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -672,7 +672,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -730,7 +730,7 @@
         "claimContractSha256": "17118fa14592117af3895a71d8b63de2ea980f3ec32b8b8005e6f5c68549aae1",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -755,7 +755,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -813,7 +813,7 @@
         "claimContractSha256": "08ffdd1327636ec440081d9d67375a7cc7a2191a1f9d5e59abda0c2d200342bf",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:43:26Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -838,7 +838,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -896,7 +896,7 @@
         "claimContractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:49:03Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
@@ -917,7 +917,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "research/runtime/armor-arrow-pickup-support.json",
@@ -971,7 +971,7 @@
         "claimContractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:49:03Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
@@ -992,7 +992,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "research/runtime/armor-arrow-pickup-support.json",
@@ -1046,7 +1046,7 @@
         "claimContractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T00:49:03Z",
+        "passedAt": "2026-11-30T01:14:07Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
@@ -1067,7 +1067,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "9f78e1456594e62230d2aaa7fdd6130bf20e2c9c27f258e324a455e97034f4f0"
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
           },
           {
             "path": "research/runtime/armor-arrow-pickup-support.json",
@@ -1108,6 +1108,322 @@
           {
             "path": "src/inventory/storage.ts",
             "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.qualified-item-cooldown-division",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "native": {
+        "claimContractSha256": "d1817b2bd1ddeaf833d7ace101edbe830aeec0ffe7eb28a4897287c5fb1f01e3",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-30T01:14:07Z",
+        "testsPassed": 5,
+        "spec": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/qualifiedItemCooldown.ts",
+            "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+          },
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          },
+          {
+            "path": "src/views/QualifiedItemCooldown.tsx",
+            "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-support.json",
+            "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-coverage.json",
+            "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.qualified-item-cooldown-division",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "native": {
+        "claimContractSha256": "8824801d07712a442e3c645d0917cd5937ab2a7f45b1076abdaca6a5bf1fa7b6",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-30T01:14:07Z",
+        "testsPassed": 5,
+        "spec": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/qualifiedItemCooldown.ts",
+            "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+          },
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          },
+          {
+            "path": "src/views/QualifiedItemCooldown.tsx",
+            "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-support.json",
+            "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-coverage.json",
+            "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.qualified-item-cooldown-division",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "native": {
+        "claimContractSha256": "b74adebe2089394ddc2ac55f97d11ba0c355c56487f5950e083b8272a1614cac",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-30T01:14:07Z",
+        "testsPassed": 5,
+        "spec": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/qualifiedItemCooldown.ts",
+            "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+          },
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          },
+          {
+            "path": "src/views/QualifiedItemCooldown.tsx",
+            "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-support.json",
+            "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-coverage.json",
+            "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.qualified-item-cooldown-division",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "native": {
+        "claimContractSha256": "bf48aec9f4a3f3209e814a323128d1d6edb3781f2867f88f727d1a4286ef278b",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-11-30T01:14:07Z",
+        "testsPassed": 5,
+        "spec": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/qualifiedItemCooldown.ts",
+            "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+          },
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          },
+          {
+            "path": "src/views/QualifiedItemCooldown.tsx",
+            "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-support.json",
+            "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+          },
+          {
+            "path": "research/runtime/qualified-item-cooldown-coverage.json",
+            "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "88e0d6768df6930a3763fec3f11f505057bd7e62c013ca08650f648dd009e891"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/core/bootsNativeTiming.ts",
+            "sha256": "1bb7da377a2d4aab30b8a3ddafb11c550b12db46f4e267d95609d701bd7e4b0b"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "research/runtime/artifact-native-timing-support.json",
+            "sha256": "09de73b80cbf6fad188b552e5dcc961fbd7f06c0ee7301c9c2a59406342e22ac"
+          },
+          {
+            "path": "src/core/additionalArtifactNativeTiming.ts",
+            "sha256": "1617a8e2740cab7e0ad94345371cb04e82f8a6dcb06ea709f2721e27e446b7ca"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "research/runtime/additional-artifact-timing-support.json",
+            "sha256": "4e9972fffe47c8d35e7676822fc3b116b50bed458110c6ae8366584d1c65b863"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
           }
         ]
       }

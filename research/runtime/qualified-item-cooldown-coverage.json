@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "surface": "/model/evidence/details",
+  "claims": [
+    "artifact.boots-of-swiftness.qualified-item-cooldown-division",
+    "artifact.gong-of-weakening.qualified-item-cooldown-division",
+    "artifact.totem-of-shielding.qualified-item-cooldown-division",
+    "artifact.shadow-shifter.qualified-item-cooldown-division"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

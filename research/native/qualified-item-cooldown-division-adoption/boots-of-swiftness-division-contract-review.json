@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-11-30T01:13:41.119Z",
+  "resultSha256": "932d0235fef86ebd7a752698fe3515f50e3af0af26cb2c8ad16042e18f0a305f",
+  "claims": [
+    {
+      "id": "artifact.boots-of-swiftness.qualified-item-cooldown-division",
+      "contractSha256": "d1817b2bd1ddeaf833d7ace101edbe830aeec0ffe7eb28a4897287c5fb1f01e3"
+    }
+  ]
+}

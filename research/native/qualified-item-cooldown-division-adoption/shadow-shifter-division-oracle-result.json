@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "shadow-shifter",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "context": "windows-x64-item-cooldown-single-division-channel",
+  "gameVersion": "1.17.0.0",
+  "platform": "windows-x64",
+  "verifier": "Codex native_promotion_merge_review",
+  "holdoutFrozenAt": "2026-11-30T01:08:32Z",
+  "holdoutSha256": "f9d0dec37dd14fe88c48b446a2f3c15401e317d450842f3e0da0640175b2f2d4",
+  "oracleSha256": "d8c0ea8a8a3e99a9b9e30f0bc7370281da208ca935796b8b08469130d7368546",
+  "startedAt": "2026-11-30T01:12:11Z",
+  "verifiedAt": "2026-11-30T01:12:24Z",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uasset": "b3a9e4fc2f6d93f6422c2e40ca8869edbe90b624555e2be1a52b3e0575796cbd",
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uexp": "edef76c9b77cde54705815da82c1593a5fbc83503b745bae081d6f5f588d0a45",
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset": "58663ce8fed1591c89bbec5969c4def5de59cc73c74fdc0a9793ba8bd1b7963d",
+      "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp": "a05451709c39f921aecc28380c766fbbc13a5737e4d0c79a92a7d5e7e6598d5e"
+    }
+  },
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80"
+  },
+  "method": "Authenticated Windows x64 leaf execution with explicit post-stack channel inputs and exact rational RN-even cross-check",
+  "nativeLeafSpanSha256": "dcbf72f36bd28b181fb5135fb57a8de8f2ee5d5a3787ac94a1f74322d071c3c1",
+  "priorScopeEvidence": {
+    "resultSha256": "e78bf3d2089896d22f988b925061b0002b8f3e5ff72d7ec1266270f16412e6f9",
+    "contractReviewSha256": "bfeacfa4326a58817d2af92fa06603e9230ac63e6981356acb930b889572f730"
+  },
+  "outputs": [
+    {
+      "id": "S01",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3fa7ae15"
+    },
+    {
+      "id": "S02",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3e78e929"
+    },
+    {
+      "id": "S03",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "00000000"
+    },
+    {
+      "id": "S04",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3f1a5e35"
+    },
+    {
+      "id": "S05",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "4b022d0e"
+    },
+    {
+      "id": "S06",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3e7a99c9"
+    },
+    {
+      "id": "S07",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3e37c61c"
+    },
+    {
+      "id": "S08",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3ea3ff5f"
+    },
+    {
+      "id": "S09",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3ee671cd"
+    },
+    {
+      "id": "S10",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3f2ed917"
+    },
+    {
+      "id": "S11",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "00800000"
+    }
+  ],
+  "nativePathObservations": [
+    {
+      "id": "S01",
+      "rawDenominatorBits": "3f800000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": []
+    },
+    {
+      "id": "S02",
+      "rawDenominatorBits": "40500000",
+      "divisorBits": "40500000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "S03",
+      "rawDenominatorBits": "3fc00000",
+      "divisorBits": "3fc00000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "S04",
+      "rawDenominatorBits": "00000000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": true,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "S05",
+      "rawDenominatorBits": "34000000",
+      "divisorBits": "34000000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "S06",
+      "rawDenominatorBits": "40300000",
+      "divisorBits": "40300000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S07",
+      "rawDenominatorBits": "40700000",
+      "divisorBits": "40700000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S08",
+      "rawDenominatorBits": "40500000",
+      "divisorBits": "40500000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "S09",
+      "rawDenominatorBits": "3fb80000",
+      "divisorBits": "3fb80000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "S10",
+      "rawDenominatorBits": "3f800000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": []
+    },
+    {
+      "id": "S11",
+      "rawDenominatorBits": "3f800000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    }
+  ],
+  "unsupportedNativeObservations": [
+    {
+      "id": "SX17",
+      "rawDenominatorBits": "c0000000",
+      "divisorBits": "c0000000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "bead9168"
+    },
+    {
+      "id": "SX18",
+      "rawDenominatorBits": "c0300000",
+      "divisorBits": "c0300000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "80000000"
+    },
+    {
+      "id": "SX19",
+      "rawDenominatorBits": "7f800000",
+      "divisorBits": "7f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1
+      ],
+      "bits": "00000000"
+    },
+    {
+      "id": "SX20",
+      "rawDenominatorBits": "34000000",
+      "divisorBits": "34000000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "7f800000"
+    },
+    {
+      "id": "SX21",
+      "rawDenominatorBits": "40400000",
+      "divisorBits": "40400000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "002aaaab"
+    },
+    {
+      "id": "SX22",
+      "rawDenominatorBits": "7f7fffff",
+      "divisorBits": "7f7fffff",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "00000000"
+    }
+  ]
+}

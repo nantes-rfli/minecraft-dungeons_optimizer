@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-item-cooldown-single-division-channel",
+  "surface": "/model/evidence/details",
+  "entries": [
+    { "id": "boots-of-swiftness", "name": "Boots of Swiftness", "claimId": "artifact.boots-of-swiftness.qualified-item-cooldown-division" },
+    { "id": "gong-of-weakening", "name": "Gong of Weakening", "claimId": "artifact.gong-of-weakening.qualified-item-cooldown-division" },
+    { "id": "totem-of-shielding", "name": "Totem of Shielding", "claimId": "artifact.totem-of-shielding.qualified-item-cooldown-division" },
+    { "id": "shadow-shifter", "name": "Shadow Shifter", "claimId": "artifact.shadow-shifter.qualified-item-cooldown-division" }
+  ]
+}

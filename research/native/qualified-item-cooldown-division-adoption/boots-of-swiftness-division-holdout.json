@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "boots-of-swiftness",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-item-cooldown-single-division-channel",
+  "criteria": {
+    "native": "Use same-build x64 instructions from 0x3d30e0 to the actual normal-channel RET 0x3d31ce; compare low XMM0 binary32 word against a separate exact rational RN-even model, preserve Division array order and test the real qualification and zero-fallback branches. Each two-row order pair must produce different binary32 words. MXCSR=0x1f80. Retain Native observations for marked arithmetic guards.",
+    "guards": "Reject excluded scope, input and arithmetic result with Unsupported; incomplete prerequisites and inputs yield Unknown. No multiplier is returned for guards. For guard cases marked observeNative, additionally reproduce the invalid arithmetic boundary at the actual Native return, independent of the product rejection."
+  },
+  "nativeCases": [
+    {
+      "id": "B01",
+      "claim": "D",
+      "boundary": "explicit empty Division; rounded non-unit base",
+      "input": {
+        "baseMultiplier": 0.710000019,
+        "divisionRecords": [],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B02",
+      "claim": "D",
+      "boundary": "finite normal positive division; nonunit base",
+      "input": {
+        "baseMultiplier": 0.33,
+        "divisionRecords": [
+          {
+            "magnitude": 2.125,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B03",
+      "claim": "D",
+      "boundary": "signed zero base; real Native empty Add normalization",
+      "input": {
+        "baseMultiplier": -0.0,
+        "divisionRecords": [
+          {
+            "magnitude": 1.125,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B04",
+      "claim": "D",
+      "boundary": "actual zero denominator fallback; explicit signed zero magnitude",
+      "input": {
+        "baseMultiplier": 0.469,
+        "divisionRecords": [
+          {
+            "magnitude": -0.0,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B05",
+      "claim": "D",
+      "boundary": "smallest-magnitude positive denominator reached through both roundings",
+      "input": {
+        "baseMultiplier": 0.713,
+        "divisionRecords": [
+          {
+            "magnitude": 1.1920928955078125e-07,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B06",
+      "claim": "D",
+      "boundary": "first ordering; only accumulation order differs from next row",
+      "input": {
+        "baseMultiplier": 0.343,
+        "divisionRecords": [
+          {
+            "magnitude": 16777216,
+            "qualified": true
+          },
+          {
+            "magnitude": 2,
+            "qualified": true
+          },
+          {
+            "magnitude": -16777216,
+            "qualified": true
+          },
+          {
+            "magnitude": 5.0,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B07",
+      "claim": "D",
+      "boundary": "second ordering of exactly the same eligible records",
+      "input": {
+        "baseMultiplier": 0.343,
+        "divisionRecords": [
+          {
+            "magnitude": 16777216,
+            "qualified": true
+          },
+          {
+            "magnitude": -16777216,
+            "qualified": true
+          },
+          {
+            "magnitude": 2,
+            "qualified": true
+          },
+          {
+            "magnitude": 5.0,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B08",
+      "claim": "D",
+      "boundary": "nonqualified extreme magnitude interleaved between true records",
+      "input": {
+        "baseMultiplier": 0.731,
+        "divisionRecords": [
+          {
+            "magnitude": 1.1875,
+            "qualified": true
+          },
+          {
+            "magnitude": 3.4028234663852886e+38,
+            "qualified": false
+          },
+          {
+            "magnitude": 1.5625,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B09",
+      "claim": "D",
+      "boundary": "negative stack-resolved input with positive final denominator",
+      "input": {
+        "baseMultiplier": 0.311,
+        "divisionRecords": [
+          {
+            "magnitude": -0.125,
+            "qualified": true
+          },
+          {
+            "magnitude": 2.375,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B10",
+      "claim": "D",
+      "boundary": "known all nonqualified; native branch leaves unit denominator",
+      "input": {
+        "baseMultiplier": 0.368,
+        "divisionRecords": [
+          {
+            "magnitude": -17000000.0,
+            "qualified": false
+          },
+          {
+            "magnitude": 7.4,
+            "qualified": false
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    },
+    {
+      "id": "B11",
+      "claim": "D",
+      "boundary": "normal result at minimum normal boundary",
+      "input": {
+        "baseMultiplier": 1.1754943508222875e-38,
+        "divisionRecords": [
+          {
+            "magnitude": 1,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "BX01",
+      "claim": "D",
+      "boundary": "missing base",
+      "input": {
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "BX02",
+      "claim": "D",
+      "boundary": "missing records",
+      "input": {
+        "baseMultiplier": 1,
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "BX03",
+      "claim": "D",
+      "boundary": "missing complete channel confirmation",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "BX04",
+      "claim": "D",
+      "boundary": "missing other operation absence confirmation",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "singleChannelConfirmed": true
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "BX05",
+      "claim": "D",
+      "boundary": "missing per-record qualification",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "BX06",
+      "claim": "D",
+      "boundary": "missing per-record magnitude",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "BX07",
+      "claim": "D",
+      "boundary": "explicitly multiple channels",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": false
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX08",
+      "claim": "D",
+      "boundary": "explicit other selected operations",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": false,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX09",
+      "claim": "D",
+      "boundary": "invalid confirmation type",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": "true"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX10",
+      "claim": "D",
+      "boundary": "negative base",
+      "input": {
+        "baseMultiplier": -0.125,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX11",
+      "claim": "D",
+      "boundary": "nonzero binary64 base rounding to zero",
+      "input": {
+        "baseMultiplier": 5e-324,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX12",
+      "claim": "D",
+      "boundary": "subnormal magnitude; selected input remains unsupported",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 5.877471754111438e-39,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX13",
+      "claim": "D",
+      "boundary": "nonzero magnitude underflow before classification, despite unqualified record",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 5e-324,
+            "qualified": false
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX14",
+      "claim": "D",
+      "boundary": "malformed record",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          null
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX15",
+      "claim": "D",
+      "boundary": "wrong record container",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": {
+          "magnitude": 2,
+          "qualified": true
+        },
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX16",
+      "claim": "D",
+      "boundary": "wrong qualification type",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": 1
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX17",
+      "claim": "D",
+      "boundary": "negative denominator with nonzero base",
+      "input": {
+        "baseMultiplier": 0.378,
+        "divisionRecords": [
+          {
+            "magnitude": -1.25,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported",
+      "observeNative": true
+    },
+    {
+      "id": "BX18",
+      "claim": "D",
+      "boundary": "negative denominator even with zero base",
+      "input": {
+        "baseMultiplier": 0.0,
+        "divisionRecords": [
+          {
+            "magnitude": -2.0,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported",
+      "observeNative": true
+    },
+    {
+      "id": "BX19",
+      "claim": "D",
+      "boundary": "Division accumulator intermediate overflow",
+      "input": {
+        "baseMultiplier": 1.0,
+        "divisionRecords": [
+          {
+            "magnitude": 3.4028234663852886e+38,
+            "qualified": true
+          },
+          {
+            "magnitude": 3.4028234663852886e+38,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported",
+      "observeNative": true
+    },
+    {
+      "id": "BX20",
+      "claim": "D",
+      "boundary": "result overflow; smallest positive reachable denominator",
+      "input": {
+        "baseMultiplier": 3.4028234663852886e+38,
+        "divisionRecords": [
+          {
+            "magnitude": 1.1920928955078125e-07,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported",
+      "observeNative": true
+    },
+    {
+      "id": "BX21",
+      "claim": "D",
+      "boundary": "result subnormal",
+      "input": {
+        "baseMultiplier": 1.1754943508222875e-38,
+        "divisionRecords": [
+          {
+            "magnitude": 2.25,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported",
+      "observeNative": true
+    },
+    {
+      "id": "BX22",
+      "claim": "D",
+      "boundary": "nonzero exact result rounds all the way to zero",
+      "input": {
+        "baseMultiplier": 1.1754943508222875e-38,
+        "divisionRecords": [
+          {
+            "magnitude": 3.4028234663852886e+38,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true
+      },
+      "state": "unsupported",
+      "observeNative": true
+    },
+    {
+      "id": "BX23",
+      "claim": "D",
+      "boundary": "other artifact identity",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true,
+        "artifactId": "enchanters-tome"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX24",
+      "claim": "D",
+      "boundary": "different game version",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true,
+        "gameVersion": "1.16.2.0"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX25",
+      "claim": "D",
+      "boundary": "different build",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true,
+        "build": "wrong"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX26",
+      "claim": "D",
+      "boundary": "different platform",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true,
+        "platform": "switch"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "BX27",
+      "claim": "D",
+      "boundary": "different route",
+      "input": {
+        "baseMultiplier": 1,
+        "divisionRecords": [
+          {
+            "magnitude": 2,
+            "qualified": true
+          }
+        ],
+        "otherOperationsAbsent": true,
+        "singleChannelConfirmed": true,
+        "context": "windows-x64-potion-cooldown"
+      },
+      "state": "unsupported"
+    }
+  ]
+}

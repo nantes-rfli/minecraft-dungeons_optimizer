@@ -11,6 +11,10 @@ import {
 import { ADDITIONAL_ARTIFACT_TIMING_GRANTS } from '../src/core/additionalArtifactNativeTiming.ts'
 import { ARMOR_ARROW_PICKUP_IDS, ARMOR_ARROW_PICKUP_SCOPE, calculateArmorArrowPickupNative } from '../src/domain/armorArrowPickup.ts'
 import { ARMOR_ARROW_PICKUP_GRANTS } from '../src/core/armorArrowPickup.ts'
+import {
+  QUALIFIED_ITEM_COOLDOWN_IDS, QUALIFIED_ITEM_COOLDOWN_SCOPE, QUALIFIED_ITEM_COOLDOWN_TERMINAL, calculateQualifiedItemCooldownNative,
+} from '../src/domain/qualifiedItemCooldown.ts'
+import { QUALIFIED_ITEM_COOLDOWN_GRANTS } from '../src/core/qualifiedItemCooldown.ts'
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
   nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
@@ -23,9 +27,11 @@ export const nativeRegistryPath = 'research/runtime/deterministic-native-adoptio
 const bootsModule = 'src/core/bootsNativeTiming.ts'
 const additionalModule = 'src/core/additionalArtifactNativeTiming.ts'
 const armorArrowModule = 'src/core/armorArrowPickup.ts'
+const qualifiedCooldownModule = 'src/core/qualifiedItemCooldown.ts'
 const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
 const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
 const armorArrowSupportPath = 'research/runtime/armor-arrow-pickup-support.json'
+const qualifiedCooldownSupportPath = 'research/runtime/qualified-item-cooldown-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
 
 interface NativeAdoptionRegistry {
@@ -148,6 +154,37 @@ function evaluateArmorArrowPickup(claim: NativeClaim, input: HoldoutInput): Obse
   return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
 }
 
+const qualifiedCooldownInputs = ['baseMultiplier', 'divisionRecords', 'otherOperationsAbsent', 'singleChannelConfirmed']
+
+function evaluateQualifiedItemCooldown(claim: NativeClaim, input: HoldoutInput): ObservedNativeOutput {
+  const { contract } = claim
+  assert(contract.scope.artifactId && contract.consumer.exportName === 'calculateQualifiedItemCooldown'
+    && contract.consumer.resultKey === 'multiplier' && contract.output.format === 'binary32'
+    && contract.output.unit === 'dimensionless' && contract.terminal === QUALIFIED_ITEM_COOLDOWN_TERMINAL,
+  `${claim.id}: unknown qualified cooldown consumer or output`)
+  assert.deepEqual(contract.inputs.map(({ name }) => name), qualifiedCooldownInputs, `${claim.id}: input names or order mismatch`)
+  assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name)
+    || qualifiedCooldownInputs.includes(name) || name === 'baseMultiplierBits'), 'Unrecognized holdout input')
+  assert(!(Object.hasOwn(input, 'baseMultiplier') && Object.hasOwn(input, 'baseMultiplierBits')), 'Duplicate binary32 base input')
+  const request = { ...contract.scope, ...input }
+  if (request.artifactId !== contract.scope.artifactId) return { state: 'unsupported' }
+  const records = Array.isArray(input.divisionRecords) ? input.divisionRecords.map((record: unknown) => {
+    if (!record || typeof record !== 'object' || !('magnitudeBits' in record)) return record
+    assert(!Object.hasOwn(record, 'magnitude'), 'Duplicate binary32 magnitude input')
+    const { magnitudeBits, ...fields } = record
+    return { ...fields, magnitude: fromBinary32(magnitudeBits) }
+  }) : input.divisionRecords
+  const output = calculateQualifiedItemCooldownNative({
+    ...request,
+    baseMultiplier: Object.hasOwn(input, 'baseMultiplier') ? input.baseMultiplier : fromBinary32(input.baseMultiplierBits),
+    divisionRecords: records,
+  })
+  if (output.state !== 'known') return { state: output.state }
+  const bits = Buffer.alloc(4)
+  bits.writeFloatBE(output.multiplier)
+  return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
+}
+
 export function requireNativeProductRegression(claim: NativeClaim, regression: ProductRegression, bundle?: PromotionBundle) {
   if (regression.status !== 'passed') {
     assert(!regression.native && !bundle, `${claim.id}: unpassed Product regression cannot carry a promotion`)
@@ -225,6 +262,18 @@ function requireArmorArrowGrant(claim: NativeClaim, bundle: PromotionBundle) {
   requireConditionalCoverage(claim, bundle, ARMOR_ARROW_PICKUP_GRANTS.map(({ claimId }) => claimId))
 }
 
+function requireQualifiedCooldownGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === qualifiedCooldownSupportPath, `${claim.id}: cooldown support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  const scope = claim.contract.scope
+  assert(support.schemaVersion === 1 && Object.entries(QUALIFIED_ITEM_COOLDOWN_SCOPE)
+    .every(([key, value]) => support[key] === value && scope[key as keyof typeof QUALIFIED_ITEM_COOLDOWN_SCOPE] === value)
+    && support.surface === claim.contract.consumer.surface
+    && QUALIFIED_ITEM_COOLDOWN_GRANTS.some((grant) => grant.id === scope.artifactId && grant.claimId === claim.id),
+  `${claim.id}: support manifest binding mismatch`)
+  requireConditionalCoverage(claim, bundle, QUALIFIED_ITEM_COOLDOWN_GRANTS.map(({ claimId }) => claimId))
+}
+
 const adapters = new Map([
   [bootsModule, { evaluate: evaluateBoots, evaluatorFiles: ['src/domain/bootsNativeTiming.ts', ...referenceFiles], requireGrant: requireBootsGrant }],
   [additionalModule, {
@@ -236,6 +285,11 @@ const adapters = new Map([
     evaluate: evaluateArmorArrowPickup,
     evaluatorFiles: ['src/domain/armorArrowPickup.ts'],
     requireGrant: requireArmorArrowGrant,
+  }],
+  [qualifiedCooldownModule, {
+    evaluate: evaluateQualifiedItemCooldown,
+    evaluatorFiles: ['src/domain/qualifiedItemCooldown.ts'],
+    requireGrant: requireQualifiedCooldownGrant,
   }],
 ])
 
@@ -262,7 +316,17 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     assert(ARMOR_ARROW_PICKUP_IDS.includes(entry.id) && entry.name.trim(), 'Invalid Armor pickup grant')
     return { resultKey: 'arrows', id: entry.claimId, module: armorArrowModule, identity: entry.id, key: 'armorId' as const }
   })
-  for (const { resultKey, id, module, identity, key } of [...activeBootsGrants, ...additionalGrants, ...armorGrants]) {
+  const cooldownIds = QUALIFIED_ITEM_COOLDOWN_GRANTS.map(({ id }) => id)
+  assert(new Set(cooldownIds).size === cooldownIds.length, 'Duplicate qualified cooldown grant')
+  const qualifiedCooldownGrants = QUALIFIED_ITEM_COOLDOWN_GRANTS.map((entry) => {
+    assert(QUALIFIED_ITEM_COOLDOWN_IDS.includes(entry.id) && entry.name.trim(), 'Invalid qualified cooldown grant')
+    const precedingGetter = (entry.id === bootSupport.artifactId && bootSupport.claims.cooldownGetter)
+      || ADDITIONAL_ARTIFACT_TIMING_GRANTS.find(({ id }) => id === entry.id)?.outputs.cooldownCandidate?.claimId
+    assert(precedingGetter && promotions.some(({ targetId }) => targetId === precedingGetter),
+      `${entry.id}: qualified cooldown grant requires the promoted cooldown reader`)
+    return { resultKey: 'multiplier', id: entry.claimId, module: qualifiedCooldownModule, identity: entry.id, key: 'artifactId' as const }
+  })
+  for (const { resultKey, id, module, identity, key } of [...activeBootsGrants, ...additionalGrants, ...armorGrants, ...qualifiedCooldownGrants]) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
       && claim.contract.scope[key] === identity && claim.contract.consumer.module === module)
       && promotions.some((item) => item.targetId === id), `${id}: active Product grant lacks a Native promotion`)
