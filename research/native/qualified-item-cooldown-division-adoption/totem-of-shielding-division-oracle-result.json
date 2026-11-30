@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "totem-of-shielding",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "context": "windows-x64-item-cooldown-single-division-channel",
+  "gameVersion": "1.17.0.0",
+  "platform": "windows-x64",
+  "verifier": "Codex native_promotion_merge_review",
+  "holdoutFrozenAt": "2026-11-30T01:08:32Z",
+  "holdoutSha256": "f27ca4b12f2fb2ef9f24b3c9c42e39a540a722909025e2a7dea155db88e15cee",
+  "oracleSha256": "d8c0ea8a8a3e99a9b9e30f0bc7370281da208ca935796b8b08469130d7368546",
+  "startedAt": "2026-11-30T01:12:11Z",
+  "verifiedAt": "2026-11-30T01:12:24Z",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "originalPak": {
+      "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "cookedPackages": {
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset": "24a68e5e8dc8e5133cb4f0b4c309b92a878cb1292391fb3eacb5c9167f1e3e59",
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp": "e25b74738ed86e354bbd0d5153e14e71bc8879bc35803ab26b6a3434b38ba197",
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uasset": "ae3de5877d370f3e6f7ea6934ce84fd6ad86e1d1a9e868d728667b0876de8730",
+      "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uexp": "d8b855a57cffe00df4b5ec891466833f43c061563b26d7358fd578819a3dac20"
+    }
+  },
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80"
+  },
+  "method": "Authenticated Windows x64 leaf execution with explicit post-stack channel inputs and exact rational RN-even cross-check",
+  "nativeLeafSpanSha256": "dcbf72f36bd28b181fb5135fb57a8de8f2ee5d5a3787ac94a1f74322d071c3c1",
+  "priorScopeEvidence": {
+    "resultSha256": "90b3e64b076118a97091a3c425a97d19867fd18da9b9cebb19c44b8227f0d9f3",
+    "contractReviewSha256": "eb6c9fde0ad576f07be7551994c0bd101362e2cfbd41fa0ed08471de8001624a"
+  },
+  "outputs": [
+    {
+      "id": "T01",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3f9851ec"
+    },
+    {
+      "id": "T02",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3e59441f"
+    },
+    {
+      "id": "T03",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "00000000"
+    },
+    {
+      "id": "T04",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3f122d0e"
+    },
+    {
+      "id": "T05",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "4aed4fdf"
+    },
+    {
+      "id": "T06",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3e669ad5"
+    },
+    {
+      "id": "T07",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3e24b7bd"
+    },
+    {
+      "id": "T08",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3eae73ce"
+    },
+    {
+      "id": "T09",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3ed6da94"
+    },
+    {
+      "id": "T10",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "3f09ba5e"
+    },
+    {
+      "id": "T11",
+      "claim": "D",
+      "terminal": "qualified-item-cooldown-division-channel-return",
+      "bits": "00800000"
+    }
+  ],
+  "nativePathObservations": [
+    {
+      "id": "T01",
+      "rawDenominatorBits": "3f800000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": []
+    },
+    {
+      "id": "T02",
+      "rawDenominatorBits": "40380000",
+      "divisorBits": "40380000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "T03",
+      "rawDenominatorBits": "3fb00000",
+      "divisorBits": "3fb00000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "T04",
+      "rawDenominatorBits": "00000000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": true,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "T05",
+      "rawDenominatorBits": "34000000",
+      "divisorBits": "34000000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    },
+    {
+      "id": "T06",
+      "rawDenominatorBits": "40200000",
+      "divisorBits": "40200000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "T07",
+      "rawDenominatorBits": "40600000",
+      "divisorBits": "40600000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "T08",
+      "rawDenominatorBits": "40300000",
+      "divisorBits": "40300000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "T09",
+      "rawDenominatorBits": "3fb00000",
+      "divisorBits": "3fb00000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "T10",
+      "rawDenominatorBits": "3f800000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": []
+    },
+    {
+      "id": "T11",
+      "rawDenominatorBits": "3f800000",
+      "divisorBits": "3f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ]
+    }
+  ],
+  "unsupportedNativeObservations": [
+    {
+      "id": "TX17",
+      "rawDenominatorBits": "bfe00000",
+      "divisorBits": "bfe00000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "bea91b36"
+    },
+    {
+      "id": "TX18",
+      "rawDenominatorBits": "c0200000",
+      "divisorBits": "c0200000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "80000000"
+    },
+    {
+      "id": "TX19",
+      "rawDenominatorBits": "7f800000",
+      "divisorBits": "7f800000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0,
+        1
+      ],
+      "bits": "00000000"
+    },
+    {
+      "id": "TX20",
+      "rawDenominatorBits": "34000000",
+      "divisorBits": "34000000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "7f800000"
+    },
+    {
+      "id": "TX21",
+      "rawDenominatorBits": "40300000",
+      "divisorBits": "40300000",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "002e8ba3"
+    },
+    {
+      "id": "TX22",
+      "rawDenominatorBits": "7f7fffff",
+      "divisorBits": "7f7fffff",
+      "fallbackExecuted": false,
+      "qualifiedRecordIndices": [
+        0
+      ],
+      "bits": "00000000"
+    }
+  ]
+}

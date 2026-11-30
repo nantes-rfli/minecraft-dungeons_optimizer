@@ -1715,6 +1715,496 @@
           "sha256": "d8b6df6bb2fc0a6350ad26cc83d9166e37a9c7be4b300372339139203f20dabb"
         }
       }
+    },
+    {
+      "id": "artifact.boots-of-swiftness.qualified-item-cooldown-division",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/boots-timing-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "boots-of-swiftness",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-item-cooldown-single-division-channel"
+        },
+        "inputs": [
+          {
+            "name": "baseMultiplier",
+            "format": "number rounded once to binary32",
+            "unit": "dimensionless",
+            "range": "Confirmed base for the selected ItemCooldownMultiplier channel; nonnegative finite binary32 normal or signed zero, with no nonzero-to-zero input rounding."
+          },
+          {
+            "name": "divisionRecords",
+            "format": "ordered array of {magnitude: number rounded once to binary32, qualified: boolean}",
+            "unit": "dimensionless magnitude and resolved qualification per record",
+            "range": "All records of this channel in storage order; explicit empty is permitted. Magnitudes are post-stack finite binary32 normal or signed zero with no nonzero-to-zero input rounding. Qualification is already resolved, including explicit false."
+          },
+          {
+            "name": "otherOperationsAbsent",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms Additive, Multiplicative and Override operation arrays are empty in this ItemCooldownMultiplier channel. This does not supply the separately read ItemCooldownOverride attribute."
+          },
+          {
+            "name": "singleChannelConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms one channel, the same resolved owner ASC, all Division records and the selected reviewed Artifact path."
+          }
+        ],
+        "terminal": "qualified-item-cooldown-division-channel-return",
+        "output": {
+          "format": "binary32",
+          "unit": "dimensionless"
+        },
+        "path": [
+          "Enter Native channel evaluator 0x3d30e0 with RCX bound to the four operation array headers and XMM1 low binary32 bound to the confirmed base. Other operation arrays have zero count.",
+          "Iterate the +0x20 Division array in storage order, stride 40 bytes. Read resolved qualification at record +0x21; 0x3d3194 skips zero. Read post-stack magnitude at +0x10.",
+          "Accumulate from binary32 1 with separately rounded ADDSS and SUBSS at 0x3d319a/0x3d319f. Apply the absolute threshold 0x322bcc77 in 0x3d31ac..0x3d31bf.",
+          "Use the empty Additive and Multiplicative reductions (+0 and 1) and divide by the selected denominator. Observe XMM0 low word at the original RET 0x3d31ce.",
+          "Consumer association: the independently promoted ordinary activation getter at 0xaecae0 requests ItemCooldownMultiplier from the resolved owner ASC through 0xaecbd0/0xaecbdb and uses it at 0xaecc56."
+        ],
+        "branches": [
+          "Explicit confirmed empty Division leaves denominator 1; stored qualified false skips the magnitude and true applies it, preserving sequence.",
+          "A reachable zero denominator uses the instruction-defined 1 fallback; any reachable nonzero denominator has absolute value at least 2^-24, above the Native threshold.",
+          "Signed-zero base with a positive denominator uses the Native +0 addition; the supported result is +0.",
+          "Reject negative denominator, nonfinite intermediate, result overflow, subnormal, and underflow of nonzero base to zero in the consumer range."
+        ],
+        "externalDependencies": [
+          "Reviewed Windows x64 SSE binary32 round-to-nearest-even with MXCSR 0x1f80; the executed leaf makes no external call.",
+          "The eligible owner/channel, resolved qualification, post-stack magnitudes and base are explicit bindings. Actual tags, prediction, provider, Tier, stack adjustment and owner/channel selection are upstream.",
+          "The separate effective ItemCooldownOverride is explicit only for the existing seconds consumer."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessGameplayEffect.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/qualifiedItemCooldown.ts",
+          "exportName": "calculateQualifiedItemCooldown",
+          "resultKey": "multiplier",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, base, record list, channel or other-operation confirmation, or any required record magnitude or qualification.",
+          "Actual equipment-derived base, attribute composition, qualification, Tier, cooldown start, first reuse and uptime remain unevaluated."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment or consumer route, multiple channels, other operation records, malformed or out-of-range inputs.",
+          "Negative final denominator, nonfinite intermediate, or multiplier outside the nonnegative finite normal-or-exact-zero binary32 range."
+        ]
+      },
+      "holdoutGroup": "D",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated Windows x64 routine from entry to XMM0 return and pre-frozen independent native holdout. Each artifact has separate authenticated consumer association and range guards; issued for a confirmed single Division-only ItemCooldownMultiplier channel."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-30T01:08:32Z",
+        "evaluator": [
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/boots-of-swiftness-division-holdout.json",
+          "sha256": "86d9d4a1969c8834dfd784b6d46354ac8a48bd725a2914d1393c53dcf8f024ff"
+        },
+        "oracle": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/qualified-item-cooldown-division-oracle.py",
+          "sha256": "d8c0ea8a8a3e99a9b9e30f0bc7370281da208ca935796b8b08469130d7368546"
+        },
+        "result": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/boots-of-swiftness-division-oracle-result.json",
+          "sha256": "932d0235fef86ebd7a752698fe3515f50e3af0af26cb2c8ad16042e18f0a305f"
+        },
+        "contractReview": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/boots-of-swiftness-division-contract-review.json",
+          "sha256": "c7db2c689f265a4eb43223e86181d0bcbabe98ee6f876aa8df5d6b173b980eba"
+        }
+      }
+    },
+    {
+      "id": "artifact.gong-of-weakening.qualified-item-cooldown-division",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "gong-of-weakening",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-item-cooldown-single-division-channel"
+        },
+        "inputs": [
+          {
+            "name": "baseMultiplier",
+            "format": "number rounded once to binary32",
+            "unit": "dimensionless",
+            "range": "Confirmed base for the selected ItemCooldownMultiplier channel; nonnegative finite binary32 normal or signed zero, with no nonzero-to-zero input rounding."
+          },
+          {
+            "name": "divisionRecords",
+            "format": "ordered array of {magnitude: number rounded once to binary32, qualified: boolean}",
+            "unit": "dimensionless magnitude and resolved qualification per record",
+            "range": "All records of this channel in storage order; explicit empty is permitted. Magnitudes are post-stack finite binary32 normal or signed zero with no nonzero-to-zero input rounding. Qualification is already resolved, including explicit false."
+          },
+          {
+            "name": "otherOperationsAbsent",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms Additive, Multiplicative and Override operation arrays are empty in this ItemCooldownMultiplier channel. This does not supply the separately read ItemCooldownOverride attribute."
+          },
+          {
+            "name": "singleChannelConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms one channel, the same resolved owner ASC, all Division records and the selected reviewed Artifact path."
+          }
+        ],
+        "terminal": "qualified-item-cooldown-division-channel-return",
+        "output": {
+          "format": "binary32",
+          "unit": "dimensionless"
+        },
+        "path": [
+          "Enter Native channel evaluator 0x3d30e0 with RCX bound to the four operation array headers and XMM1 low binary32 bound to the confirmed base. Other operation arrays have zero count.",
+          "Iterate the +0x20 Division array in storage order, stride 40 bytes. Read resolved qualification at record +0x21; 0x3d3194 skips zero. Read post-stack magnitude at +0x10.",
+          "Accumulate from binary32 1 with separately rounded ADDSS and SUBSS at 0x3d319a/0x3d319f. Apply the absolute threshold 0x322bcc77 in 0x3d31ac..0x3d31bf.",
+          "Use the empty Additive and Multiplicative reductions (+0 and 1) and divide by the selected denominator. Observe XMM0 low word at the original RET 0x3d31ce.",
+          "Consumer association: the independently promoted ordinary activation getter at 0xaecae0 requests ItemCooldownMultiplier from the resolved owner ASC through 0xaecbd0/0xaecbdb and uses it at 0xaecc56."
+        ],
+        "branches": [
+          "Explicit confirmed empty Division leaves denominator 1; stored qualified false skips the magnitude and true applies it, preserving sequence.",
+          "A reachable zero denominator uses the instruction-defined 1 fallback; any reachable nonzero denominator has absolute value at least 2^-24, above the Native threshold.",
+          "Signed-zero base with a positive denominator uses the Native +0 addition; the supported result is +0.",
+          "Reject negative denominator, nonfinite intermediate, result overflow, subnormal, and underflow of nonzero base to zero in the consumer range."
+        ],
+        "externalDependencies": [
+          "Reviewed Windows x64 SSE binary32 round-to-nearest-even with MXCSR 0x1f80; the executed leaf makes no external call.",
+          "The eligible owner/channel, resolved qualification, post-stack magnitudes and base are explicit bindings. Actual tags, prediction, provider, Tier, stack adjustment and owner/channel selection are upstream.",
+          "The separate effective ItemCooldownOverride is explicit only for the existing seconds consumer."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/qualifiedItemCooldown.ts",
+          "exportName": "calculateQualifiedItemCooldown",
+          "resultKey": "multiplier",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, base, record list, channel or other-operation confirmation, or any required record magnitude or qualification.",
+          "Actual equipment-derived base, attribute composition, qualification, Tier, cooldown start, first reuse and uptime remain unevaluated."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment or consumer route, multiple channels, other operation records, malformed or out-of-range inputs.",
+          "Negative final denominator, nonfinite intermediate, or multiplier outside the nonnegative finite normal-or-exact-zero binary32 range."
+        ]
+      },
+      "holdoutGroup": "D",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated Windows x64 routine from entry to XMM0 return and pre-frozen independent native holdout. Each artifact has separate authenticated consumer association and range guards; issued for a confirmed single Division-only ItemCooldownMultiplier channel."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-30T01:08:32Z",
+        "evaluator": [
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/gong-of-weakening-division-holdout.json",
+          "sha256": "168bd8b70e1d61b8347580a635dec25d402984c2c194fcf26f9f00e98b0ee2aa"
+        },
+        "oracle": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/qualified-item-cooldown-division-oracle.py",
+          "sha256": "d8c0ea8a8a3e99a9b9e30f0bc7370281da208ca935796b8b08469130d7368546"
+        },
+        "result": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/gong-of-weakening-division-oracle-result.json",
+          "sha256": "09201c72a470990a325d4136d11a6ae8225c0c9e21cc4db436234db150dcdf33"
+        },
+        "contractReview": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/gong-of-weakening-division-contract-review.json",
+          "sha256": "a37355fa2594d37d09b8bc4b7285d2a20c8ada29637b792fe662f02fe68d0eb8"
+        }
+      }
+    },
+    {
+      "id": "artifact.totem-of-shielding.qualified-item-cooldown-division",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "totem-of-shielding",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-item-cooldown-single-division-channel"
+        },
+        "inputs": [
+          {
+            "name": "baseMultiplier",
+            "format": "number rounded once to binary32",
+            "unit": "dimensionless",
+            "range": "Confirmed base for the selected ItemCooldownMultiplier channel; nonnegative finite binary32 normal or signed zero, with no nonzero-to-zero input rounding."
+          },
+          {
+            "name": "divisionRecords",
+            "format": "ordered array of {magnitude: number rounded once to binary32, qualified: boolean}",
+            "unit": "dimensionless magnitude and resolved qualification per record",
+            "range": "All records of this channel in storage order; explicit empty is permitted. Magnitudes are post-stack finite binary32 normal or signed zero with no nonzero-to-zero input rounding. Qualification is already resolved, including explicit false."
+          },
+          {
+            "name": "otherOperationsAbsent",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms Additive, Multiplicative and Override operation arrays are empty in this ItemCooldownMultiplier channel. This does not supply the separately read ItemCooldownOverride attribute."
+          },
+          {
+            "name": "singleChannelConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms one channel, the same resolved owner ASC, all Division records and the selected reviewed Artifact path."
+          }
+        ],
+        "terminal": "qualified-item-cooldown-division-channel-return",
+        "output": {
+          "format": "binary32",
+          "unit": "dimensionless"
+        },
+        "path": [
+          "Enter Native channel evaluator 0x3d30e0 with RCX bound to the four operation array headers and XMM1 low binary32 bound to the confirmed base. Other operation arrays have zero count.",
+          "Iterate the +0x20 Division array in storage order, stride 40 bytes. Read resolved qualification at record +0x21; 0x3d3194 skips zero. Read post-stack magnitude at +0x10.",
+          "Accumulate from binary32 1 with separately rounded ADDSS and SUBSS at 0x3d319a/0x3d319f. Apply the absolute threshold 0x322bcc77 in 0x3d31ac..0x3d31bf.",
+          "Use the empty Additive and Multiplicative reductions (+0 and 1) and divide by the selected denominator. Observe XMM0 low word at the original RET 0x3d31ce.",
+          "Consumer association: the independently promoted ordinary activation getter at 0xaecae0 requests ItemCooldownMultiplier from the resolved owner ASC through 0xaecbd0/0xaecbdb and uses it at 0xaecc56."
+        ],
+        "branches": [
+          "Explicit confirmed empty Division leaves denominator 1; stored qualified false skips the magnitude and true applies it, preserving sequence.",
+          "A reachable zero denominator uses the instruction-defined 1 fallback; any reachable nonzero denominator has absolute value at least 2^-24, above the Native threshold.",
+          "Signed-zero base with a positive denominator uses the Native +0 addition; the supported result is +0.",
+          "Reject negative denominator, nonfinite intermediate, result overflow, subnormal, and underflow of nonzero base to zero in the consumer range."
+        ],
+        "externalDependencies": [
+          "Reviewed Windows x64 SSE binary32 round-to-nearest-even with MXCSR 0x1f80; the executed leaf makes no external call.",
+          "The eligible owner/channel, resolved qualification, post-stack magnitudes and base are explicit bindings. Actual tags, prediction, provider, Tier, stack adjustment and owner/channel selection are upstream.",
+          "The separate effective ItemCooldownOverride is explicit only for the existing seconds consumer."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingShield.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/qualifiedItemCooldown.ts",
+          "exportName": "calculateQualifiedItemCooldown",
+          "resultKey": "multiplier",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, base, record list, channel or other-operation confirmation, or any required record magnitude or qualification.",
+          "Actual equipment-derived base, attribute composition, qualification, Tier, cooldown start, first reuse and uptime remain unevaluated."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment or consumer route, multiple channels, other operation records, malformed or out-of-range inputs.",
+          "Negative final denominator, nonfinite intermediate, or multiplier outside the nonnegative finite normal-or-exact-zero binary32 range."
+        ]
+      },
+      "holdoutGroup": "D",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated Windows x64 routine from entry to XMM0 return and pre-frozen independent native holdout. Each artifact has separate authenticated consumer association and range guards; issued for a confirmed single Division-only ItemCooldownMultiplier channel."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-30T01:08:32Z",
+        "evaluator": [
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/totem-of-shielding-division-holdout.json",
+          "sha256": "f27ca4b12f2fb2ef9f24b3c9c42e39a540a722909025e2a7dea155db88e15cee"
+        },
+        "oracle": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/qualified-item-cooldown-division-oracle.py",
+          "sha256": "d8c0ea8a8a3e99a9b9e30f0bc7370281da208ca935796b8b08469130d7368546"
+        },
+        "result": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/totem-of-shielding-division-oracle-result.json",
+          "sha256": "e32ed8126e27d0c210a799011b7c5823b532c344ad318e8ed0db194c3c21a1cb"
+        },
+        "contractReview": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/totem-of-shielding-division-contract-review.json",
+          "sha256": "82f57318000c7052c52531add587319d4f454094cd62a83ef159dc3adf8e9227"
+        }
+      }
+    },
+    {
+      "id": "artifact.shadow-shifter.qualified-item-cooldown-division",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "artifactId": "shadow-shifter",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-item-cooldown-single-division-channel"
+        },
+        "inputs": [
+          {
+            "name": "baseMultiplier",
+            "format": "number rounded once to binary32",
+            "unit": "dimensionless",
+            "range": "Confirmed base for the selected ItemCooldownMultiplier channel; nonnegative finite binary32 normal or signed zero, with no nonzero-to-zero input rounding."
+          },
+          {
+            "name": "divisionRecords",
+            "format": "ordered array of {magnitude: number rounded once to binary32, qualified: boolean}",
+            "unit": "dimensionless magnitude and resolved qualification per record",
+            "range": "All records of this channel in storage order; explicit empty is permitted. Magnitudes are post-stack finite binary32 normal or signed zero with no nonzero-to-zero input rounding. Qualification is already resolved, including explicit false."
+          },
+          {
+            "name": "otherOperationsAbsent",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms Additive, Multiplicative and Override operation arrays are empty in this ItemCooldownMultiplier channel. This does not supply the separately read ItemCooldownOverride attribute."
+          },
+          {
+            "name": "singleChannelConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Confirms one channel, the same resolved owner ASC, all Division records and the selected reviewed Artifact path."
+          }
+        ],
+        "terminal": "qualified-item-cooldown-division-channel-return",
+        "output": {
+          "format": "binary32",
+          "unit": "dimensionless"
+        },
+        "path": [
+          "Enter Native channel evaluator 0x3d30e0 with RCX bound to the four operation array headers and XMM1 low binary32 bound to the confirmed base. Other operation arrays have zero count.",
+          "Iterate the +0x20 Division array in storage order, stride 40 bytes. Read resolved qualification at record +0x21; 0x3d3194 skips zero. Read post-stack magnitude at +0x10.",
+          "Accumulate from binary32 1 with separately rounded ADDSS and SUBSS at 0x3d319a/0x3d319f. Apply the absolute threshold 0x322bcc77 in 0x3d31ac..0x3d31bf.",
+          "Use the empty Additive and Multiplicative reductions (+0 and 1) and divide by the selected denominator. Observe XMM0 low word at the original RET 0x3d31ce.",
+          "Consumer association: the independently promoted initial accepted Shadow route calls the ordinary getter at 0xb43a76 and stores its result at 0xb43a7b. The resolved owner ASC ItemCooldownMultiplier is requested through 0xaecbd0/0xaecbdb and used at 0xaecc56."
+        ],
+        "branches": [
+          "Explicit confirmed empty Division leaves denominator 1; stored qualified false skips the magnitude and true applies it, preserving sequence.",
+          "A reachable zero denominator uses the instruction-defined 1 fallback; any reachable nonzero denominator has absolute value at least 2^-24, above the Native threshold.",
+          "Signed-zero base with a positive denominator uses the Native +0 addition; the supported result is +0.",
+          "Reject negative denominator, nonfinite intermediate, result overflow, subnormal, and underflow of nonzero base to zero in the consumer range."
+        ],
+        "externalDependencies": [
+          "Reviewed Windows x64 SSE binary32 round-to-nearest-even with MXCSR 0x1f80; the executed leaf makes no external call.",
+          "The eligible owner/channel, resolved qualification, post-stack magnitudes and base are explicit bindings. Actual tags, prediction, provider, Tier, stack adjustment and owner/channel selection are upstream.",
+          "The separate effective ItemCooldownOverride is explicit only for the existing seconds consumer."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterGameplayEffect.uexp",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/qualifiedItemCooldown.ts",
+          "exportName": "calculateQualifiedItemCooldown",
+          "resultKey": "multiplier",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, base, record list, channel or other-operation confirmation, or any required record magnitude or qualification.",
+          "Actual equipment-derived base, attribute composition, qualification, Tier, cooldown start, first reuse and uptime remain unevaluated."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment or consumer route, multiple channels, other operation records, malformed or out-of-range inputs.",
+          "Negative final denominator, nonfinite intermediate, or multiplier outside the nonnegative finite normal-or-exact-zero binary32 range."
+        ]
+      },
+      "holdoutGroup": "D",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated Windows x64 routine from entry to XMM0 return and pre-frozen independent native holdout. Each artifact has separate authenticated consumer association and range guards; issued for a confirmed single Division-only ItemCooldownMultiplier channel."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-11-30T01:08:32Z",
+        "evaluator": [
+          {
+            "path": "src/domain/qualifiedItemCooldown.ts",
+            "sha256": "b28c31b91e8b7ca7031f16b32d976a23d588f1758358dc14ca4b9e16b88fd478"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/shadow-shifter-division-holdout.json",
+          "sha256": "f9d0dec37dd14fe88c48b446a2f3c15401e317d450842f3e0da0640175b2f2d4"
+        },
+        "oracle": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/qualified-item-cooldown-division-oracle.py",
+          "sha256": "d8c0ea8a8a3e99a9b9e30f0bc7370281da208ca935796b8b08469130d7368546"
+        },
+        "result": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/shadow-shifter-division-oracle-result.json",
+          "sha256": "8a41f4598d65c840ee2b88876dfd9c4380847831eb5ea521675503f3bee8a74f"
+        },
+        "contractReview": {
+          "path": "research/native/qualified-item-cooldown-division-adoption/shadow-shifter-division-contract-review.json",
+          "sha256": "383008e19dac978f53749c71a50a63f928ad48c7ba4eb4c892f5cddb45bc827d"
+        }
+      }
     }
   ]
 }

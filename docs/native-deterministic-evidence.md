@@ -43,6 +43,16 @@ Gong と Totem の cooldown、Shadow の保存値の実行範囲は [独立 cool
 
 実効終了、再使用、対象・命中、最終ダメージ、稼働率は別の Evidence を要する。追加した終端の計算結果は装備単位の Runtime coverage、Optimizer の採点、保存データに使用しない。
 
+## 確認済み Division による cooldown 倍率
+
+同じ製品ページで、Boots of Swiftness、Gong of Weakening、Totem of Shielding、Shadow Shifter の有効 `ItemCooldownMultiplier` を計算できる。対象は、既定経路で確認した同一所有者の単一チャネル。チャネルの基準倍率、格納順の全 Division レコード、各レコードのスタック処理後 magnitude と確定した適格性、他の演算レコードが存在しないことを入力する。確認済みの空配列と除外済みのレコードも扱う。
+
+Native は分母を1から始め、適格なレコードごとに加算と減算をそれぞれ binary32 に丸める。ゼロ分母には Native の比較分岐が1を使う。実際に到達したゼロ分母を適用条件の欠損と区別する。確認・入力の欠損は Unknown。負の分母と、非正規の非ゼロ値、オーバーフロー、ゼロへ丸められた非ゼロ商は Unsupported。
+
+同じ所有者の有効 `ItemCooldownOverride` を秒で入力すると、採用済みの通常 getter または Shadow の初回保存値を併記する。装備名や Tier から基準倍率・適格性・配列・override を解決する処理、実戦での再使用時刻は別の Evidence が必要。Tome の通常 getter は引き続き保留する。
+
+[独立 Native 照合](../research/native/qualified-item-cooldown-division-adoption/qualified-item-cooldown-division-verification.md) の事前固定入力では4装備の計44件が binary32 で一致し、適用範囲の108件も所定の状態を返した。
+
 ## 受理済み通常矢の拾得ボーナス
 
 同じ製品ページで Hunter's Armor、Guard's Armor、Archer's Armor を選び、有効な単一ボーナス通知がある既定経路の在庫を計算できる。入力は通常矢スロット1に同一弾が装着され、物理拾得の元束書き込みと直後の更新が完了した時点の矢数。ボーナス書き込み前の中間値を入力する。条件を確認できる場合に、10本加算後の現在在庫を本数で返す。

@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 16 · Eligible 14 · Promoted 14。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 20 · Eligible 18 · Promoted 18。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,10 @@ Candidate 16 · Eligible 14 · Promoted 14。各対象のcoverageはatomic bundl
 | armor.hunter-s-armor.ordinary-arrow-pickup-bonus | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/12/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/13) |
 | armor.guard-s-armor.ordinary-arrow-pickup-bonus | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/13/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/14) |
 | armor.archer-s-armor.ordinary-arrow-pickup-bonus | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/14/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/15) |
+| artifact.boots-of-swiftness.qualified-item-cooldown-division | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/15/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/16) |
+| artifact.gong-of-weakening.qualified-item-cooldown-division | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/16/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/17) |
+| artifact.totem-of-shielding.qualified-item-cooldown-division | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/17/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/18) |
+| artifact.shadow-shifter.qualified-item-cooldown-division | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/18/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/19) |
 
 ## Independent gates
 

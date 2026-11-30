@@ -14,6 +14,7 @@ import { ArmorArrowPickup } from './ArmorArrowPickup'
 import { ArtifactRuntimeSupportSection } from './ArtifactRuntimeSupport'
 import { DataCoverageSection } from './DataCoverage'
 import { DpsRegressionPanel } from './DpsRegressionPanel'
+import { QualifiedItemCooldown } from './QualifiedItemCooldown'
 import { RuntimeSupportSection } from './RuntimeSupport'
 
 const Formula = ({ children }: { children: string }) => <code className="formula">{children}</code>
@@ -90,6 +91,7 @@ export function MethodologyPage() {
       <RuntimeSupportSection />
       <ArtifactRuntimeSupportSection />
       <AdditionalArtifactNativeTiming />
+      <QualifiedItemCooldown />
       <ArmorArrowPickup />
 
       <section className="method-section">

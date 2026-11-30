@@ -313,6 +313,74 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.qualified-item-cooldown-division",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/15/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/16",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.qualified-item-cooldown-division",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/16/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/17",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.qualified-item-cooldown-division",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/17/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/18",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.qualified-item-cooldown-division",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/18/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/19",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/qualified-item-cooldown.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -749,11 +817,135 @@
         "strategy": "revert-commit",
         "note": "Revert the atomic promotion with the grant. A single claim withdrawal requires coverage, support and Product regression updates together."
       }
+    },
+    {
+      "targetId": "artifact.boots-of-swiftness.qualified-item-cooldown-division",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/15/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/qualifiedItemCooldown.ts",
+          "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+        },
+        "support-manifest": {
+          "path": "research/runtime/qualified-item-cooldown-support.json",
+          "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+        },
+        "explanation": {
+          "path": "src/views/QualifiedItemCooldown.tsx",
+          "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+        },
+        "coverage": {
+          "path": "research/runtime/qualified-item-cooldown-coverage.json",
+          "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+        },
+        "regression": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the promotion and Product grant together. A withdrawn reader also withdraws its corresponding Division grant."
+      }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.qualified-item-cooldown-division",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/16/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/qualifiedItemCooldown.ts",
+          "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+        },
+        "support-manifest": {
+          "path": "research/runtime/qualified-item-cooldown-support.json",
+          "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+        },
+        "explanation": {
+          "path": "src/views/QualifiedItemCooldown.tsx",
+          "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+        },
+        "coverage": {
+          "path": "research/runtime/qualified-item-cooldown-coverage.json",
+          "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+        },
+        "regression": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the promotion and Product grant together. A withdrawn reader also withdraws its corresponding Division grant."
+      }
+    },
+    {
+      "targetId": "artifact.totem-of-shielding.qualified-item-cooldown-division",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/17/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/qualifiedItemCooldown.ts",
+          "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+        },
+        "support-manifest": {
+          "path": "research/runtime/qualified-item-cooldown-support.json",
+          "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+        },
+        "explanation": {
+          "path": "src/views/QualifiedItemCooldown.tsx",
+          "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+        },
+        "coverage": {
+          "path": "research/runtime/qualified-item-cooldown-coverage.json",
+          "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+        },
+        "regression": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the promotion and Product grant together. A withdrawn reader also withdraws its corresponding Division grant."
+      }
+    },
+    {
+      "targetId": "artifact.shadow-shifter.qualified-item-cooldown-division",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/18/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/qualifiedItemCooldown.ts",
+          "sha256": "4924e2ce74ac662d4693244697a842032f873fa998e0c67c2d12304eb5d5059a"
+        },
+        "support-manifest": {
+          "path": "research/runtime/qualified-item-cooldown-support.json",
+          "sha256": "c5a7d323b4a881cc0fe09fd17564b79d3c9c4320d6fe19547011ebd9ffaa58e1"
+        },
+        "explanation": {
+          "path": "src/views/QualifiedItemCooldown.tsx",
+          "sha256": "1ca9bcf963956f3587b3b911ada57b59a030bb8a0c4a387760909024256d0b71"
+        },
+        "coverage": {
+          "path": "research/runtime/qualified-item-cooldown-coverage.json",
+          "sha256": "ae5e0216ec2acf90d1c0386128eee9c2db7c40bd300f9860967ffca2a9ae1151"
+        },
+        "regression": {
+          "path": "e2e/qualified-item-cooldown.spec.ts",
+          "sha256": "ac1eb1309bbf3550543c530ea4ca6f17055a015f9fe7f7a1df3629b319ccda22"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the promotion and Product grant together. A withdrawn reader also withdraws its corresponding Division grant."
+      }
     }
   ],
   "summary": {
-    "candidates": 16,
-    "eligible": 14,
-    "promoted": 14
+    "candidates": 20,
+    "eligible": 18,
+    "promoted": 18
   }
 }

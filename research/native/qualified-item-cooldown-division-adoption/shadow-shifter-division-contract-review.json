@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-11-30T01:13:41.132Z",
+  "resultSha256": "8a41f4598d65c840ee2b88876dfd9c4380847831eb5ea521675503f3bee8a74f",
+  "claims": [
+    {
+      "id": "artifact.shadow-shifter.qualified-item-cooldown-division",
+      "contractSha256": "bf48aec9f4a3f3209e814a323128d1d6edb3781f2867f88f727d1a4286ef278b"
+    }
+  ]
+}
