@@ -556,5 +556,160 @@
       "strategy": "revert-commit",
       "note": "Revert the promotion and Product grant together. A withdrawn reader also withdraws its corresponding Division grant."
     }
+  },
+  {
+    "targetId": "ranged.bow.single-projectile-custom-magnitude",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/19/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/rangedCustomMagnitude.ts",
+        "sha256": "72666830e7cea6710cb33442d176ffc667917af57b970be6a6d90a6c5a9582ee"
+      },
+      "support-manifest": {
+        "path": "research/runtime/ranged-custom-magnitude-support.json",
+        "sha256": "36c762a6c033d1a13a403b55ef315f85e17f14e475f43cb7cef8c55cd5ba76a7"
+      },
+      "explanation": {
+        "path": "src/views/RangedCustomMagnitude.tsx",
+        "sha256": "4c904cb17cf49d768b823147232985b5ff5e5daa511976530960f1f80fd06773"
+      },
+      "coverage": {
+        "path": "research/runtime/ranged-custom-magnitude-coverage.json",
+        "sha256": "6061a2c789bf5aa888abdb33f260930f2d3898a789a10a57ac2b767a6f16afc1"
+      },
+      "regression": {
+        "path": "e2e/ranged-custom-magnitude.spec.ts",
+        "sha256": "2d1bc2f49758edcdb15fca74875a6d7e3ca334fc1716f1cdf98ba366769e4b0e"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the observational Ranged scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "ranged.shortbow.single-projectile-custom-magnitude",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/20/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/rangedCustomMagnitude.ts",
+        "sha256": "72666830e7cea6710cb33442d176ffc667917af57b970be6a6d90a6c5a9582ee"
+      },
+      "support-manifest": {
+        "path": "research/runtime/ranged-custom-magnitude-support.json",
+        "sha256": "36c762a6c033d1a13a403b55ef315f85e17f14e475f43cb7cef8c55cd5ba76a7"
+      },
+      "explanation": {
+        "path": "src/views/RangedCustomMagnitude.tsx",
+        "sha256": "4c904cb17cf49d768b823147232985b5ff5e5daa511976530960f1f80fd06773"
+      },
+      "coverage": {
+        "path": "research/runtime/ranged-custom-magnitude-coverage.json",
+        "sha256": "6061a2c789bf5aa888abdb33f260930f2d3898a789a10a57ac2b767a6f16afc1"
+      },
+      "regression": {
+        "path": "e2e/ranged-custom-magnitude.spec.ts",
+        "sha256": "2d1bc2f49758edcdb15fca74875a6d7e3ca334fc1716f1cdf98ba366769e4b0e"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the observational Ranged scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "ranged.longbow.single-projectile-custom-magnitude",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/21/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/rangedCustomMagnitude.ts",
+        "sha256": "72666830e7cea6710cb33442d176ffc667917af57b970be6a6d90a6c5a9582ee"
+      },
+      "support-manifest": {
+        "path": "research/runtime/ranged-custom-magnitude-support.json",
+        "sha256": "36c762a6c033d1a13a403b55ef315f85e17f14e475f43cb7cef8c55cd5ba76a7"
+      },
+      "explanation": {
+        "path": "src/views/RangedCustomMagnitude.tsx",
+        "sha256": "4c904cb17cf49d768b823147232985b5ff5e5daa511976530960f1f80fd06773"
+      },
+      "coverage": {
+        "path": "research/runtime/ranged-custom-magnitude-coverage.json",
+        "sha256": "6061a2c789bf5aa888abdb33f260930f2d3898a789a10a57ac2b767a6f16afc1"
+      },
+      "regression": {
+        "path": "e2e/ranged-custom-magnitude.spec.ts",
+        "sha256": "2d1bc2f49758edcdb15fca74875a6d7e3ca334fc1716f1cdf98ba366769e4b0e"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the observational Ranged scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "ranged.power-bow.single-projectile-custom-magnitude",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/22/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/rangedCustomMagnitude.ts",
+        "sha256": "72666830e7cea6710cb33442d176ffc667917af57b970be6a6d90a6c5a9582ee"
+      },
+      "support-manifest": {
+        "path": "research/runtime/ranged-custom-magnitude-support.json",
+        "sha256": "36c762a6c033d1a13a403b55ef315f85e17f14e475f43cb7cef8c55cd5ba76a7"
+      },
+      "explanation": {
+        "path": "src/views/RangedCustomMagnitude.tsx",
+        "sha256": "4c904cb17cf49d768b823147232985b5ff5e5daa511976530960f1f80fd06773"
+      },
+      "coverage": {
+        "path": "research/runtime/ranged-custom-magnitude-coverage.json",
+        "sha256": "6061a2c789bf5aa888abdb33f260930f2d3898a789a10a57ac2b767a6f16afc1"
+      },
+      "regression": {
+        "path": "e2e/ranged-custom-magnitude.spec.ts",
+        "sha256": "2d1bc2f49758edcdb15fca74875a6d7e3ca334fc1716f1cdf98ba366769e4b0e"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the observational Ranged scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "ranged.heavy-crossbow.single-projectile-custom-magnitude",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/23/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/rangedCustomMagnitude.ts",
+        "sha256": "72666830e7cea6710cb33442d176ffc667917af57b970be6a6d90a6c5a9582ee"
+      },
+      "support-manifest": {
+        "path": "research/runtime/ranged-custom-magnitude-support.json",
+        "sha256": "36c762a6c033d1a13a403b55ef315f85e17f14e475f43cb7cef8c55cd5ba76a7"
+      },
+      "explanation": {
+        "path": "src/views/RangedCustomMagnitude.tsx",
+        "sha256": "4c904cb17cf49d768b823147232985b5ff5e5daa511976530960f1f80fd06773"
+      },
+      "coverage": {
+        "path": "research/runtime/ranged-custom-magnitude-coverage.json",
+        "sha256": "6061a2c789bf5aa888abdb33f260930f2d3898a789a10a57ac2b767a6f16afc1"
+      },
+      "regression": {
+        "path": "e2e/ranged-custom-magnitude.spec.ts",
+        "sha256": "2d1bc2f49758edcdb15fca74875a6d7e3ca334fc1716f1cdf98ba366769e4b0e"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the observational Ranged scoring and inventory contract is independent."
+    }
   }
 ]

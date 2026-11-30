@@ -15,6 +15,11 @@ import {
   QUALIFIED_ITEM_COOLDOWN_IDS, QUALIFIED_ITEM_COOLDOWN_SCOPE, QUALIFIED_ITEM_COOLDOWN_TERMINAL, calculateQualifiedItemCooldownNative,
 } from '../src/domain/qualifiedItemCooldown.ts'
 import { QUALIFIED_ITEM_COOLDOWN_GRANTS } from '../src/core/qualifiedItemCooldown.ts'
+import {
+  isReviewedRangedMagnitudeId, RANGED_CUSTOM_MAGNITUDE_MODES, RANGED_CUSTOM_MAGNITUDE_SCOPE,
+  RANGED_CUSTOM_MAGNITUDE_TERMINAL, calculateRangedCustomMagnitudeNative,
+} from '../src/domain/rangedCustomMagnitude.ts'
+import { RANGED_CUSTOM_MAGNITUDE_GRANTS } from '../src/core/rangedCustomMagnitude.ts'
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
   nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
@@ -28,10 +33,12 @@ const bootsModule = 'src/core/bootsNativeTiming.ts'
 const additionalModule = 'src/core/additionalArtifactNativeTiming.ts'
 const armorArrowModule = 'src/core/armorArrowPickup.ts'
 const qualifiedCooldownModule = 'src/core/qualifiedItemCooldown.ts'
+const rangedMagnitudeModule = 'src/core/rangedCustomMagnitude.ts'
 const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
 const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
 const armorArrowSupportPath = 'research/runtime/armor-arrow-pickup-support.json'
 const qualifiedCooldownSupportPath = 'research/runtime/qualified-item-cooldown-support.json'
+const rangedMagnitudeSupportPath = 'research/runtime/ranged-custom-magnitude-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
 
 interface NativeAdoptionRegistry {
@@ -185,6 +192,22 @@ function evaluateQualifiedItemCooldown(claim: NativeClaim, input: HoldoutInput):
   return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
 }
 
+function evaluateRangedMagnitude(claim: NativeClaim, input: HoldoutInput): ObservedNativeOutput {
+  const { contract } = claim
+  assert(isReviewedRangedMagnitudeId(contract.scope.rangedId) && contract.consumer.exportName === 'calculateRangedCustomMagnitude'
+    && contract.consumer.resultKey === 'signedMagnitude' && contract.output.format === 'binary32'
+    && contract.output.unit === 'damage' && contract.terminal === RANGED_CUSTOM_MAGNITUDE_TERMINAL,
+  `${claim.id}: unknown Ranged magnitude consumer or output`)
+  const fields = ['mode', 'internalPowerBits', 'provider', 'projectile', 'powerEffect', 'attributes']
+  assert.deepEqual(contract.inputs.map(({ name }) => name), fields, `${claim.id}: input names or order mismatch`)
+  assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name) || fields.includes(name)), 'Unrecognized holdout input')
+  const request = { ...contract.scope, ...input }
+  if (request.rangedId !== contract.scope.rangedId) return { state: 'unsupported' }
+  const output = calculateRangedCustomMagnitudeNative(request)
+  if (output.state !== 'known') return { state: output.state }
+  return { state: 'known', terminal: output.terminal, bits: output.bits }
+}
+
 export function requireNativeProductRegression(claim: NativeClaim, regression: ProductRegression, bundle?: PromotionBundle) {
   if (regression.status !== 'passed') {
     assert(!regression.native && !bundle, `${claim.id}: unpassed Product regression cannot carry a promotion`)
@@ -274,6 +297,18 @@ function requireQualifiedCooldownGrant(claim: NativeClaim, bundle: PromotionBund
   requireConditionalCoverage(claim, bundle, QUALIFIED_ITEM_COOLDOWN_GRANTS.map(({ claimId }) => claimId))
 }
 
+function requireRangedMagnitudeGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === rangedMagnitudeSupportPath, `${claim.id}: Ranged support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  const scope = claim.contract.scope
+  assert(support.schemaVersion === 1 && Object.entries(RANGED_CUSTOM_MAGNITUDE_SCOPE)
+    .every(([key, value]) => support[key] === value && scope[key as keyof typeof RANGED_CUSTOM_MAGNITUDE_SCOPE] === value)
+    && support.surface === claim.contract.consumer.surface
+    && RANGED_CUSTOM_MAGNITUDE_GRANTS.some((grant) => grant.id === scope.rangedId && grant.claimId === claim.id),
+  `${claim.id}: Ranged support manifest binding mismatch`)
+  requireConditionalCoverage(claim, bundle, RANGED_CUSTOM_MAGNITUDE_GRANTS.map(({ claimId }) => claimId))
+}
+
 const adapters = new Map([
   [bootsModule, { evaluate: evaluateBoots, evaluatorFiles: ['src/domain/bootsNativeTiming.ts', ...referenceFiles], requireGrant: requireBootsGrant }],
   [additionalModule, {
@@ -290,6 +325,15 @@ const adapters = new Map([
     evaluate: evaluateQualifiedItemCooldown,
     evaluatorFiles: ['src/domain/qualifiedItemCooldown.ts'],
     requireGrant: requireQualifiedCooldownGrant,
+  }],
+  [rangedMagnitudeModule, {
+    evaluate: evaluateRangedMagnitude,
+    evaluatorFiles: [
+      'src/domain/rangedCustomMagnitude.ts', 'src/domain/rangedFinalNative.ts', 'src/domain/rangedNative.ts',
+      'research/domain/ranged-final-native-model.json', 'research/domain/ranged-native-model.json',
+      'research/native/ranged-final-20261101/verification.json',
+    ],
+    requireGrant: requireRangedMagnitudeGrant,
   }],
 ])
 
@@ -326,7 +370,15 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       `${entry.id}: qualified cooldown grant requires the promoted cooldown reader`)
     return { resultKey: 'multiplier', id: entry.claimId, module: qualifiedCooldownModule, identity: entry.id, key: 'artifactId' as const }
   })
-  for (const { resultKey, id, module, identity, key } of [...activeBootsGrants, ...additionalGrants, ...armorGrants, ...qualifiedCooldownGrants]) {
+  const rangedIds = RANGED_CUSTOM_MAGNITUDE_GRANTS.map(({ id }) => id)
+  assert(new Set(rangedIds).size === rangedIds.length, 'Duplicate Ranged magnitude grant')
+  const rangedGrants = RANGED_CUSTOM_MAGNITUDE_GRANTS.map((entry) => {
+    assert(isReviewedRangedMagnitudeId(entry.id) && entry.name.trim(), 'Invalid Ranged magnitude grant')
+    assert.deepEqual(entry.modes, RANGED_CUSTOM_MAGNITUDE_MODES[entry.id], `${entry.id}: Ranged grant mode drift`)
+    return { resultKey: 'signedMagnitude', id: entry.claimId, module: rangedMagnitudeModule, identity: entry.id, key: 'rangedId' as const }
+  })
+  const grants = [...activeBootsGrants, ...additionalGrants, ...armorGrants, ...qualifiedCooldownGrants, ...rangedGrants]
+  for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
       && claim.contract.scope[key] === identity && claim.contract.consumer.module === module)
       && promotions.some((item) => item.targetId === id), `${id}: active Product grant lacks a Native promotion`)

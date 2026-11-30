@@ -1,0 +1,974 @@
+{
+  "schemaVersion": 1,
+  "rangedId": "bow",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-ranged-single-projectile-custom-magnitude",
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "startedAt": "2026-11-30T06:30:25Z",
+  "verifiedAt": "2026-11-30T06:30:25Z",
+  "holdoutFrozenAt": "2026-11-30T06:22:51Z",
+  "holdoutSha256": "1167a63aabf18b674f3dca230a7e0c86f42eeacff59782b2b1b142055cc7d359",
+  "oracleSha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+    "referenceUcrt": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+    "referenceCrtForwarder": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset": "dae14e2aadda482116821f94a8fd2577d065abb1181871810f02ec35e02750dc",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp": "c881c282b17305e742ba6ce0e4c663f743591eafc9c60e24ffcc38d28d6c15d5",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset": "76868e5d9cc842842f8a45f5b9f4012027d4cc3e90b649876cf6385da733b3a1",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp": "da74f42c2199caa98a52eff60d3ae74817cb8f52695d5d5fd39316ee46c991f6",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset": "5eb412f6940fe0164c30862faa1c432a79c561d95e81208a612ed650895b068f",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp": "f1443404e67e0669901a8fef94b8a137d28067a8d998adc1cb4f6e60ca56b472",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset": "d76b0406234db03a8ba2759358329c656d97fe310657ebacb50a66ae4663712b",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp": "cdadefb52493639c71bf00591268897c85573df496449aa648d575b3c283fe7b",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset": "68470a4cc22ff43dfef8500f10b9198ba73645654d1f82a31baacbabdc1d8248",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp": "d1e8accf6f947a292d9a542cb1a2ab6e7db3559fc223b1c3ca3ebc300c5ac305",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset": "5ffcee2d6b1ac92b8b480aa58de7e899e83526d9669c3606ffabeca6b1eb396b",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp": "eb02271dfbc78833ec01c68b704d431866d3b1b8ea09ef99798e788e4ebf9d6c",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset": "c023c3b862d6ea994cb6550f1c7aafa310fe27c06e28f07aff14fb4fd800d764",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp": "e70d8c2da591c11d20cef3d1dcfb8c04ccbe5fa1acf79cf6c8bf2fcd4b53a84d",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset": "bfc175cbda3704cc9830b0fe8d26d97d634cc5dc7eec2e4e036dcb6f07682338",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp": "7124f89c9f05ca8b4e6b4ee08d9e07c7f3f7b17e7f34e9baf5f4d48aadad9bd0",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset": "92e5ba9af4d22e3b9aedbd5a413193b1fc6b44a015b729b78ccd36c14a85b7d1",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp": "78d7f23a155b2e3b90c0000c4e4d394fe0a5512740df0fb79f2f8553ad86196c",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset": "35ed5c2cf1a851cb226d4fe0a8e81fe9a0778f0f8be95a724ac285701c13dbf8",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp": "9e301fbb386d5c7ec672771a7d1fdb44b89e6ce1f3635080fdd5bc95a1ad0e3c",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset": "2cca316b434af772010b12c82f4a8da9ac3692940e56e2d6e183cd5700f7d7bd",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset": "8be7c089f812c16deebbd764dc5834efe0a263d38faa8bf7d1539fb7b528df49",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset": "e4d022416dd50db0da7f35f396b585b9f67cf14c329227eeba24f4935a0722e7",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset": "f11bdc6d798c7cd5db2d6025d561e0c8aaf5b65f25c86cc9dfb9c1c6ee514743",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp": "e667895fe267004c58791b9e42b0abc079bdd873d1ec6f091f265eed90540bf5",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset": "f9d0be9be0a14fa6c8b7d6f8b77f3c4911e43bdf66245d5eff8c037401b39227",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset": "79da09fcadf5c385fa6677b5ff1c748a671f67808ad0481ec0fe951cf3e3138f",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp": "9798e97b83cc68734b18c38e4d87d13505c2c99720e8c1ae7a83bed1df00a70b",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset": "618d7f76032e2de9c26556545486e7691d7d1bf9ee3b585c5b377d1fc020c190",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp": "55a23b7844a30f563af7e1e3afa30a11e05cdc6c62a6e655472dcf21f6a9c65a",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset": "8d457d96ca0b9f70c2ee2cf9238c7c019528f4092519ad9eef830f08eef9dc47",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp": "3030daf3131f8e60555c9a27830cf2e4654b3091a45b19b4e7f85603ec31e9eb",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset": "90818f21c0d5b642247aa06473d17f576fe84e6a4b2a66a096027434f3eda15e",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp": "2a2d8bbe7f270806dde44b55d35a87d5715c2d9821ea041207bfc94ad4b1ab85",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset": "0623465c17404986b0024593c02586de3787152b1ca0bc45b95d5073a5160c4b",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp": "9add58f724b131496cc72574ab4626be20bcdfd48d6fd35c26ae14ab1b5a2ac4",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset": "2df3cf0aff60747ebdc05af619127bfb8f07cb4d9fbce206df38c8c75d8eddc6",
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp": "880121870e6275f0852c66304f9953058944c08bdb8bf9e2244d34204e4d619b",
+    "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset": "2c9220047c60d2b3b4fcdd439b8c602d02a4a14f03a3675b891dcc59b1fbd984",
+    "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp": "3a0e168cc5da88f721f139ec817ed08630665c3d5cffd2d52af5c2a5c9c4389c",
+    "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset": "731416c11cf17b20894d591c557c142a940d299d8f2beb9f1d85101efe702846",
+    "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp": "34a70c62a46602d49ec9761242f6f5e5053d875a8fb078d95f5d4f49fab8e520"
+  },
+  "outputs": [
+    {
+      "id": "R1-N01",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "cc91c714"
+    },
+    {
+      "id": "R1-N02",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "c588fddb"
+    },
+    {
+      "id": "R1-N03",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "cc7ec162"
+    },
+    {
+      "id": "R1-N04",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "80000000"
+    },
+    {
+      "id": "R1-N05",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "cd182bd6"
+    },
+    {
+      "id": "R1-N06",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "c6fa6a7a"
+    },
+    {
+      "id": "R1-N07",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "cc72682c"
+    },
+    {
+      "id": "R1-N08",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "00000000"
+    },
+    {
+      "id": "R1-N09",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "c7a9594f"
+    },
+    {
+      "id": "R1-N10",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "c7a95953"
+    },
+    {
+      "id": "R1-N11",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "terminal": "ranged-signed-custom-magnitude-return",
+      "bits": "80000000"
+    }
+  ],
+  "nativeExecution": [
+    {
+      "id": "R1-N01",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "48f4b2dc",
+      "nativeStackedBits": "48f4b2dc",
+      "nativeEffectiveQBits": "48f4b2dc",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "bfb606dc",
+        "sum": "c24db037",
+        "take": "c2271327",
+        "damage": "c20a588e",
+        "deal": "c29ef325",
+        "difficulty": "c2f0e55d",
+        "power": "cc6642eb",
+        "ranged": "cd0a2d4e",
+        "takeRange": "cc91c714"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "7810ffa057f68cfa7ddd2bf2dc66b7c00ed2266099936c3739193d8220664fd6"
+    },
+    {
+      "id": "R1-N02",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "40e20739",
+      "nativeStackedBits": "40e20739",
+      "nativeEffectiveQBits": "40e20738",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "bf8e3617",
+        "sum": "c24c71b1",
+        "take": "c269b221",
+        "damage": "c2d7aa16",
+        "deal": "c2ac18cc",
+        "difficulty": "c3436662",
+        "power": "c4ac85e5",
+        "ranged": "c51827f3",
+        "takeRange": "c588fddb"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "7810ffa057f68cfa7ddd2bf2dc66b7c00ed2266099936c3739193d8220664fd6"
+    },
+    {
+      "id": "R1-N03",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "48f4b2dc",
+      "nativeStackedBits": "48f4b2dc",
+      "nativeEffectiveQBits": "48f4b2dc",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "c025ab05",
+        "sum": "c2525ab0",
+        "take": "c2b6b8af",
+        "damage": "c2cd0f24",
+        "deal": "c30143f4",
+        "difficulty": "c31a0201",
+        "power": "cc933583",
+        "ranged": "cca55080",
+        "takeRange": "cc7ec162"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "7810ffa057f68cfa7ddd2bf2dc66b7c00ed2266099936c3739193d8220664fd6"
+    },
+    {
+      "id": "R1-N04",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "00000000",
+        "sum": "c2480000",
+        "take": "c3043fca",
+        "damage": "c34231fa",
+        "deal": "c3e40fc9",
+        "difficulty": "c499a080",
+        "power": "c499a080",
+        "ranged": "c543a524",
+        "takeRange": "80000000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "7ba6a91416e26e40cf223c39f71c33e5fd125dbb8bcfeef465f56582784c30e3"
+    },
+    {
+      "id": "R1-N05",
+      "mode": "charged",
+      "hitBaselineBits": "42fa0000",
+      "nativeScalarBits": "47b69e3a",
+      "nativeStackedBits": "47b69e3a",
+      "nativeEffectiveQBits": "47b69e3a",
+      "checkpoints": {
+        "signedHit": "c2fa0000",
+        "signedIncrease": "bffee414",
+        "sum": "c2fdfb90",
+        "take": "c38ad882",
+        "damage": "c41713c1",
+        "deal": "c4278bff",
+        "difficulty": "c4a49b64",
+        "power": "ccead86d",
+        "ranged": "cca1b9f6",
+        "takeRange": "cd182bd6"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "74ce22e13ab5807fda5a72caaef168a92884816184e90dee02c98f2ee417e942"
+    },
+    {
+      "id": "R1-N06",
+      "mode": "charged",
+      "hitBaselineBits": "42fa0000",
+      "nativeScalarBits": "40e20739",
+      "nativeStackedBits": "40e20739",
+      "nativeEffectiveQBits": "40e20738",
+      "checkpoints": {
+        "signedHit": "c2fa0000",
+        "signedIncrease": "bff6a419",
+        "sum": "c2fdda90",
+        "take": "c3a3410d",
+        "damage": "c43cae89",
+        "deal": "c42f8890",
+        "difficulty": "c451a970",
+        "power": "c5b91d7e",
+        "ranged": "c648fa6f",
+        "takeRange": "c6fa6a7a"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "74ce22e13ab5807fda5a72caaef168a92884816184e90dee02c98f2ee417e942"
+    },
+    {
+      "id": "R1-N07",
+      "mode": "charged",
+      "hitBaselineBits": "42fa0000",
+      "nativeScalarBits": "48f4b2dc",
+      "nativeStackedBits": "48f4b2dc",
+      "nativeEffectiveQBits": "48f4b2dc",
+      "checkpoints": {
+        "signedHit": "c2fa0000",
+        "signedIncrease": "bfdb7162",
+        "sum": "c2fd6dc6",
+        "take": "c28a1bcc",
+        "damage": "c2ad80eb",
+        "deal": "c22580e6",
+        "difficulty": "c2b7511b",
+        "power": "cc2f3962",
+        "ranged": "ccb431b3",
+        "takeRange": "cc72682c"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "74ce22e13ab5807fda5a72caaef168a92884816184e90dee02c98f2ee417e942"
+    },
+    {
+      "id": "R1-N08",
+      "mode": "charged",
+      "hitBaselineBits": "42fa0000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c2fa0000",
+        "signedIncrease": "00000000",
+        "sum": "c2fa0000",
+        "take": "c388707e",
+        "damage": "c348d21e",
+        "deal": "c3ccb372",
+        "difficulty": "c455001e",
+        "power": "c455001e",
+        "ranged": "c47def9b",
+        "takeRange": "00000000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "9efe741c5a5f3b9c24b54147ed97f0979929490f806b1bf5738764f942c2015f"
+    },
+    {
+      "id": "R1-N09",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "42a37b4d",
+      "nativeStackedBits": "42a37b4d",
+      "nativeEffectiveQBits": "42a37b4d",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "bef1b6e8",
+        "sum": "c249e36e",
+        "take": "c2b667ef",
+        "damage": "c3317685",
+        "deal": "c37a3b7d",
+        "difficulty": "c3e62b90",
+        "power": "c712fc99",
+        "ranged": "c7755633",
+        "takeRange": "c7a9594f"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "7810ffa057f68cfa7ddd2bf2dc66b7c00ed2266099936c3739193d8220664fd6"
+    },
+    {
+      "id": "R1-N10",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "42a37b51",
+      "nativeStackedBits": "42a37b51",
+      "nativeEffectiveQBits": "42a37b51",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "bef1b6e8",
+        "sum": "c249e36e",
+        "take": "c2b667ef",
+        "damage": "c3317685",
+        "deal": "c37a3b7d",
+        "difficulty": "c3e62b90",
+        "power": "c712fc9c",
+        "ranged": "c7755638",
+        "takeRange": "c7a95953"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "7810ffa057f68cfa7ddd2bf2dc66b7c00ed2266099936c3739193d8220664fd6"
+    },
+    {
+      "id": "R1-N11",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "80000000",
+        "sum": "c2480000",
+        "take": "83480000",
+        "damage": "83480000",
+        "deal": "83480000",
+        "difficulty": "83480000",
+        "power": "83480000",
+        "ranged": "83480000",
+        "takeRange": "80000000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "771744f3255d872a408e0de236058cb57164558d56bc7c916ff50c70191386ea"
+    }
+  ],
+  "nativeArithmeticGuards": [
+    {
+      "terminalBits": "ff800000",
+      "state": "unsupported",
+      "id": "R1-G28",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "80000000",
+        "sum": "c2480000",
+        "take": "c2480000",
+        "damage": "ff800000",
+        "deal": "ff800000",
+        "difficulty": "ff800000",
+        "power": "ff800000",
+        "ranged": "ff800000",
+        "takeRange": "ff800000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "771744f3255d872a408e0de236058cb57164558d56bc7c916ff50c70191386ea"
+    },
+    {
+      "terminalBits": "80032000",
+      "state": "unsupported",
+      "id": "R1-G29",
+      "mode": "uncharged",
+      "hitBaselineBits": "42480000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c2480000",
+        "signedIncrease": "80000000",
+        "sum": "c2480000",
+        "take": "83480000",
+        "damage": "80032000",
+        "deal": "80032000",
+        "difficulty": "80032000",
+        "power": "80032000",
+        "ranged": "80032000",
+        "takeRange": "80032000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "RangedAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "RangedAttackDamageMultipler",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "RangedAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeRangeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "instructionTraceSha256": "771744f3255d872a408e0de236058cb57164558d56bc7c916ff50c70191386ea"
+    }
+  ],
+  "authenticCalculationVirtualReturnRva": "0x7b04c1",
+  "provider": "sdk-22621-sse2-mxcsr-1f80",
+  "referenceProviderTableReplay": {
+    "startedAt": "2026-11-30T06:30:25Z",
+    "verifiedAt": "2026-11-30T06:30:25Z",
+    "referenceRows": 269,
+    "nativeUniqueWordsVerified": 268,
+    "wordTraceFormat": "concatenated big endian records (ItemPower, scalar, stacked modifier, effective Q)",
+    "wordTraceSha256": "3eaf3ae6952623a35fa1007d01f9aa2ff071a497423905b15f57108df598aaff"
+  }
+}

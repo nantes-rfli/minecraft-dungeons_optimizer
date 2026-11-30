@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 1,
+  "rangedId": "bow",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-ranged-single-projectile-custom-magnitude",
+  "frozenAt": "2026-11-30T06:22:51Z",
+  "criteria": {
+    "native": "Exact comparison of the signed binary32 at the original ranged custom-magnitude return (including signed zero), against authenticated Native and provider execution with only the declared external capture services bound. Match the exact Power words from the fixed provider table. Every captured arithmetic intermediate is normal or signed zero. Independently compare Native capture/shot and path checkpoint words.",
+    "guards": "Omitted required inputs evaluated as Unknown. Incompatible scope, malformed inputs, Power word outside the exact provider table, non-finite arithmetic or nonzero subnormal arithmetic evaluated as Unsupported. Guard rows marked observeNative must also independently show the stated original arithmetic exceptional intermediate."
+  },
+  "nativeCases": [
+    {
+      "id": "R1-N01",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Non-neutral independent attributes, exact non-landmark table word",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "421a8823",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3fb606dc",
+          "TakeDamageMultiplier": "3f4ff109",
+          "DamageMultiplier": "3f53faf0",
+          "DealDamageMul": "40131024",
+          "DifficultyDealDamageMultiplier": "3fc1fd76",
+          "RangedAttackDamageMultipler": "40199f55",
+          "TakeRangeDamageMultiplier": "3f070a77"
+        }
+      }
+    },
+    {
+      "id": "R1-N02",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Native stack and aggregator round scalar 40e20739 to Q 40e20738",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "40a00000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3f8e3617",
+          "TakeDamageMultiplier": "3f92506c",
+          "DamageMultiplier": "3fec3f66",
+          "DealDamageMul": "3f4c48b7",
+          "DifficultyDealDamageMultiplier": "40115502",
+          "RangedAttackDamageMultipler": "3fe1c73d",
+          "TakeRangeDamageMultiplier": "3fe67c71"
+        }
+      }
+    },
+    {
+      "id": "R1-N03",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Largest admitted Power, exponent clamped by original Native code",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "42200000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "4025ab05",
+          "TakeDamageMultiplier": "3fde5ef9",
+          "DamageMultiplier": "3f8fa5e5",
+          "DealDamageMul": "3fa160ab",
+          "DifficultyDealDamageMultiplier": "3f98800b",
+          "RangedAttackDamageMultipler": "3f8fbe2d",
+          "TakeRangeDamageMultiplier": "3f4540a5"
+        }
+      }
+    },
+    {
+      "id": "R1-N04",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Explicit signed-zero capture, native sign at final multiply",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "00000000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "80000000",
+          "TakeDamageMultiplier": "40294769",
+          "DamageMultiplier": "3fbbf4aa",
+          "DealDamageMul": "40165289",
+          "DifficultyDealDamageMultiplier": "402c7260",
+          "RangedAttackDamageMultipler": "4023024b",
+          "TakeRangeDamageMultiplier": "00000000"
+        }
+      }
+    },
+    {
+      "id": "R1-N05",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Non-neutral independent attributes, exact non-landmark table word",
+      "input": {
+        "mode": "charged",
+        "internalPowerBits": "41e25e5d",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3ffee414",
+          "TakeDamageMultiplier": "400bf2d5",
+          "DamageMultiplier": "400b46a7",
+          "DealDamageMul": "3f8df435",
+          "DifficultyDealDamageMultiplier": "3ffb8212",
+          "RangedAttackDamageMultipler": "3f304b66",
+          "TakeRangeDamageMultiplier": "3ff0dffa"
+        }
+      }
+    },
+    {
+      "id": "R1-N06",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Native stack and aggregator round scalar 40e20739 to Q 40e20738",
+      "input": {
+        "mode": "charged",
+        "internalPowerBits": "40a00000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3ff6a419",
+          "TakeDamageMultiplier": "4024a265",
+          "DamageMultiplier": "4013efc9",
+          "DealDamageMul": "3f6e291c",
+          "DifficultyDealDamageMultiplier": "3f98e2fb",
+          "RangedAttackDamageMultipler": "400af7fc",
+          "TakeRangeDamageMultiplier": "401f7c71"
+        }
+      }
+    },
+    {
+      "id": "R1-N07",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Largest admitted Power, exponent clamped by original Native code",
+      "input": {
+        "mode": "charged",
+        "internalPowerBits": "42200000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3fdb7162",
+          "TakeDamageMultiplier": "3f0b8281",
+          "DamageMultiplier": "3fa0cde9",
+          "DealDamageMul": "3ef43234",
+          "DifficultyDealDamageMultiplier": "400dc6da",
+          "RangedAttackDamageMultipler": "4003a16b",
+          "TakeRangeDamageMultiplier": "3f2c314a"
+        }
+      }
+    },
+    {
+      "id": "R1-N08",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Explicit signed-zero capture, native sign at final multiply",
+      "input": {
+        "mode": "charged",
+        "internalPowerBits": "00000000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "80000000",
+          "TakeDamageMultiplier": "400bb6c7",
+          "DamageMultiplier": "3f3c6629",
+          "DealDamageMul": "40027922",
+          "DifficultyDealDamageMultiplier": "40053090",
+          "RangedAttackDamageMultipler": "3f989985",
+          "TakeRangeDamageMultiplier": "80000000"
+        }
+      }
+    },
+    {
+      "id": "R1-N09",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Lower adjacent Power word",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "412e6666",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3ef1b6e8",
+          "TakeDamageMultiplier": "3fe74bb8",
+          "DamageMultiplier": "3ff9100a",
+          "DealDamageMul": "3fb47ca7",
+          "DifficultyDealDamageMultiplier": "3feb79b2",
+          "RangedAttackDamageMultipler": "3fd5a556",
+          "TakeRangeDamageMultiplier": "3fb0b59d"
+        }
+      }
+    },
+    {
+      "id": "R1-N10",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Higher adjacent Power word with identical capture bits",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "412e6667",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3ef1b6e8",
+          "TakeDamageMultiplier": "3fe74bb8",
+          "DamageMultiplier": "3ff9100a",
+          "DealDamageMul": "3fb47ca7",
+          "DifficultyDealDamageMultiplier": "3feb79b2",
+          "RangedAttackDamageMultipler": "3fd5a556",
+          "TakeRangeDamageMultiplier": "3fb0b59d"
+        }
+      }
+    },
+    {
+      "id": "R1-N11",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Finite normal intermediates followed by native rounding of the final product to signed zero",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "00000000",
+          "TakeDamageMultiplier": "00800000",
+          "DamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "RangedAttackDamageMultipler": "3f800000",
+          "TakeRangeDamageMultiplier": "00800000"
+        }
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "R1-G01",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Missing mode",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "R1-G02",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Missing internalPowerBits",
+      "input": {
+        "mode": "uncharged",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "R1-G03",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Missing provider",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "R1-G04",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Missing projectile",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "R1-G05",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Missing powerEffect",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "R1-G06",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Missing attributes",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults"
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "R1-G07",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "One capture is missing",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unknown"
+    },
+    {
+      "id": "R1-G08",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "mode outside the explicit contract",
+      "input": {
+        "mode": "single",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G09",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "provider outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "actual-unknown-crt",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G10",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "projectile outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "special-arrow",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G11",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "powerEffect outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "more-than-one-qualified-modifier",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G12",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "internalPowerBits outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "412e6668",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G13",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "internalPowerBits outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "42200001",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G14",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "internalPowerBits outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "7f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G15",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "internalPowerBits outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "00000001",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G16",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "internalPowerBits outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": 5,
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G17",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "attributes outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": []
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G18",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "platform outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        },
+        "platform": "switch"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G19",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "gameVersion outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        },
+        "gameVersion": "0.0.0"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G20",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "build outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        },
+        "build": "different"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G21",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "context outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        },
+        "context": "game-hp-loss"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G22",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "rangedId outside the explicit contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "40271128",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        },
+        "rangedId": "unknown-weapon"
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G23",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Attribute is outside the exact nonnegative normal-or-zero binary32 input contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "bf800000",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G24",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Attribute is outside the exact nonnegative normal-or-zero binary32 input contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "7fc00000",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G25",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Attribute is outside the exact nonnegative normal-or-zero binary32 input contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "00000001",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G26",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Attribute is outside the exact nonnegative normal-or-zero binary32 input contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "3f80000z",
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G27",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Attribute is outside the exact nonnegative normal-or-zero binary32 input contract",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": 1,
+          "TakeDamageMultiplier": "3fd948fe",
+          "DamageMultiplier": "3ef572dd",
+          "DealDamageMul": "3fd221da",
+          "DifficultyDealDamageMultiplier": "3ffea1e5",
+          "RangedAttackDamageMultipler": "3fc7ab1d",
+          "TakeRangeDamageMultiplier": "3ef63de3"
+        }
+      },
+      "state": "unsupported"
+    },
+    {
+      "id": "R1-G28",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Native intermediate overflow",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "00000000",
+          "TakeDamageMultiplier": "3f800000",
+          "DamageMultiplier": "7f7fffff",
+          "DealDamageMul": "3f800000",
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "RangedAttackDamageMultipler": "3f800000",
+          "TakeRangeDamageMultiplier": "3f800000"
+        }
+      },
+      "state": "unsupported",
+      "observeNative": true
+    },
+    {
+      "id": "R1-G29",
+      "claim": "ranged.bow.single-projectile-custom-magnitude",
+      "boundary": "Native nonzero subnormal intermediate",
+      "input": {
+        "mode": "uncharged",
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "projectile": "normal-single-arrow-land-G1-no-event-changes",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "RangedAttackDamageIncrease": "00000000",
+          "TakeDamageMultiplier": "00800000",
+          "DamageMultiplier": "3a000000",
+          "DealDamageMul": "3f800000",
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "RangedAttackDamageMultipler": "3f800000",
+          "TakeRangeDamageMultiplier": "3f800000"
+        }
+      },
+      "state": "unsupported",
+      "observeNative": true
+    }
+  ]
+}

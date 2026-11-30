@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "reviewedAt": "2026-11-30T06:30:59.639Z",
+  "resultSha256": "a1db678b9ed94d59cd10efdb2cd010f65628ae3dca358281b810de206f02010c",
+  "claims": [
+    {
+      "id": "ranged.shortbow.single-projectile-custom-magnitude",
+      "contractSha256": "aa7023560fa36eadc302ef121bbd5505614d1fb21c4df4d9e94aed94645a5a0b"
+    }
+  ]
+}
