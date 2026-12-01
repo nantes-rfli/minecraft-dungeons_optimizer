@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 1,
+  "meleeId": "soul-knife",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-soul-knife-ordinary-primary-lunge",
+  "frozenAt": "2026-12-01T13:09:52Z",
+  "criteria": {
+    "native": "The original ordinary primary Lunge and Melee custom calculation produce the exact signed binary32 at original return RVA 0x7b04c1. Effective capture and SDK/FP scope are explicit. Eternal must execute the original no-proc branch and preserve the word. Match independent binary32 arithmetic at the actual ordered checkpoints, including the signed-zero words.",
+    "guards": "Omitted required fields are Unknown. Invalid scope, input, unknown exact Power key or nonzero subnormal/nonfinite arithmetic are Unsupported. The marked diagnostic rows also execute original Native arithmetic."
+  },
+  "nativeCases": [
+    {
+      "id": "M1-N01",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41802de6",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3fe1a819",
+          "DamageMultiplier": "4032dd81",
+          "DealDamageMul": "3fb1b687",
+          "DifficultyDealDamageMultiplier": "3fc55e76",
+          "MeleeAttackDamageMultiplier": "4016cfc1",
+          "MeleeAttackDamageIncrease": "4018dad4",
+          "TakeMeleeDamageMultiplier": "3ff60f7f"
+        }
+      },
+      "boundary": "Fresh nonneutral captures, exact non-landmark reference Power"
+    },
+    {
+      "id": "M1-N02",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "4216e062",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3fd85f85",
+          "DamageMultiplier": "3f03a103",
+          "DealDamageMul": "402fe4e7",
+          "DifficultyDealDamageMultiplier": "404ee92a",
+          "MeleeAttackDamageMultiplier": "3fa7560b",
+          "MeleeAttackDamageIncrease": "40464b16",
+          "TakeMeleeDamageMultiplier": "4025e749"
+        }
+      },
+      "boundary": "Fresh nonneutral captures, exact non-landmark reference Power"
+    },
+    {
+      "id": "M1-N03",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41507797",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "40495aee",
+          "DamageMultiplier": "3f1893c4",
+          "DealDamageMul": "3f8a7d12",
+          "DifficultyDealDamageMultiplier": "400f9ba2",
+          "MeleeAttackDamageMultiplier": "3eed799a",
+          "MeleeAttackDamageIncrease": "3fd8353a",
+          "TakeMeleeDamageMultiplier": "3fcd332d"
+        }
+      },
+      "boundary": "Fresh nonneutral captures, exact non-landmark reference Power"
+    },
+    {
+      "id": "M1-N04",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "40a00000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "4044a8a5",
+          "DamageMultiplier": "404a9e4f",
+          "DealDamageMul": "402e4f92",
+          "DifficultyDealDamageMultiplier": "3f5e7d99",
+          "MeleeAttackDamageMultiplier": "40037c62",
+          "MeleeAttackDamageIncrease": "3e862ed5",
+          "TakeMeleeDamageMultiplier": "3f654a5d"
+        }
+      },
+      "boundary": "Effective Power Q differs by one ULP from native custom scalar"
+    },
+    {
+      "id": "M1-N05",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "42200000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3fbaaefb",
+          "DamageMultiplier": "40322779",
+          "DealDamageMul": "40177b48",
+          "DifficultyDealDamageMultiplier": "3ff26afe",
+          "MeleeAttackDamageMultiplier": "401560e0",
+          "MeleeAttackDamageIncrease": "404f049f",
+          "TakeMeleeDamageMultiplier": "404c6c9e"
+        }
+      },
+      "boundary": "Upper supported input, genuine clamp and provider execution"
+    },
+    {
+      "id": "M1-N06",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "412e6666",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3fe6f649",
+          "DamageMultiplier": "40477ce9",
+          "DealDamageMul": "4042bfac",
+          "DifficultyDealDamageMultiplier": "404b1a0e",
+          "MeleeAttackDamageMultiplier": "3fa39e64",
+          "MeleeAttackDamageIncrease": "3fda5ecf",
+          "TakeMeleeDamageMultiplier": "3fa1d08c"
+        }
+      },
+      "boundary": "Adjacent supported Power words with identical effective captures"
+    },
+    {
+      "id": "M1-N07",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "412e6667",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3fe6f649",
+          "DamageMultiplier": "40477ce9",
+          "DealDamageMul": "4042bfac",
+          "DifficultyDealDamageMultiplier": "404b1a0e",
+          "MeleeAttackDamageMultiplier": "3fa39e64",
+          "MeleeAttackDamageIncrease": "3fda5ecf",
+          "TakeMeleeDamageMultiplier": "3fa1d08c"
+        }
+      },
+      "boundary": "Adjacent supported Power words with identical effective captures"
+    },
+    {
+      "id": "M1-N08",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "00000000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3ef892ab",
+          "DamageMultiplier": "3ff7e93a",
+          "DealDamageMul": "40073bcc",
+          "DifficultyDealDamageMultiplier": "404255ee",
+          "MeleeAttackDamageMultiplier": "4014efaa",
+          "MeleeAttackDamageIncrease": "3ffe238e",
+          "TakeMeleeDamageMultiplier": "00000000"
+        }
+      },
+      "boundary": "Explicit signed-zero capture, signed result set by last multiply"
+    },
+    {
+      "id": "M1-N09",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "00000000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3fdd81e7",
+          "DamageMultiplier": "403cdd4a",
+          "DealDamageMul": "403bf4d4",
+          "DifficultyDealDamageMultiplier": "40007a86",
+          "MeleeAttackDamageMultiplier": "400a7f17",
+          "MeleeAttackDamageIncrease": "3fd60764",
+          "TakeMeleeDamageMultiplier": "80000000"
+        }
+      },
+      "boundary": "Explicit signed-zero capture, signed result set by last multiply"
+    },
+    {
+      "id": "M1-N10",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "00800000",
+          "DamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "TakeMeleeDamageMultiplier": "00800000"
+        }
+      },
+      "boundary": "Normal intermediates and genuine final rounding to negative zero"
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "M1-G01",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unknown",
+      "boundary": "Missing internalPowerBits"
+    },
+    {
+      "id": "M1-G02",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unknown",
+      "boundary": "Missing provider"
+    },
+    {
+      "id": "M1-G03",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unknown",
+      "boundary": "Missing attack"
+    },
+    {
+      "id": "M1-G04",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unknown",
+      "boundary": "Missing powerEffect"
+    },
+    {
+      "id": "M1-G05",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults"
+      },
+      "state": "unknown",
+      "boundary": "Missing attributes"
+    },
+    {
+      "id": "M1-G06",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unknown",
+      "boundary": "Missing effective capture"
+    },
+    {
+      "id": "M1-G07",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "412e6668",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported internalPowerBits binding"
+    },
+    {
+      "id": "M1-G08",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": 21,
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported internalPowerBits binding"
+    },
+    {
+      "id": "M1-G09",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "7f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported internalPowerBits binding"
+    },
+    {
+      "id": "M1-G10",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "00000001",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported internalPowerBits binding"
+    },
+    {
+      "id": "M1-G11",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "42200001",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported internalPowerBits binding"
+    },
+    {
+      "id": "M1-G12",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "host-math",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported provider binding"
+    },
+    {
+      "id": "M1-G13",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "primary-attack-unconfirmed-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported attack binding"
+    },
+    {
+      "id": "M1-G14",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-siphon-proc",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported attack binding"
+    },
+    {
+      "id": "M1-G15",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "splash-or-extra-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported attack binding"
+    },
+    {
+      "id": "M1-G16",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "multiple-qualified-effects",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported powerEffect binding"
+    },
+    {
+      "id": "M1-G17",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": []
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported attributes binding"
+    },
+    {
+      "id": "M1-G18",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        },
+        "gameVersion": "0.0.0"
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported gameVersion binding"
+    },
+    {
+      "id": "M1-G19",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        },
+        "build": "different"
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported build binding"
+    },
+    {
+      "id": "M1-G20",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        },
+        "platform": "switch"
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported platform binding"
+    },
+    {
+      "id": "M1-G21",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        },
+        "context": "optimizer-actual-hp"
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported context binding"
+    },
+    {
+      "id": "M1-G22",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "403a1154",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        },
+        "meleeId": "truthseeker"
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported meleeId binding"
+    },
+    {
+      "id": "M1-G23",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "bf800000",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Capture is not a supported exact word"
+    },
+    {
+      "id": "M1-G24",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "7fc00000",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Capture is not a supported exact word"
+    },
+    {
+      "id": "M1-G25",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "00000001",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Capture is not a supported exact word"
+    },
+    {
+      "id": "M1-G26",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "ffffffff",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Capture is not a supported exact word"
+    },
+    {
+      "id": "M1-G27",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41300000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "404b4856",
+          "DamageMultiplier": "3e88a292",
+          "DealDamageMul": "40198aa4",
+          "DifficultyDealDamageMultiplier": "3f25c896",
+          "MeleeAttackDamageMultiplier": "bad",
+          "MeleeAttackDamageIncrease": "40452e9c",
+          "TakeMeleeDamageMultiplier": "3f21b2df"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Capture is not a supported exact word"
+    },
+    {
+      "id": "M1-G28",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "3f800000",
+          "DamageMultiplier": "7f7fffff",
+          "DealDamageMul": "3f800000",
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "Native multiplication overflow",
+      "observeNative": "overflow"
+    },
+    {
+      "id": "M1-G29",
+      "claim": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-no-damage-rewrite",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "TakeDamageMultiplier": "00800000",
+          "DamageMultiplier": "3a000000",
+          "DealDamageMul": "3f800000",
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        }
+      },
+      "state": "unsupported",
+      "boundary": "A nonzero subnormal arithmetic intermediate",
+      "observeNative": "subnormal"
+    }
+  ]
+}

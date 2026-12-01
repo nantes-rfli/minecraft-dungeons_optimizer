@@ -704,6 +704,66 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/38/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/39",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/melee-primary-lunge.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/39/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/40",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/melee-primary-lunge.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/40/decision",
+      "outcome": "held",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "unknown",
+      "blockers": [
+        "missing-committed-tier1-normal-player-callback-independent-path",
+        "missing-effective-same-target-health-max-health-and-committed-rewrite-holdout"
+      ],
+      "regression": "not-run",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/41",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": null,
+      "eligibility": {
+        "status": "ineligible",
+        "reasons": [
+          "adoption-held",
+          "value-unknown",
+          "regression-not-run",
+          "blocker:missing-committed-tier1-normal-player-callback-independent-path",
+          "blocker:missing-effective-same-target-health-max-health-and-committed-rewrite-holdout"
+        ]
+      }
     }
   ],
   "promotions": [
@@ -1853,11 +1913,73 @@
         "strategy": "revert-commit",
         "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
       }
+    },
+    {
+      "targetId": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/38/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/meleePrimaryLunge.ts",
+          "sha256": "56fcf61abd9293d8ac042460776fcc082a38304081b087cfb0ea6a7d13f686f1"
+        },
+        "support-manifest": {
+          "path": "research/runtime/melee-primary-lunge-support.json",
+          "sha256": "18d810df9ef3e5831a4041c50ca30e1de3fb150996680ec1e0e6ab881f6f9703"
+        },
+        "explanation": {
+          "path": "src/views/MeleePrimaryLunge.tsx",
+          "sha256": "46608538432a33aa48c4c8c52186f0472cd24c7effcede174f6bd65905d96d52"
+        },
+        "coverage": {
+          "path": "research/runtime/melee-primary-lunge-coverage.json",
+          "sha256": "843106ec717e8c41c1b1aeb22a96c48fbd36a1de934060e4721196c7dcc9ee4c"
+        },
+        "regression": {
+          "path": "e2e/melee-primary-lunge.spec.ts",
+          "sha256": "9625f3d7059e2f4a62e982837982ceef1c605200994e5fff777d2427d550d211"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the support grant and its bundle together; the Melee catalogue, scores and inventory observation use their existing contract."
+      }
+    },
+    {
+      "targetId": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/39/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/meleePrimaryLunge.ts",
+          "sha256": "56fcf61abd9293d8ac042460776fcc082a38304081b087cfb0ea6a7d13f686f1"
+        },
+        "support-manifest": {
+          "path": "research/runtime/melee-primary-lunge-support.json",
+          "sha256": "18d810df9ef3e5831a4041c50ca30e1de3fb150996680ec1e0e6ab881f6f9703"
+        },
+        "explanation": {
+          "path": "src/views/MeleePrimaryLunge.tsx",
+          "sha256": "46608538432a33aa48c4c8c52186f0472cd24c7effcede174f6bd65905d96d52"
+        },
+        "coverage": {
+          "path": "research/runtime/melee-primary-lunge-coverage.json",
+          "sha256": "843106ec717e8c41c1b1aeb22a96c48fbd36a1de934060e4721196c7dcc9ee4c"
+        },
+        "regression": {
+          "path": "e2e/melee-primary-lunge.spec.ts",
+          "sha256": "9625f3d7059e2f4a62e982837982ceef1c605200994e5fff777d2427d550d211"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the support grant and its bundle together; the Melee catalogue, scores and inventory observation use their existing contract."
+      }
     }
   ],
   "summary": {
-    "candidates": 39,
-    "eligible": 37,
-    "promoted": 37
+    "candidates": 42,
+    "eligible": 39,
+    "promoted": 39
   }
 }

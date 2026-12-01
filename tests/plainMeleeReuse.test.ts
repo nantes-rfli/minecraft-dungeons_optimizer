@@ -40,7 +40,10 @@ describe('source-bound single-target plain melee population', () => {
     expect(approvals.approvals.map((entry) => entry.targetId)).toEqual([...PLAIN_MELEE_IDS])
     for (const id of PLAIN_MELEE_IDS) expect(plainMeleeReuseIsEligible(id)).toBe(true)
     for (const id of ['diamond-pickaxe', 'frost-scythe', 'cursed-axe', 'vine-whip']) expect(plainMeleeReuseIsEligible(id)).toBe(false)
-    expect(promotion.promotions.some(({ targetId }) => PLAIN_MELEE_IDS.some((id) => targetId.split('.').includes(id)))).toBe(false)
+    expect(promotion.promotions
+      .map(({ targetId }) => targetId)
+      .filter((targetId) => PLAIN_MELEE_IDS.some((id) => targetId.split('.').includes(id))))
+      .toEqual(['melee.soul-knife.ordinary-primary-lunge-custom-magnitude'])
   })
 
   it.each(PLAIN_MELEE_IDS)('evaluates and optimizes %s using own base timing, never the Speed rating', (id) => {

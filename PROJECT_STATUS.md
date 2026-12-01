@@ -31,7 +31,7 @@ Raw factsをApplicationが安全に扱える装備・値・関係の意味へ変
 
 RangedはMelee / Armor / Artifactと同型のruntime-support manifestではなく、current structured runtime definitionsで管理しています。Bow / Shortbow / Purple Storm / Longbow / Power Bow / Elite Power Bow / Phantom Bow / Heavy Crossbow / Rapid Crossbow / Crossbow / Azure SeekerはLimitedです。入力境界: 1.17.0.0の通常矢1本のダメージと完全な発射周期を利用者が入力。固定パワー I 対象は固定効果込みのダメージ、固定「速射 I」対象は固定効果込みの完全発射周期を現在の装備Powerで記録。実測の独立検証は未完了。Powerからdamageを生成しない。 Ranged Enchantmentは Power / Critical Hit / Unchanting のLimited定義だけを評価対象にします。未対応境界: 複数矢・貫通・跳弾・爆発・DoT・特殊矢・Soul・対応範囲外の固有効果はResearch-only。未確認の組合せはreject。
 
-Melee / Armor / Artifactのruntime support manifestでは、Melee enchantmentは Full 19 / Limited 9 / Research-only 5（population 33）、Armorは Limited 13 / Research-only 60（population 73）、Artifactは Full 2 / Limited 1 / Research-only 42（population 45）です。Rangedとは母集団と管理形式が異なるため、これらのpopulationへ単純合算しません。runtime promotion pipelineは candidate 39、eligible 37、promoted 37 で、採用gateを満たさない値を自動昇格させません。
+Melee / Armor / Artifactのruntime support manifestでは、Melee enchantmentは Full 19 / Limited 9 / Research-only 5（population 33）、Armorは Limited 13 / Research-only 60（population 73）、Artifactは Full 2 / Limited 1 / Research-only 42（population 45）です。Rangedとは母集団と管理形式が異なるため、これらのpopulationへ単純合算しません。runtime promotion pipelineは candidate 42、eligible 39、promoted 39 で、採用gateを満たさない値を自動昇格させません。
 
 ## Current Focus
 
@@ -51,7 +51,7 @@ Formal breadthだけを独立目的にせず、既存DomainのApplication利用�
 | Formal Value | 62 domains | configured valueをsource-backedに保持できる範囲。effective behaviorとは別 |
 | Formal Relation | 147 source domains / 228 records | serialized relationを追跡できる範囲。relation存在だけではruntime effectを証明しない |
 | Ranged runtime | Bow / Shortbow / Purple Storm / Longbow / Power Bow / Elite Power Bow / Phantom Bow / Heavy Crossbow / Rapid Crossbow / Crossbow / Azure Seeker: Limited observed-input / Enchant Power / Critical Hit / Unchanting: Limited | 利用者観測に依存し、Power fallbackなし。特殊projectile・固有効果・未検証interactionはResearch-only |
-| Runtime promotion | 39 candidate / 37 eligible / 37 promoted | Domain/Evidenceからruntimeへ進める対象はgateを通過したものだけ |
+| Runtime promotion | 42 candidate / 39 eligible / 39 promoted | Domain/Evidenceからruntimeへ進める対象はgateを通過したものだけ |
 
 ## Current Blockers
 

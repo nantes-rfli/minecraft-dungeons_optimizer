@@ -16,6 +16,7 @@ import { ArmorMaxHealth } from './ArmorMaxHealth'
 import { ArtifactRuntimeSupportSection } from './ArtifactRuntimeSupport'
 import { DataCoverageSection } from './DataCoverage'
 import { DpsRegressionPanel } from './DpsRegressionPanel'
+import { MeleePrimaryLunge } from './MeleePrimaryLunge'
 import { QualifiedItemCooldown } from './QualifiedItemCooldown'
 import { RangedCustomMagnitude } from './RangedCustomMagnitude'
 import { RuntimeSupportSection } from './RuntimeSupport'
@@ -99,6 +100,7 @@ export function MethodologyPage() {
       <ArmorDodgeRecharge />
       <ArmorMaxHealth />
       <RangedCustomMagnitude />
+      <MeleePrimaryLunge />
 
       <section className="method-section">
         <p className="section-label">CALCULATION FLOW</p>

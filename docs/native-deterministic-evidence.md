@@ -90,3 +90,13 @@ Native は分母を1から始め、適格なレコードごとに加算と減算
 返す値は Health 適用前の符号付き custom magnitude。既知の0はビット列の符号とともに表示する。欠損は Unknown、未収録の Power、別条件、不正な入力や非ゼロの非正規中間値は Unsupported。実際にロードされた CRT、対象の被弾適用・HP 減少、発射周期・DPS には別の Evidence が必要。Optimizer の観測値や保存契約はこの結果を使用しない。[参照計算と既存観測の境界](./ranged-final-native-integration.md)
 
 独立検証では、単発計算の事前固定51件、適用範囲145件、SDK の内部 Power 268ビット列を照合した。公式 PAK 内の Cooked 46ファイルと、Microsoft 参照 SDK の2ファイルを個別に認証した。[独立 Native 照合](../research/native/ranged-custom-magnitude-adoption/ranged-magnitude-verification.md)
+
+## 近接武器の条件付き一次 Lunge damage
+
+Soul Knife と Eternal Knife の通常 Lunge が受理された一次対象1体に届く場合、Health 適用前の符号付き custom magnitude を計算できる。ガード、クリティカル、範囲・追加命中、イベントによる命中値の書き換えがないことを確認する。Eternal Knife は固定 Soul Siphon I が発動しなかった経路に限る。内部 ItemPower は、遠隔の参照 CRT と同じ SDK・SSE2・MXCSR で照合した268種類のビット列から指定する。既定の Power 効果の単一チャネル・単一スタック・適格 modifier 1件と、確認済みの有効属性7件を用いる。
+
+明示した符号付きゼロは、終端ビットとともに表示する。入力や経路の確認が欠けていれば Unknown、未収録 Power、別の経路や不正な値は Unsupported。実際の HP 減少、ソウル獲得量、攻撃周期、DPS には別の Evidence が必要。
+
+Truthseeker は固定 Committed I が命中値を同じキーに書き戻すため保留する。通常プレイヤーでの Tier I の取得、対象の有効 Health と MaxHealth、同じ書き込みキーから後段へ渡る値の独立照合が必要。
+
+[独立 Native 照合](../research/native/melee-soul-knife-adoption/melee-primary-lunge-verification.md) では、2武器の事前固定20件で返却ビットが一致した。適用範囲58件と Native 算術の範囲外4件、参照 Power 268種類を照合した。

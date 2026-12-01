@@ -10,9 +10,10 @@ interface NativeBuildScope {
 }
 
 export type NativeScope = NativeBuildScope & (
-  | { readonly artifactId: string; readonly armorId?: never; readonly rangedId?: never }
-  | { readonly armorId: string; readonly artifactId?: never; readonly rangedId?: never }
-  | { readonly rangedId: string; readonly artifactId?: never; readonly armorId?: never }
+  | { readonly artifactId: string; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never }
+  | { readonly armorId: string; readonly artifactId?: never; readonly rangedId?: never; readonly meleeId?: never }
+  | { readonly rangedId: string; readonly artifactId?: never; readonly armorId?: never; readonly meleeId?: never }
+  | { readonly meleeId: string; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never }
 )
 
 export interface NativeContract {
@@ -81,6 +82,7 @@ export interface NativeResult {
   readonly artifactId?: string
   readonly armorId?: string
   readonly rangedId?: string
+  readonly meleeId?: string
   readonly gameVersion: string
   readonly build: string
   readonly platform: string
@@ -124,7 +126,8 @@ function sameRelease(expected: ReleaseScope, actual: ReleaseScope) {
 
 function sameScope(expected: NativeScope, actual: NativeScope) {
   return sameRelease(expected, actual) && expected.artifactId === actual.artifactId
-    && expected.armorId === actual.armorId && expected.rangedId === actual.rangedId && expected.context === actual.context
+    && expected.armorId === actual.armorId && expected.rangedId === actual.rangedId
+    && expected.meleeId === actual.meleeId && expected.context === actual.context
 }
 
 export function requireConsistentBuildSources(builds: readonly BuildEvidence[]) {
@@ -147,7 +150,7 @@ export function requireNativeContract(claim: NativeClaim, sources: BuildEvidence
   const contract = claim.contract
   assert(claim.kind === 'deterministic-native' && /^[a-z0-9]+(?:[.-][a-z0-9]+)+$/.test(claim.id) && text(claim.buildSource), 'Invalid Native claim ID, kind or source reference')
   assert(Object.values(contract.scope).length === 5 && Object.values(contract.scope).every(text) && sameRelease(contract.scope, sources), `${claim.id}: source build mismatch`)
-  assert([contract.scope.artifactId, contract.scope.armorId, contract.scope.rangedId].filter(text).length === 1,
+  assert([contract.scope.artifactId, contract.scope.armorId, contract.scope.rangedId, contract.scope.meleeId].filter(text).length === 1,
     `${claim.id}: one equipment identity is required`)
   assert(contract.inputs.length && entries(contract.inputs.map((input) => input.name))
     && contract.inputs.every((input) => [input.format, input.unit, input.range].every(text)), `${claim.id}: incomplete input contract`)
@@ -206,6 +209,7 @@ export function verifyNativeHoldout(
     && (result.artifactId === undefined || result.artifactId === claim.contract.scope.artifactId)
     && (result.armorId === undefined || result.armorId === claim.contract.scope.armorId)
     && result.rangedId === claim.contract.scope.rangedId
+    && result.meleeId === claim.contract.scope.meleeId
     && claim.contract.scope.context === result.context, `${claim.id}: holdout or oracle scope mismatch`)
   const digests = Object.entries(result.sourceSha256)
     .flatMap(([id, digest]) => typeof digest === 'string' ? [[id, digest] as const] : Object.entries(digest))

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "reviewedAt": "2026-12-01T23:31:31.777Z",
+  "resultSha256": "85091743b9dbea4988fe878c51aa7d08156e48851563d41ce7a632a734b6a7a4",
+  "claims": [
+    {
+      "id": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "contractSha256": "1430efa2647a7adc056ba454d1617847e89022bab3087b6fa0ff292447c93927"
+    }
+  ]
+}

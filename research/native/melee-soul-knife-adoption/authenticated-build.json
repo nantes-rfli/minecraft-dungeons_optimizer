@@ -1,0 +1,283 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Pinned official HTTPS release index."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Release index pins this build's manifest size and SHA-1."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "referenceUcrt": {
+      "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/ucrtbase.dll",
+      "sha256": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+      "authentication": "Bounded official NuGet HTTPS ZIP member response re-read; size, ZIP CRC32 and SHA-256 verified."
+    },
+    "referenceCrtForwarder": {
+      "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/api-ms-win-crt-math-l1-1-0.dll",
+      "sha256": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+      "authentication": "Bounded official NuGet HTTPS ZIP member response re-read; size, ZIP CRC32 and SHA-256 verified."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Retained Native reconstruction receipt pins both original and mapped image."
+    },
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "locator": "Dungeons/Content/Localization/Game/en/Game.locres from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 1042886656",
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76130304",
+      "sha256": "5f1339488745a73e4097776f272b0126b11d4d5ac26a0612130a72ae1d19c1cc",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76133922",
+      "sha256": "6872dc92beebc4d0e730eeecade19f5ae443ad86d96a531e850a8b722c3eb6ae",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76138496",
+      "sha256": "71b194e2aadb4ec3047a8522086e003d4ac6545b358578d9300b5dbac0311ada",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76143098",
+      "sha256": "ef1e92b223e9d64ae78e7de8864b1d6aa975a31f979fafa084afee8d9289a71f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76146688",
+      "sha256": "f8d6db495023900f16e1689acaff5b97d8b96325690245919c07339e7d9f52e9",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76151826",
+      "sha256": "3a44b40fb8b07957465a567f7f8a2de29e9fa5f760e54ee606338bc8f5f52bc9",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77443072",
+      "sha256": "574fc71e020a7f82d0fd42ea48c65dfad2d7a38b72a0f9a5b222db7ccd95e921",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77446855",
+      "sha256": "28adcde1ce0a5daa7a047fa68658ff17433a37e87acc2d0f47bb2bb77be2043d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77453312",
+      "sha256": "de0c528edd2601d1d307e06947a2239a377bfea8dd9fa5181a90055821462c99",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77457137",
+      "sha256": "6ee0b86f733a04e128803471eb004c4fa6d363d627f628897c8fef3ab92a99d6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77459456",
+      "sha256": "058acf94950679287ce15641d6edb56487dcf98dab8c0c3ea4077ad3e1863d35",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77464501",
+      "sha256": "79a56e8933e1bd7b7a0f0488d306f2aa0118c6c3e8dfd62c493508dafc9cf6e0",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76787712",
+      "sha256": "54a0fd7d7d41b296156a315378191367368f8470d0de91a1cad3f51a1fb3a83f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76791367",
+      "sha256": "5284b798271f7d389a24c0d4cc943f09a24661ae9efb7eb80b75b44cf6fc784f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76795904",
+      "sha256": "4e2c937436fd2e9e31c9e65475b4e3bcbf0cc789be18221ae2efcbafde298b4a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76800797",
+      "sha256": "5508ba1639d110ededa1958421cb2cc86f9adb8619fd3d1bd485b600ab213ac5",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76804096",
+      "sha256": "2d9b9e4995d88305ca6c9b60f314e93944fbe008fca0a2fce9200b438c08d19a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76809121",
+      "sha256": "50dfaa4ca82e1454cdd9b69123bf8ffdf8a269ae7b01f25c854dd30528ea24cd",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 3870720",
+      "sha256": "d217e6e58bc954d99f79c014edd570f0a64075abaade0574eb8efd569a2f710b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 3871818",
+      "sha256": "38bcd057d0a0022b6a201bee460599e8d221c6f3752c7a245898fd22d0cda6a7",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 18477056",
+      "sha256": "346d56ae011f4e2e493713ec20a836fd2fefcc5bc5c6aa286cefb9cb5fa0856f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 18478252",
+      "sha256": "29f74059a0cd09b165b4c0629c19b6d3ef66412bb028385d01a38b3c9967041b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    }
+  },
+  "records": [
+    {
+      "path": "research/raw/game-data-raw-structural-inventory/shards/part-019.json.gz",
+      "sha256": "d13619b93b84f118e5395f4218380a78626c193bd7c7449ae381ac2a63f3aeb4"
+    },
+    {
+      "path": "research/native/melee-soul-knife-adoption/melee-primary-lunge-cdo.mjs",
+      "sha256": "5188a9e1589d37b46377a074d087aa9613fe0a8ab40dd15bf6cc79fe5f2d280c"
+    },
+    {
+      "path": "research/native/melee-soul-knife-adoption/melee-primary-lunge-sources.py",
+      "sha256": "808fd851198224eb155929428a5ba1148eae19a09bbbfdaf79665d074636ba07"
+    },
+    {
+      "path": "research/native/melee-soul-knife-adoption/melee-primary-lunge-source-read.json",
+      "sha256": "f118e2e1f6a9d0f0e6f0f143a951afd79515979f17ca2cc3fde20abcee329046"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/crt-download.json",
+      "sha256": "7e72ea46211b59feea6f088f5f1543fc2adb7179a5d7887b18a96174d939719c"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/fetch_crt.py",
+      "sha256": "d41f5975aa08d8915f98f44696c187bfee188cac61b800dcfc3b3eb18c7d75f1"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/verification.json",
+      "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+    },
+    {
+      "path": "research/native/ranged-final-20261101/pe_math.py",
+      "sha256": "05c657cd5a1f73577fdaaaa6ab25e5fe9bf9070b9cc88970c95095658c6f9a2d"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+      "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-sources.py",
+      "sha256": "7f3d8b3d86496b39e9487a4c9f4ad7ddcdd20c2a3d3c8214e2247d72737f7745"
+    }
+  ]
+}

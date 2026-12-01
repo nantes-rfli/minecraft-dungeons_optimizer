@@ -1,0 +1,321 @@
+{
+  "sourceVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "pakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "members": {
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "offset": 1042886656,
+      "bytes": 391734,
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6",
+      "storedSha1": "0e4104c0b556f3c3cb470e1920de1dbbe2c871c7"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76130304,
+      "bytes": 3568,
+      "sha256": "5f1339488745a73e4097776f272b0126b11d4d5ac26a0612130a72ae1d19c1cc",
+      "storedSha1": "53fa7912a699e83606fdf7111c731526f4028752"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76133922,
+      "bytes": 3046,
+      "sha256": "6872dc92beebc4d0e730eeecade19f5ae443ad86d96a531e850a8b722c3eb6ae",
+      "storedSha1": "c172946fa162afbc4a8c4d52a106002b9672961f"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76138496,
+      "bytes": 4552,
+      "sha256": "71b194e2aadb4ec3047a8522086e003d4ac6545b358578d9300b5dbac0311ada",
+      "storedSha1": "b6d0eb33815bcca982ae366ddb50377dc5dbdbb4"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76143098,
+      "bytes": 3086,
+      "sha256": "ef1e92b223e9d64ae78e7de8864b1d6aa975a31f979fafa084afee8d9289a71f",
+      "storedSha1": "789bffd87b9cf30a956617f664b505a92936bfa9"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76146688,
+      "bytes": 5088,
+      "sha256": "f8d6db495023900f16e1689acaff5b97d8b96325690245919c07339e7d9f52e9",
+      "storedSha1": "14f9fd61992cdda3644b479d65a1aa546fbd222a"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76151826,
+      "bytes": 1900,
+      "sha256": "3a44b40fb8b07957465a567f7f8a2de29e9fa5f760e54ee606338bc8f5f52bc9",
+      "storedSha1": "0c73318ec8fb89c9c68a6744e15b7e6387f180dc"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 77443072,
+      "bytes": 3733,
+      "sha256": "574fc71e020a7f82d0fd42ea48c65dfad2d7a38b72a0f9a5b222db7ccd95e921",
+      "storedSha1": "87fa35a838c7e98438fa0b8410e8b3f709d90ddd"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 77446855,
+      "bytes": 4453,
+      "sha256": "28adcde1ce0a5daa7a047fa68658ff17433a37e87acc2d0f47bb2bb77be2043d",
+      "storedSha1": "f9004a7b3a6123480b220f37a5d9ebe8a704bee6"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 77453312,
+      "bytes": 3775,
+      "sha256": "de0c528edd2601d1d307e06947a2239a377bfea8dd9fa5181a90055821462c99",
+      "storedSha1": "8140fc71a7b358743404d8a91ad0c45bd6fed935"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 77457137,
+      "bytes": 1110,
+      "sha256": "6ee0b86f733a04e128803471eb004c4fa6d363d627f628897c8fef3ab92a99d6",
+      "storedSha1": "eae939520767d46fab551de7c27348c28c00fa87"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 77459456,
+      "bytes": 4995,
+      "sha256": "058acf94950679287ce15641d6edb56487dcf98dab8c0c3ea4077ad3e1863d35",
+      "storedSha1": "bef1116825733fbacc6fa2b06d9a6c44326cc953"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 77464501,
+      "bytes": 1871,
+      "sha256": "79a56e8933e1bd7b7a0f0488d306f2aa0118c6c3e8dfd62c493508dafc9cf6e0",
+      "storedSha1": "e9d4ad5e3c25064b19f83f9218c3c3dc30dd40bf"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76787712,
+      "bytes": 3605,
+      "sha256": "54a0fd7d7d41b296156a315378191367368f8470d0de91a1cad3f51a1fb3a83f",
+      "storedSha1": "abef0a21a1b219e4c2e054210b65cd88fc589e81"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76791367,
+      "bytes": 3046,
+      "sha256": "5284b798271f7d389a24c0d4cc943f09a24661ae9efb7eb80b75b44cf6fc784f",
+      "storedSha1": "2b74a7abd6a48a0cc47ec780c399698d8364a54f"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76795904,
+      "bytes": 4843,
+      "sha256": "4e2c937436fd2e9e31c9e65475b4e3bcbf0cc789be18221ae2efcbafde298b4a",
+      "storedSha1": "6fd7f6be859e9f912af9a71da5f71362b5b4d836"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76800797,
+      "bytes": 3127,
+      "sha256": "5508ba1639d110ededa1958421cb2cc86f9adb8619fd3d1bd485b600ab213ac5",
+      "storedSha1": "e981dde8a699c15ca10379f5e640396fbec4f860"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76804096,
+      "bytes": 4975,
+      "sha256": "2d9b9e4995d88305ca6c9b60f314e93944fbe008fca0a2fce9200b438c08d19a",
+      "storedSha1": "7a6f12b71a54d5dd46d06995310538d0c092fbb4"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76809121,
+      "bytes": 1871,
+      "sha256": "50dfaa4ca82e1454cdd9b69123bf8ffdf8a269ae7b01f25c854dd30528ea24cd",
+      "storedSha1": "0a23c0dbb15dee582ac5e58c63d9a4546c53ae5b"
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 3870720,
+      "bytes": 1048,
+      "sha256": "d217e6e58bc954d99f79c014edd570f0a64075abaade0574eb8efd569a2f710b",
+      "storedSha1": "79187fef50982ff457fa4ea343ad6ea72a6f7a01"
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 3871818,
+      "bytes": 88,
+      "sha256": "38bcd057d0a0022b6a201bee460599e8d221c6f3752c7a245898fd22d0cda6a7",
+      "storedSha1": "9228f0330adb1a67316b578ab2388989ccd380cc"
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 18477056,
+      "bytes": 1146,
+      "sha256": "346d56ae011f4e2e493713ec20a836fd2fefcc5bc5c6aa286cefb9cb5fa0856f",
+      "storedSha1": "00ed69a8596d4d5275a885cabd35db4bf7fbba31"
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 18478252,
+      "bytes": 146,
+      "sha256": "29f74059a0cd09b165b4c0629c19b6d3ef66412bb028385d01a38b3c9967041b",
+      "storedSha1": "6c5a63ce3df575971e36ad746de6c9a0d26d40ac"
+    }
+  },
+  "localization": {
+    "SoulKnife_Unique1": {
+      "name": "Truthseeker",
+      "keyRange": [
+        143394,
+        143428
+      ],
+      "stringRange": [
+        346539,
+        346559
+      ]
+    },
+    "SoulKnife_Unique2": {
+      "name": "Eternal knife",
+      "keyRange": [
+        122542,
+        122576
+      ],
+      "stringRange": [
+        314879,
+        314901
+      ]
+    }
+  },
+  "resolved": {
+    "soul-knife": {
+      "parent": "MeleeWeaponGearItemInstance",
+      "itemId": "SoulKnife",
+      "gearActor": "BP_SoulKnife_C",
+      "animation": "Player_Master_SpiritSwordStab1",
+      "name": "Lunge",
+      "type": "EMeleeAttackVariantType::TargetAndSplash",
+      "damage": {
+        "bits": "430c0000",
+        "range": [
+          809,
+          813
+        ]
+      },
+      "splash": {
+        "bits": "3f800000",
+        "range": [
+          928,
+          932
+        ]
+      },
+      "delay": {
+        "bits": "3dcccccd",
+        "range": [
+          780,
+          784
+        ]
+      },
+      "rawPackage": "part-019#/packages/61",
+      "sources": [
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp"
+      ]
+    },
+    "eternal-knife": {
+      "parent": "BP_SoulKnifeInstance_C",
+      "itemId": "SoulKnife_Unique2",
+      "gearActor": "BP_SoulKnife_Unique2_C",
+      "animation": "Player_Master_SpiritKnifeUnique2Stab1",
+      "name": "Lunge",
+      "type": "EMeleeAttackVariantType::TargetAndSplash",
+      "damage": {
+        "bits": "430c0000",
+        "range": [
+          809,
+          813
+        ]
+      },
+      "splash": {
+        "bits": "3f800000",
+        "range": [
+          928,
+          932
+        ]
+      },
+      "delay": {
+        "bits": "3e19999a",
+        "range": [
+          780,
+          784
+        ]
+      },
+      "rawPackage": "part-019#/packages/53",
+      "sources": [
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp"
+      ]
+    },
+    "truthseeker": {
+      "parent": "BP_SoulKnifeInstance_C",
+      "itemId": "SoulKnife_Unique1",
+      "gearActor": "BP_SoulKnife_Unique1_C",
+      "animation": "Player_Master_SpiritKnifeUnique1Stab1",
+      "name": "Lunge",
+      "type": "EMeleeAttackVariantType::TargetAndSplash",
+      "damage": {
+        "bits": "430c0000",
+        "range": [
+          809,
+          813
+        ]
+      },
+      "splash": {
+        "bits": "3f800000",
+        "range": [
+          928,
+          932
+        ]
+      },
+      "delay": {
+        "bits": "3e19999a",
+        "range": [
+          780,
+          784
+        ]
+      },
+      "rawPackage": "part-019#/packages/46",
+      "sources": [
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset",
+        "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp"
+      ]
+    }
+  },
+  "soulSiphon": {
+    "parent": "SoulSiphon",
+    "chance": {
+      "bits": "3e4ccccd",
+      "range": [
+        130,
+        134
+      ]
+    }
+  },
+  "committed": {
+    "parent": "Committed"
+  }
+}
