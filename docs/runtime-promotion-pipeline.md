@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 30 · Eligible 28 · Promoted 28。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 39 · Eligible 37 · Promoted 37。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -38,6 +38,15 @@ Candidate 30 · Eligible 28 · Promoted 28。各対象のcoverageはatomic bundl
 | armor.full-metal-armor.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/26/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/27) |
 | armor.cauldron-armor.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/27/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/28) |
 | armor.stalwart-armor.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/28/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/29) |
+| armor.mercenary-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/29/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/30) |
+| armor.hunter-s-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/30/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/31) |
+| armor.guard-s-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/31/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/32) |
+| armor.archer-s-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/32/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/33) |
+| armor.plate-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/33/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/34) |
+| armor.reinforced-mail.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/34/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/35) |
+| armor.full-metal-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/35/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/36) |
+| armor.cauldron-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/36/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/37) |
+| armor.stalwart-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/37/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/38) |
 
 ## Independent gates
 

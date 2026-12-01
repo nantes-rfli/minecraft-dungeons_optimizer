@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "surface": "/model/evidence/details",
+  "claims": [
+    "armor.mercenary-armor.max-health-property-write",
+    "armor.hunter-s-armor.max-health-property-write",
+    "armor.guard-s-armor.max-health-property-write",
+    "armor.archer-s-armor.max-health-property-write",
+    "armor.plate-armor.max-health-property-write",
+    "armor.reinforced-mail.max-health-property-write",
+    "armor.full-metal-armor.max-health-property-write",
+    "armor.cauldron-armor.max-health-property-write",
+    "armor.stalwart-armor.max-health-property-write"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

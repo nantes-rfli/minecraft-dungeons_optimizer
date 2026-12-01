@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-armor-max-health-sole-power-effect",
+  "armorId": "stalwart-armor",
+  "frozenAt": "2026-12-01T00:20:10Z",
+  "criteria": {
+    "native": "Compare raw binary32 written by the original MaxHealth FloatProperty setter at 0x1230d67 to an independent exact arithmetic model under the explicitly captured conditions. Resolve owner/descriptor with original x64 and execute the pinned reference SDK powf. Compare the adopted Domain independently against the exact written word.",
+    "guards": "Missing required inputs are Unknown. Out-of-scope or invalid values are Unsupported. Selected rejected Native observations are diagnostic only."
+  },
+  "nativeCases": [
+    {
+      "id": "H9-N01",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "00000000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 299.54259176470583,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Explicit zero ItemPower, nonzero fractional aggregator base"
+    },
+    {
+      "id": "H9-N02",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHpBits": "7f7fffff",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Exact ItemPower one and maximum finite base without output overflow"
+    },
+    {
+      "id": "H9-N03",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "42200000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 358.19974,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Upper exact ItemPower key; capped normalization"
+    },
+    {
+      "id": "H9-N04",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "417e8609",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 735.1914663863223,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Fresh fractional base rounds once and interior exact ItemPower"
+    },
+    {
+      "id": "H9-N05",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "419fa100",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHpBits": "430bd781",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Fresh explicit normal binary32 base and interior ItemPower word"
+    },
+    {
+      "id": "H9-N06",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41d25272",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHpBits": "00800000",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Minimum positive normal base and nonneutral effect"
+    },
+    {
+      "id": "H9-N07",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a7d658",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHpBits": "00800001",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Adjacent positive normal base and nonneutral effect"
+    },
+    {
+      "id": "H9-N08",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "418c93c1",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHpBits": "3f7fff7e",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "boundary": "Base close to one; interior power and intermediate stack/channel rounds"
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "H9-G01",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Omitted internalPowerBits"
+    },
+    {
+      "id": "H9-G02",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Omitted provider"
+    },
+    {
+      "id": "H9-G03",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Omitted baseHp"
+    },
+    {
+      "id": "H9-G04",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "targetWriteConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Omitted soleMaxHealthEffectConfirmed"
+    },
+    {
+      "id": "H9-G05",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Omitted targetWriteConfirmed"
+    },
+    {
+      "id": "H9-G06",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "unverified-live-game-runtime",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported provider"
+    },
+    {
+      "id": "H9-G07",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": false,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Explicit multiple or ineligible MaxHealth effects"
+    },
+    {
+      "id": "H9-G08",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "Owner attribute array omits the correct HealthAttributeSet",
+      "observeNative": "off-owner"
+    },
+    {
+      "id": "H9-G09",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "Unresolved descriptor does not resolve the correct property",
+      "observeNative": "null-descriptor"
+    },
+    {
+      "id": "H9-G10",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 0,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Positive zero base is outside the admitted domain",
+      "observeNative": "arithmetic"
+    },
+    {
+      "id": "H9-G11",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "baseHpBits": "80000000"
+      },
+      "state": "unsupported",
+      "boundary": "Negative zero base is outside the admitted domain",
+      "observeNative": "arithmetic"
+    },
+    {
+      "id": "H9-G12",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "baseHpBits": "00000001"
+      },
+      "state": "unsupported",
+      "boundary": "Subnormal base is outside the admitted domain",
+      "observeNative": "arithmetic"
+    },
+    {
+      "id": "H9-G13",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": -133.75,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative base is outside the admitted domain",
+      "observeNative": "arithmetic"
+    },
+    {
+      "id": "H9-G14",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "42200000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "baseHpBits": "7f7fffff"
+      },
+      "state": "unsupported",
+      "boundary": "Finite input overflows the final multiplication",
+      "observeNative": "arithmetic"
+    },
+    {
+      "id": "H9-G15",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "baseHpBits": "7f800000"
+      },
+      "state": "unsupported",
+      "boundary": "Infinite base"
+    },
+    {
+      "id": "H9-G16",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "baseHpBits": "7fc00000"
+      },
+      "state": "unsupported",
+      "boundary": "NaN base"
+    },
+    {
+      "id": "H9-G17",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 1e-99,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Positive decimal rounds to zero"
+    },
+    {
+      "id": "H9-G18",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 1e+99,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Finite decimal rounds to infinity"
+    },
+    {
+      "id": "H9-G19",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": null,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Null is outside the declared number format"
+    },
+    {
+      "id": "H9-G20",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": "450",
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Numeric string is outside the declared number format"
+    },
+    {
+      "id": "H9-G21",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "3f8000010",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Invalid exact ItemPower encoding"
+    },
+    {
+      "id": "H9-G22",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "7f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Infinite ItemPower word"
+    },
+    {
+      "id": "H9-G23",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "80000000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative-zero ItemPower word is absent from the pinned table"
+    },
+    {
+      "id": "H9-G24",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "42240000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Power greater than 40"
+    },
+    {
+      "id": "H9-G25",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "gameVersion": "1.16.2.0"
+      },
+      "state": "unsupported",
+      "boundary": "Different game version"
+    },
+    {
+      "id": "H9-G26",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "build": "other-build"
+      },
+      "state": "unsupported",
+      "boundary": "Different build"
+    },
+    {
+      "id": "H9-G27",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "platform": "linux-x64"
+      },
+      "state": "unsupported",
+      "boundary": "Different platform"
+    },
+    {
+      "id": "H9-G28",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "context": "unqualified-multiple-effects"
+      },
+      "state": "unsupported",
+      "boundary": "Different conditional context"
+    },
+    {
+      "id": "H9-G29",
+      "claim": "armor.stalwart-armor.max-health-property-write",
+      "input": {
+        "internalPowerBits": "41a91a22",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "baseHp": 451.2720873398572,
+        "soleMaxHealthEffectConfirmed": true,
+        "targetWriteConfirmed": true,
+        "armorId": "grim-armor"
+      },
+      "state": "unsupported",
+      "boundary": "Different and unauthenticated armor"
+    }
+  ]
+}
