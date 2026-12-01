@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 25 · Eligible 23 · Promoted 23。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 30 · Eligible 28 · Promoted 28。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -33,6 +33,11 @@ Candidate 25 · Eligible 23 · Promoted 23。各対象のcoverageはatomic bundl
 | ranged.longbow.single-projectile-custom-magnitude | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/21/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/22) |
 | ranged.power-bow.single-projectile-custom-magnitude | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/22/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/23) |
 | ranged.heavy-crossbow.single-projectile-custom-magnitude | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/23/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/24) |
+| armor.plate-armor.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/24/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/25) |
+| armor.reinforced-mail.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/25/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/26) |
+| armor.full-metal-armor.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/26/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/27) |
+| armor.cauldron-armor.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/27/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/28) |
+| armor.stalwart-armor.id19-dodge-recharge-base-duration | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/28/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/29) |
 
 ## Independent gates
 

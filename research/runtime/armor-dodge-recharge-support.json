@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-dodge-recharge-id19-only",
+  "surface": "/model/evidence/details",
+  "entries": [
+    { "id": "plate-armor", "name": "Plate Armor", "claimId": "armor.plate-armor.id19-dodge-recharge-base-duration" },
+    { "id": "reinforced-mail", "name": "Reinforced Mail", "claimId": "armor.reinforced-mail.id19-dodge-recharge-base-duration" },
+    { "id": "full-metal-armor", "name": "Full Metal Armor", "claimId": "armor.full-metal-armor.id19-dodge-recharge-base-duration" },
+    { "id": "cauldron-armor", "name": "Cauldron Armor", "claimId": "armor.cauldron-armor.id19-dodge-recharge-base-duration" },
+    { "id": "stalwart-armor", "name": "Stalwart Armor", "claimId": "armor.stalwart-armor.id19-dodge-recharge-base-duration" }
+  ]
+}

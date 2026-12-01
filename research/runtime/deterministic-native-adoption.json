@@ -32,6 +32,10 @@
     {
       "path": "research/native/ranged-custom-magnitude-adoption/authenticated-build.json",
       "sha256": "9cc36dca5f5ea47a4cdc44e6d17f05148828ad550f17f03d2d84aebff3a05f2d"
+    },
+    {
+      "path": "research/native/armor-dodge-recharge-adoption/authenticated-build.json",
+      "sha256": "2f711b113a105254da02965b527d56ef852f6d6751f6aafde30e11b15a2eac24"
     }
   ],
   "claims": [
@@ -3202,6 +3206,646 @@
         "contractReview": {
           "path": "research/native/ranged-custom-magnitude-adoption/heavy-crossbow-magnitude-contract-review.json",
           "sha256": "9df565824ccd8e1854b1b35a71ef47e9826181604db51363ac8c7ac18e5a8ce6"
+        }
+      }
+    },
+    {
+      "id": "armor.plate-armor.id19-dodge-recharge-base-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-dodge-recharge-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "plate-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-dodge-recharge-id19-only"
+        },
+        "inputs": [
+          {
+            "name": "baseSeconds",
+            "format": "number rounded once to binary32",
+            "unit": "seconds",
+            "range": "Positive finite normal binary32 base of the same owner DodgeCooldown aggregator after any base callback and before applying the qualified ID 19 record. No default or derived base."
+          },
+          {
+            "name": "soleId19ModifierConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authenticated selected armor is equipped on the authority-side owner and confirmed to supply the sole active eligible ID 19 Multiplicative record at stack 1 in a single channel. All other operations, channels and contributions are absent."
+          },
+          {
+            "name": "rechargeWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The ordinary accepted recharge effect reaches its base-duration update, using the same owner and descriptor as its nonsnapshot target capture. Capture succeeds and the duration write is unlocked."
+          }
+        ],
+        "terminal": "id19-dodge-recharge-base-duration-write",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Plate Armor owns ID 19. Catalog initialization moves literal 0x13 to 0x15c876, commits through 0x15c881 and writes the fixed pair 0x0013 at 0xb64991.",
+          "The authenticated ID 19 Blueprint uses DodgeCooldownIncrease Native component. Its constructor 0x91bb6f supplies binary32 2.0, and the same DodgeCooldown key from 0x449aa20 is read by the effect definition at 0x91bc66 and the authority-side SetByCaller writer 0x934eef..0x934efe. The Infinite effect operation byte is Multiplicative (1), and the same owner ASC is used at 0x934f45.",
+          "The ordinary accepted recharge gameplay effect constructed at 0x79cf40 uses a Target nonsnapshot MovementAttributeSet.DodgeCooldown calculation with mode 0, coefficient 1, no pre/post offsets and no curves. Declare same owner/descriptor and supply the base actually read after any callback.",
+          "The sole qualified modifier uses the stack helper 0x3d2510 and evaluation through 0x3d2c60, 0x3d31e0 and 0x3d30e0. The result is the effective target capture; no neutral substitution for missing modifier, base or state.",
+          "On the base update branch 0x3a8c1a..0x3a8c76, execute 0x3a9c70 and attribute path 0x3ab6e0 including the actual rounded add, multiply and add at 0x3ab9ac/0x3ab9c9/0x3ab9de. Observe the successful unlocked write at 0x3a8cbc to the active effect +0x70, corresponding to spec +0x58."
+        ],
+        "branches": [
+          "Scope only the ordinary duration update with a resolved target capture. A failed capture, skipped update or locked field does not use the selected write.",
+          "The selected path is single channel, stack 1, ID 19 qualified and the only modifier. Its finite normal positive multiplication preserves the specified binary32 operation order.",
+          "Actual Native may store signed zero or negative values before later checks skip additional positive-duration processing. The finite positive recharge contract excludes zero, negatives, subnormal input, and overflow.",
+          "Outgoing and incoming time adjustments, provider timer/delegate/event delivery, recharge availability and the first accepted roll occur outside the named terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Windows x64 game version 1.17.0.0 and individually verified Cooked sources and decoded Registry component record. SSE binary32 with MXCSR 0x1f80.",
+          "ID 19 activation, ownership, qualification, stack, channel, absence of other modifiers and the callback-adjusted base are confirmed inputs. Runtime actor setup, tags and prediction do not supply missing fields.",
+          "The ordinary accepted recharge spec, target capture, and unlocked update are explicit bindings. The named output stops before applying separately resolved time adjustments or observing any event."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "recoveredImage",
+          "officialDodgeCooldownRegistryRecord",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorDodgeRecharge.ts",
+          "exportName": "calculateArmorDodgeRecharge",
+          "resultKey": "seconds",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, numeric base, sole ID 19 confirmation or confirmation of accepted unlocked recharge capture and write.",
+          "Actual scoped effectiveness or first recharge and repeat action are not inferred from the armor identity or configured initialization."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment, context, locked or skipped write, failed capture, unresolved modifiers, modifier combination, altered stack or channel.",
+          "Malformed, zero, negative, subnormal, and non-finite base or a non-finite rounded result."
+        ]
+      },
+      "holdoutGroup": "armor.plate-armor.id19-dodge-recharge-base-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build equipment, ID 19 registration and component material, independently executed sole modifier and accepted recharge calculation through its unlocked base-duration write, and a pre-frozen per-armor holdout."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T11:47:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-dodge-recharge-adoption/plate-armor-dodge-recharge-holdout.json",
+          "sha256": "0c1fc85bb61a5074ff95a389267dccc941bc9b169b9f012d4b84ef6979b96d9d"
+        },
+        "oracle": {
+          "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-oracle.py",
+          "sha256": "31583e055cabd2be83219cf47eeb929a1b6be54fb11b224bfccd75d65643c27f"
+        },
+        "result": {
+          "path": "research/native/armor-dodge-recharge-adoption/plate-armor-dodge-recharge-oracle-result.json",
+          "sha256": "2c4f95c35806ed0a06e1bfc6c850ab9ec7dd8da64e43e8a85fa14db81abcc29d"
+        },
+        "contractReview": {
+          "path": "research/native/armor-dodge-recharge-adoption/plate-armor-dodge-recharge-contract-review.json",
+          "sha256": "8e969296e9492a243129aca5830598ce808b7859743b976a4494c00683d387ab"
+        }
+      }
+    },
+    {
+      "id": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-dodge-recharge-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "reinforced-mail",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-dodge-recharge-id19-only"
+        },
+        "inputs": [
+          {
+            "name": "baseSeconds",
+            "format": "number rounded once to binary32",
+            "unit": "seconds",
+            "range": "Positive finite normal binary32 base of the same owner DodgeCooldown aggregator after any base callback and before applying the qualified ID 19 record. No default or derived base."
+          },
+          {
+            "name": "soleId19ModifierConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authenticated selected armor is equipped on the authority-side owner and confirmed to supply the sole active eligible ID 19 Multiplicative record at stack 1 in a single channel. All other operations, channels and contributions are absent."
+          },
+          {
+            "name": "rechargeWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The ordinary accepted recharge effect reaches its base-duration update, using the same owner and descriptor as its nonsnapshot target capture. Capture succeeds and the duration write is unlocked."
+          }
+        ],
+        "terminal": "id19-dodge-recharge-base-duration-write",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Reinforced Mail owns ID 19. Catalog initialization moves literal 0x13 to 0x16c689, commits through 0x16c694 and writes the fixed pair 0x0013 at 0xb64991.",
+          "The authenticated ID 19 Blueprint uses DodgeCooldownIncrease Native component. Its constructor 0x91bb6f supplies binary32 2.0, and the same DodgeCooldown key from 0x449aa20 is read by the effect definition at 0x91bc66 and the authority-side SetByCaller writer 0x934eef..0x934efe. The Infinite effect operation byte is Multiplicative (1), and the same owner ASC is used at 0x934f45.",
+          "The ordinary accepted recharge gameplay effect constructed at 0x79cf40 uses a Target nonsnapshot MovementAttributeSet.DodgeCooldown calculation with mode 0, coefficient 1, no pre/post offsets and no curves. Declare same owner/descriptor and supply the base actually read after any callback.",
+          "The sole qualified modifier uses the stack helper 0x3d2510 and evaluation through 0x3d2c60, 0x3d31e0 and 0x3d30e0. The result is the effective target capture; no neutral substitution for missing modifier, base or state.",
+          "On the base update branch 0x3a8c1a..0x3a8c76, execute 0x3a9c70 and attribute path 0x3ab6e0 including the actual rounded add, multiply and add at 0x3ab9ac/0x3ab9c9/0x3ab9de. Observe the successful unlocked write at 0x3a8cbc to the active effect +0x70, corresponding to spec +0x58."
+        ],
+        "branches": [
+          "Scope only the ordinary duration update with a resolved target capture. A failed capture, skipped update or locked field does not use the selected write.",
+          "The selected path is single channel, stack 1, ID 19 qualified and the only modifier. Its finite normal positive multiplication preserves the specified binary32 operation order.",
+          "Actual Native may store signed zero or negative values before later checks skip additional positive-duration processing. The finite positive recharge contract excludes zero, negatives, subnormal input, and overflow.",
+          "Outgoing and incoming time adjustments, provider timer/delegate/event delivery, recharge availability and the first accepted roll occur outside the named terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Windows x64 game version 1.17.0.0 and individually verified Cooked sources and decoded Registry component record. SSE binary32 with MXCSR 0x1f80.",
+          "ID 19 activation, ownership, qualification, stack, channel, absence of other modifiers and the callback-adjusted base are confirmed inputs. Runtime actor setup, tags and prediction do not supply missing fields.",
+          "The ordinary accepted recharge spec, target capture, and unlocked update are explicit bindings. The named output stops before applying separately resolved time adjustments or observing any event."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "recoveredImage",
+          "officialDodgeCooldownRegistryRecord",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorDodgeRecharge.ts",
+          "exportName": "calculateArmorDodgeRecharge",
+          "resultKey": "seconds",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, numeric base, sole ID 19 confirmation or confirmation of accepted unlocked recharge capture and write.",
+          "Actual scoped effectiveness or first recharge and repeat action are not inferred from the armor identity or configured initialization."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment, context, locked or skipped write, failed capture, unresolved modifiers, modifier combination, altered stack or channel.",
+          "Malformed, zero, negative, subnormal, and non-finite base or a non-finite rounded result."
+        ]
+      },
+      "holdoutGroup": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build equipment, ID 19 registration and component material, independently executed sole modifier and accepted recharge calculation through its unlocked base-duration write, and a pre-frozen per-armor holdout."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T11:47:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-dodge-recharge-adoption/reinforced-mail-dodge-recharge-holdout.json",
+          "sha256": "19d465fae17e1adceaf23fd51c8abeaddd02b58ece0a393437967f72ec0992a6"
+        },
+        "oracle": {
+          "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-oracle.py",
+          "sha256": "31583e055cabd2be83219cf47eeb929a1b6be54fb11b224bfccd75d65643c27f"
+        },
+        "result": {
+          "path": "research/native/armor-dodge-recharge-adoption/reinforced-mail-dodge-recharge-oracle-result.json",
+          "sha256": "4b03a2eb659770b2a8084a631e2cf228e44855833d46b607c7168fc43d241691"
+        },
+        "contractReview": {
+          "path": "research/native/armor-dodge-recharge-adoption/reinforced-mail-dodge-recharge-contract-review.json",
+          "sha256": "7e33979a33a42fc9348e9325c25b359338b70a54f4ad6e57232b47322e6d1206"
+        }
+      }
+    },
+    {
+      "id": "armor.full-metal-armor.id19-dodge-recharge-base-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-dodge-recharge-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "full-metal-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-dodge-recharge-id19-only"
+        },
+        "inputs": [
+          {
+            "name": "baseSeconds",
+            "format": "number rounded once to binary32",
+            "unit": "seconds",
+            "range": "Positive finite normal binary32 base of the same owner DodgeCooldown aggregator after any base callback and before applying the qualified ID 19 record. No default or derived base."
+          },
+          {
+            "name": "soleId19ModifierConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authenticated selected armor is equipped on the authority-side owner and confirmed to supply the sole active eligible ID 19 Multiplicative record at stack 1 in a single channel. All other operations, channels and contributions are absent."
+          },
+          {
+            "name": "rechargeWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The ordinary accepted recharge effect reaches its base-duration update, using the same owner and descriptor as its nonsnapshot target capture. Capture succeeds and the duration write is unlocked."
+          }
+        ],
+        "terminal": "id19-dodge-recharge-base-duration-write",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Full Metal Armor has its own ID 9 and inherits ID 19 from Plate Armor via the actual Native builder at 0x15cd05..0x15cd0c. The verified Cooked parent also carries no overriding roll magnitude.",
+          "The authenticated ID 19 Blueprint uses DodgeCooldownIncrease Native component. Its constructor 0x91bb6f supplies binary32 2.0, and the same DodgeCooldown key from 0x449aa20 is read by the effect definition at 0x91bc66 and the authority-side SetByCaller writer 0x934eef..0x934efe. The Infinite effect operation byte is Multiplicative (1), and the same owner ASC is used at 0x934f45.",
+          "The ordinary accepted recharge gameplay effect constructed at 0x79cf40 uses a Target nonsnapshot MovementAttributeSet.DodgeCooldown calculation with mode 0, coefficient 1, no pre/post offsets and no curves. Declare same owner/descriptor and supply the base actually read after any callback.",
+          "The sole qualified modifier uses the stack helper 0x3d2510 and evaluation through 0x3d2c60, 0x3d31e0 and 0x3d30e0. The result is the effective target capture; no neutral substitution for missing modifier, base or state.",
+          "On the base update branch 0x3a8c1a..0x3a8c76, execute 0x3a9c70 and attribute path 0x3ab6e0 including the actual rounded add, multiply and add at 0x3ab9ac/0x3ab9c9/0x3ab9de. Observe the successful unlocked write at 0x3a8cbc to the active effect +0x70, corresponding to spec +0x58."
+        ],
+        "branches": [
+          "Scope only the ordinary duration update with a resolved target capture. A failed capture, skipped update or locked field does not use the selected write.",
+          "The selected path is single channel, stack 1, ID 19 qualified and the only modifier. Its finite normal positive multiplication preserves the specified binary32 operation order.",
+          "Actual Native may store signed zero or negative values before later checks skip additional positive-duration processing. The finite positive recharge contract excludes zero, negatives, subnormal input, and overflow.",
+          "Outgoing and incoming time adjustments, provider timer/delegate/event delivery, recharge availability and the first accepted roll occur outside the named terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Windows x64 game version 1.17.0.0 and individually verified Cooked sources and decoded Registry component record. SSE binary32 with MXCSR 0x1f80.",
+          "ID 19 activation, ownership, qualification, stack, channel, absence of other modifiers and the callback-adjusted base are confirmed inputs. Runtime actor setup, tags and prediction do not supply missing fields.",
+          "The ordinary accepted recharge spec, target capture, and unlocked update are explicit bindings. The named output stops before applying separately resolved time adjustments or observing any event."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "recoveredImage",
+          "officialDodgeCooldownRegistryRecord",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorDodgeRecharge.ts",
+          "exportName": "calculateArmorDodgeRecharge",
+          "resultKey": "seconds",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, numeric base, sole ID 19 confirmation or confirmation of accepted unlocked recharge capture and write.",
+          "Actual scoped effectiveness or first recharge and repeat action are not inferred from the armor identity or configured initialization."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment, context, locked or skipped write, failed capture, unresolved modifiers, modifier combination, altered stack or channel.",
+          "Malformed, zero, negative, subnormal, and non-finite base or a non-finite rounded result."
+        ]
+      },
+      "holdoutGroup": "armor.full-metal-armor.id19-dodge-recharge-base-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build equipment, ID 19 registration and component material, independently executed sole modifier and accepted recharge calculation through its unlocked base-duration write, and a pre-frozen per-armor holdout."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T11:47:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-dodge-recharge-adoption/full-metal-armor-dodge-recharge-holdout.json",
+          "sha256": "9396f153f03bffe380fe982d18916116786c92ca2a7efdc758f5ad468a9ebbd2"
+        },
+        "oracle": {
+          "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-oracle.py",
+          "sha256": "31583e055cabd2be83219cf47eeb929a1b6be54fb11b224bfccd75d65643c27f"
+        },
+        "result": {
+          "path": "research/native/armor-dodge-recharge-adoption/full-metal-armor-dodge-recharge-oracle-result.json",
+          "sha256": "81e3f0e18b56e5c3587a7d2df1e176fc6de38d4082f76673faa90a608678bf7d"
+        },
+        "contractReview": {
+          "path": "research/native/armor-dodge-recharge-adoption/full-metal-armor-dodge-recharge-contract-review.json",
+          "sha256": "729c6ed819369b20b4d5f5d8cdefcf88360169ac9a04694bfdb9e328f5d26f1c"
+        }
+      }
+    },
+    {
+      "id": "armor.cauldron-armor.id19-dodge-recharge-base-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-dodge-recharge-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "cauldron-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-dodge-recharge-id19-only"
+        },
+        "inputs": [
+          {
+            "name": "baseSeconds",
+            "format": "number rounded once to binary32",
+            "unit": "seconds",
+            "range": "Positive finite normal binary32 base of the same owner DodgeCooldown aggregator after any base callback and before applying the qualified ID 19 record. No default or derived base."
+          },
+          {
+            "name": "soleId19ModifierConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authenticated selected armor is equipped on the authority-side owner and confirmed to supply the sole active eligible ID 19 Multiplicative record at stack 1 in a single channel. All other operations, channels and contributions are absent."
+          },
+          {
+            "name": "rechargeWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The ordinary accepted recharge effect reaches its base-duration update, using the same owner and descriptor as its nonsnapshot target capture. Capture succeeds and the duration write is unlocked."
+          }
+        ],
+        "terminal": "id19-dodge-recharge-base-duration-write",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Cauldron Armor inherits ID 19 directly from Plate Armor in the Native builder at 0x15cacb..0x15cad2. The verified Cooked parent is Full Metal Armor.",
+          "The authenticated ID 19 Blueprint uses DodgeCooldownIncrease Native component. Its constructor 0x91bb6f supplies binary32 2.0, and the same DodgeCooldown key from 0x449aa20 is read by the effect definition at 0x91bc66 and the authority-side SetByCaller writer 0x934eef..0x934efe. The Infinite effect operation byte is Multiplicative (1), and the same owner ASC is used at 0x934f45.",
+          "The ordinary accepted recharge gameplay effect constructed at 0x79cf40 uses a Target nonsnapshot MovementAttributeSet.DodgeCooldown calculation with mode 0, coefficient 1, no pre/post offsets and no curves. Declare same owner/descriptor and supply the base actually read after any callback.",
+          "The sole qualified modifier uses the stack helper 0x3d2510 and evaluation through 0x3d2c60, 0x3d31e0 and 0x3d30e0. The result is the effective target capture; no neutral substitution for missing modifier, base or state.",
+          "On the base update branch 0x3a8c1a..0x3a8c76, execute 0x3a9c70 and attribute path 0x3ab6e0 including the actual rounded add, multiply and add at 0x3ab9ac/0x3ab9c9/0x3ab9de. Observe the successful unlocked write at 0x3a8cbc to the active effect +0x70, corresponding to spec +0x58."
+        ],
+        "branches": [
+          "Scope only the ordinary duration update with a resolved target capture. A failed capture, skipped update or locked field does not use the selected write.",
+          "The selected path is single channel, stack 1, ID 19 qualified and the only modifier. Its finite normal positive multiplication preserves the specified binary32 operation order.",
+          "Actual Native may store signed zero or negative values before later checks skip additional positive-duration processing. The finite positive recharge contract excludes zero, negatives, subnormal input, and overflow.",
+          "Outgoing and incoming time adjustments, provider timer/delegate/event delivery, recharge availability and the first accepted roll occur outside the named terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Windows x64 game version 1.17.0.0 and individually verified Cooked sources and decoded Registry component record. SSE binary32 with MXCSR 0x1f80.",
+          "ID 19 activation, ownership, qualification, stack, channel, absence of other modifiers and the callback-adjusted base are confirmed inputs. Runtime actor setup, tags and prediction do not supply missing fields.",
+          "The ordinary accepted recharge spec, target capture, and unlocked update are explicit bindings. The named output stops before applying separately resolved time adjustments or observing any event."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "recoveredImage",
+          "officialDodgeCooldownRegistryRecord",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorDodgeRecharge.ts",
+          "exportName": "calculateArmorDodgeRecharge",
+          "resultKey": "seconds",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, numeric base, sole ID 19 confirmation or confirmation of accepted unlocked recharge capture and write.",
+          "Actual scoped effectiveness or first recharge and repeat action are not inferred from the armor identity or configured initialization."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment, context, locked or skipped write, failed capture, unresolved modifiers, modifier combination, altered stack or channel.",
+          "Malformed, zero, negative, subnormal, and non-finite base or a non-finite rounded result."
+        ]
+      },
+      "holdoutGroup": "armor.cauldron-armor.id19-dodge-recharge-base-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build equipment, ID 19 registration and component material, independently executed sole modifier and accepted recharge calculation through its unlocked base-duration write, and a pre-frozen per-armor holdout."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T11:47:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-dodge-recharge-adoption/cauldron-armor-dodge-recharge-holdout.json",
+          "sha256": "11223d8807bb45d695eedad26d7941c2b01ea0f1b1d9ae44f1456f2b35a97643"
+        },
+        "oracle": {
+          "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-oracle.py",
+          "sha256": "31583e055cabd2be83219cf47eeb929a1b6be54fb11b224bfccd75d65643c27f"
+        },
+        "result": {
+          "path": "research/native/armor-dodge-recharge-adoption/cauldron-armor-dodge-recharge-oracle-result.json",
+          "sha256": "26b5b2b0609b8784eca861eda690eb9746a8e54db2adf1b4fd0d6969ea98990f"
+        },
+        "contractReview": {
+          "path": "research/native/armor-dodge-recharge-adoption/cauldron-armor-dodge-recharge-contract-review.json",
+          "sha256": "e9145d39865178b84292e6fd9d43e3d80eb13d857f9b082d9d8fbcc18a65da72"
+        }
+      }
+    },
+    {
+      "id": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-dodge-recharge-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "stalwart-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-dodge-recharge-id19-only"
+        },
+        "inputs": [
+          {
+            "name": "baseSeconds",
+            "format": "number rounded once to binary32",
+            "unit": "seconds",
+            "range": "Positive finite normal binary32 base of the same owner DodgeCooldown aggregator after any base callback and before applying the qualified ID 19 record. No default or derived base."
+          },
+          {
+            "name": "soleId19ModifierConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authenticated selected armor is equipped on the authority-side owner and confirmed to supply the sole active eligible ID 19 Multiplicative record at stack 1 in a single channel. All other operations, channels and contributions are absent."
+          },
+          {
+            "name": "rechargeWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The ordinary accepted recharge effect reaches its base-duration update, using the same owner and descriptor as its nonsnapshot target capture. Capture succeeds and the duration write is unlocked."
+          }
+        ],
+        "terminal": "id19-dodge-recharge-base-duration-write",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "Stalwart Armor inherits ID 19 from Reinforced Mail in the Native builder at 0x16c907..0x16c90e. Its own potion enchantment is separate.",
+          "The authenticated ID 19 Blueprint uses DodgeCooldownIncrease Native component. Its constructor 0x91bb6f supplies binary32 2.0, and the same DodgeCooldown key from 0x449aa20 is read by the effect definition at 0x91bc66 and the authority-side SetByCaller writer 0x934eef..0x934efe. The Infinite effect operation byte is Multiplicative (1), and the same owner ASC is used at 0x934f45.",
+          "The ordinary accepted recharge gameplay effect constructed at 0x79cf40 uses a Target nonsnapshot MovementAttributeSet.DodgeCooldown calculation with mode 0, coefficient 1, no pre/post offsets and no curves. Declare same owner/descriptor and supply the base actually read after any callback.",
+          "The sole qualified modifier uses the stack helper 0x3d2510 and evaluation through 0x3d2c60, 0x3d31e0 and 0x3d30e0. The result is the effective target capture; no neutral substitution for missing modifier, base or state.",
+          "On the base update branch 0x3a8c1a..0x3a8c76, execute 0x3a9c70 and attribute path 0x3ab6e0 including the actual rounded add, multiply and add at 0x3ab9ac/0x3ab9c9/0x3ab9de. Observe the successful unlocked write at 0x3a8cbc to the active effect +0x70, corresponding to spec +0x58."
+        ],
+        "branches": [
+          "Scope only the ordinary duration update with a resolved target capture. A failed capture, skipped update or locked field does not use the selected write.",
+          "The selected path is single channel, stack 1, ID 19 qualified and the only modifier. Its finite normal positive multiplication preserves the specified binary32 operation order.",
+          "Actual Native may store signed zero or negative values before later checks skip additional positive-duration processing. The finite positive recharge contract excludes zero, negatives, subnormal input, and overflow.",
+          "Outgoing and incoming time adjustments, provider timer/delegate/event delivery, recharge availability and the first accepted roll occur outside the named terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Windows x64 game version 1.17.0.0 and individually verified Cooked sources and decoded Registry component record. SSE binary32 with MXCSR 0x1f80.",
+          "ID 19 activation, ownership, qualification, stack, channel, absence of other modifiers and the callback-adjusted base are confirmed inputs. Runtime actor setup, tags and prediction do not supply missing fields.",
+          "The ordinary accepted recharge spec, target capture, and unlocked update are explicit bindings. The named output stops before applying separately resolved time adjustments or observing any event."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "recoveredImage",
+          "officialDodgeCooldownRegistryRecord",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset",
+          "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorDodgeRecharge.ts",
+          "exportName": "calculateArmorDodgeRecharge",
+          "resultKey": "seconds",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, numeric base, sole ID 19 confirmation or confirmation of accepted unlocked recharge capture and write.",
+          "Actual scoped effectiveness or first recharge and repeat action are not inferred from the armor identity or configured initialization."
+        ],
+        "unsupported": [
+          "Different build, platform, equipment, context, locked or skipped write, failed capture, unresolved modifiers, modifier combination, altered stack or channel.",
+          "Malformed, zero, negative, subnormal, and non-finite base or a non-finite rounded result."
+        ]
+      },
+      "holdoutGroup": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build equipment, ID 19 registration and component material, independently executed sole modifier and accepted recharge calculation through its unlocked base-duration write, and a pre-frozen per-armor holdout."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-11-30T11:47:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-dodge-recharge-adoption/stalwart-armor-dodge-recharge-holdout.json",
+          "sha256": "8e17ac91894f3f4e949955a7227465945a03dedd75c2a39cf11942e92ffbed97"
+        },
+        "oracle": {
+          "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-oracle.py",
+          "sha256": "31583e055cabd2be83219cf47eeb929a1b6be54fb11b224bfccd75d65643c27f"
+        },
+        "result": {
+          "path": "research/native/armor-dodge-recharge-adoption/stalwart-armor-dodge-recharge-oracle-result.json",
+          "sha256": "5cdaf091fb01ec60e748ca864e16b843059f724e65c02954c1c5b08f351f36cf"
+        },
+        "contractReview": {
+          "path": "research/native/armor-dodge-recharge-adoption/stalwart-armor-dodge-recharge-contract-review.json",
+          "sha256": "26064860941089fbb3c3384d4ee75c310f7dbe993e034fc332d25c4fe2d962c8"
         }
       }
     }

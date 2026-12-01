@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "surface": "/model/evidence/details",
+  "claims": [
+    "armor.plate-armor.id19-dodge-recharge-base-duration",
+    "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+    "armor.full-metal-armor.id19-dodge-recharge-base-duration",
+    "armor.cauldron-armor.id19-dodge-recharge-base-duration",
+    "armor.stalwart-armor.id19-dodge-recharge-base-duration"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

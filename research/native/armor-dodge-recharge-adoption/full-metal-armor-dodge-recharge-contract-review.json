@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "reviewedAt": "2026-12-01T00:05:34.569Z",
+  "resultSha256": "81e3f0e18b56e5c3587a7d2df1e176fc6de38d4082f76673faa90a608678bf7d",
+  "claims": [
+    {
+      "id": "armor.full-metal-armor.id19-dodge-recharge-base-duration",
+      "contractSha256": "36bcbb30deddc1a7453367ecfd3fb3219dd846fd2610cb2ffd784132ffd6341d"
+    }
+  ]
+}

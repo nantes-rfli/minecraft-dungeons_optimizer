@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-dodge-recharge-id19-only",
+  "armorId": "reinforced-mail",
+  "frozenAt": "2026-11-30T11:47:12Z",
+  "criteria": {
+    "native": "Compare the exact binary32 word written by original 0x3a8cbc for the same retained active Recharge spec and the one qualified role-3 ID19 effect. Verify the original writer address, input association and complete admitted arithmetic path.",
+    "guards": "Omitted required inputs are Unknown. Different scope, invalid explicit state or out-of-range binary32 is Unsupported. Native observations of unsupported states are diagnostic only."
+  },
+  "nativeCases": [
+    {
+      "id": "D2-N01",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 0.6304649239039708,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Fresh nonrepresentable decimal, rounded once to positive normal binary32"
+    },
+    {
+      "id": "D2-N02",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "40a1a43a",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Fresh exact binary32 base"
+    },
+    {
+      "id": "D2-N03",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "3be74b1d",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Small reportable recharge base before ID19"
+    },
+    {
+      "id": "D2-N04",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "41c5e58b",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Large noninteger recharge base before ID19"
+    },
+    {
+      "id": "D2-N05",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "00800000",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Minimum positive normal base"
+    },
+    {
+      "id": "D2-N06",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "00800001",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Next adjacent base above minimum normal"
+    },
+    {
+      "id": "D2-N07",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "7effffff",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Largest admitted base with finite doubled result"
+    },
+    {
+      "id": "D2-N08",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "3f800002",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "boundary": "Positive normal binary32 adjacent to one"
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "D2-G01",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing baseSeconds"
+    },
+    {
+      "id": "D2-G02",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing soleId19ModifierConfirmed"
+    },
+    {
+      "id": "D2-G03",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing rechargeWriteConfirmed"
+    },
+    {
+      "id": "D2-G04",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": false,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "A different modifier or qualification branch is present"
+    },
+    {
+      "id": "D2-G05",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "The ordinary unlocked recharge write is explicitly unconfirmed",
+      "observeNative": "locked-write"
+    },
+    {
+      "id": "D2-G06",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": null,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Base is not a JSON number in the declared field"
+    },
+    {
+      "id": "D2-G07",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": true,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Base is not a JSON number in the declared field"
+    },
+    {
+      "id": "D2-G08",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": "1.25",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Base is not a JSON number in the declared field"
+    },
+    {
+      "id": "D2-G09",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "7f000000",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "First positive normal input whose doubled word is infinite",
+      "observeNative": "overflow"
+    },
+    {
+      "id": "D2-G10",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "00000000",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Explicit positive zero writes a raw zero before excluded later action",
+      "observeNative": "zero"
+    },
+    {
+      "id": "D2-G11",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "80000000",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Explicit negative zero base is outside the positive normal scope",
+      "observeNative": "negative-zero"
+    },
+    {
+      "id": "D2-G12",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "bf800000",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative input can write a negative raw duration before later action",
+      "observeNative": "negative"
+    },
+    {
+      "id": "D2-G13",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "00000001",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Nonzero subnormal base and output outside the admitted domain",
+      "observeNative": "subnormal"
+    },
+    {
+      "id": "D2-G14",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "7fc00000",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Nonfinite NaN base"
+    },
+    {
+      "id": "D2-G15",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSecondsBits": "7f800000",
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Nonfinite infinite base"
+    },
+    {
+      "id": "D2-G16",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": 1,
+        "rechargeWriteConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "A number is not a literal confirmation"
+    },
+    {
+      "id": "D2-G17",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": "true"
+      },
+      "state": "unsupported",
+      "boundary": "A string is not a literal confirmation"
+    },
+    {
+      "id": "D2-G18",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true,
+        "armorId": "beehive-armor"
+      },
+      "state": "unsupported",
+      "boundary": "Scope mismatch for armorId"
+    },
+    {
+      "id": "D2-G19",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true,
+        "gameVersion": "0.0.0"
+      },
+      "state": "unsupported",
+      "boundary": "Scope mismatch for gameVersion"
+    },
+    {
+      "id": "D2-G20",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true,
+        "build": "other"
+      },
+      "state": "unsupported",
+      "boundary": "Scope mismatch for build"
+    },
+    {
+      "id": "D2-G21",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true,
+        "platform": "switch"
+      },
+      "state": "unsupported",
+      "boundary": "Scope mismatch for platform"
+    },
+    {
+      "id": "D2-G22",
+      "claim": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "input": {
+        "baseSeconds": 1.25,
+        "soleId19ModifierConfirmed": true,
+        "rechargeWriteConfirmed": true,
+        "context": "windows-x64-roll-timer"
+      },
+      "state": "unsupported",
+      "boundary": "Scope mismatch for context"
+    }
+  ]
+}
