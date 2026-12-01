@@ -61,6 +61,16 @@ Native は分母を1から始め、適格なレコードごとに加算と減算
 
 原資料の認証と個別 Cooked、公式 PAK 内の該当 Registry レコード、事前固定した独立 Native 実行は [通常矢の独立照合](../research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-verification.md) を参照。 Archer の固有 ID 13 と親から継承した ID 8・11 の照合、登録済み ID 8 通知の再実行は [Archer の独立再検証](../research/native/armor-arrow-pickup-adoption/archer-arrow-bonus-independent-review.md) を参照。
 
+## 回避リチャージの基準時間
+
+同じ製品ページで、Plate Armor、Reinforced Mail、Full Metal Armor、Cauldron Armor、Stalwart Armor の回避リチャージに書き込む基準秒を計算できる。Plate と Reinforced は固有の ID 19 を使用し、他の3装備は個別に確認した Native 登録経路で ID 19 を継承する。
+
+権限側の同じ所有者の `MovementAttributeSet.DodgeCooldown` に作用するのが適格な ID 19 の乗算1件だけで、単一チャネル・1スタックの場合を扱う。入力は、属性の基準値を更新する処理があればその更新後で、ID 19 を反映する前の基準秒。既定リチャージの対象属性を取得でき、基準時間を更新する書き込みが許可されたことも確認する。Native の乗算結果を既定の属性ベース duration 評価に渡し、後段の時間補正に入る前の基準秒を返す。
+
+入力と出力は正の有限 normal binary32 に限定する。条件や値を確認できない場合は Unknown、外れた条件や数値は Unsupported。実際のリチャージの開始、残りチャージ、再回避可能時刻、Dynamo の使用頻度には別の Evidence が必要。
+
+[独立 Native 照合](../research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-verification.md) では、5装備それぞれの登録経路から ID 19 を確認した。事前固定の40件が書き込み値まで一致し、110件の適用範囲も照合した。適用範囲のうち30件は Native 側でも分岐と値を確認した。
+
 ## 遠隔武器の条件付き単発 damage
 
 同じ製品ページで、Bow、Shortbow、Longbow、Power Bow の非チャージ・チャージと Heavy Crossbow の単射を計算できる。通常矢1本、陸上、`G=1`、イベントによるダメージ変更なしの経路で、装備と射撃モードの確認済み基準値を使う。

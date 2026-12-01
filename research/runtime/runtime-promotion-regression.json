@@ -16,7 +16,7 @@
       "native": {
         "claimContractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
@@ -65,7 +65,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           }
         ],
         "harness": "playwright"
@@ -79,7 +79,7 @@
       "native": {
         "claimContractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28",
         "author": "Codex pr252_independent_review",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/boots-native-timing.spec.ts",
@@ -128,7 +128,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           }
         ],
         "harness": "playwright"
@@ -143,7 +143,7 @@
         "claimContractSha256": "24531a4fede8852785c1ac8aa97f2d1bf7930733629a06edff9f804d9ea453da",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -168,7 +168,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -226,7 +226,7 @@
         "claimContractSha256": "303aaa05570df6035797f0a9d941991f88e4f3b04ce8aede1ff63b2a6d3c8674",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -251,7 +251,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -309,7 +309,7 @@
         "claimContractSha256": "2eceeb181aa7e58dee5d907de51b18ad1686d6b745cde665c73f76b84994a1d0",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -334,7 +334,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -392,7 +392,7 @@
         "claimContractSha256": "dee2082415b3868c2a6e677c33b369e2a26e4a69db6613ff4623040c73497981",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -417,7 +417,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -475,7 +475,7 @@
         "claimContractSha256": "5e8f7fde8239e8fb5b65799f0210339e7773ba46e34c927b7b77fe6130412203",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -500,7 +500,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -564,7 +564,7 @@
         "claimContractSha256": "5f26c97e37c16d8a6768f7cb7c06fa752bf080e01d9c158e7282b45b5e46b4a2",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -589,7 +589,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -647,7 +647,7 @@
         "claimContractSha256": "7de05fd825f6375e84495409248b72d7e09f264a541f56c639f1633e719ca4e1",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -672,7 +672,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -730,7 +730,7 @@
         "claimContractSha256": "17118fa14592117af3895a71d8b63de2ea980f3ec32b8b8005e6f5c68549aae1",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -755,7 +755,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -813,7 +813,7 @@
         "claimContractSha256": "08ffdd1327636ec440081d9d67375a7cc7a2191a1f9d5e59abda0c2d200342bf",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 8,
         "spec": {
           "path": "e2e/additional-artifact-native-timing.spec.ts",
@@ -838,7 +838,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -896,7 +896,7 @@
         "claimContractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
@@ -917,7 +917,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "research/runtime/armor-arrow-pickup-support.json",
@@ -971,7 +971,7 @@
         "claimContractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
@@ -992,7 +992,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "research/runtime/armor-arrow-pickup-support.json",
@@ -1046,7 +1046,7 @@
         "claimContractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
@@ -1067,7 +1067,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "research/runtime/armor-arrow-pickup-support.json",
@@ -1121,7 +1121,7 @@
         "claimContractSha256": "d1817b2bd1ddeaf833d7ace101edbe830aeec0ffe7eb28a4897287c5fb1f01e3",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/qualified-item-cooldown.spec.ts",
@@ -1150,7 +1150,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1200,7 +1200,7 @@
         "claimContractSha256": "8824801d07712a442e3c645d0917cd5937ab2a7f45b1076abdaca6a5bf1fa7b6",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/qualified-item-cooldown.spec.ts",
@@ -1229,7 +1229,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1279,7 +1279,7 @@
         "claimContractSha256": "b74adebe2089394ddc2ac55f97d11ba0c355c56487f5950e083b8272a1614cac",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/qualified-item-cooldown.spec.ts",
@@ -1308,7 +1308,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1358,7 +1358,7 @@
         "claimContractSha256": "bf48aec9f4a3f3209e814a323128d1d6edb3781f2867f88f727d1a4286ef278b",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/qualified-item-cooldown.spec.ts",
@@ -1387,7 +1387,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1437,7 +1437,7 @@
         "claimContractSha256": "7738b3c459d80e2bc998e9a6c2e52d2ad3d4b56f7305f8c74f6bab5e7eff48a7",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1486,7 +1486,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1528,7 +1528,7 @@
         "claimContractSha256": "aa7023560fa36eadc302ef121bbd5505614d1fb21c4df4d9e94aed94645a5a0b",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1577,7 +1577,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1619,7 +1619,7 @@
         "claimContractSha256": "cc1a26d336307b5952a54aef6c9e91df091122cce380c5046222c3e76a81d7c7",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1668,7 +1668,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1710,7 +1710,7 @@
         "claimContractSha256": "fa4e295cb238fede82ed40a69d7afef8d1c94140ea995591088ce28853f93663",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1759,7 +1759,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1801,7 +1801,7 @@
         "claimContractSha256": "5f83140c5b2cb93899a423aaf1afda013550ff6079e2410407f3f8375d2cf059",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-11-30T06:29:05Z",
+        "passedAt": "2026-12-01T00:09:11Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1850,7 +1850,7 @@
           },
           {
             "path": "src/views/MethodologyPage.tsx",
-            "sha256": "e216981db530e6215d85e6de076bdd7b47f9e0b49bd5737297640e1724218273"
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -1871,6 +1871,361 @@
           {
             "path": "src/core/ranged.ts",
             "sha256": "020d7d0737702f2bdbc161e336c6a7a76ed1aed7ad9ccb47fc64e7a99e217757"
+          },
+          {
+            "path": "research/analysis/evidence-coverage-dashboard.json",
+            "sha256": "3a6531c853e6ed95db025cdf2c5622f907a20b38dd9d6feb29a13b7ff8056814"
+          },
+          {
+            "path": "src/screens/DataBrowserPage.tsx",
+            "sha256": "d2a14fc942bcd93ed7634752e00e335d1cf76b54e76a6ade6a6ecf842f69402e"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "armor.plate-armor.id19-dodge-recharge-base-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "native": {
+        "claimContractSha256": "13ae7714180d949f86260858cba988c2d89c60daca9341df8b41bdb85ece7f65",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-12-01T00:09:11Z",
+        "testsPassed": 4,
+        "spec": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/armorDodgeRecharge.ts",
+            "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+          },
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          },
+          {
+            "path": "src/views/ArmorDodgeRecharge.tsx",
+            "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-support.json",
+            "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-coverage.json",
+            "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/data/armors.ts",
+            "sha256": "802350fd6079e9b672564085e06b84a784395141d9aa9f1e50cf44491a6a345c"
+          },
+          {
+            "path": "research/runtime/armor-runtime-support.json",
+            "sha256": "88b1775f729486b0f60373a78cc9dc50d8ec71902b8e5c70ff4d1f1f912be6f1"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/WorkspaceApp.tsx",
+            "sha256": "94e6bf85ca0eb33c7b76fe91e00bebd5d93f1a843fc15211e3afc37574a19429"
+          },
+          {
+            "path": "research/analysis/evidence-coverage-dashboard.json",
+            "sha256": "3a6531c853e6ed95db025cdf2c5622f907a20b38dd9d6feb29a13b7ff8056814"
+          },
+          {
+            "path": "src/screens/DataBrowserPage.tsx",
+            "sha256": "d2a14fc942bcd93ed7634752e00e335d1cf76b54e76a6ade6a6ecf842f69402e"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "native": {
+        "claimContractSha256": "124c9b6d1103460bee346ca73cb8757c3903ed67aeb88895d36a757d8c8e1e35",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-12-01T00:09:11Z",
+        "testsPassed": 4,
+        "spec": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/armorDodgeRecharge.ts",
+            "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+          },
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          },
+          {
+            "path": "src/views/ArmorDodgeRecharge.tsx",
+            "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-support.json",
+            "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-coverage.json",
+            "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/data/armors.ts",
+            "sha256": "802350fd6079e9b672564085e06b84a784395141d9aa9f1e50cf44491a6a345c"
+          },
+          {
+            "path": "research/runtime/armor-runtime-support.json",
+            "sha256": "88b1775f729486b0f60373a78cc9dc50d8ec71902b8e5c70ff4d1f1f912be6f1"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/WorkspaceApp.tsx",
+            "sha256": "94e6bf85ca0eb33c7b76fe91e00bebd5d93f1a843fc15211e3afc37574a19429"
+          },
+          {
+            "path": "research/analysis/evidence-coverage-dashboard.json",
+            "sha256": "3a6531c853e6ed95db025cdf2c5622f907a20b38dd9d6feb29a13b7ff8056814"
+          },
+          {
+            "path": "src/screens/DataBrowserPage.tsx",
+            "sha256": "d2a14fc942bcd93ed7634752e00e335d1cf76b54e76a6ade6a6ecf842f69402e"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "armor.full-metal-armor.id19-dodge-recharge-base-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "native": {
+        "claimContractSha256": "36bcbb30deddc1a7453367ecfd3fb3219dd846fd2610cb2ffd784132ffd6341d",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-12-01T00:09:11Z",
+        "testsPassed": 4,
+        "spec": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/armorDodgeRecharge.ts",
+            "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+          },
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          },
+          {
+            "path": "src/views/ArmorDodgeRecharge.tsx",
+            "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-support.json",
+            "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-coverage.json",
+            "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/data/armors.ts",
+            "sha256": "802350fd6079e9b672564085e06b84a784395141d9aa9f1e50cf44491a6a345c"
+          },
+          {
+            "path": "research/runtime/armor-runtime-support.json",
+            "sha256": "88b1775f729486b0f60373a78cc9dc50d8ec71902b8e5c70ff4d1f1f912be6f1"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/WorkspaceApp.tsx",
+            "sha256": "94e6bf85ca0eb33c7b76fe91e00bebd5d93f1a843fc15211e3afc37574a19429"
+          },
+          {
+            "path": "research/analysis/evidence-coverage-dashboard.json",
+            "sha256": "3a6531c853e6ed95db025cdf2c5622f907a20b38dd9d6feb29a13b7ff8056814"
+          },
+          {
+            "path": "src/screens/DataBrowserPage.tsx",
+            "sha256": "d2a14fc942bcd93ed7634752e00e335d1cf76b54e76a6ade6a6ecf842f69402e"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "armor.cauldron-armor.id19-dodge-recharge-base-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "native": {
+        "claimContractSha256": "2d26ea6a09db759f6fa0876bc1617dd7250e3289d28dce0e24a31134cfb0339c",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-12-01T00:09:11Z",
+        "testsPassed": 4,
+        "spec": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/armorDodgeRecharge.ts",
+            "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+          },
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          },
+          {
+            "path": "src/views/ArmorDodgeRecharge.tsx",
+            "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-support.json",
+            "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-coverage.json",
+            "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/data/armors.ts",
+            "sha256": "802350fd6079e9b672564085e06b84a784395141d9aa9f1e50cf44491a6a345c"
+          },
+          {
+            "path": "research/runtime/armor-runtime-support.json",
+            "sha256": "88b1775f729486b0f60373a78cc9dc50d8ec71902b8e5c70ff4d1f1f912be6f1"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/WorkspaceApp.tsx",
+            "sha256": "94e6bf85ca0eb33c7b76fe91e00bebd5d93f1a843fc15211e3afc37574a19429"
+          },
+          {
+            "path": "research/analysis/evidence-coverage-dashboard.json",
+            "sha256": "3a6531c853e6ed95db025cdf2c5622f907a20b38dd9d6feb29a13b7ff8056814"
+          },
+          {
+            "path": "src/screens/DataBrowserPage.tsx",
+            "sha256": "d2a14fc942bcd93ed7634752e00e335d1cf76b54e76a6ade6a6ecf842f69402e"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "native": {
+        "claimContractSha256": "b4eb0f2ad7ef39a3be6daf3f3082be252684939cf0ea443691978e7bd6e19a8d",
+        "author": "Codex pr252_independent_review",
+        "harness": "playwright",
+        "passedAt": "2026-12-01T00:09:11Z",
+        "testsPassed": 4,
+        "spec": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/armorDodgeRecharge.ts",
+            "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+          },
+          {
+            "path": "src/domain/armorDodgeRecharge.ts",
+            "sha256": "73f836052a205d230f3cca60a61ae81635ee0bf8b6197c3cf0bd96f6e2bb2b9d"
+          },
+          {
+            "path": "src/views/ArmorDodgeRecharge.tsx",
+            "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-support.json",
+            "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+          },
+          {
+            "path": "research/runtime/armor-dodge-recharge-coverage.json",
+            "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "528c6410381cb84e00e5fa2f5f0ba342597bcfb7af45f023093306bfd9ea6ee3"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/data/armors.ts",
+            "sha256": "802350fd6079e9b672564085e06b84a784395141d9aa9f1e50cf44491a6a345c"
+          },
+          {
+            "path": "research/runtime/armor-runtime-support.json",
+            "sha256": "88b1775f729486b0f60373a78cc9dc50d8ec71902b8e5c70ff4d1f1f912be6f1"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/WorkspaceApp.tsx",
+            "sha256": "94e6bf85ca0eb33c7b76fe91e00bebd5d93f1a843fc15211e3afc37574a19429"
           },
           {
             "path": "research/analysis/evidence-coverage-dashboard.json",

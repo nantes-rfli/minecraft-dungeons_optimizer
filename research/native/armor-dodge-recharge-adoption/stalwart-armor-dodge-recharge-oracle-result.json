@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-dodge-recharge-id19-only",
+  "armorId": "stalwart-armor",
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "startedAt": "2026-12-01T00:05:12Z",
+  "verifiedAt": "2026-12-01T00:05:12Z",
+  "holdoutFrozenAt": "2026-11-30T11:47:12Z",
+  "holdoutSha256": "8e17ac91894f3f4e949955a7227465945a03dedd75c2a39cf11942e92ffbed97",
+  "oracleSha256": "31583e055cabd2be83219cf47eeb929a1b6be54fb11b224bfccd75d65643c27f",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "officialDodgeCooldownRegistryRecord": "f5de303daee522bff772d7e689d7cbbfaac2c3192b44b1255d284bdd2a14cdd4",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset": "244fc77f38796d89da8dea914132e6b2edb0e80b322e4f4f14a65acd909cd3cb",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp": "f700ec7449c9cf3898dce92a944773ec326be52f776d747f4ae91bcaf56f7ce0",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset": "678d2306515945eea7ecd4ff1ec21de6e269e4e5e357cace3dfa391bfeebb52f",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp": "dc6df4690b8a85658e77b00491cdf081ea75ec48aa041c5f457cb08a7b4ee597",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset": "0cc9dd362606f1a07b3a18a8e4ead2bb7b8151658678d2960fed77d8d3211b7d",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp": "3399c257b65379c44c276ecdd5c313b7da27052e925587be17b6b9fc698a9102",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset": "a6580c293aaa1b85b136e13b43dbedf838124007884bb14bbc94844b75ddb98b",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp": "1ce3410e4ed598f150bdebdf35d70906ff04d2f5abbf8cdd0ca49d6ea187ca9d",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset": "3a9d6e69a5bcdae9a5964eaeedbad192a101f3d545cdc4dae7ac14c6762752ee",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp": "0d0dc3ac08e40e799d861e1090ed4038c0f9e36f0ec8c000dd508a6a99fa777e",
+    "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset": "815b326d191f3ae29d6cf37fc94e406daf1c08d2d1d21d38b54c45f9d743de51",
+    "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp": "38a2428b93b19f85bde39486a4ac8844f3b5c8f4d61908d5aa7381ace15d3ac8"
+  },
+  "nativeCatalog": {
+    "catalogNativeParentSiteRva": "0x16c907",
+    "nativeParentArmorId": "reinforced-mail",
+    "itemTypeOwnIds": [],
+    "nativeParentIds": [
+      2,
+      3,
+      19
+    ],
+    "registeredId19Count": 1
+  },
+  "ownerEffect": {
+    "role": 3,
+    "propertyId": 19,
+    "nativeConstructorWord": "0x40000000",
+    "setByCallerKind": 3,
+    "operation": "Multiplicative",
+    "nativeStackedWord": "0x40000000"
+  },
+  "outputs": [
+    {
+      "id": "D5-N01",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "408519ba"
+    },
+    {
+      "id": "D5-N02",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "4164d926"
+    },
+    {
+      "id": "D5-N03",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "3d16eada"
+    },
+    {
+      "id": "D5-N04",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "4245858d"
+    },
+    {
+      "id": "D5-N05",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "01000000"
+    },
+    {
+      "id": "D5-N06",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "01000001"
+    },
+    {
+      "id": "D5-N07",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "7f7fffff"
+    },
+    {
+      "id": "D5-N08",
+      "claim": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "terminal": "id19-dodge-recharge-base-duration-write",
+      "bits": "40000005"
+    }
+  ],
+  "nativeExecution": [
+    {
+      "id": "D5-N01",
+      "baseBits": "400519ba",
+      "rawDurationBits": "408519ba",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "2f0ae956c73b8c345aa5c6cc2575866324ee7ad84b545bcbe3c0382c3c12afdf"
+    },
+    {
+      "id": "D5-N02",
+      "baseBits": "40e4d926",
+      "rawDurationBits": "4164d926",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    },
+    {
+      "id": "D5-N03",
+      "baseBits": "3c96eada",
+      "rawDurationBits": "3d16eada",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    },
+    {
+      "id": "D5-N04",
+      "baseBits": "41c5858d",
+      "rawDurationBits": "4245858d",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    },
+    {
+      "id": "D5-N05",
+      "baseBits": "00800000",
+      "rawDurationBits": "01000000",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    },
+    {
+      "id": "D5-N06",
+      "baseBits": "00800001",
+      "rawDurationBits": "01000001",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    },
+    {
+      "id": "D5-N07",
+      "baseBits": "7effffff",
+      "rawDurationBits": "7f7fffff",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    },
+    {
+      "id": "D5-N08",
+      "baseBits": "3f800005",
+      "rawDurationBits": "40000005",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    }
+  ],
+  "nativeArithmeticGuards": [
+    {
+      "observation": "locked-write",
+      "id": "D5-G05",
+      "baseBits": "3fa00000",
+      "rawDurationBits": null,
+      "nativeStoppedAtRva": "0x3a8f02",
+      "writerExecuted": false,
+      "instructionTraceSha256": "3fd7923582a738651264ea912b1ba454af22ff316c2b1d3f9e8de593af688ede"
+    },
+    {
+      "observation": "overflow",
+      "id": "D5-G09",
+      "baseBits": "7f000000",
+      "rawDurationBits": "7f800000",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    },
+    {
+      "observation": "zero",
+      "id": "D5-G10",
+      "baseBits": "00000000",
+      "rawDurationBits": "00000000",
+      "nativeStoppedAtRva": "0x3a8f02",
+      "writerExecuted": true,
+      "instructionTraceSha256": "f2d3c424716c01d94afc9ee57d9b51cd1cb26738f394e4fa76d5c8dd2030fbeb"
+    },
+    {
+      "observation": "negative-zero",
+      "id": "D5-G11",
+      "baseBits": "80000000",
+      "rawDurationBits": "00000000",
+      "nativeStoppedAtRva": "0x3a8f02",
+      "writerExecuted": true,
+      "instructionTraceSha256": "f2d3c424716c01d94afc9ee57d9b51cd1cb26738f394e4fa76d5c8dd2030fbeb"
+    },
+    {
+      "observation": "negative",
+      "id": "D5-G12",
+      "baseBits": "bf800000",
+      "rawDurationBits": "c0000000",
+      "nativeStoppedAtRva": "0x3a8f02",
+      "writerExecuted": true,
+      "instructionTraceSha256": "f2d3c424716c01d94afc9ee57d9b51cd1cb26738f394e4fa76d5c8dd2030fbeb"
+    },
+    {
+      "observation": "subnormal",
+      "id": "D5-G13",
+      "baseBits": "00000001",
+      "rawDurationBits": "00000002",
+      "nativeStoppedAtRva": "0x3a8cc3",
+      "writerExecuted": true,
+      "instructionTraceSha256": "dc957d3e92f207d1176f9df18f6ce8c258cb3f4221fa2ca84f6ec6541d5b0841"
+    }
+  ]
+}

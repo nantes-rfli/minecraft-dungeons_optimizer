@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "reviewedAt": "2026-12-01T00:05:34.570Z",
+  "resultSha256": "26b5b2b0609b8784eca861eda690eb9746a8e54db2adf1b4fd0d6969ea98990f",
+  "claims": [
+    {
+      "id": "armor.cauldron-armor.id19-dodge-recharge-base-duration",
+      "contractSha256": "2d26ea6a09db759f6fa0876bc1617dd7250e3289d28dce0e24a31134cfb0339c"
+    }
+  ]
+}

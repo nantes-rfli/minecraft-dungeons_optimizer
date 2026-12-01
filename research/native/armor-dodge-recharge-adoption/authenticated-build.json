@@ -1,0 +1,177 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Official Mojang HTTPS index for the pinned Windows release."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Size and SHA-1 verified against the matching official release index row."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Whole-file length and SHA-1 match the official release manifest. Independent SHA-256 recorded."
+    },
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+      "authentication": "Whole-file length and SHA-1 match the official release manifest. Independent SHA-256 recorded."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Whole-file length and SHA-1 match the official release manifest. Independent SHA-256 recorded."
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+      "authentication": "Whole-file length and SHA-1 match the official release manifest. Independent SHA-256 recorded."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Re-read the private reconstruction receipt and mapped image and checked their EXE and image hashes."
+    },
+    "officialDodgeCooldownRegistryRecord": {
+      "locator": "/Game/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease from the official Registry member, bytes 7265071..7265531",
+      "sha256": "f5de303daee522bff772d7e689d7cbbfaac2c3192b44b1255d284bdd2a14cdd4",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Read the exact official record, compare all parsed fields to the selected historical record, and hash only its official record range."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak, stored offset 81356800",
+      "sha256": "244fc77f38796d89da8dea914132e6b2edb0e80b322e4f4f14a65acd909cd3cb",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak, stored offset 81360434",
+      "sha256": "f700ec7449c9cf3898dce92a944773ec326be52f776d747f4ae91bcaf56f7ce0",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 28860416",
+      "sha256": "678d2306515945eea7ecd4ff1ec21de6e269e4e5e357cace3dfa391bfeebb52f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 28863807",
+      "sha256": "dc6df4690b8a85658e77b00491cdf081ea75ec48aa041c5f457cb08a7b4ee597",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 37453824",
+      "sha256": "0cc9dd362606f1a07b3a18a8e4ead2bb7b8151658678d2960fed77d8d3211b7d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 37457211",
+      "sha256": "3399c257b65379c44c276ecdd5c313b7da27052e925587be17b6b9fc698a9102",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 29575168",
+      "sha256": "a6580c293aaa1b85b136e13b43dbedf838124007884bb14bbc94844b75ddb98b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 29578816",
+      "sha256": "1ce3410e4ed598f150bdebdf35d70906ff04d2f5abbf8cdd0ca49d6ea187ca9d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 38160384",
+      "sha256": "3a9d6e69a5bcdae9a5964eaeedbad192a101f3d545cdc4dae7ac14c6762752ee",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak, stored offset 38164363",
+      "sha256": "0d0dc3ac08e40e799d861e1090ed4038c0f9e36f0ec8c000dd508a6a99fa777e",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset": {
+      "locator": "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak, stored offset 176128",
+      "sha256": "815b326d191f3ae29d6cf37fc94e406daf1c08d2d1d21d38b54c45f9d743de51",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    },
+    "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp": {
+      "locator": "Dungeons/Content/Components/ArmorProperties/DodgeCooldownIncrease/BP_DodgeCooldownIncrease.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak, stored offset 177419",
+      "sha256": "38a2428b93b19f85bde39486a4ac8844f3b5c8f4d61908d5aa7381ace15d3ac8",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual authenticated PAK member payload; exact stored SHA-1 and expanded SHA-256."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-sources.py",
+      "sha256": "6a6381e74657d368ddc776acb290207c146ad5a00245118e6bd3e5e41efcb441"
+    },
+    {
+      "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-cdo.mjs",
+      "sha256": "91952e2136b5abd141aad270ef73b61e7a506ae34d526ce22c4598b27208494e"
+    },
+    {
+      "path": "research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-source-read.json",
+      "sha256": "78cf8d9f1cf8543f8f24846bc113d41702ee9bed06c52b91934ab73216ba8a77"
+    },
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-oracle.py",
+      "sha256": "79b66faac895e274164f3aa3ab8b071b2f594d54a5810b205ea24a1739d5f505"
+    },
+    {
+      "path": "src/research/ue4/packageReader.ts",
+      "sha256": "818d3f2d1584d489727d3dbf4db3946faf5dd9e92090a01dc0849557471f0c36"
+    },
+    {
+      "path": "src/research/ue4/objectResolver.ts",
+      "sha256": "8d1aa51a0e53afe7cd1dfd16d66a18672a3e23c7e44521750deda01570ef2742"
+    }
+  ]
+}

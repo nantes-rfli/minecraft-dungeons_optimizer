@@ -11,6 +11,7 @@ import {
 import { hrefFor } from '../app/routes'
 import { AdditionalArtifactNativeTiming } from './AdditionalArtifactNativeTiming'
 import { ArmorArrowPickup } from './ArmorArrowPickup'
+import { ArmorDodgeRecharge } from './ArmorDodgeRecharge'
 import { ArtifactRuntimeSupportSection } from './ArtifactRuntimeSupport'
 import { DataCoverageSection } from './DataCoverage'
 import { DpsRegressionPanel } from './DpsRegressionPanel'
@@ -94,6 +95,7 @@ export function MethodologyPage() {
       <AdditionalArtifactNativeTiming />
       <QualifiedItemCooldown />
       <ArmorArrowPickup />
+      <ArmorDodgeRecharge />
       <RangedCustomMagnitude />
 
       <section className="method-section">

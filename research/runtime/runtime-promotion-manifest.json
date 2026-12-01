@@ -466,6 +466,91 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "armor.plate-armor.id19-dodge-recharge-base-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/24/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/25",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/25/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/26",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "armor.full-metal-armor.id19-dodge-recharge-base-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/26/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/27",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "armor.cauldron-armor.id19-dodge-recharge-base-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/27/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/28",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/28/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/29",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/armor-dodge-recharge.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -1181,11 +1266,166 @@
         "strategy": "revert-commit",
         "note": "Revert the support grant and its bundle together; the observational Ranged scoring and inventory contract is independent."
       }
+    },
+    {
+      "targetId": "armor.plate-armor.id19-dodge-recharge-base-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/24/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorDodgeRecharge.ts",
+          "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-dodge-recharge-support.json",
+          "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+        },
+        "explanation": {
+          "path": "src/views/ArmorDodgeRecharge.tsx",
+          "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-dodge-recharge-coverage.json",
+          "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+        },
+        "regression": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+      }
+    },
+    {
+      "targetId": "armor.reinforced-mail.id19-dodge-recharge-base-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/25/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorDodgeRecharge.ts",
+          "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-dodge-recharge-support.json",
+          "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+        },
+        "explanation": {
+          "path": "src/views/ArmorDodgeRecharge.tsx",
+          "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-dodge-recharge-coverage.json",
+          "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+        },
+        "regression": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+      }
+    },
+    {
+      "targetId": "armor.full-metal-armor.id19-dodge-recharge-base-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/26/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorDodgeRecharge.ts",
+          "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-dodge-recharge-support.json",
+          "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+        },
+        "explanation": {
+          "path": "src/views/ArmorDodgeRecharge.tsx",
+          "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-dodge-recharge-coverage.json",
+          "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+        },
+        "regression": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+      }
+    },
+    {
+      "targetId": "armor.cauldron-armor.id19-dodge-recharge-base-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/27/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorDodgeRecharge.ts",
+          "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-dodge-recharge-support.json",
+          "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+        },
+        "explanation": {
+          "path": "src/views/ArmorDodgeRecharge.tsx",
+          "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-dodge-recharge-coverage.json",
+          "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+        },
+        "regression": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+      }
+    },
+    {
+      "targetId": "armor.stalwart-armor.id19-dodge-recharge-base-duration",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/28/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/armorDodgeRecharge.ts",
+          "sha256": "ffdfea041358ae7a363f050ee0463126192cd18806d65e781e41221d07bbae11"
+        },
+        "support-manifest": {
+          "path": "research/runtime/armor-dodge-recharge-support.json",
+          "sha256": "5a0089af56c5131b78e39d625210fe8d9033cce68a831c65bb9fa0dbb68134fe"
+        },
+        "explanation": {
+          "path": "src/views/ArmorDodgeRecharge.tsx",
+          "sha256": "87415e98f814e7a3a156453c799fd30640bb3d2d62ed3b517897f17c042ccf1a"
+        },
+        "coverage": {
+          "path": "research/runtime/armor-dodge-recharge-coverage.json",
+          "sha256": "c836645bbd7718eb6509c55634fb25d15e064cc6db7302c9efb94952fb22d761"
+        },
+        "regression": {
+          "path": "e2e/armor-dodge-recharge.spec.ts",
+          "sha256": "f73dbda1f554feca06a17b0a384b3637304f4d43fd60e79bd32b0ad6a456d1a7"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+      }
     }
   ],
   "summary": {
-    "candidates": 25,
-    "eligible": 23,
-    "promoted": 23
+    "candidates": 30,
+    "eligible": 28,
+    "promoted": 28
   }
 }

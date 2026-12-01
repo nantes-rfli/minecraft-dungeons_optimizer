@@ -12,6 +12,10 @@ import { ADDITIONAL_ARTIFACT_TIMING_GRANTS } from '../src/core/additionalArtifac
 import { ARMOR_ARROW_PICKUP_IDS, ARMOR_ARROW_PICKUP_SCOPE, calculateArmorArrowPickupNative } from '../src/domain/armorArrowPickup.ts'
 import { ARMOR_ARROW_PICKUP_GRANTS } from '../src/core/armorArrowPickup.ts'
 import {
+  ARMOR_DODGE_RECHARGE_IDS, ARMOR_DODGE_RECHARGE_SCOPE, ARMOR_DODGE_RECHARGE_TERMINAL, calculateArmorDodgeRechargeNative,
+} from '../src/domain/armorDodgeRecharge.ts'
+import { ARMOR_DODGE_RECHARGE_GRANTS } from '../src/core/armorDodgeRecharge.ts'
+import {
   QUALIFIED_ITEM_COOLDOWN_IDS, QUALIFIED_ITEM_COOLDOWN_SCOPE, QUALIFIED_ITEM_COOLDOWN_TERMINAL, calculateQualifiedItemCooldownNative,
 } from '../src/domain/qualifiedItemCooldown.ts'
 import { QUALIFIED_ITEM_COOLDOWN_GRANTS } from '../src/core/qualifiedItemCooldown.ts'
@@ -32,11 +36,13 @@ export const nativeRegistryPath = 'research/runtime/deterministic-native-adoptio
 const bootsModule = 'src/core/bootsNativeTiming.ts'
 const additionalModule = 'src/core/additionalArtifactNativeTiming.ts'
 const armorArrowModule = 'src/core/armorArrowPickup.ts'
+const armorDodgeModule = 'src/core/armorDodgeRecharge.ts'
 const qualifiedCooldownModule = 'src/core/qualifiedItemCooldown.ts'
 const rangedMagnitudeModule = 'src/core/rangedCustomMagnitude.ts'
 const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
 const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
 const armorArrowSupportPath = 'research/runtime/armor-arrow-pickup-support.json'
+const armorDodgeSupportPath = 'research/runtime/armor-dodge-recharge-support.json'
 const qualifiedCooldownSupportPath = 'research/runtime/qualified-item-cooldown-support.json'
 const rangedMagnitudeSupportPath = 'research/runtime/ranged-custom-magnitude-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
@@ -158,6 +164,29 @@ function evaluateArmorArrowPickup(claim: NativeClaim, input: HoldoutInput): Obse
   if (output.state !== 'known') return { state: output.state }
   const bits = Buffer.alloc(4)
   bits.writeInt32BE(output.arrows)
+  return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
+}
+
+function evaluateArmorDodgeRecharge(claim: NativeClaim, input: HoldoutInput): ObservedNativeOutput {
+  const { contract } = claim
+  assert(contract.scope.armorId && contract.consumer.exportName === 'calculateArmorDodgeRecharge'
+    && contract.consumer.resultKey === 'seconds' && contract.output.format === 'binary32'
+    && contract.output.unit === 'seconds' && contract.terminal === ARMOR_DODGE_RECHARGE_TERMINAL,
+  `${claim.id}: unknown Armor dodge recharge consumer or output`)
+  const fields = ['baseSeconds', 'soleId19ModifierConfirmed', 'rechargeWriteConfirmed']
+  assert.deepEqual(contract.inputs.map(({ name }) => name), fields, `${claim.id}: input names or order mismatch`)
+  assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name)
+    || fields.includes(name) || name === 'baseSecondsBits'), 'Unrecognized holdout input')
+  assert(!(Object.hasOwn(input, 'baseSeconds') && Object.hasOwn(input, 'baseSecondsBits')), 'Duplicate binary32 seconds input')
+  const request = { ...contract.scope, ...input }
+  if (request.armorId !== contract.scope.armorId) return { state: 'unsupported' }
+  const output = calculateArmorDodgeRechargeNative({
+    ...request,
+    baseSeconds: Object.hasOwn(input, 'baseSeconds') ? input.baseSeconds : fromBinary32(input.baseSecondsBits),
+  })
+  if (output.state !== 'known') return { state: output.state }
+  const bits = Buffer.alloc(4)
+  bits.writeFloatBE(output.seconds)
   return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
 }
 
@@ -285,6 +314,18 @@ function requireArmorArrowGrant(claim: NativeClaim, bundle: PromotionBundle) {
   requireConditionalCoverage(claim, bundle, ARMOR_ARROW_PICKUP_GRANTS.map(({ claimId }) => claimId))
 }
 
+function requireArmorDodgeGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === armorDodgeSupportPath, `${claim.id}: Armor dodge support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  const scope = claim.contract.scope
+  assert(support.schemaVersion === 1 && Object.entries(ARMOR_DODGE_RECHARGE_SCOPE)
+    .every(([key, value]) => support[key] === value && scope[key as keyof typeof ARMOR_DODGE_RECHARGE_SCOPE] === value)
+    && support.surface === claim.contract.consumer.surface
+    && ARMOR_DODGE_RECHARGE_GRANTS.some((grant) => grant.id === scope.armorId && grant.claimId === claim.id),
+  `${claim.id}: Armor dodge support manifest binding mismatch`)
+  requireConditionalCoverage(claim, bundle, ARMOR_DODGE_RECHARGE_GRANTS.map(({ claimId }) => claimId))
+}
+
 function requireQualifiedCooldownGrant(claim: NativeClaim, bundle: PromotionBundle) {
   assert(bundle.artifacts['support-manifest'].path === qualifiedCooldownSupportPath, `${claim.id}: cooldown support manifest mismatch`)
   const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
@@ -320,6 +361,11 @@ const adapters = new Map([
     evaluate: evaluateArmorArrowPickup,
     evaluatorFiles: ['src/domain/armorArrowPickup.ts'],
     requireGrant: requireArmorArrowGrant,
+  }],
+  [armorDodgeModule, {
+    evaluate: evaluateArmorDodgeRecharge,
+    evaluatorFiles: ['src/domain/armorDodgeRecharge.ts'],
+    requireGrant: requireArmorDodgeGrant,
   }],
   [qualifiedCooldownModule, {
     evaluate: evaluateQualifiedItemCooldown,
@@ -360,6 +406,12 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     assert(ARMOR_ARROW_PICKUP_IDS.includes(entry.id) && entry.name.trim(), 'Invalid Armor pickup grant')
     return { resultKey: 'arrows', id: entry.claimId, module: armorArrowModule, identity: entry.id, key: 'armorId' as const }
   })
+  const dodgeIds = ARMOR_DODGE_RECHARGE_GRANTS.map(({ id }) => id)
+  assert(new Set(dodgeIds).size === dodgeIds.length, 'Duplicate Armor dodge recharge grant')
+  const dodgeGrants = ARMOR_DODGE_RECHARGE_GRANTS.map((entry) => {
+    assert(ARMOR_DODGE_RECHARGE_IDS.includes(entry.id) && entry.name.trim(), 'Invalid Armor dodge recharge grant')
+    return { resultKey: 'seconds', id: entry.claimId, module: armorDodgeModule, identity: entry.id, key: 'armorId' as const }
+  })
   const cooldownIds = QUALIFIED_ITEM_COOLDOWN_GRANTS.map(({ id }) => id)
   assert(new Set(cooldownIds).size === cooldownIds.length, 'Duplicate qualified cooldown grant')
   const qualifiedCooldownGrants = QUALIFIED_ITEM_COOLDOWN_GRANTS.map((entry) => {
@@ -377,7 +429,7 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     assert.deepEqual(entry.modes, RANGED_CUSTOM_MAGNITUDE_MODES[entry.id], `${entry.id}: Ranged grant mode drift`)
     return { resultKey: 'signedMagnitude', id: entry.claimId, module: rangedMagnitudeModule, identity: entry.id, key: 'rangedId' as const }
   })
-  const grants = [...activeBootsGrants, ...additionalGrants, ...armorGrants, ...qualifiedCooldownGrants, ...rangedGrants]
+  const grants = [...activeBootsGrants, ...additionalGrants, ...armorGrants, ...dodgeGrants, ...qualifiedCooldownGrants, ...rangedGrants]
   for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
       && claim.contract.scope[key] === identity && claim.contract.consumer.module === module)
