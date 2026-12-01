@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-armor-max-health-sole-power-effect",
+  "surface": "/model/evidence/details",
+  "entries": [
+    { "id": "mercenary-armor", "name": "Mercenary Armor", "claimId": "armor.mercenary-armor.max-health-property-write" },
+    { "id": "hunter-s-armor", "name": "Hunter's Armor", "claimId": "armor.hunter-s-armor.max-health-property-write" },
+    { "id": "guard-s-armor", "name": "Guard's Armor", "claimId": "armor.guard-s-armor.max-health-property-write" },
+    { "id": "archer-s-armor", "name": "Archer's Armor", "claimId": "armor.archer-s-armor.max-health-property-write" },
+    { "id": "plate-armor", "name": "Plate Armor", "claimId": "armor.plate-armor.max-health-property-write" },
+    { "id": "reinforced-mail", "name": "Reinforced Mail", "claimId": "armor.reinforced-mail.max-health-property-write" },
+    { "id": "full-metal-armor", "name": "Full Metal Armor", "claimId": "armor.full-metal-armor.max-health-property-write" },
+    { "id": "cauldron-armor", "name": "Cauldron Armor", "claimId": "armor.cauldron-armor.max-health-property-write" },
+    { "id": "stalwart-armor", "name": "Stalwart Armor", "claimId": "armor.stalwart-armor.max-health-property-write" }
+  ]
+}

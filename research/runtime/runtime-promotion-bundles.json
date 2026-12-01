@@ -866,5 +866,284 @@
       "strategy": "revert-commit",
       "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
     }
+  },
+  {
+    "targetId": "armor.mercenary-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/29/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.hunter-s-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/30/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.guard-s-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/31/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.archer-s-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/32/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.plate-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/33/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.reinforced-mail.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/34/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.full-metal-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/35/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.cauldron-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/36/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
+  },
+  {
+    "targetId": "armor.stalwart-armor.max-health-property-write",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/37/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/armorMaxHealth.ts",
+        "sha256": "924da77e8079e54cb3c5db7d3b38d8658c871fb627a6594cd8b4ac7dd943352c"
+      },
+      "support-manifest": {
+        "path": "research/runtime/armor-max-health-support.json",
+        "sha256": "bd1c8ccb8a062b2214684a615c30dcf9f036c5041e814fe7d40c555796de8d96"
+      },
+      "explanation": {
+        "path": "src/views/ArmorMaxHealth.tsx",
+        "sha256": "54647cda9949fb8082e7acb8caf45b991db5cb8002ec4a73d8e978d3c53a0e75"
+      },
+      "coverage": {
+        "path": "research/runtime/armor-max-health-coverage.json",
+        "sha256": "4f849b2236f2cdfff6df22fbab7b613720e66f9653521a28df1d55cf1da36f3f"
+      },
+      "regression": {
+        "path": "e2e/armor-max-health.spec.ts",
+        "sha256": "252674c9cb276fea6e67650b854222f0a2f78999b3a188e22db3d50a26e4d5e9"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Armor catalogue, scoring and inventory contract is independent."
+    }
   }
 ]

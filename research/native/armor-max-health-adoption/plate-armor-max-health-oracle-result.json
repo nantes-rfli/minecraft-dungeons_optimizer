@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "armorId": "plate-armor",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-armor-max-health-sole-power-effect",
+  "verifier": "Codex armor_max_health_native_oracle",
+  "startedAt": "2026-12-01T12:49:28Z",
+  "verifiedAt": "2026-12-01T12:49:28Z",
+  "holdoutFrozenAt": "2026-12-01T00:20:10Z",
+  "holdoutSha256": "a6580c623f2fc01e8e61ebbcebd849d03f9e40c70cf4e01580c6fad3ba2b0950",
+  "oracleSha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+    "referenceUcrt": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+    "referenceCrtForwarder": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset": "531fe665de599b40f521797258aa7690f2f34f52454c3dc13e4ff6f76a832b01",
+    "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp": "4c522dc98a1228eb79cb967ffa58ad7ae0ce702204d07416f86e14333b04db41",
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset": "df628e072cbd987571036700f12a098b378fdb8f5e20b09596d06a68048fa341",
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp": "7daa9297e9c5e652ea5a0ba6088582f4aee3ec6a41df4ea87323ed7d4a428627",
+    "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset": "cfe675e65c49ba86d44518cff6fc3916e6c1614ece938685477c8211bbd3aa6c",
+    "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp": "1a12dc421bd2deb4c4ca6d4a02f8006396f4f395aa26e3a81b04520229ef7216",
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset": "a7fcb762e87cc4911193455c9003323c1aa55262d86b6f242aa8d50669f6f34b",
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp": "03fe951cabbabd518d0f73be0fc77b2e05c597f2b671d2e8ac85fe8362054a2e",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset": "678d2306515945eea7ecd4ff1ec21de6e269e4e5e357cace3dfa391bfeebb52f",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp": "dc6df4690b8a85658e77b00491cdf081ea75ec48aa041c5f457cb08a7b4ee597",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset": "0cc9dd362606f1a07b3a18a8e4ead2bb7b8151658678d2960fed77d8d3211b7d",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp": "3399c257b65379c44c276ecdd5c313b7da27052e925587be17b6b9fc698a9102",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset": "a6580c293aaa1b85b136e13b43dbedf838124007884bb14bbc94844b75ddb98b",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp": "1ce3410e4ed598f150bdebdf35d70906ff04d2f5abbf8cdd0ca49d6ea187ca9d",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset": "244fc77f38796d89da8dea914132e6b2edb0e80b322e4f4f14a65acd909cd3cb",
+    "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp": "f700ec7449c9cf3898dce92a944773ec326be52f776d747f4ae91bcaf56f7ce0",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset": "3a9d6e69a5bcdae9a5964eaeedbad192a101f3d545cdc4dae7ac14c6762752ee",
+    "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp": "0d0dc3ac08e40e799d861e1090ed4038c0f9e36f0ec8c000dd508a6a99fa777e",
+    "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset": "0c14207ee5a89f266070a9d9c5a1672603ef4e0be7e492602e6ea69f01c9adcf",
+    "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp": "ece66dcd474572208383ada98b59ee9af1dcd4614b5ceb2d9cfca8f0410a1ac3"
+  },
+  "outputs": [
+    {
+      "id": "H5-N01",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "4395a756"
+    },
+    {
+      "id": "H5-N02",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "7f7fffff"
+    },
+    {
+      "id": "H5-N03",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "4cab2ede"
+    },
+    {
+      "id": "H5-N04",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "473ad683"
+    },
+    {
+      "id": "H5-N05",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "47c44701"
+    },
+    {
+      "id": "H5-N06",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "06092f84"
+    },
+    {
+      "id": "H5-N07",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "04a35bee"
+    },
+    {
+      "id": "H5-N08",
+      "claim": "armor.plate-armor.max-health-property-write",
+      "terminal": "max-health-float-property-write",
+      "bits": "422b5887"
+    }
+  ],
+  "nativeExecution": [
+    {
+      "id": "H5-N01",
+      "internalPowerBits": "00000000",
+      "baseHpBits": "4395a756",
+      "nativePowerBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "rationalEffectiveMultiplierBits": "3f800000",
+      "nativeAggregatorBits": "4395a756",
+      "nativeTerminalBits": "4395a756",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "3317a7a95ee550839ca6a3389ee9c7aa598a26e1041ec5e590e6c8d88d4f2d65"
+    },
+    {
+      "id": "H5-N02",
+      "internalPowerBits": "3f800000",
+      "baseHpBits": "7f7fffff",
+      "nativePowerBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "rationalEffectiveMultiplierBits": "3f800000",
+      "nativeAggregatorBits": "7f7fffff",
+      "nativeTerminalBits": "7f7fffff",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "6acd8682a8585a72e736dc928b3b76a1c1052b84bbb349bf67352a4bc55947f1"
+    },
+    {
+      "id": "H5-N03",
+      "internalPowerBits": "42200000",
+      "baseHpBits": "43b316b9",
+      "nativePowerBits": "4874b2fc",
+      "nativeStackedBits": "4874b2fc",
+      "rationalEffectiveMultiplierBits": "4874b2fc",
+      "nativeAggregatorBits": "4cab2ede",
+      "nativeTerminalBits": "4cab2ede",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "209fedb0de6ec2a7591f569b4155626537e6199a9ad917afe6c7d1c39d282658"
+    },
+    {
+      "id": "H5-N04",
+      "internalPowerBits": "4126437f",
+      "baseHpBits": "44b146ca",
+      "nativePowerBits": "4206e758",
+      "nativeStackedBits": "4206e758",
+      "rationalEffectiveMultiplierBits": "4206e758",
+      "nativeAggregatorBits": "473ad683",
+      "nativeTerminalBits": "473ad683",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "e19afbd908f03880aa951864f0d7cb673161ab6e0db522429a638517a3cca400"
+    },
+    {
+      "id": "H5-N05",
+      "internalPowerBits": "416154fb",
+      "baseHpBits": "4428521a",
+      "nativePowerBits": "4315427d",
+      "nativeStackedBits": "4315427d",
+      "rationalEffectiveMultiplierBits": "4315427d",
+      "nativeAggregatorBits": "47c44701",
+      "nativeTerminalBits": "47c44701",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "e19afbd908f03880aa951864f0d7cb673161ab6e0db522429a638517a3cca400"
+    },
+    {
+      "id": "H5-N06",
+      "internalPowerBits": "41a5de48",
+      "baseHpBits": "00800000",
+      "nativePowerBits": "45092f84",
+      "nativeStackedBits": "45092f84",
+      "rationalEffectiveMultiplierBits": "45092f84",
+      "nativeAggregatorBits": "06092f84",
+      "nativeTerminalBits": "06092f84",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "e19afbd908f03880aa951864f0d7cb673161ab6e0db522429a638517a3cca400"
+    },
+    {
+      "id": "H5-N07",
+      "internalPowerBits": "41802de6",
+      "baseHpBits": "00800001",
+      "nativePowerBits": "43a35bed",
+      "nativeStackedBits": "43a35bed",
+      "rationalEffectiveMultiplierBits": "43a35bed",
+      "nativeAggregatorBits": "04a35bee",
+      "nativeTerminalBits": "04a35bee",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "209fedb0de6ec2a7591f569b4155626537e6199a9ad917afe6c7d1c39d282658"
+    },
+    {
+      "id": "H5-N08",
+      "internalPowerBits": "412fc934",
+      "baseHpBits": "3f7fffbe",
+      "nativePowerBits": "422b58b3",
+      "nativeStackedBits": "422b58b3",
+      "rationalEffectiveMultiplierBits": "422b58b3",
+      "nativeAggregatorBits": "422b5887",
+      "nativeTerminalBits": "422b5887",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "e19afbd908f03880aa951864f0d7cb673161ab6e0db522429a638517a3cca400"
+    }
+  ],
+  "nativeGuardObservations": [
+    {
+      "id": "H5-G08",
+      "experiment": "off-owner",
+      "state": "unsupported",
+      "internalPowerBits": "4169e4e1",
+      "baseHpBits": "43e19ab3",
+      "nativePowerBits": "4339449a",
+      "nativeStackedBits": "4339449a",
+      "rationalEffectiveMultiplierBits": "4339449a",
+      "nativeAggregatorBits": "47a34540",
+      "nativeTerminalBits": null,
+      "wroteMaxHealth": false,
+      "nativeInstructionTraceSha256": "1ce6ea02f21ea08788caf23fc8af804eb240d1921f7b7ab9ec1f3ad443f754bf"
+    },
+    {
+      "id": "H5-G09",
+      "experiment": "null-descriptor",
+      "state": "unsupported",
+      "internalPowerBits": "4169e4e1",
+      "baseHpBits": "43e19ab3",
+      "nativePowerBits": "4339449a",
+      "nativeStackedBits": "4339449a",
+      "rationalEffectiveMultiplierBits": "4339449a",
+      "nativeAggregatorBits": "47a34540",
+      "nativeTerminalBits": null,
+      "wroteMaxHealth": false,
+      "nativeInstructionTraceSha256": "2688fe3c6286e6df2e7971b93a204d23b34e96bbdc9a649bd5944bf46bd680de"
+    },
+    {
+      "id": "H5-G10",
+      "experiment": "arithmetic",
+      "state": "unsupported",
+      "internalPowerBits": "4169e4e1",
+      "baseHpBits": "00000000",
+      "nativePowerBits": "4339449a",
+      "nativeStackedBits": "4339449a",
+      "rationalEffectiveMultiplierBits": "4339449a",
+      "nativeAggregatorBits": "00000000",
+      "nativeTerminalBits": "00000000",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "e19afbd908f03880aa951864f0d7cb673161ab6e0db522429a638517a3cca400"
+    },
+    {
+      "id": "H5-G11",
+      "experiment": "arithmetic",
+      "state": "unsupported",
+      "internalPowerBits": "4169e4e1",
+      "baseHpBits": "80000000",
+      "nativePowerBits": "4339449a",
+      "nativeStackedBits": "4339449a",
+      "rationalEffectiveMultiplierBits": "4339449a",
+      "nativeAggregatorBits": "00000000",
+      "nativeTerminalBits": "00000000",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "e19afbd908f03880aa951864f0d7cb673161ab6e0db522429a638517a3cca400"
+    },
+    {
+      "id": "H5-G12",
+      "experiment": "arithmetic",
+      "state": "unsupported",
+      "internalPowerBits": "4169e4e1",
+      "baseHpBits": "00000001",
+      "nativePowerBits": "4339449a",
+      "nativeStackedBits": "4339449a",
+      "rationalEffectiveMultiplierBits": "4339449a",
+      "nativeAggregatorBits": "000000b9",
+      "nativeTerminalBits": "000000b9",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "209fedb0de6ec2a7591f569b4155626537e6199a9ad917afe6c7d1c39d282658"
+    },
+    {
+      "id": "H5-G13",
+      "experiment": "arithmetic",
+      "state": "unsupported",
+      "internalPowerBits": "4169e4e1",
+      "baseHpBits": "c305c000",
+      "nativePowerBits": "4339449a",
+      "nativeStackedBits": "4339449a",
+      "rationalEffectiveMultiplierBits": "4339449a",
+      "nativeAggregatorBits": "c6c1972f",
+      "nativeTerminalBits": "c6c1972f",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "e19afbd908f03880aa951864f0d7cb673161ab6e0db522429a638517a3cca400"
+    },
+    {
+      "id": "H5-G14",
+      "experiment": "arithmetic",
+      "state": "unsupported",
+      "internalPowerBits": "42200000",
+      "baseHpBits": "7f7fffff",
+      "nativePowerBits": "4874b2fc",
+      "nativeStackedBits": "4874b2fc",
+      "rationalEffectiveMultiplierBits": "4874b2fc",
+      "nativeAggregatorBits": "7f800000",
+      "nativeTerminalBits": "7f800000",
+      "wroteMaxHealth": true,
+      "nativeInstructionTraceSha256": "209fedb0de6ec2a7591f569b4155626537e6199a9ad917afe6c7d1c39d282658"
+    }
+  ],
+  "nativeDestinationRva": "0x1230d67",
+  "nativeDestinationOffset": "0x38",
+  "provider": "sdk-22621-sse2-mxcsr-1f80",
+  "providerHealthTableReplay": {
+    "pinnedRows": 269,
+    "distinctWords": 268,
+    "format": "concatenated big endian (ItemPower, exponent, powf, Health scalar, stacked Health modifier)",
+    "sha256": "d223386e75984abd82a3ae7619c009815a3439d2a6eba772a1562bc6cedff4ca"
+  },
+  "authenticatedArmor": {
+    "scopeId": "plate-armor",
+    "packagePath": "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance",
+    "cdoName": "Default__BP_FullPlateArmorInstance_C",
+    "parent": "/Script/Dungeons.ArmorGearItemInstance",
+    "itemId": "FullPlateArmor",
+    "fields": [
+      "GearActor",
+      "InventoryDropSound",
+      "ItemIdName",
+      "ItemId",
+      "RootComponent"
+    ],
+    "sourceSha256": [
+      "678d2306515945eea7ecd4ff1ec21de6e269e4e5e357cace3dfa391bfeebb52f",
+      "dc6df4690b8a85658e77b00491cdf081ea75ec48aa041c5f457cb08a7b4ee597"
+    ]
+  },
+  "nativeDefaultSetupTraceSha256": "3a61dfaa8269d7784174dd343444498971a506dae19373381be4a92b868c4688"
+}

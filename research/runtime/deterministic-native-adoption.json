@@ -36,6 +36,10 @@
     {
       "path": "research/native/armor-dodge-recharge-adoption/authenticated-build.json",
       "sha256": "2f711b113a105254da02965b527d56ef852f6d6751f6aafde30e11b15a2eac24"
+    },
+    {
+      "path": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "sha256": "44f3e194c26cff18eafa6e6397b52bd9b1a4f7c577a44c1bdbc5e79b561834c3"
     }
   ],
   "claims": [
@@ -3846,6 +3850,1374 @@
         "contractReview": {
           "path": "research/native/armor-dodge-recharge-adoption/stalwart-armor-dodge-recharge-contract-review.json",
           "sha256": "26064860941089fbb3c3384d4ee75c310f7dbe993e034fc332d25c4fe2d962c8"
+        }
+      }
+    },
+    {
+      "id": "armor.mercenary-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "mercenary-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Mercenary Armor own item identity and complete Cooked CDO with direct ArmorGearItemInstance parent and no override of the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.mercenary-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/mercenary-armor-max-health-holdout.json",
+          "sha256": "cd3c2872f895c04c136a47840814e3dbfbfd32b3f0d6150732ff0add9879ee68"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/mercenary-armor-max-health-oracle-result.json",
+          "sha256": "f4b78c5dd14695702248f1f6fdc28e5c39849ed9e326871d1802652c39d94363"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/mercenary-armor-max-health-contract-review.json",
+          "sha256": "2e6810b101efebd6ea8a89f620e34043a65a0c10a7e7d99072f3e69b98b27a56"
+        }
+      }
+    },
+    {
+      "id": "armor.hunter-s-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "hunter-s-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Hunter's Armor own item identity and complete Cooked CDO with direct ArmorGearItemInstance parent and no override of the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.hunter-s-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/hunter-s-armor-max-health-holdout.json",
+          "sha256": "818925b4cc541f011977726aafe9fa0e3d4a052edf3f14d7e986357b654707b3"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/hunter-s-armor-max-health-oracle-result.json",
+          "sha256": "01b949054a9e56b4ec75942b3d3603b4c5a147a6b44c46fca24c61ae02f673a1"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/hunter-s-armor-max-health-contract-review.json",
+          "sha256": "ea82e4f9297bbfd96c308d961b0830058d31ce704ab56e1f5653fe003b087e64"
+        }
+      }
+    },
+    {
+      "id": "armor.guard-s-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "guard-s-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Guard's Armor own item identity and complete Cooked CDO with direct ArmorGearItemInstance parent and no override of the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.guard-s-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/guard-s-armor-max-health-holdout.json",
+          "sha256": "f257c560365074db047a40ccd7732699819ad68caeddf142c1c4e7367ae74ad8"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/guard-s-armor-max-health-oracle-result.json",
+          "sha256": "01a5c4106ce3cce6bf518f99ff3bb4f42240b0ec47abbc4523184c02de3684cc"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/guard-s-armor-max-health-contract-review.json",
+          "sha256": "32fbf61d26151d9b52a33d43f343d87be4a048ea20d90ebcde5d6346bf43e0e5"
+        }
+      }
+    },
+    {
+      "id": "armor.archer-s-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "archer-s-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Archer's Armor own item identity, complete Cooked CDO and parent Hunter’s Armor, continuing to ArmorGearItemInstance. Neither this CDO nor its authenticated inherited path overrides the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.archer-s-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/archer-s-armor-max-health-holdout.json",
+          "sha256": "7332e43d7010d000a4d51cb8b92361016c98bd769c8ed4b3cb066e54be3010a9"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/archer-s-armor-max-health-oracle-result.json",
+          "sha256": "2526734677ae107aadc7518d0339cb1554792d6a673623049402264fdf88e71e"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/archer-s-armor-max-health-contract-review.json",
+          "sha256": "39801c5068cdf817c981292ca73a943ac9d0f8ea3f1bb7c1d49d3175acc139b3"
+        }
+      }
+    },
+    {
+      "id": "armor.plate-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "plate-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Plate Armor own item identity and complete Cooked CDO with direct ArmorGearItemInstance parent and no override of the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.plate-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/plate-armor-max-health-holdout.json",
+          "sha256": "a6580c623f2fc01e8e61ebbcebd849d03f9e40c70cf4e01580c6fad3ba2b0950"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/plate-armor-max-health-oracle-result.json",
+          "sha256": "43be5822089af2e8e9285b901637d1dc4191526ddac4582f473242c4e90e1d21"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/plate-armor-max-health-contract-review.json",
+          "sha256": "62e57b79ec6ad7eaec68d2b94771a400d3260487b1eb9de1db196cb8f9746dde"
+        }
+      }
+    },
+    {
+      "id": "armor.reinforced-mail.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "reinforced-mail",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Reinforced Mail own item identity and complete Cooked CDO with direct ArmorGearItemInstance parent and no override of the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.reinforced-mail.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/reinforced-mail-max-health-holdout.json",
+          "sha256": "faa2dd47da08d059eabf7de1ecd840c4ede34fc8a6489a970495d3ba44435634"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/reinforced-mail-max-health-oracle-result.json",
+          "sha256": "19b7699aebb41cee5b7196e20f303f8c08f9ac5b3d3577423c61b93c64ade33a"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/reinforced-mail-max-health-contract-review.json",
+          "sha256": "68b27cd85dcc40cf719a4859a446437f3f25e8faaa0c9e3e7e5d939f82ff5574"
+        }
+      }
+    },
+    {
+      "id": "armor.full-metal-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "full-metal-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Full Metal Armor own item identity, complete Cooked CDO and parent Plate Armor, continuing to ArmorGearItemInstance. Neither this CDO nor its authenticated inherited path overrides the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.full-metal-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/full-metal-armor-max-health-holdout.json",
+          "sha256": "4a4fb4311b7b7b2caf7881e26f3005ac1dedd377b51e7cdaffddcba61fb57e8a"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/full-metal-armor-max-health-oracle-result.json",
+          "sha256": "82fec2358146516ec76d99eaa5bd09c137cc087216787fafd5cd6df61169c6dc"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/full-metal-armor-max-health-contract-review.json",
+          "sha256": "82019e5e0c21bf7a3eca61a1a32e890b428bfb5c931716fbbbbfe7eb45c08452"
+        }
+      }
+    },
+    {
+      "id": "armor.cauldron-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "cauldron-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Cauldron Armor own item identity, complete Cooked CDO and parent Full Metal Armor then Plate Armor, continuing to ArmorGearItemInstance. Neither this CDO nor its authenticated inherited path overrides the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.cauldron-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/cauldron-armor-max-health-holdout.json",
+          "sha256": "5ba52104e8b5aeebf7fdcecc8e2b5592346dd3f3589f9f7f69b4df89d00f8a98"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/cauldron-armor-max-health-oracle-result.json",
+          "sha256": "df569283867e8e62f588695fd679f5f43786b1a6aae0d5070ed1ffd74de5b306"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/cauldron-armor-max-health-contract-review.json",
+          "sha256": "9e05c990f10cfbb282838859be254607e7bd8ff6aa4a06359087223d75fff772"
+        }
+      }
+    },
+    {
+      "id": "armor.stalwart-armor.max-health-property-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/armor-max-health-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "armorId": "stalwart-armor",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-armor-max-health-sole-power-effect"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, rounding guessing and nearest-row interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 reference UCRT, SSE2 dispatch 0 and MXCSR 0x1f80."
+          },
+          {
+            "name": "baseHp",
+            "format": "number rounded once to binary32",
+            "unit": "hp",
+            "range": "Explicit positive finite normal binary32 MaxHealth aggregator base for the same owner after any base recalculation callback, before applying the sole qualified effect."
+          },
+          {
+            "name": "soleMaxHealthEffectConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "Authority-side selected equipped armor and same owner; one active qualified MaxHealth multiplicative modifier, one stack and a single channel. Other contributions and overrides are absent. Default Custom pre=0/coefficient=1/post=0 and no curve."
+          },
+          {
+            "name": "targetWriteConfirmed",
+            "format": "boolean literal true",
+            "unit": "scope confirmation",
+            "range": "The MaxHealth descriptor of this owner is resolved to its standard HealthAttributeSet FloatProperty +0x38 path and its pre-change hook and write are selected."
+          }
+        ],
+        "terminal": "max-health-float-property-write",
+        "output": {
+          "format": "binary32",
+          "unit": "hp"
+        },
+        "path": [
+          "Authenticate Stalwart Armor own item identity, complete Cooked CDO and parent Reinforced Mail, continuing to ArmorGearItemInstance. Neither this CDO nor its authenticated inherited path overrides the default MaxHealth PowerEffect.",
+          "The Native armor apply slot +0x678 dispatches to 0xaea3a0, which calls 0xaea5a0. At 0xaea5ee confirm item authority role 3 and a zero prior PowerEffect count at item+0x460, which skips the prior-effect virtual at 0xaea607. Resolve the same owner ASC through 0xaea616, 0x3b2450 and 0x7b9f50. Read the PowerEffects pointer/count at item+0x470/+0x478 via 0xaea627/0xaea62e. Confirm the selected MaxHealth effect and capture the exact ItemPower word at 0xaea77f at the original apply call boundary 0xaea790, then transport that same word through the original spec store at 0x3c99f1.",
+          "Run the confirmed health magnitude path from 0x7b0300 to 0xb94940 and genuine reference powf through IAT 0x3095e38. The normalized exponent and 1.25 base match the pinned exact reference words. Perform the Health-specific binary32 suffix at 0xb9498b/0xb94998/0xb949a0/0xb949a9 with the default Custom coefficient and offsets.",
+          "Apply the native stack helper 0x3d2510 and evaluate the sole qualified MaxHealth Multiplicative record in one channel at 0x3d30e0 with the supplied callback-adjusted base. Preserve every binary32 round including stock additive +0/division 1 in the confirmed empty operation arrays.",
+          "Carry the actual result into the same ASC numeric attribute setter 0x38f150. Resolve matching HealthAttributeSet through 0x3764f0, check NumericProperty at 0x3c9bd0, execute the real pre-change 0x7cebc0, then dispatch to FloatProperty at 0x3c9c49. Observe the untouched FloatProperty store at 0x1230d67 to the same owner +0x38."
+        ],
+        "branches": [
+          "Use only the confirmed default effect and applicable owner descriptor. Armor identity alone does not establish runtime ownership, default-loaded state, any active effect or base.",
+          "Single qualified Multiplicative operation, default Custom offsets/curve, one stack, one channel. Different operation, mixed effects, callback-adjusted base absence or a writer for a different attribute is excluded.",
+          "Exact verified internal power bits with the pinned exponent clamp and reference FP environment. Positive finite normal base and result; all invalid ranges are excluded even if Native can store them.",
+          "MaxHealth avoids the Health/Shield/Endurance/Barrier/BarrierCharge pre-change branches. NumericProperty and exact FloatProperty dispatch precede the concrete storage terminal."
+        ],
+        "externalDependencies": [
+          "Authenticated Mojang Windows release, individually reviewed Cooked armor and standard player Health/ASC templates and recovered image. The Microsoft SDK reference CRT is separately hash-bound.",
+          "Actual loaded game CRT, mutable tags, real actor/prediction/authority state, callback state and actual base are not inferred. Provider and post-resolution inputs are explicit.",
+          "A valid initialized EffectContext service and owner, distinct descriptors, class/property caches and typed same-owner HealthAttributeSet are explicitly bound. Effect acceptance, prior application history and tags are supplied conditions. The verified arithmetic and final attribute write execute native instructions."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/MercenaryArmor/BP_MercenaryArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor/BP_FullPlateArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail/BP_ReinforcedMailInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Unique1/BP_FullPlateArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/FullPlateArmor_Spooky2/BP_FullPlateArmor_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ReinforcedMail_Unique1/BP_ReinforcedMail_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uasset",
+          "Dungeons/Content/Actors/Characters/Player/BP_PlayerCharacter.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/armorMaxHealth.ts",
+          "exportName": "calculateArmorMaxHealth",
+          "resultKey": "hp",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing scope, internal Power, provider, base, explicit effect or exact target writer confirmation.",
+          "Actual displayed maximum HP, existing observed HP bonus, current HP and target losses require independent evidence and are not calculated from this contract."
+        ],
+        "unsupported": [
+          "Different build/platform/armor/provider, missing table key, outside-scoped effect or writer and malformed inputs.",
+          "Zero, negative, subnormal or nonfinite base and overflow in the scoped binary32 result."
+        ]
+      },
+      "holdoutGroup": "armor.stalwart-armor.max-health-property-write",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated official same-build armor and HealthAttributeSet sources, independently verified genuine reference provider, sole qualified MaxHealth Power path through the original same-owner FloatProperty write, and per-armor pre-frozen holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-01T00:20:10Z",
+        "evaluator": [
+          {
+            "path": "src/domain/armorMaxHealth.ts",
+            "sha256": "a56537d1c5ce7e75c1e946b43f0fcaa6112b997cc7bf265f116ab01a2ce1fb48"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/armor-max-health-adoption/stalwart-armor-max-health-holdout.json",
+          "sha256": "f135b672c014f5a9fd365963b0359e0b5dee6a35d5c8eb722dafb628352119fa"
+        },
+        "oracle": {
+          "path": "research/native/armor-max-health-adoption/armor-max-health-oracle.py",
+          "sha256": "807fad92a7fcb2e6074ad77c2a57fb301a17013296f8c1a3b5e8389b9202d748"
+        },
+        "result": {
+          "path": "research/native/armor-max-health-adoption/stalwart-armor-max-health-oracle-result.json",
+          "sha256": "bfa23333ef58bf4a0b081be5842aa4f8590553e3afb3816bbcbd35198d0188cc"
+        },
+        "contractReview": {
+          "path": "research/native/armor-max-health-adoption/stalwart-armor-max-health-contract-review.json",
+          "sha256": "25508b673ec2567fe8fc0d3815391025bf48a27e77b58b0b1c7840f40e44c4cb"
         }
       }
     }

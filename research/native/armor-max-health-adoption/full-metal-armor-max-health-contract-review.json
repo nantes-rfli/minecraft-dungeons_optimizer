@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex armor_max_health_native_oracle",
+  "reviewedAt": "2026-12-01T12:50:11.361Z",
+  "resultSha256": "82fec2358146516ec76d99eaa5bd09c137cc087216787fafd5cd6df61169c6dc",
+  "claims": [
+    {
+      "id": "armor.full-metal-armor.max-health-property-write",
+      "contractSha256": "37d51b341b3754e7de97b0319eb0419b95276fe785c48bad812745d361b0ae26"
+    }
+  ]
+}

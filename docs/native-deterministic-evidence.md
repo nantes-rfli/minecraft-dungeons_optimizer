@@ -71,6 +71,16 @@ Native は分母を1から始め、適格なレコードごとに加算と減算
 
 [独立 Native 照合](../research/native/armor-dodge-recharge-adoption/armor-dodge-recharge-verification.md) では、5装備それぞれの登録経路から ID 19 を確認した。事前固定の40件が書き込み値まで一致し、110件の適用範囲も照合した。適用範囲のうち30件は Native 側でも分岐と値を確認した。
 
+## 防具の条件付き最大 HP
+
+同じ製品ページで、Mercenary Armor、Hunter's Armor、Guard's Armor、Archer's Armor、Plate Armor、Reinforced Mail、Full Metal Armor、Cauldron Armor、Stalwart Armor の `MaxHealth` 書き込み値を計算できる。各装備の確認済みの個別 ID・親・既定 Power 効果を使用する。
+
+内部 ItemPower は、SDK 22621 の参照 CRT、SSE2、MXCSR `0x1f80` で照合した268種類のビット列を指定する。入力する基準 HP は、権限側の同じ所有者で、属性の基準値を更新する処理がある場合は更新後、確認済みの MaxHealth 修飾を反映する前の値。既定 Power 効果の単一チャネル、1スタック、適格な乗算1件だけを対象とし、同じ所有者の `HealthAttributeSet+0x38` への実書き込みまでを扱う。
+
+基準 HP・結果は正の有限 normal binary32。入力・経路確認の欠損は Unknown、未収録 Power、範囲外の数値、別バージョン・効果・書き込みは Unsupported。ゲーム内の現在 HP、表示の丸め、実測 HP ボーナスからの既存評価には別の証拠が必要。
+
+[独立 Native 照合](../research/native/armor-max-health-adoption/armor-max-health-verification.md) では、個別の Power 効果を確認した9装備で事前固定72件が書き込みと一致した。適用範囲261件のうち63件は Native 側の範囲外条件も照合し、参照 CRT の Power 268種類も独立に再実行した。
+
 ## 遠隔武器の条件付き単発 damage
 
 同じ製品ページで、Bow、Shortbow、Longbow、Power Bow の非チャージ・チャージと Heavy Crossbow の単射を計算できる。通常矢1本、陸上、`G=1`、イベントによるダメージ変更なしの経路で、装備と射撃モードの確認済み基準値を使う。
