@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-12-02T11:29:47.100Z",
+  "resultSha256": "33e6d954dcc123fdfc7064e13f8ff465694886866d8fb2516cad1cc3aae7d2e7",
+  "claims": [
+    {
+      "id": "artifact.gong-of-weakening.target-search-radius-argument",
+      "contractSha256": "b3dea3657731ad8fb5217f1e84e589ce44febfb51e25cc1b1e257de8ee8c7b66"
+    }
+  ]
+}

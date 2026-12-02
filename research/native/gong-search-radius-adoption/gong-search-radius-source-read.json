@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "runtimeReconstructionRecordSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "derivedPakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "cookedDefaultObject": {
+    "packagePath": "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance",
+    "nativeParent": "/Script/Dungeons.GongOfWeakeningInstance",
+    "template": "Default__GongOfWeakeningInstance",
+    "cdoName": "Default__BP_GongOfWeakeningInstance_C",
+    "exportPackageIndex": 2,
+    "cdoProperties": [
+      "EnemyTakeDamageMultiplier",
+      "WeakenRange",
+      "InventoryDropSound",
+      "ItemIdName",
+      "ActivationAnimation",
+      "ItemActorClass",
+      "ItemId",
+      "RootComponent"
+    ],
+    "cdoPropertyStream": {
+      "byteRange": {
+        "start": 105,
+        "end": 418
+      },
+      "termination": "terminated",
+      "terminatorByteRange": {
+        "start": 410,
+        "end": 418
+      },
+      "unparsedByteRanges": []
+    },
+    "range": {
+      "field": "WeakenRange",
+      "type": "IntProperty",
+      "rangeInUexp": {
+        "start": 159,
+        "end": 163
+      },
+      "effective": 500
+    }
+  },
+  "nativeBindings": {
+    "nativeConstructorWriteRva": "0xb18548",
+    "nativeConstructorRange": 400,
+    "weakenRangeDescriptorRva": "0x4221ca8",
+    "instanceRangeOffset": "0x4f8",
+    "effectiveCookedRange": 500,
+    "nativeVtableRva": "0x32f8f88",
+    "nativeActivationSlot": "0x6d8",
+    "nativeActivationRva": "0xb41260",
+    "originalActivationDispatchRva": "0xb06e41",
+    "instancePowerOffset": "0x480",
+    "originalCallRva": "0xb464d1",
+    "originalCallTargetRva": "0x8212d0",
+    "observedArgumentRegister": "XMM2",
+    "originalSearchFunctorVtableRva": "0x330e6a8",
+    "originalLiteralWords": {
+      "0x331c410": "3e1c9c9c",
+      "0x331c414": "3f151515",
+      "0x30ca84c": "3f400000",
+      "0x3142b24": "3ea8f5c3",
+      "0x3cc0548": "3f800000"
+    },
+    "externalBindings": [
+      "owner-class",
+      "same-owner-asc",
+      "visual-cue-side-effect",
+      "same-owner-asc",
+      "prepared-gong-effect-spec",
+      "prepared-controller-context"
+    ]
+  }
+}
