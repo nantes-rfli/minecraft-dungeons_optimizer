@@ -22,6 +22,7 @@ import { QualifiedItemCooldown } from './QualifiedItemCooldown'
 import { RangedCustomMagnitude } from './RangedCustomMagnitude'
 import { RuntimeSupportSection } from './RuntimeSupport'
 import { ShadowManualCancel } from './ShadowManualCancel'
+import { TomeDistanceRelease } from './TomeDistanceRelease'
 
 const Formula = ({ children }: { children: string }) => <code className="formula">{children}</code>
 const STATUS_LABELS: Readonly<Record<RoadmapWorkStatus, string>> = {
@@ -99,6 +100,7 @@ export function MethodologyPage() {
       <AdditionalArtifactNativeTiming />
       <GongSearchRadius />
       <ShadowManualCancel />
+      <TomeDistanceRelease />
       <QualifiedItemCooldown />
       <ArmorArrowPickup />
       <ArmorDodgeRecharge />

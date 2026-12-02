@@ -1,0 +1,95 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Official Mojang HTTPS release index. Select the unique build row by version name and manifest URL."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Length and SHA-1 agree with the official release row. Store a separate SHA-256 identity."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Verified raw length and SHA-1 against the authenticated Mojang manifest."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Verified raw length and SHA-1 against the authenticated Mojang manifest."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Replay of executable entry and private mapped-image reconstruction. The independent Native runner rehashed the retained image before evaluation."
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset": {
+      "locator": "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset | stored entry at 603265024",
+      "sha256": "86bf405875f51eee89c5f257271cf2cb0727dff0f5ad690aa7bc49ef04757f03",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Re-read named PAK entry from authenticated raw bytes, verify entry SHA-1 and SHA-256, parse strict CDO."
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp": {
+      "locator": "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp | stored entry at 603268479",
+      "sha256": "b6a32ba0e5c63c14d5e4af3edd40f72e90d061bee4c5d23dd88c9e56ce4de961",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Re-read named PAK entry from authenticated raw bytes, verify entry SHA-1 and SHA-256, parse strict CDO."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/tome-distance-release-adoption/tome-distance-release-source-read.json",
+      "sha256": "c83b98120df77b234b1c213bbdb13393e94f3c46620fe474b63178412ed6969c"
+    },
+    {
+      "path": "research/native/tome-distance-release-adoption/tome-distance-release-oracle.py",
+      "sha256": "cd48ce2409f28276f8f0e7015e94ca9592f57401121438f43db0ea48679e9a7c"
+    },
+    {
+      "path": "research/native/tome-distance-release-adoption/tome-distance-release-sources.py",
+      "sha256": "dbebb5abe298e87162488b36bdcf8da18f15062d2dadcd06e36af9c31e64dca5"
+    },
+    {
+      "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+      "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+      "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/artifact-duration-oracle.py",
+      "sha256": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-sources.py",
+      "sha256": "7f3d8b3d86496b39e9487a4c9f4ad7ddcdd20c2a3d3c8214e2247d72737f7745"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-build.json",
+      "sha256": "1c9b6bc2ab335800d319e24ce23ccdee8cbd947581aa1d853def3efb81c3f6d1"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/artifact-duration-cdo-provenance.json",
+      "sha256": "df12639829cddd06eb4f7539f4116640b93c0eed285ca81fb9027f34df44832d"
+    },
+    {
+      "path": "research/native/tome-distance-release-adoption/tome-distance-release-cdo.mjs",
+      "sha256": "37394d4bebacb3bd6f759f20ea8011c009be964f8d25b5d5d80caa39e5f38a24"
+    }
+  ]
+}

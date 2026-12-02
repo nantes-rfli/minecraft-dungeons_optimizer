@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-tome-authority-single-tracked-target-distance-sweep",
+  "artifactId": "enchanters-tome",
+  "surface": "/model/evidence/details",
+  "claimId": "artifact.enchanters-tome.tracked-target-distance-release-request"
+}

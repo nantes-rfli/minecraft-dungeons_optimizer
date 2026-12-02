@@ -34,12 +34,16 @@ import {
 import { MELEE_PRIMARY_LUNGE_GRANTS } from '../src/core/meleePrimaryLunge.ts'
 import { GONG_SEARCH_RADIUS_GRANT } from '../src/core/gongSearchRadius.ts'
 import { SHADOW_MANUAL_CANCEL_GRANT } from '../src/core/shadowManualCancel.ts'
+import { TOME_DISTANCE_RELEASE_GRANT } from '../src/core/tomeDistanceRelease.ts'
 import {
   GONG_SEARCH_RADIUS_FIELDS, GONG_SEARCH_RADIUS_SCOPE, GONG_SEARCH_RADIUS_TERMINAL, calculateGongSearchRadiusNative,
 } from '../src/domain/gongSearchRadius.ts'
 import {
   SHADOW_MANUAL_CANCEL_FIELDS, SHADOW_MANUAL_CANCEL_SCOPE, SHADOW_MANUAL_CANCEL_TERMINAL, calculateShadowManualCancelNative,
 } from '../src/domain/shadowManualCancel.ts'
+import {
+  TOME_DISTANCE_RELEASE_FIELDS, TOME_DISTANCE_RELEASE_SCOPE, TOME_DISTANCE_RELEASE_TERMINAL, calculateTomeDistanceReleaseNative,
+} from '../src/domain/tomeDistanceRelease.ts'
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
   nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
@@ -59,6 +63,7 @@ const rangedMagnitudeModule = 'src/core/rangedCustomMagnitude.ts'
 const meleeLungeModule = 'src/core/meleePrimaryLunge.ts'
 const gongSearchRadiusModule = 'src/core/gongSearchRadius.ts'
 const shadowManualCancelModule = 'src/core/shadowManualCancel.ts'
+const tomeDistanceReleaseModule = 'src/core/tomeDistanceRelease.ts'
 const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
 const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
 const armorArrowSupportPath = 'research/runtime/armor-arrow-pickup-support.json'
@@ -70,6 +75,7 @@ const rangedMagnitudeSupportPath = 'research/runtime/ranged-custom-magnitude-sup
 const meleeLungeSupportPath = 'research/runtime/melee-primary-lunge-support.json'
 const gongSearchRadiusSupportPath = 'research/runtime/gong-search-radius-support.json'
 const shadowManualCancelSupportPath = 'research/runtime/shadow-manual-cancel-support.json'
+const tomeDistanceReleaseSupportPath = 'research/runtime/tome-distance-release-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
 
 interface NativeAdoptionRegistry {
@@ -332,6 +338,20 @@ function evaluateGongSearchRadius(claim: NativeClaim, input: HoldoutInput): Obse
   return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
 }
 
+function evaluateTomeDistanceRelease(claim: NativeClaim, input: HoldoutInput): ObservedNativeOutput {
+  const { contract } = claim
+  assert(contract.scope.artifactId === TOME_DISTANCE_RELEASE_SCOPE.artifactId
+    && contract.consumer.exportName === 'calculateTomeDistanceRelease' && contract.consumer.resultKey === 'removalRequested'
+    && contract.output.format === 'boolean' && contract.output.unit === 'release-request'
+    && contract.terminal === TOME_DISTANCE_RELEASE_TERMINAL, `${claim.id}: unknown Tome distance release consumer or output`)
+  assert.deepEqual(contract.inputs.map(({ name }) => name), [...TOME_DISTANCE_RELEASE_FIELDS], `${claim.id}: input names or order mismatch`)
+  assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name)
+    || TOME_DISTANCE_RELEASE_FIELDS.some((field) => field === name)), 'Unrecognized holdout input')
+  const output = calculateTomeDistanceReleaseNative({ ...contract.scope, ...input })
+  if (output.state !== 'known') return { state: output.state }
+  return { state: 'known', terminal: output.terminal, bits: output.removalRequested ? '00000001' : '00000000' }
+}
+
 export function requireNativeProductRegression(claim: NativeClaim, regression: ProductRegression, bundle?: PromotionBundle) {
   if (regression.status !== 'passed') {
     assert(!regression.native && !bundle, `${claim.id}: unpassed Product regression cannot carry a promotion`)
@@ -489,6 +509,16 @@ function requireGongSearchRadiusGrant(claim: NativeClaim, bundle: PromotionBundl
   requireConditionalCoverage(claim, bundle, [claim.id])
 }
 
+function requireTomeDistanceReleaseGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === tomeDistanceReleaseSupportPath, `${claim.id}: Tome support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  assert(support.schemaVersion === 1 && Object.entries(TOME_DISTANCE_RELEASE_SCOPE)
+    .every(([key, value]) => support[key] === value && claim.contract.scope[key as keyof typeof TOME_DISTANCE_RELEASE_SCOPE] === value)
+    && support.surface === claim.contract.consumer.surface && TOME_DISTANCE_RELEASE_GRANT?.claimId === claim.id,
+  `${claim.id}: support manifest binding mismatch`)
+  requireConditionalCoverage(claim, bundle, [claim.id])
+}
+
 const adapters = new Map([
   [bootsModule, { evaluate: evaluateBoots, evaluatorFiles: ['src/domain/bootsNativeTiming.ts', ...referenceFiles], requireGrant: requireBootsGrant }],
   [additionalModule, {
@@ -539,6 +569,11 @@ const adapters = new Map([
     evaluate: evaluateGongSearchRadius,
     evaluatorFiles: ['src/domain/gongSearchRadius.ts', 'src/domain/additionalArtifactNativeTiming.ts', ...referenceFiles],
     requireGrant: requireGongSearchRadiusGrant,
+  }],
+  [tomeDistanceReleaseModule, {
+    evaluate: evaluateTomeDistanceRelease,
+    evaluatorFiles: ['src/domain/tomeDistanceRelease.ts', 'src/domain/additionalArtifactNativeTiming.ts', ...referenceFiles],
+    requireGrant: requireTomeDistanceReleaseGrant,
   }],
 ])
 
@@ -608,9 +643,13 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     resultKey: 'radius', id: GONG_SEARCH_RADIUS_GRANT.claimId, module: gongSearchRadiusModule,
     identity: GONG_SEARCH_RADIUS_GRANT.artifactId, key: 'artifactId' as const,
   }] : []
+  const tomeGrants = TOME_DISTANCE_RELEASE_GRANT ? [{
+    resultKey: 'removalRequested', id: TOME_DISTANCE_RELEASE_GRANT.claimId, module: tomeDistanceReleaseModule,
+    identity: TOME_DISTANCE_RELEASE_GRANT.artifactId, key: 'artifactId' as const,
+  }] : []
   const grants = [
     ...activeBootsGrants, ...additionalGrants, ...armorGrants, ...dodgeGrants, ...maxHealthGrants,
-    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants,
+    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants, ...tomeGrants,
   ]
   for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
@@ -641,7 +680,7 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       const holdout = JSON.parse(readPromotionPin(claim.evidence.holdout).toString()) as NativeHoldout
       const result = JSON.parse(readPromotionPin(claim.evidence.result).toString()) as NativeResult
       if (adapter.evaluate === evaluateAdditionalArtifact || adapter.evaluate === evaluateShadowManualCancel
-        || adapter.evaluate === evaluateGongSearchRadius) {
+        || adapter.evaluate === evaluateGongSearchRadius || adapter.evaluate === evaluateTomeDistanceRelease) {
         assert(result.artifactId === scope.artifactId, `${claim.id}: missing or mismatched artifact in Native result`)
       }
       if (adapter.evaluate === evaluateArmorArrowPickup) {

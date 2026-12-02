@@ -1,0 +1,902 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-tome-authority-single-tracked-target-distance-sweep",
+  "artifactId": "enchanters-tome",
+  "verifier": "Codex native_promotion_merge_review",
+  "holdoutFrozenAt": "2026-12-02T11:47:30.622Z",
+  "holdoutSha256": "e51fce0aaae3f8d84de5f1c6f91938081c7cfb448144cc99130c53546613c065",
+  "oracleSha256": "cd48ce2409f28276f8f0e7015e94ca9592f57401121438f43db0ea48679e9a7c",
+  "startedAt": "2026-12-02T11:51:40.641Z",
+  "verifiedAt": "2026-12-02T11:51:45.506Z",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset": "86bf405875f51eee89c5f257271cf2cb0727dff0f5ad690aa7bc49ef04757f03",
+    "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp": "b6a32ba0e5c63c14d5e4af3edd40f72e90d061bee4c5d23dd88c9e56ce4de961"
+  },
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80"
+  },
+  "outputs": [
+    {
+      "id": "N01",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N02",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N03",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N04",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N05",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N06",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N07",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N08",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N09",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N10",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N11",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N12",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N13",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N14",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N15",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N16",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N17",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N18",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N19",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N20",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N21",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N22",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N23",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N24",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N25",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N26",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N27",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N28",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    },
+    {
+      "id": "N29",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N30",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000000"
+    },
+    {
+      "id": "N31",
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "terminal": "tome-tracked-target-distance-release-flag",
+      "bits": "00000001"
+    }
+  ],
+  "nativeExecution": [
+    {
+      "id": "N01",
+      "deltaYBits": "00000000",
+      "deltaXBits": "00000000",
+      "squareYBits": "00000000",
+      "squareXBits": "00000000",
+      "sumBits": "00000000",
+      "distanceBits": "00000000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "00000000",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N02",
+      "deltaYBits": "80000000",
+      "deltaXBits": "00000000",
+      "squareYBits": "00000000",
+      "squareXBits": "00000000",
+      "sumBits": "00000000",
+      "distanceBits": "00000000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "80000000",
+        "ownerY": "00000000",
+        "targetX": "00000000",
+        "targetY": "80000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N03",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44bb7fff",
+      "squareYBits": "00000000",
+      "squareXBits": "4a09543f",
+      "sumBits": "4a09543f",
+      "distanceBits": "44bb7fff",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44bb7fff",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N04",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44bb8000",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095440",
+      "sumBits": "4a095440",
+      "distanceBits": "44bb8000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44bb8000",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N05",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44bb8001",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095441",
+      "sumBits": "4a095441",
+      "distanceBits": "44bb8001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44bb8001",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N06",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44bb8000",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095440",
+      "sumBits": "4a095440",
+      "distanceBits": "44bb8000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44bb8000",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N07",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44bb8001",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095441",
+      "sumBits": "4a095441",
+      "distanceBits": "44bb8001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44bb8001",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N08",
+      "deltaYBits": "00000000",
+      "deltaXBits": "c4bb7fff",
+      "squareYBits": "00000000",
+      "squareXBits": "4a09543f",
+      "sumBits": "4a09543f",
+      "distanceBits": "44bb7fff",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "c4bb7fff",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N09",
+      "deltaYBits": "00000000",
+      "deltaXBits": "c4bb8000",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095440",
+      "sumBits": "4a095440",
+      "distanceBits": "44bb8000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "c4bb8000",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N10",
+      "deltaYBits": "00000000",
+      "deltaXBits": "c4bb8001",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095441",
+      "sumBits": "4a095441",
+      "distanceBits": "44bb8001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "c4bb8001",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N11",
+      "deltaYBits": "44bb7fff",
+      "deltaXBits": "00000000",
+      "squareYBits": "4a09543f",
+      "squareXBits": "00000000",
+      "sumBits": "4a09543f",
+      "distanceBits": "44bb7fff",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "00000000",
+        "targetY": "44bb7fff",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N12",
+      "deltaYBits": "44bb8000",
+      "deltaXBits": "00000000",
+      "squareYBits": "4a095440",
+      "squareXBits": "00000000",
+      "sumBits": "4a095440",
+      "distanceBits": "44bb8000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "00000000",
+        "targetY": "44bb8000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N13",
+      "deltaYBits": "c4bb8001",
+      "deltaXBits": "00000000",
+      "squareYBits": "4a095441",
+      "squareXBits": "00000000",
+      "sumBits": "4a095441",
+      "distanceBits": "44bb8001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "00000000",
+        "targetY": "c4bb8001",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N14",
+      "deltaYBits": "4495ffff",
+      "deltaXBits": "44610000",
+      "squareYBits": "49afc7fe",
+      "squareXBits": "4945c100",
+      "sumBits": "4a09543f",
+      "distanceBits": "44bb7fff",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44610000",
+        "targetY": "4495ffff",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N15",
+      "deltaYBits": "44960000",
+      "deltaXBits": "44610000",
+      "squareYBits": "49afc800",
+      "squareXBits": "4945c100",
+      "sumBits": "4a095440",
+      "distanceBits": "44bb8000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44610000",
+        "targetY": "44960000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N16",
+      "deltaYBits": "44960001",
+      "deltaXBits": "44610000",
+      "squareYBits": "49afc802",
+      "squareXBits": "4945c100",
+      "sumBits": "4a095441",
+      "distanceBits": "44bb8001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44610000",
+        "targetY": "44960001",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N17",
+      "deltaYBits": "44960002",
+      "deltaXBits": "44610000",
+      "squareYBits": "49afc805",
+      "squareXBits": "4945c100",
+      "sumBits": "4a095442",
+      "distanceBits": "44bb8001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44610000",
+        "targetY": "44960002",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N18",
+      "deltaYBits": "44960000",
+      "deltaXBits": "44610000",
+      "squareYBits": "49afc800",
+      "squareXBits": "4945c100",
+      "sumBits": "4a095440",
+      "distanceBits": "44bb8000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "c2b10000",
+        "ownerY": "41340000",
+        "targetX": "444ae000",
+        "targetY": "44976800",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N19",
+      "deltaYBits": "c3d82000",
+      "deltaXBits": "c4b3e000",
+      "squareYBits": "48367604",
+      "squareXBits": "49fcc608",
+      "sumBits": "4a09ca64",
+      "distanceBits": "44bbd095",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "440c4000",
+        "ownerY": "43c78000",
+        "targetX": "c45b8000",
+        "targetY": "c2050000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N20",
+      "deltaYBits": "4460f800",
+      "deltaXBits": "4495f400",
+      "squareYBits": "4945b2f0",
+      "squareXBits": "49afabe1",
+      "sumBits": "4a0942ac",
+      "distanceBits": "44bb7400",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "48cbe348",
+        "ownerY": "c971fce8",
+        "targetX": "48cc793c",
+        "targetY": "c971c4aa",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N21",
+      "deltaYBits": "00000000",
+      "deltaXBits": "00000001",
+      "squareYBits": "00000000",
+      "squareXBits": "00000000",
+      "sumBits": "00000000",
+      "distanceBits": "00000000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00800000",
+        "ownerY": "00000000",
+        "targetX": "00800001",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N22",
+      "deltaYBits": "00000000",
+      "deltaXBits": "00800000",
+      "squareYBits": "00000000",
+      "squareXBits": "00000000",
+      "sumBits": "00000000",
+      "distanceBits": "00000000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "00800000",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N23",
+      "deltaYBits": "9ebce508",
+      "deltaXBits": "1e3ce508",
+      "squareYBits": "00045b0a",
+      "squareXBits": "000116c2",
+      "sumBits": "000571cc",
+      "distanceBits": "1ed330d0",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "1e3ce508",
+        "targetY": "9ebce508",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N24",
+      "deltaYBits": "df0ac723",
+      "deltaXBits": "5f0ac723",
+      "squareYBits": "7e967699",
+      "squareXBits": "7e967699",
+      "sumBits": "7f167699",
+      "distanceBits": "5f4442f5",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "5f0ac723",
+        "targetY": "df0ac723",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N25",
+      "deltaYBits": "3f800000",
+      "deltaXBits": "4c000000",
+      "squareYBits": "3f800000",
+      "squareXBits": "58800000",
+      "sumBits": "58800000",
+      "distanceBits": "4c000000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "cb800000",
+        "ownerY": "00000000",
+        "targetX": "4b800000",
+        "targetY": "3f800000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N26",
+      "deltaYBits": "00000000",
+      "deltaXBits": "00000000",
+      "squareYBits": "00000000",
+      "squareXBits": "00000000",
+      "sumBits": "00000000",
+      "distanceBits": "00000000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "7149f2ca",
+        "ownerY": "f149f2ca",
+        "targetX": "7149f2ca",
+        "targetY": "f149f2ca",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N27",
+      "deltaYBits": "44364666",
+      "deltaXBits": "44a3d000",
+      "squareYBits": "4901c82c",
+      "squareXBits": "49d1a512",
+      "sumBits": "4a094494",
+      "distanceBits": "44bb754d",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44a3d000",
+        "targetY": "44364666",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N28",
+      "deltaYBits": "4436799a",
+      "deltaXBits": "44a3d000",
+      "squareYBits": "49021121",
+      "squareXBits": "49d1a512",
+      "sumBits": "4a0956d1",
+      "distanceBits": "44bb81c1",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "44a3d000",
+        "targetY": "4436799a",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "N29",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44af0001",
+      "squareYBits": "00000000",
+      "squareXBits": "49ef4203",
+      "sumBits": "49ef4203",
+      "distanceBits": "44af0001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "c4d48000",
+        "ownerY": "00000000",
+        "targetX": "c395fffc",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N30",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44bb8000",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095440",
+      "sumBits": "4a095440",
+      "distanceBits": "44bb8000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000000",
+      "rootCoordinateBits": {
+        "ownerX": "41200000",
+        "ownerY": "41a00000",
+        "targetX": "44bcc000",
+        "targetY": "41a00000",
+        "ownerZ": "cb800000",
+        "targetZ": "4b800000"
+      },
+      "downstreamPath": "pre-refill-without-distance-release"
+    },
+    {
+      "id": "N31",
+      "deltaYBits": "00000000",
+      "deltaXBits": "44bb8001",
+      "squareYBits": "00000000",
+      "squareXBits": "4a095441",
+      "sumBits": "4a095441",
+      "distanceBits": "44bb8001",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "41200000",
+        "ownerY": "41a00000",
+        "targetX": "44bcc001",
+        "targetY": "41a00000",
+        "ownerZ": "cb800000",
+        "targetZ": "4b800000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    }
+  ],
+  "nativeGuardObservations": [
+    {
+      "id": "G28",
+      "observation": "delta-overflow",
+      "deltaYBits": "00000000",
+      "deltaXBits": "7f800000",
+      "squareYBits": "00000000",
+      "squareXBits": "7f800000",
+      "sumBits": "7f800000",
+      "distanceBits": "7f800000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "ff61b1e6",
+        "ownerY": "00000000",
+        "targetX": "7f61b1e6",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "G29",
+      "observation": "square-overflow",
+      "deltaYBits": "00000000",
+      "deltaXBits": "5f8ac723",
+      "squareYBits": "00000000",
+      "squareXBits": "7f800000",
+      "sumBits": "7f800000",
+      "distanceBits": "7f800000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "5f8ac723",
+        "targetY": "00000000",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    },
+    {
+      "id": "G30",
+      "observation": "sum-overflow",
+      "deltaYBits": "5f502ab5",
+      "deltaXBits": "5f502ab5",
+      "squareYBits": "7f29456d",
+      "squareXBits": "7f29456d",
+      "sumBits": "7f800000",
+      "distanceBits": "7f800000",
+      "thresholdBits": "44bb8000",
+      "flagBits": "00000001",
+      "rootCoordinateBits": {
+        "ownerX": "00000000",
+        "ownerY": "00000000",
+        "targetX": "5f502ab5",
+        "targetY": "5f502ab5",
+        "ownerZ": "00000000",
+        "targetZ": "00000000"
+      },
+      "downstreamPath": "distance-release-call-entry"
+    }
+  ]
+}
