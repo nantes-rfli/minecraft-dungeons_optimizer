@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-shadow-accepted-manual-cancel-provider",
+  "artifactId": "shadow-shifter",
+  "verifier": "Codex armor_max_health_native_oracle",
+  "holdoutFrozenAt": "2026-12-02T05:50:14Z",
+  "holdoutSha256": "4c320313a44eb160c8ad2fccedeef3a9292b47ce69397e699c24a1e687c17d01",
+  "oracleSha256": "bbb196b350004d4822d9111b14adcd32ef0f06fc6ae066eeee46d1e6f6de6c86",
+  "startedAt": "2026-12-02T05:59:00Z",
+  "verifiedAt": "2026-12-02T05:59:11Z",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset": "58663ce8fed1591c89bbec5969c4def5de59cc73c74fdc0a9793ba8bd1b7963d",
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp": "a05451709c39f921aecc28380c766fbbc13a5737e4d0c79a92a7d5e7e6598d5e"
+  },
+  "environment": {
+    "engine": "Unicorn 2.1.4",
+    "mxcsr": "0x1f80"
+  },
+  "outputs": [
+    {
+      "id": "N01",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "409e244f"
+    },
+    {
+      "id": "N02",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "4103c8ec"
+    },
+    {
+      "id": "N03",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "409e244f"
+    },
+    {
+      "id": "N04",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "41020000"
+    },
+    {
+      "id": "N05",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "41220000"
+    },
+    {
+      "id": "N06",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "401d3334"
+    },
+    {
+      "id": "N07",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "40830000"
+    },
+    {
+      "id": "N08",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "409e244f"
+    },
+    {
+      "id": "N09",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "40a80000"
+    },
+    {
+      "id": "N10",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "40a80000"
+    },
+    {
+      "id": "N11",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "40a7ffff"
+    },
+    {
+      "id": "N12",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "80000000"
+    },
+    {
+      "id": "N13",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "00000000"
+    },
+    {
+      "id": "N14",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "409e244f"
+    },
+    {
+      "id": "N15",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "40b40000"
+    },
+    {
+      "id": "N16",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "01400000"
+    },
+    {
+      "id": "N17",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "3fe732b7"
+    },
+    {
+      "id": "N18",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "0099999c"
+    },
+    {
+      "id": "N19",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+      "bits": "00800000"
+    }
+  ],
+  "nativeExecution": [
+    {
+      "id": "N01",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "4103c8ec",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "409e244f"
+    },
+    {
+      "id": "N02",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d1"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 0,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "4103c8ec",
+      "providerBits": "4103c8ec"
+    },
+    {
+      "id": "N03",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d3"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "4103c8ec",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "409e244f"
+    },
+    {
+      "id": "N04",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "4290c000",
+        "40840000"
+      ],
+      "nativeThresholdBits": [
+        "4210c000",
+        "4210c000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 0,
+      "getterProductBits": "41020000",
+      "getterReturnBits": "41020000",
+      "providerBits": "41020000"
+    },
+    {
+      "id": "N05",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "3fd00000",
+        "3f900000"
+      ],
+      "nativeThresholdBits": [
+        "3f500000",
+        "3f500000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "41870000",
+      "getterReturnBits": "41870000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "41220000"
+    },
+    {
+      "id": "N06",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "40600000",
+        "3ff00000"
+      ],
+      "nativeThresholdBits": [
+        "3fe00000",
+        "3fe00000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "417a0000",
+      "getterReturnBits": "40830000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "401d3334"
+    },
+    {
+      "id": "N07",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "40600000",
+        "3fd00000"
+      ],
+      "nativeThresholdBits": [
+        "3fe00000",
+        "3fe00000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 0,
+      "getterProductBits": "417a0000",
+      "getterReturnBits": "40830000",
+      "providerBits": "40830000"
+    },
+    {
+      "id": "N08",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41740000",
+        "411c0000"
+      ],
+      "nativeThresholdBits": [
+        "40f40000",
+        "40f40000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "4103c8ec",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "409e244f"
+    },
+    {
+      "id": "N09",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "410c0000",
+      "getterReturnBits": "410c0000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "40a80000"
+    },
+    {
+      "id": "N10",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "410c0000",
+      "getterReturnBits": "410c0000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "40a80000"
+    },
+    {
+      "id": "N11",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "410c0000",
+      "getterReturnBits": "410bffff",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "40a7ffff"
+    },
+    {
+      "id": "N12",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "80000000",
+      "getterReturnBits": "80000000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "80000000"
+    },
+    {
+      "id": "N13",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "00000000"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 0,
+      "getterProductBits": "00000000",
+      "getterReturnBits": "00000000",
+      "providerBits": "00000000"
+    },
+    {
+      "id": "N14",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "00000000",
+        "80000000"
+      ],
+      "nativeThresholdBits": [
+        "00000000",
+        "00000000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "4103c8ec",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "409e244f"
+    },
+    {
+      "id": "N15",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "00800000",
+        "00000000"
+      ],
+      "nativeThresholdBits": [
+        "00400000",
+        "00400000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 0,
+      "getterProductBits": "40b40000",
+      "getterReturnBits": "40b40000",
+      "providerBits": "40b40000"
+    },
+    {
+      "id": "N16",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "00800001",
+        "00800000"
+      ],
+      "nativeThresholdBits": [
+        "00400000",
+        "00400000"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "01a00000",
+      "getterReturnBits": "01a00000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "01400000"
+    },
+    {
+      "id": "N17",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41145907",
+        "4094c5aa"
+      ],
+      "nativeThresholdBits": [
+        "40945907",
+        "40945907"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "40a2c7ce",
+      "getterReturnBits": "4040aa43",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "3fe732b7"
+    },
+    {
+      "id": "N18",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "7f7fffff",
+        "7f7fffff"
+      ],
+      "nativeThresholdBits": [
+        "7effffff",
+        "7effffff"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "40f00000",
+      "getterReturnBits": "01000002",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "0099999c"
+    },
+    {
+      "id": "N19",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "00000000"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 0,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "00800000",
+      "providerBits": "00800000"
+    }
+  ],
+  "nativeGuardObservations": [
+    {
+      "id": "G21",
+      "observation": "overflow-product-finite-override",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "7f800000",
+      "getterReturnBits": "3f900000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "3f2ccccd"
+    },
+    {
+      "id": "G22",
+      "observation": "subnormal-provider",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "00800000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "004ccccd"
+    },
+    {
+      "id": "G23",
+      "observation": "overflow-provider",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "7f800000",
+      "getterReturnBits": "7f800000",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "7f800000"
+    },
+    {
+      "id": "G26",
+      "observation": "absent-handle",
+      "endpointRva": "0xb43be5",
+      "nativeRemainingBits": [
+        "41a436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true
+    },
+    {
+      "id": "G27",
+      "observation": "absent-asc",
+      "endpointRva": "0xb62a29",
+      "nativeRemainingBits": [
+        "41a436d2",
+        "412436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2",
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true,
+      "forwardedRefundGate": 1,
+      "getterProductBits": "4103c8ec",
+      "getterReturnBits": "4103c8ec",
+      "refundFactorBits": "3f19999a",
+      "providerBits": "409e244f"
+    },
+    {
+      "id": "G27",
+      "observation": "absent-timer-handle",
+      "supplemental": true,
+      "endpointRva": "0xb43be5",
+      "nativeRemainingBits": [
+        "41a436d2"
+      ],
+      "nativeThresholdBits": [
+        "412436d2"
+      ],
+      "cleanupEffectRemoval": true
+    },
+    {
+      "id": "G28",
+      "observation": "initial-rejected",
+      "endpointRva": "0xb43843",
+      "nativeRemainingBits": [
+        "00000000"
+      ],
+      "nativeThresholdBits": [
+        "412436d2"
+      ]
+    }
+  ]
+}

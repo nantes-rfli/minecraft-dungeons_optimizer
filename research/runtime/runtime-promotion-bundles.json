@@ -1207,5 +1207,36 @@
       "strategy": "revert-commit",
       "note": "Revert the support grant and its bundle together; the Melee catalogue, scores and inventory observation use their existing contract."
     }
+  },
+  {
+    "targetId": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/41/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/shadowManualCancel.ts",
+        "sha256": "962d224fc15126c2de782e5bd68d41d00943198416fc26b7f3f6387e9ce177f8"
+      },
+      "support-manifest": {
+        "path": "research/runtime/shadow-manual-cancel-support.json",
+        "sha256": "5f33dc07e8e3e03defd2ed5b6f32184ec5885b94596e4f48552d5c95ccd8b87f"
+      },
+      "explanation": {
+        "path": "src/views/ShadowManualCancel.tsx",
+        "sha256": "f19a8551f47d249e81999a69036a8fec63436b0fd3b045c371f73cd56e396c81"
+      },
+      "coverage": {
+        "path": "research/runtime/shadow-manual-cancel-coverage.json",
+        "sha256": "c9b50dc901a7999f97f5a6938ef54d79669e1e179b1b87d2413860af1598157c"
+      },
+      "regression": {
+        "path": "e2e/shadow-manual-cancel.spec.ts",
+        "sha256": "8356e086e73f5dbbe7e97dc16fd5edaf5a0772132a4a6f4aa08b876f78bcbeb1"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the Shadow manual-cancel grant and its bundle together. Initial activation timing, scoring and inventory observations have separate contracts."
+    }
   }
 ]

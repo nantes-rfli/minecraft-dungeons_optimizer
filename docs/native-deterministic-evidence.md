@@ -43,6 +43,14 @@ Gong と Totem の cooldown、Shadow の保存値の実行範囲は [独立 cool
 
 実効終了、再使用、対象・命中、最終ダメージ、稼働率は別の Evidence を要する。追加した終端の計算結果は装備単位の Runtime coverage、Optimizer の採点、保存データに使用しない。
 
+## Shadow Shifter の手動解除時の cooldown
+
+同じ製品ページで、権限側で受理された手動解除について、同じ装備枠の cooldown provider に渡す秒数を計算する。解除処理後も有効な効果ハンドル、同一タイマーと所有者、装備枠の provider が必要。保存済み cooldown、解除処理後のタイマー残時間、解除処理後の有効 multiplier と override を入力する。
+
+解除後に取り直した残時間が保存値の半分以上なら、現在の有効属性で再計算した通常 cooldown に対し、Cooked の40%短縮を binary32 で適用する。残時間が半分を下回る場合は、現在の通常 cooldown 全体が provider に渡る。未確認は Unknown、契約外の経路・属性・数値は Unsupported。解除が受理されるか、provider の処理後にいつ再使用できるか、実際の稼働率には別の Evidence が必要。
+
+[独立 Native 照合](../research/native/shadow-manual-cancel-adoption/shadow-manual-cancel-verification.md) では、実際の provider 呼び出し直前の XMM1 と事前固定した19件が一致した。適用範囲33件を照合し、そのうち6件と補助1件は原コードも実行した。
+
 ## 確認済み Division による cooldown 倍率
 
 同じ製品ページで、Boots of Swiftness、Gong of Weakening、Totem of Shielding、Shadow Shifter の有効 `ItemCooldownMultiplier` を計算できる。対象は、既定経路で確認した同一所有者の単一チャネル。チャネルの基準倍率、格納順の全 Division レコード、各レコードのスタック処理後 magnitude と確定した適格性、他の演算レコードが存在しないことを入力する。確認済みの空配列と除外済みのレコードも扱う。
