@@ -20,6 +20,7 @@ import { MeleePrimaryLunge } from './MeleePrimaryLunge'
 import { QualifiedItemCooldown } from './QualifiedItemCooldown'
 import { RangedCustomMagnitude } from './RangedCustomMagnitude'
 import { RuntimeSupportSection } from './RuntimeSupport'
+import { ShadowManualCancel } from './ShadowManualCancel'
 
 const Formula = ({ children }: { children: string }) => <code className="formula">{children}</code>
 const STATUS_LABELS: Readonly<Record<RoadmapWorkStatus, string>> = {
@@ -95,6 +96,7 @@ export function MethodologyPage() {
       <RuntimeSupportSection />
       <ArtifactRuntimeSupportSection />
       <AdditionalArtifactNativeTiming />
+      <ShadowManualCancel />
       <QualifiedItemCooldown />
       <ArmorArrowPickup />
       <ArmorDodgeRecharge />

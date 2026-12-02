@@ -32,6 +32,10 @@ import {
   isMeleePrimaryLungeId, MELEE_PRIMARY_LUNGE_SCOPE, MELEE_PRIMARY_LUNGE_TERMINAL, calculateMeleePrimaryLungeNative,
 } from '../src/domain/meleePrimaryLunge.ts'
 import { MELEE_PRIMARY_LUNGE_GRANTS } from '../src/core/meleePrimaryLunge.ts'
+import { SHADOW_MANUAL_CANCEL_GRANT } from '../src/core/shadowManualCancel.ts'
+import {
+  SHADOW_MANUAL_CANCEL_FIELDS, SHADOW_MANUAL_CANCEL_SCOPE, SHADOW_MANUAL_CANCEL_TERMINAL, calculateShadowManualCancelNative,
+} from '../src/domain/shadowManualCancel.ts'
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
   nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
@@ -49,6 +53,7 @@ const armorMaxHealthModule = 'src/core/armorMaxHealth.ts'
 const qualifiedCooldownModule = 'src/core/qualifiedItemCooldown.ts'
 const rangedMagnitudeModule = 'src/core/rangedCustomMagnitude.ts'
 const meleeLungeModule = 'src/core/meleePrimaryLunge.ts'
+const shadowManualCancelModule = 'src/core/shadowManualCancel.ts'
 const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
 const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
 const armorArrowSupportPath = 'research/runtime/armor-arrow-pickup-support.json'
@@ -58,6 +63,7 @@ const powerReplayPath = 'research/native/ranged-final-20261101/verification.json
 const qualifiedCooldownSupportPath = 'research/runtime/qualified-item-cooldown-support.json'
 const rangedMagnitudeSupportPath = 'research/runtime/ranged-custom-magnitude-support.json'
 const meleeLungeSupportPath = 'research/runtime/melee-primary-lunge-support.json'
+const shadowManualCancelSupportPath = 'research/runtime/shadow-manual-cancel-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
 
 interface NativeAdoptionRegistry {
@@ -288,6 +294,22 @@ function evaluateMeleeLunge(claim: NativeClaim, input: HoldoutInput): ObservedNa
   return { state: 'known', terminal: output.terminal, bits: output.bits }
 }
 
+function evaluateShadowManualCancel(claim: NativeClaim, input: HoldoutInput): ObservedNativeOutput {
+  const { contract } = claim
+  assert(contract.scope.artifactId === SHADOW_MANUAL_CANCEL_SCOPE.artifactId
+    && contract.consumer.exportName === 'calculateShadowManualCancel' && contract.consumer.resultKey === 'seconds'
+    && contract.output.format === 'binary32' && contract.output.unit === 'seconds'
+    && contract.terminal === SHADOW_MANUAL_CANCEL_TERMINAL, `${claim.id}: unknown Shadow manual cancel consumer or output`)
+  assert.deepEqual(contract.inputs.map(({ name }) => name), [...SHADOW_MANUAL_CANCEL_FIELDS], `${claim.id}: input names or order mismatch`)
+  assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name)
+    || SHADOW_MANUAL_CANCEL_FIELDS.some((field) => field === name)), 'Unrecognized holdout input')
+  const output = calculateShadowManualCancelNative({ ...contract.scope, ...input })
+  if (output.state !== 'known') return { state: output.state }
+  const bits = Buffer.alloc(4)
+  bits.writeFloatBE(output.seconds)
+  return { state: 'known', terminal: output.terminal, bits: bits.toString('hex') }
+}
+
 export function requireNativeProductRegression(claim: NativeClaim, regression: ProductRegression, bundle?: PromotionBundle) {
   if (regression.status !== 'passed') {
     assert(!regression.native && !bundle, `${claim.id}: unpassed Product regression cannot carry a promotion`)
@@ -425,6 +447,16 @@ function requireMeleeLungeGrant(claim: NativeClaim, bundle: PromotionBundle) {
   requireConditionalCoverage(claim, bundle, MELEE_PRIMARY_LUNGE_GRANTS.map(({ claimId }) => claimId))
 }
 
+function requireShadowManualCancelGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === shadowManualCancelSupportPath, `${claim.id}: Shadow support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  assert(support.schemaVersion === 1 && Object.entries(SHADOW_MANUAL_CANCEL_SCOPE)
+    .every(([key, value]) => support[key] === value && claim.contract.scope[key as keyof typeof SHADOW_MANUAL_CANCEL_SCOPE] === value)
+    && support.surface === claim.contract.consumer.surface && SHADOW_MANUAL_CANCEL_GRANT?.claimId === claim.id,
+  `${claim.id}: support manifest binding mismatch`)
+  requireConditionalCoverage(claim, bundle, [claim.id])
+}
+
 const adapters = new Map([
   [bootsModule, { evaluate: evaluateBoots, evaluatorFiles: ['src/domain/bootsNativeTiming.ts', ...referenceFiles], requireGrant: requireBootsGrant }],
   [additionalModule, {
@@ -465,6 +497,11 @@ const adapters = new Map([
     evaluate: evaluateMeleeLunge,
     evaluatorFiles: ['src/domain/meleePrimaryLunge.ts', powerReplayPath],
     requireGrant: requireMeleeLungeGrant,
+  }],
+  [shadowManualCancelModule, {
+    evaluate: evaluateShadowManualCancel,
+    evaluatorFiles: ['src/domain/shadowManualCancel.ts', 'src/domain/additionalArtifactNativeTiming.ts', ...referenceFiles],
+    requireGrant: requireShadowManualCancelGrant,
   }],
 ])
 
@@ -526,9 +563,13 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     assert(isMeleePrimaryLungeId(entry.id) && entry.name.trim(), 'Invalid Melee Lunge grant')
     return { resultKey: 'signedMagnitude', id: entry.claimId, module: meleeLungeModule, identity: entry.id, key: 'meleeId' as const }
   })
+  const shadowGrants = SHADOW_MANUAL_CANCEL_GRANT ? [{
+    resultKey: 'seconds', id: SHADOW_MANUAL_CANCEL_GRANT.claimId, module: shadowManualCancelModule,
+    identity: SHADOW_MANUAL_CANCEL_GRANT.artifactId, key: 'artifactId' as const,
+  }] : []
   const grants = [
     ...activeBootsGrants, ...additionalGrants, ...armorGrants, ...dodgeGrants, ...maxHealthGrants,
-    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants,
+    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants,
   ]
   for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
@@ -558,7 +599,7 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       readPromotionPin(claim.evidence.oracle)
       const holdout = JSON.parse(readPromotionPin(claim.evidence.holdout).toString()) as NativeHoldout
       const result = JSON.parse(readPromotionPin(claim.evidence.result).toString()) as NativeResult
-      if (adapter.evaluate === evaluateAdditionalArtifact) {
+      if (adapter.evaluate === evaluateAdditionalArtifact || adapter.evaluate === evaluateShadowManualCancel) {
         assert(result.artifactId === scope.artifactId, `${claim.id}: missing or mismatched artifact in Native result`)
       }
       if (adapter.evaluate === evaluateArmorArrowPickup) {

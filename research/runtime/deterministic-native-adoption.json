@@ -44,6 +44,10 @@
     {
       "path": "research/native/melee-soul-knife-adoption/authenticated-build.json",
       "sha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93"
+    },
+    {
+      "path": "research/native/shadow-manual-cancel-adoption/authenticated-build.json",
+      "sha256": "06c22292e67861d7cc6a199922e0735df991492e8faeb27be34c5c6894931928"
     }
   ],
   "claims": [
@@ -5673,6 +5677,146 @@
         "basis": "Authenticated Truthseeker fixed Tier I Committed reuses and rewrites the primary damage set-by-caller key. The actual normal player Tier dispatch and the same target effective Health/MaxHealth through that write are not yet independently validated."
       },
       "evidence": null
+    },
+    {
+      "id": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/shadow-manual-cancel-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-shadow-accepted-manual-cancel-provider",
+          "artifactId": "shadow-shifter"
+        },
+        "inputs": [
+          {
+            "name": "savedCooldownSeconds",
+            "format": "binary32",
+            "unit": "seconds",
+            "range": "Finite nonnegative normal or signed zero. The initial activation's saved +0x538 candidate, read by the post-cleanup check."
+          },
+          {
+            "name": "remainingTimerSeconds",
+            "format": "binary32",
+            "unit": "seconds",
+            "range": "Finite nonnegative normal or signed zero. The same retained timer's remaining time read again after cleanup."
+          },
+          {
+            "name": "cooldownMultiplier",
+            "format": "binary32",
+            "unit": "ratio",
+            "range": "Finite nonnegative normal or signed zero. Explicit current effective same-owner ItemCooldownMultiplier read after cleanup."
+          },
+          {
+            "name": "cooldownOverrideSeconds",
+            "format": "binary32",
+            "unit": "seconds",
+            "range": "Finite normal or signed zero. Explicit current effective same-owner ItemCooldownOverride read after cleanup."
+          },
+          {
+            "name": "manualCancelContextConfirmed",
+            "format": "boolean",
+            "unit": "qualification",
+            "range": "True only for the authority-accepted manual cancellation with the same item and slot provider, retained valid effect handle, same owner ASC and valid World and timer handle for the second check, and explicit current captures."
+          }
+        ],
+        "terminal": "shadow-manual-cancel-cooldown-provider-seconds",
+        "output": {
+          "format": "binary32",
+          "unit": "seconds"
+        },
+        "path": [
+          "The authenticated Shadow Splinter instance initializes PercentageDurationRemainingToCancel at +0x4fc to binary32 0.5 and its Cooked export supplies PercentageOfTotalCooldownRefunded at +0x500 as bits 3ecccccd.",
+          "Authority role 3 branch at 0xb43819, initial manual check at 0xb43829 -> 0xb4b710 and early acceptance at 0xb43838, then Shadow virtual slot +0x680 -> 0xb5ef80.",
+          "0xb5ef89 -> 0xb01ed0 cleanup first, then retained active effect handle +0x530 and nonzero timer handle +0x508 gate the second 0xb4b710 call at 0xb5efa4. The retained effect ASC at +0x528 is read at 0xb5efb4 for removal after the provider call. The ordinary getter independently obtains the equipped owner's ASC before the terminal.",
+          "0xb4b710 requires a nonzero +0x4f8 and a World lookup, copies the handle from +0x508 and resolves the timer with 0x2306900 and 0x2312bc0. The returned remaining word is compared against the binary32 product of +0x538 and +0x4fc. 0xb5efa9 forwards the second check's AL to 0xb629d0.",
+          "0xb629e0 -> 0xaecae0 recomputes the ordinary same-owner getter from base 5 and current effective cooldown captures. 0xb629f1 and 0xb629f9 apply rounded refund subtraction and multiplication when the second comparison succeeds.",
+          "At original call 0xb62a29, XMM1 contains the final binary32 seconds argument to the same item +0x4b8 slot's provider vslot +0x40."
+        ],
+        "branches": [
+          "First check acceptance and post-cleanup timer validity are required context. Omitting or contradicting these does not adopt any provider value.",
+          "Remaining >= F(saved * 0.5), including equality, uses F(C * F(1 - F(0.4))). A valid remaining value below the threshold still calls the same provider with full recomputed C.",
+          "C starts at F(5 * current multiplier). The current override replaces it only if strictly positive and below the rounded product. Both signs of zero are valid explicit inputs.",
+          "Unrepresentable inputs or a nonfinite rounded ordinary product are outside the scope, even if the raw override branch could reach a value. The output supports normal or signed-zero binary32 words."
+        ],
+        "externalDependencies": [
+          "Official executable, recorded recovered image and independently reauthenticated Chunk0 Shadow Splinter Cooked instance export.",
+          "Default binary32 round-to-nearest-even arithmetic, without a claim about alternate floating-point modes.",
+          "The caller supplies the original saved candidate, second timer read and the current effective captures. Actual early cancellation acceptance, live ASC/timer state and provider identity must be explicitly established before this calculation."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "recoveredImage",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/shadowManualCancel.ts",
+          "exportName": "calculateShadowManualCancel",
+          "resultKey": "seconds",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Build, platform, artifact identity, accepted-cancel context or any declared captured input left unspecified.",
+          "Actual acceptance of a first or later use, state changes caused by the provider, reuse time, uptime and complete cooldown scheduling."
+        ],
+        "unsupported": [
+          "Other artifacts, releases or platforms; explicit wrong context, early cancellation unaccepted, automatic teardown or a missing or different retained timer, effect handle, owner or provider.",
+          "Malformed captures, negative saved time, remaining time or multiplier, nonfinite/subnormal captures, decimal underflow to zero, nonfinite ordinary getter product and a subnormal or nonfinite provider argument."
+        ]
+      },
+      "holdoutGroup": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated same-build Shadow Splinter Cooked refund, authoritative dispatch and both timer checks, the recomputed same-owner getter and the original provider argument agree with pre-frozen independent Native holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex armor_max_health_native_oracle",
+        "frozenAt": "2026-12-02T05:50:14Z",
+        "evaluator": [
+          {
+            "path": "src/domain/shadowManualCancel.ts",
+            "sha256": "79f793ef085e51af6bfb9d412f521045c6d9b1a930aab31c991ba40a190c1367"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/shadow-manual-cancel-adoption/shadow-shifter-manual-cancel-holdout.json",
+          "sha256": "4c320313a44eb160c8ad2fccedeef3a9292b47ce69397e699c24a1e687c17d01"
+        },
+        "oracle": {
+          "path": "research/native/shadow-manual-cancel-adoption/shadow-manual-cancel-oracle.py",
+          "sha256": "bbb196b350004d4822d9111b14adcd32ef0f06fc6ae066eeee46d1e6f6de6c86"
+        },
+        "result": {
+          "path": "research/native/shadow-manual-cancel-adoption/shadow-shifter-manual-cancel-oracle-result.json",
+          "sha256": "0f5cb824ded03fd045aa647b6c36e9d184084730f5738202163bb7df018dea2f"
+        },
+        "contractReview": {
+          "path": "research/native/shadow-manual-cancel-adoption/shadow-shifter-manual-cancel-contract-review.json",
+          "sha256": "eb9e26a97af2019995fad22e52cda90c08c4cb5b60c471ebc82e03dceedb7016"
+        }
+      }
     }
   ]
 }

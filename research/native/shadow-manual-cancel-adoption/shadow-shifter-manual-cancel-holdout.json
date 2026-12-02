@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-shadow-accepted-manual-cancel-provider",
+  "artifactId": "shadow-shifter",
+  "frozenAt": "2026-12-02T05:50:14Z",
+  "criteria": {
+    "native": "Require the exact original cleanup/cancel gates, the correct ordinary owner capture order, and the final Native provider argument XMM1 just before call 0xb62a29. Compare terminal binary32 bits against independent exact rational round-to-nearest-even arithmetic.",
+    "guards": "Missing required inputs report Unknown. Confirmed out-of-scope, malformed or unrepresentable inputs/arithmetic report Unsupported without an adopted value. Selected out-of-scope native paths are diagnostic only."
+  },
+  "nativeCases": [
+    {
+      "id": "N01",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "Exact equality uses the saved half threshold and the different recomputed ordinary cooldown"
+    },
+    {
+      "id": "N02",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263382911682129,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "One binary32 step below equality selects the full recomputed cooldown"
+    },
+    {
+      "id": "N03",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263384819030762,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "One binary32 step above equality selects the refund"
+    },
+    {
+      "id": "N04",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 72.375,
+        "remainingTimerSeconds": 4.125,
+        "cooldownMultiplier": 1.625,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "Unrelated large saved candidate rules out refund even though remaining exceeds one half of the current getter result"
+    },
+    {
+      "id": "N05",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 1.625,
+        "remainingTimerSeconds": 1.125,
+        "cooldownMultiplier": 3.375,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "Unrelated small saved candidate admits refund even though remaining is less than one half of the current getter result"
+    },
+    {
+      "id": "N06",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 3.5,
+        "remainingTimerSeconds": 1.875,
+        "cooldownMultiplier": 3.125,
+        "cooldownOverrideSeconds": 4.09375,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A positive override below the current product is selected before the refund"
+    },
+    {
+      "id": "N07",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 3.5,
+        "remainingTimerSeconds": 1.625,
+        "cooldownMultiplier": 3.125,
+        "cooldownOverrideSeconds": 4.09375,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "The same lower positive override is selected without a refund below the saved half threshold"
+    },
+    {
+      "id": "N08",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 15.25,
+        "remainingTimerSeconds": 9.75,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": -3.375,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A negative override is ignored"
+    },
+    {
+      "id": "N09",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.75,
+        "cooldownOverrideSeconds": 8.75,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A positive override equal to the ordinary baseline product is ignored"
+    },
+    {
+      "id": "N10",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.75,
+        "cooldownOverrideSeconds": 8.750000953674316,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A positive override one word above the ordinary baseline product is ignored"
+    },
+    {
+      "id": "N11",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.75,
+        "cooldownOverrideSeconds": 8.749999046325684,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A positive override one word below the ordinary baseline product is used"
+    },
+    {
+      "id": "N12",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": -0.0,
+        "cooldownOverrideSeconds": 1.75,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "Negative-zero multiplier output remains signed negative zero after refund; positive override cannot replace it"
+    },
+    {
+      "id": "N13",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 0,
+        "cooldownMultiplier": 0,
+        "cooldownOverrideSeconds": 1.75,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "Positive zero multiplier output remains positive zero without refund; positive override cannot replace it"
+    },
+    {
+      "id": "N14",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 0,
+        "remainingTimerSeconds": -0.0,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": -0.0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "Zero saved and negative-zero remaining compare equal with an ordinary finite cooldown"
+    },
+    {
+      "id": "N15",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 1.1754943508222875e-38,
+        "remainingTimerSeconds": 0,
+        "cooldownMultiplier": 1.125,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A minimum normal saved candidate produces a subnormal half threshold, while zero remaining stays below it"
+    },
+    {
+      "id": "N16",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 1.175494490952134e-38,
+        "remainingTimerSeconds": 1.1754943508222875e-38,
+        "cooldownMultiplier": 1.1754943508222875e-38,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A minimum normal saved candidate produces a subnormal half threshold, while minimum normal remaining exceeds it"
+    },
+    {
+      "id": "N17",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 9.271734735,
+        "remainingTimerSeconds": 4.649129115,
+        "cooldownMultiplier": 1.017378129,
+        "cooldownOverrideSeconds": 3.010391927,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "Decimal inputs that round once to binary32"
+    },
+    {
+      "id": "N18",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 3.4028234663852886e+38,
+        "remainingTimerSeconds": 3.4028234663852886e+38,
+        "cooldownMultiplier": 1.5,
+        "cooldownOverrideSeconds": 2.350989262163961e-38,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A maximum finite saved candidate compares with a maximum finite remaining timer; positive override remains normal after refund"
+    },
+    {
+      "id": "N19",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 0,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 1.1754943508222875e-38,
+        "manualCancelContextConfirmed": true
+      },
+      "boundary": "A minimum normal override can be returned without refund"
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "G01",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing savedCooldownSeconds"
+    },
+    {
+      "id": "G02",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing remainingTimerSeconds"
+    },
+    {
+      "id": "G03",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing cooldownMultiplier"
+    },
+    {
+      "id": "G04",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing cooldownOverrideSeconds"
+    },
+    {
+      "id": "G05",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0
+      },
+      "state": "unknown",
+      "boundary": "Missing manualCancelContextConfirmed"
+    },
+    {
+      "id": "G06",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": -1.25,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative savedCooldownSeconds"
+    },
+    {
+      "id": "G07",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 1.401298464324817e-45,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Subnormal savedCooldownSeconds"
+    },
+    {
+      "id": "G08",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 1e-60,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Decimal underflows while normalizing savedCooldownSeconds"
+    },
+    {
+      "id": "G09",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": -1.25,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative remainingTimerSeconds"
+    },
+    {
+      "id": "G10",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 1.401298464324817e-45,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Subnormal remainingTimerSeconds"
+    },
+    {
+      "id": "G11",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 1e-60,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Decimal underflows while normalizing remainingTimerSeconds"
+    },
+    {
+      "id": "G12",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": -1.25,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative cooldownMultiplier"
+    },
+    {
+      "id": "G13",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.401298464324817e-45,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Subnormal cooldownMultiplier"
+    },
+    {
+      "id": "G14",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1e-60,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Decimal underflows while normalizing cooldownMultiplier"
+    },
+    {
+      "id": "G15",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 1.401298464324817e-45,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Subnormal cooldownOverrideSeconds"
+    },
+    {
+      "id": "G16",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": -1.2611686178923354e-44,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "A negative subnormal override exceeds the input representation contract"
+    },
+    {
+      "id": "G17",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1e+90,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unrepresentable cooldown multiplier"
+    },
+    {
+      "id": "G18",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 1e+90,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unrepresentable saved candidate"
+    },
+    {
+      "id": "G19",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 1e+90,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unrepresentable remaining candidate"
+    },
+    {
+      "id": "G20",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": -1e+90,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unrepresentable override"
+    },
+    {
+      "id": "G21",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 3.4028234663852886e+38,
+        "cooldownOverrideSeconds": 1.125,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Raw rounded ordinary getter multiplication overflows even if another value could be selected later",
+      "observeNative": "overflow-product-finite-override"
+    },
+    {
+      "id": "G22",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 1.1754943508222875e-38,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "A selected minimum normal override produces a raw subnormal provider argument after refund",
+      "observeNative": "subnormal-provider"
+    },
+    {
+      "id": "G23",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 3.4028234663852886e+38,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "An overflowing ordinary getter without override reaches a raw infinite provider word",
+      "observeNative": "overflow-provider"
+    },
+    {
+      "id": "G24",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": null,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed scalar is explicit null"
+    },
+    {
+      "id": "G25",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": "4.5",
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Positive numeric string is outside the declared input format"
+    },
+    {
+      "id": "G26",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "Explicitly rejected accepted-cancel context due to missing handle",
+      "observeNative": "absent-handle"
+    },
+    {
+      "id": "G27",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "Explicitly rejected accepted-cancel context due to missing ability system",
+      "observeNative": "absent-asc"
+    },
+    {
+      "id": "G28",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "Explicitly rejected first cancellation gate; a later provider argument is outside this scope",
+      "observeNative": "initial-rejected"
+    },
+    {
+      "id": "G29",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true,
+        "artifactId": "gong-of-weakening"
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported alternate item identity"
+    },
+    {
+      "id": "G30",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true,
+        "gameVersion": "1.16.2.0"
+      },
+      "state": "unsupported",
+      "boundary": "Different release"
+    },
+    {
+      "id": "G31",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true,
+        "build": "other-build"
+      },
+      "state": "unsupported",
+      "boundary": "Different build"
+    },
+    {
+      "id": "G32",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true,
+        "platform": "linux-x64"
+      },
+      "state": "unsupported",
+      "boundary": "Different platform"
+    },
+    {
+      "id": "G33",
+      "claim": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "input": {
+        "savedCooldownSeconds": 20.52676773071289,
+        "remainingTimerSeconds": 10.263383865356445,
+        "cooldownMultiplier": 1.6473106145858765,
+        "cooldownOverrideSeconds": 0,
+        "manualCancelContextConfirmed": true,
+        "context": "windows-x64-automatic-effect-cleanup"
+      },
+      "state": "unsupported",
+      "boundary": "Different effect context"
+    }
+  ]
+}

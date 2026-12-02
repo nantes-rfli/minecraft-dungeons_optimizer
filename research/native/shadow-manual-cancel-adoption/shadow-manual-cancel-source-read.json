@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "runtimeReconstructionRecordSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "derivedPakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "cookedDefaultObject": {
+    "packagePath": "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance",
+    "nativeParent": "/Script/Dungeons.ShadowSplinterInstance",
+    "cdoName": "Default__BP_ShadowSplinterInstance_C",
+    "exportPackageIndex": 2,
+    "cdoProperties": [
+      "Effect",
+      "PercentageOfTotalCooldownRefunded",
+      "InventoryDropSound",
+      "ItemIdName",
+      "SharedPassiveCooldown",
+      "ActivationAnimation",
+      "ItemActorClass",
+      "ItemId",
+      "RootComponent"
+    ],
+    "cdoPropertyStream": {
+      "byteRange": {
+        "start": 105,
+        "end": 447
+      },
+      "termination": "terminated",
+      "terminatorByteRange": {
+        "start": 439,
+        "end": 447
+      },
+      "unparsedByteRanges": []
+    },
+    "refund": {
+      "field": "PercentageOfTotalCooldownRefunded",
+      "rangeInUexp": {
+        "start": 159,
+        "end": 163
+      },
+      "effectiveRefundBits": "3ecccccd"
+    },
+    "threshold": {
+      "field": "PercentageDurationRemainingToCancel",
+      "cookedOverride": false
+    }
+  },
+  "nativeFieldBindings": {
+    "threshold": {
+      "reflectedRva": "0x426cd10",
+      "offset": "0x4fc",
+      "constructorWriteRva": "0xb19784",
+      "nativeAndEffectiveBits": "3f000000"
+    },
+    "refund": {
+      "reflectedRva": "0x426cce8",
+      "offset": "0x500",
+      "constructorWriteRva": "0xb1978e",
+      "nativeBits": "3f000000",
+      "cookedEffectiveBits": "3ecccccd"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex armor_max_health_native_oracle",
+  "reviewedAt": "2026-12-02T06:00:20.832Z",
+  "resultSha256": "0f5cb824ded03fd045aa647b6c36e9d184084730f5738202163bb7df018dea2f",
+  "claims": [
+    {
+      "id": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
+      "contractSha256": "ee9fb703abe4e654e0bed8f3d0e15c17802083bb90aba921e8bf896ef6b3cf9b"
+    }
+  ]
+}
