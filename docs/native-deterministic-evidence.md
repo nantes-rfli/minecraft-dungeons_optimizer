@@ -59,6 +59,14 @@ Cooked の基準半径500に Native の Power 係数を掛け、小数部を切�
 
 [独立 Native 照合](../research/native/shadow-manual-cancel-adoption/shadow-manual-cancel-verification.md) では、実際の provider 呼び出し直前の XMM1 と事前固定した19件が一致した。適用範囲33件を照合し、そのうち6件と補助1件は原コードも実行した。
 
+## Enchanter’s Tome の保持対象と距離による解除
+
+権限側の巡回が同じワールドの有効な保持対象1体を処理する場合に、その対象へ距離による解除を要求するか判定する。入力は、同じ Tome の所有者と保持対象のルート座標 X・Y。座標は符号付きの正規 binary32 または明示ゼロとし、入力と距離演算が有限の範囲を扱う。
+
+取得距離1400と維持距離1500の大きい方を閾値にする。原命令と同じく XY の差・二乗・加算・平方根を binary32 で評価し、水平距離が1500を厳密に超えた場合にだけ同じ対象の解除を要求する。等しい場合は距離による解除要求なし。維持タイマーのコールバック、実際の効果解除、補充対象の取得は別の Evidence が必要。
+
+[独立 Native 照合](../research/native/tome-distance-release-adoption/tome-distance-release-verification.md) では、事前固定した31件すべてで距離分岐の真偽が一致した。真の場合に解除要求へ同じ対象の弱参照が渡ること、偽の場合はその呼び出しがないことを実行で確認した。適用範囲30件も照合した。
+
 ## 確認済み Division による cooldown 倍率
 
 同じ製品ページで、Boots of Swiftness、Gong of Weakening、Totem of Shielding、Shadow Shifter の有効 `ItemCooldownMultiplier` を計算できる。対象は、既定経路で確認した同一所有者の単一チャネル。チャネルの基準倍率、格納順の全 Division レコード、各レコードのスタック処理後 magnitude と確定した適格性、他の演算レコードが存在しないことを入力する。確認済みの空配列と除外済みのレコードも扱う。

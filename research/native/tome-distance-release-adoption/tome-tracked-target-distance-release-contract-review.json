@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex native_promotion_merge_review",
+  "reviewedAt": "2026-12-02T11:52:30.160Z",
+  "resultSha256": "8561012c2363be5151640a34a29b5b818b4f9daf62f7eef9721d93fbe250743b",
+  "claims": [
+    {
+      "id": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "contractSha256": "f31ab294d34bab2413f57a9ca6546cf9f34d52bbb508a79f5ab4c1baea7bccfa"
+    }
+  ]
+}

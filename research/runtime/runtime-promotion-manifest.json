@@ -798,6 +798,23 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/43/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/44",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/tome-distance-release.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -2071,11 +2088,42 @@
         "strategy": "revert-commit",
         "note": "Revert the Gong search-radius grant and its bundle together. Gong timing, scoring and inventory observations have separate contracts."
       }
+    },
+    {
+      "targetId": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/43/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/tomeDistanceRelease.ts",
+          "sha256": "4511bdcb4614eff175eae89c36d942a58d38655e160c5bdd2bd3fb6a8efd04a4"
+        },
+        "support-manifest": {
+          "path": "research/runtime/tome-distance-release-support.json",
+          "sha256": "911d4351dda935a7cd64b214675e9d003ed8b34340428d3fc12d72533706bcb1"
+        },
+        "explanation": {
+          "path": "src/views/TomeDistanceRelease.tsx",
+          "sha256": "c41ea59b3eec01b5b384329e9a9aabf9c5792dd2f0c86632d85f08d1fa39690a"
+        },
+        "coverage": {
+          "path": "research/runtime/tome-distance-release-coverage.json",
+          "sha256": "ce0ce1a63bf6de63fb537a7713aa72deb97a092a0239865123af06fe75620c5e"
+        },
+        "regression": {
+          "path": "e2e/tome-distance-release.spec.ts",
+          "sha256": "c3b0cd953cdff0586f9b7292dc59fb36c23fddaf23985ac2236941e5eb3a5051"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the Tome distance-release grant and its bundle together. Maintenance timing, scoring and inventory observations have separate contracts."
+      }
     }
   ],
   "summary": {
-    "candidates": 44,
-    "eligible": 41,
-    "promoted": 41
+    "candidates": 45,
+    "eligible": 42,
+    "promoted": 42
   }
 }

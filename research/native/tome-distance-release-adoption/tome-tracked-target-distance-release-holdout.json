@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-tome-authority-single-tracked-target-distance-sweep",
+  "artifactId": "enchanters-tome",
+  "frozenAt": "2026-12-02T11:47:30.622Z",
+  "criteria": {
+    "native": "Replay Tome sweep from its original vslot dispatch in the declared authority-side sweep with the held weak target, rounded actor root inputs and original two-range maximum. Compare stages and release flag to an independent rational binary32 model. For true, observe original call with the same handle. For false, reach the pre-refill boundary without that call.",
+    "guards": "Missing inputs stay Unknown. Unsupported conditions return no removalRequested. Listed raw overflow runs are diagnostic only."
+  },
+  "nativeCases": [
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 0,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Coincident origins",
+      "id": "N01"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": -0.0,
+        "ownerY": 0.0,
+        "targetX": 0.0,
+        "targetY": -0.0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Signed input zero parity",
+      "id": "N02"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1499.9998779296875,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Last positive X binary32 below break range",
+      "id": "N03"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Exact X break range uses inclusive retain branch",
+      "id": "N04"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500.0001220703125,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "First positive X binary32 above break range",
+      "id": "N05"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500.0000610351562,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Input midpoint rounds to even 1500",
+      "id": "N06"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500.0000610351565,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "First supplied value just above the input midpoint",
+      "id": "N07"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": -1499.9998779296875,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Negative X magnitude immediately below break range",
+      "id": "N08"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": -1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Negative X exactly at break range",
+      "id": "N09"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": -1500.0001220703125,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Negative X magnitude immediately above break range",
+      "id": "N10"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 0,
+        "targetY": 1499.9998779296875,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Y-only immediately below break range",
+      "id": "N11"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 0,
+        "targetY": 1500,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Y-only exactly at break range",
+      "id": "N12"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 0,
+        "targetY": -1500.0001220703125,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Y-only negative magnitude immediately beyond break range",
+      "id": "N13"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 900,
+        "targetY": 1199.9998779296875,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Mixed XY immediately inside a 900-1200 diagonal",
+      "id": "N14"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 900,
+        "targetY": 1200,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Mixed XY 900-1200 diagonal exactly at break range",
+      "id": "N15"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 900,
+        "targetY": 1200.0001220703125,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Mixed XY immediately outside a 900-1200 diagonal",
+      "id": "N16"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 900,
+        "targetY": 1200.000244140625,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Second Y binary32 beyond the exact 900-1200 diagonal",
+      "id": "N17"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": -88.5,
+        "ownerY": 11.25,
+        "targetX": 811.5,
+        "targetY": 1211.25,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Translated diagonal across zero",
+      "id": "N18"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 561,
+        "ownerY": 399,
+        "targetX": -878,
+        "targetY": -33.25,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Reversed mixed-sign diagonal",
+      "id": "N19"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 417562.25,
+        "ownerY": -991182.5,
+        "targetX": 418761.875,
+        "targetY": -990282.625,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Large offset with moderate differences",
+      "id": "N20"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 1.1754943508222875e-38,
+        "ownerY": 0,
+        "targetX": 1.175494490952134e-38,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Normal input neighbors produce a subnormal delta",
+      "id": "N21"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1.1754943508222875e-38,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Smallest normal input yields a squared zero",
+      "id": "N22"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1e-20,
+        "targetY": -2e-20,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Both squares have subnormal binary32 magnitude",
+      "id": "N23"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1e+19,
+        "targetY": -1e+19,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Large finite sum near the upper range",
+      "id": "N24"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": -16777216,
+        "ownerY": 0,
+        "targetX": 16777216,
+        "targetY": 1,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Y contribution is rounded away beside large X square",
+      "id": "N25"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 1e+30,
+        "ownerY": -1e+30,
+        "targetX": 1e+30,
+        "targetY": -1e+30,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Huge matching coordinates cancel",
+      "id": "N26"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1310.5,
+        "targetY": 729.1,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Nonintegral diagonal below break range",
+      "id": "N27"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1310.5,
+        "targetY": 729.9,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Nonintegral diagonal above break range",
+      "id": "N28"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": -1700,
+        "ownerY": 0,
+        "targetX": -299.9998779296875,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Target acquisition range is distinct from target break range",
+      "id": "N29"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 10,
+        "ownerY": 20,
+        "targetX": 1510,
+        "targetY": 20,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Exact XY break range with irrelevant Z diagnostic",
+      "id": "N30",
+      "nativeOnlyRoots": {
+        "ownerZ": -16777216,
+        "targetZ": 16777216
+      }
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 10,
+        "ownerY": 20,
+        "targetX": 1510.0001220703125,
+        "targetY": 20,
+        "distanceSweepContextConfirmed": true
+      },
+      "boundary": "Beyond XY break range with irrelevant Z diagnostic",
+      "id": "N31",
+      "nativeOnlyRoots": {
+        "ownerZ": -16777216,
+        "targetZ": 16777216
+      }
+    }
+  ],
+  "guardCases": [
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing ownerX",
+      "id": "G01"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing ownerY",
+      "id": "G02"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing targetX",
+      "id": "G03"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing targetY",
+      "id": "G04"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0
+      },
+      "state": "unknown",
+      "boundary": "Missing distanceSweepContextConfirmed",
+      "id": "G05"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {},
+      "state": "unknown",
+      "boundary": "All declared inputs missing",
+      "id": "G06"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": null,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate ownerX = None",
+      "id": "G07"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": "0",
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate ownerY = '0'",
+      "id": "G08"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": true,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate targetX = True",
+      "id": "G09"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": [],
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate targetY = []",
+      "id": "G10"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": {},
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate ownerX = {}",
+      "id": "G11"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": "Infinity",
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate ownerY = 'Infinity'",
+      "id": "G12"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": "NaN",
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate targetX = 'NaN'",
+      "id": "G13"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 1e-40,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate targetY = 1e-40",
+      "id": "G14"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": -1e-40,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate ownerX = -1e-40",
+      "id": "G15"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 1e-100,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate ownerY = 1e-100",
+      "id": "G16"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": -1e-100,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate targetX = -1e-100",
+      "id": "G17"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 3.5e+38,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Malformed or outside range coordinate targetY = 3.5e+38",
+      "id": "G18"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "Explicit unqualified context value False",
+      "id": "G19"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": null
+      },
+      "state": "unsupported",
+      "boundary": "Explicit unqualified context value None",
+      "id": "G20"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": 0
+      },
+      "state": "unsupported",
+      "boundary": "Explicit unqualified context value 0",
+      "id": "G21"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": "true"
+      },
+      "state": "unsupported",
+      "boundary": "Explicit unqualified context value 'true'",
+      "id": "G22"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true,
+        "artifactId": "gong-of-weakening"
+      },
+      "state": "unsupported",
+      "boundary": "Outside reviewed scope for artifactId",
+      "id": "G23"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true,
+        "platform": "linux-x64"
+      },
+      "state": "unsupported",
+      "boundary": "Outside reviewed scope for platform",
+      "id": "G24"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true,
+        "gameVersion": "1.16.0.0"
+      },
+      "state": "unsupported",
+      "boundary": "Outside reviewed scope for gameVersion",
+      "id": "G25"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true,
+        "context": "windows-x64-tome-new-target-search"
+      },
+      "state": "unsupported",
+      "boundary": "Outside reviewed scope for context",
+      "id": "G26"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1500,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true,
+        "build": "other-build"
+      },
+      "state": "unsupported",
+      "boundary": "Outside reviewed scope for build",
+      "id": "G27"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": -3e+38,
+        "ownerY": 0,
+        "targetX": 3e+38,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Binary32 difference overflow",
+      "id": "G28",
+      "observeNative": "delta-overflow"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 2e+19,
+        "targetY": 0,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Binary32 squared component overflow",
+      "id": "G29",
+      "observeNative": "square-overflow"
+    },
+    {
+      "claim": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "input": {
+        "ownerX": 0,
+        "ownerY": 0,
+        "targetX": 1.5e+19,
+        "targetY": 1.5e+19,
+        "distanceSweepContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Binary32 sum of two finite squares overflow",
+      "id": "G30",
+      "observeNative": "sum-overflow"
+    }
+  ]
+}

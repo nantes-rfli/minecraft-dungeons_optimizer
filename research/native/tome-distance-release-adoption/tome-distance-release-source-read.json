@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "runtimeReconstructionRecordSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "derivedPakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "cookedDefaultObject": {
+    "packagePath": "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance",
+    "nativeParent": "/Script/Dungeons.EnchantersTome",
+    "template": "Default__EnchantersTome",
+    "cdoName": "Default__BP_EnchantersTomeInstance_C",
+    "exportPackageIndex": 2,
+    "properties": [
+      "TomeActorClass",
+      "InventoryDropSound",
+      "ItemIdName",
+      "ActivationAnimation",
+      "ItemId",
+      "RootComponent"
+    ],
+    "propertyStream": {
+      "byteRange": {
+        "start": 105,
+        "end": 360
+      },
+      "termination": "terminated",
+      "terminatorByteRange": {
+        "start": 352,
+        "end": 360
+      },
+      "unparsedByteRanges": []
+    },
+    "functionExportCount": 0,
+    "inheritedFields": [
+      "TargetRange",
+      "TargetBreakRange"
+    ]
+  },
+  "nativeBindings": {
+    "vtableRva": "0x32c9760",
+    "dispatchRva": "0x1d5c890",
+    "dispatchCallRva": "0x1d5c8fe",
+    "sweepSlot": "0x420",
+    "sweepRva": "0xb05080",
+    "authorityRolePrecondition": 3,
+    "rangeFields": [
+      {
+        "name": "TargetRange",
+        "reflectionRva": "0x4214258",
+        "fieldOffset": "0x56c",
+        "constructorWriteRva": "0xad8a0d",
+        "constructorBits": "44af0000"
+      },
+      {
+        "name": "TargetBreakRange",
+        "reflectionRva": "0x4214230",
+        "fieldOffset": "0x570",
+        "constructorWriteRva": "0xad8a17",
+        "constructorBits": "44bb8000"
+      }
+    ],
+    "retainedTargetArrayOffset": "0x558",
+    "weakValidityRva": "0x1257c70",
+    "weakResolveRva": "0x1256770",
+    "horizontalDistanceRva": "0x1d4cb00",
+    "flagRegister": "AL",
+    "flagRva": "0xb051ce",
+    "releaseCallRva": "0xb0525e",
+    "releaseEntryRva": "0xaf0560",
+    "refillBoundaryRva": "0xb052e5",
+    "separateMaintenanceCallbackRva": "0x848810",
+    "engineBindings": [
+      "already active authority-side sweep",
+      "same-World object graph and initialized class caches",
+      "stable registered weak handle and explicit root locations",
+      "temporary weak buffer allocator"
+    ]
+  }
+}

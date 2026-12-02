@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 44 · Eligible 41 · Promoted 41。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 45 · Eligible 42 · Promoted 42。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@ Candidate 44 · Eligible 41 · Promoted 41。各対象のcoverageはatomic bundl
 | melee.truthseeker.ordinary-primary-lunge-custom-magnitude | mechanic | held | not-run | ineligible | adoption-held<br>value-unknown<br>regression-not-run<br>blocker:missing-committed-tier1-normal-player-callback-independent-path<br>blocker:missing-effective-same-target-health-max-health-and-committed-rewrite-holdout | [decision](../research/runtime/deterministic-native-adoption.json#/claims/40/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/41) |
 | artifact.shadow-shifter.manual-cancel-cooldown-provider-argument | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/41/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/42) |
 | artifact.gong-of-weakening.target-search-radius-argument | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/42/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/43) |
+| artifact.enchanters-tome.tracked-target-distance-release-request | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/43/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/44) |
 
 ## Independent gates
 

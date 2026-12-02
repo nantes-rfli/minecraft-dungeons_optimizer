@@ -52,6 +52,10 @@
     {
       "path": "research/native/gong-search-radius-adoption/authenticated-build.json",
       "sha256": "112c1438f576541120e9f13a676ba6a3b4cb1c79dbb1c84f501be1d06d3372b7"
+    },
+    {
+      "path": "research/native/tome-distance-release-adoption/authenticated-build.json",
+      "sha256": "5f998b1a19f924a709a15948c2ebd524fbe19d12192bc42bd5947e46e3dcb3fc"
     }
   ],
   "claims": [
@@ -5939,6 +5943,144 @@
         "contractReview": {
           "path": "research/native/gong-search-radius-adoption/gong-target-search-radius-contract-review.json",
           "sha256": "6e5f25e3ee8efa11374f76fb7a4696642c6bee8503841af7b4b20575fda717ff"
+        }
+      }
+    },
+    {
+      "id": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/tome-distance-release-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-tome-authority-single-tracked-target-distance-sweep",
+          "artifactId": "enchanters-tome"
+        },
+        "inputs": [
+          {
+            "name": "ownerX",
+            "format": "binary32",
+            "unit": "native-coordinate",
+            "range": "Explicit signed finite normal or signed zero from the resolved same-world Tome owner's root after inherited tick work."
+          },
+          {
+            "name": "ownerY",
+            "format": "binary32",
+            "unit": "native-coordinate",
+            "range": "Explicit signed finite normal or signed zero from the same owner root."
+          },
+          {
+            "name": "targetX",
+            "format": "binary32",
+            "unit": "native-coordinate",
+            "range": "Explicit signed finite normal or signed zero from the sole resolved already tracked target's root in the same world."
+          },
+          {
+            "name": "targetY",
+            "format": "binary32",
+            "unit": "native-coordinate",
+            "range": "Explicit signed finite normal or signed zero from the same target root."
+          },
+          {
+            "name": "distanceSweepContextConfirmed",
+            "format": "boolean",
+            "unit": "qualification",
+            "range": "True only for the authoritative Tome's original ongoing sweep, with a stable single already tracked, resolved valid target handle, current owner and both roots in the same world."
+          }
+        ],
+        "terminal": "tome-tracked-target-distance-release-flag",
+        "output": {
+          "format": "boolean",
+          "unit": "release-request"
+        },
+        "path": [
+          "The strict official Cooked instance terminates without an authored TargetRange or TargetBreakRange override. The Tome native constructor at 0xad8a0d and 0xad8a17 retains 1400 at +0x56c and 1500 at +0x570, bound to their reflected properties.",
+          "The ordinary dispatch at 0x1d5c890 validates the object-table flag and resolved World. At 0x1d5c8fe the matched Tome vtable 0x32c9760 slot +0x420 enters the sweep at 0xb05080. After inherited tick work, the item +0x558 array contains the one stable registered target. At 0xb050da and 0xb05163 the weak handle validity checks run before resolving it at 0xb051a1. The existing owner comes from item +0x108 and passes the class check.",
+          "The sweep forms MAXSS(1400, 1500) at 0xb051a6/af. 0xb051be calls 0x1d4cb00 with target and owner; each existing root at +0x158 supplies the location from root +0x1a0. It computes XY distance using SUBSS at 0x1d4cbad/b3, MULSS at 0x1d4cbb9/bd, ADDSS at 0x1d4cbc1 and SQRTSS at 0x1d4cbc5.",
+          "At 0xb051c3/c6 the original COMISS and JBE test the rounded horizontal distance against 1500. 0xb051c8 or 0xb051cc sets the actual flag in AL, read at 0xb051ce. The boolean is stored in an eight-hex-digit record by zero-extending that byte.",
+          "When the flag is 1, the wrapper copies the matching weak handle at 0xb05200/07 and the original 0xb0525e call passes that same handle to 0xaf0560. When the flag is 0 the sweep reaches 0xb052e5 without a distance-driven removal request."
+        ],
+        "branches": [
+          "For F = round-to-nearest-even binary32, form dy and dx using rounded target minus owner coordinates. The distance is F(sqrt(F(F(dy*dy) + F(dx*dx)))). Z never enters the arithmetic.",
+          "The distance must be strictly greater than 1500 for a request. Equality, inside the threshold and coincident XY positions produce the explicit zero flag.",
+          "Nonfinite intermediates are outside the calculation contract. Normal inputs can produce subnormal or zero intermediate arithmetic under the declared default floating-point mode."
+        ],
+        "externalDependencies": [
+          "Authenticated official EXE, mapped image provenance and the original Cooked Tome instance asset/export. Coordinates and same-world root/target state are explicit.",
+          "The scope assumes the authoritative sweep is already scheduled and active. It is separate from the existing maintenance timer callback 0x848810. Inherited tick state, object container allocation and gameplay effect mutation are engine services. The calculation does not derive live callback order or change effect state.",
+          "Default MXCSR 0x1f80 binary32 round-to-nearest-even. The verifier stops at the distance-driven removal call entry for a true flag, or before later target refill on the false path."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "recoveredImage",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/tomeDistanceRelease.ts",
+          "exportName": "calculateTomeDistanceRelease",
+          "resultKey": "removalRequested",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing version, build, platform, Tome identity, scope, confirmed established tracking context or any coordinate.",
+          "Acquisition and eligibility of new targets, any effect removal after the request, timer delivery, full recipient lifecycle, and actual party uptime."
+        ],
+        "unsupported": [
+          "Other versions, builds, platforms, artifacts, explicit invalid context, invalid/unresolved handle or owner, multiple tracked targets, different worlds, or other removal events.",
+          "Malformed decimal captures, nonfinite, unrepresentable, subnormal or silently underflowed nonzero input coordinates, or nonfinite distance arithmetic."
+        ]
+      },
+      "holdoutGroup": "artifact.enchanters-tome.tracked-target-distance-release-request",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated same-build Tome distance fields, original dispatch, XY distance and removal flags, and the same live tracked handle at the original removal request agree with pre-frozen independent Native holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-12-02T11:47:30.622Z",
+        "evaluator": [
+          {
+            "path": "src/domain/tomeDistanceRelease.ts",
+            "sha256": "b12a587cfe952a9fc46e45eca379d8623ab45cfa0906b2436ca960a41f5c8da1"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/tome-distance-release-adoption/tome-tracked-target-distance-release-holdout.json",
+          "sha256": "e51fce0aaae3f8d84de5f1c6f91938081c7cfb448144cc99130c53546613c065"
+        },
+        "oracle": {
+          "path": "research/native/tome-distance-release-adoption/tome-distance-release-oracle.py",
+          "sha256": "cd48ce2409f28276f8f0e7015e94ca9592f57401121438f43db0ea48679e9a7c"
+        },
+        "result": {
+          "path": "research/native/tome-distance-release-adoption/tome-tracked-target-distance-release-oracle-result.json",
+          "sha256": "8561012c2363be5151640a34a29b5b818b4f9daf62f7eef9721d93fbe250743b"
+        },
+        "contractReview": {
+          "path": "research/native/tome-distance-release-adoption/tome-tracked-target-distance-release-contract-review.json",
+          "sha256": "3b3863bce60a89c19193a1eb5bd502b073e058a90f73538de8a1688da7a2659b"
         }
       }
     }
