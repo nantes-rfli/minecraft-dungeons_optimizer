@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "reviewedAt": "2026-12-01T23:31:31.784Z",
+  "resultSha256": "7cf921b6c3a7851aecad81852a9eb236799ec282a96864c4286242d35a735696",
+  "claims": [
+    {
+      "id": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "contractSha256": "a596e80d0f22b1c7a767a06d6fb361615b6615f7e0a639c23f3ce63040de259b"
+    }
+  ]
+}

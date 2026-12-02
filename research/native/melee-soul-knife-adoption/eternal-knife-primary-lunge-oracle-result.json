@@ -1,0 +1,1922 @@
+{
+  "schemaVersion": 1,
+  "meleeId": "eternal-knife",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-soul-knife-ordinary-primary-lunge",
+  "verifier": "Codex ranged_magnitude_native_oracle",
+  "startedAt": "2026-12-01T23:30:49Z",
+  "verifiedAt": "2026-12-01T23:30:49Z",
+  "holdoutFrozenAt": "2026-12-01T13:09:52Z",
+  "holdoutSha256": "c484e59b0ee301aa4ad6c7dd65d78edac26423f31d99d7c5aeea039eb3b6dcfd",
+  "oracleSha256": "04d3de8f27025c91855b10dd97c3320bf0d0c6072dcf0917a16afb21416eb718",
+  "sourceSha256": {
+    "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+    "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+    "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+    "referenceUcrt": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+    "referenceCrtForwarder": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+    "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+    "Dungeons/Content/Localization/Game/en/Game.locres": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset": "5f1339488745a73e4097776f272b0126b11d4d5ac26a0612130a72ae1d19c1cc",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp": "6872dc92beebc4d0e730eeecade19f5ae443ad86d96a531e850a8b722c3eb6ae",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset": "71b194e2aadb4ec3047a8522086e003d4ac6545b358578d9300b5dbac0311ada",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp": "ef1e92b223e9d64ae78e7de8864b1d6aa975a31f979fafa084afee8d9289a71f",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset": "f8d6db495023900f16e1689acaff5b97d8b96325690245919c07339e7d9f52e9",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp": "3a44b40fb8b07957465a567f7f8a2de29e9fa5f760e54ee606338bc8f5f52bc9",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset": "574fc71e020a7f82d0fd42ea48c65dfad2d7a38b72a0f9a5b222db7ccd95e921",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp": "28adcde1ce0a5daa7a047fa68658ff17433a37e87acc2d0f47bb2bb77be2043d",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset": "de0c528edd2601d1d307e06947a2239a377bfea8dd9fa5181a90055821462c99",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp": "6ee0b86f733a04e128803471eb004c4fa6d363d627f628897c8fef3ab92a99d6",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset": "058acf94950679287ce15641d6edb56487dcf98dab8c0c3ea4077ad3e1863d35",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp": "79a56e8933e1bd7b7a0f0488d306f2aa0118c6c3e8dfd62c493508dafc9cf6e0",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset": "54a0fd7d7d41b296156a315378191367368f8470d0de91a1cad3f51a1fb3a83f",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp": "5284b798271f7d389a24c0d4cc943f09a24661ae9efb7eb80b75b44cf6fc784f",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset": "4e2c937436fd2e9e31c9e65475b4e3bcbf0cc789be18221ae2efcbafde298b4a",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp": "5508ba1639d110ededa1958421cb2cc86f9adb8619fd3d1bd485b600ab213ac5",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset": "2d9b9e4995d88305ca6c9b60f314e93944fbe008fca0a2fce9200b438c08d19a",
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp": "50dfaa4ca82e1454cdd9b69123bf8ffdf8a269ae7b01f25c854dd30528ea24cd",
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset": "d217e6e58bc954d99f79c014edd570f0a64075abaade0574eb8efd569a2f710b",
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp": "38bcd057d0a0022b6a201bee460599e8d221c6f3752c7a245898fd22d0cda6a7",
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset": "346d56ae011f4e2e493713ec20a836fd2fefcc5bc5c6aa286cefb9cb5fa0856f",
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp": "29f74059a0cd09b165b4c0629c19b6d3ef66412bb028385d01a38b3c9967041b"
+  },
+  "outputs": [
+    {
+      "id": "M2-N01",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "cb9ba021"
+    },
+    {
+      "id": "M2-N02",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "c7ebe0ff"
+    },
+    {
+      "id": "M2-N03",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "cc86d05b"
+    },
+    {
+      "id": "M2-N04",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "c5d6a76d"
+    },
+    {
+      "id": "M2-N05",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "cfae2ee7"
+    },
+    {
+      "id": "M2-N06",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "c853be50"
+    },
+    {
+      "id": "M2-N07",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "c853be56"
+    },
+    {
+      "id": "M2-N08",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "80000000"
+    },
+    {
+      "id": "M2-N09",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "00000000"
+    },
+    {
+      "id": "M2-N10",
+      "claim": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "terminal": "melee-signed-custom-magnitude-return",
+      "bits": "80000000"
+    }
+  ],
+  "nativeExecution": [
+    {
+      "id": "M2-N01",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "44d4ed90",
+      "nativeStackedBits": "44d4ed90",
+      "nativeEffectiveQBits": "44d4ed90",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "bf711a64",
+        "sum": "c30cf11a",
+        "take": "c38c288f",
+        "damage": "c456481d",
+        "deal": "c4ce1328",
+        "difficulty": "c4d9ef3f",
+        "power": "ca35445d",
+        "melee": "cb04e229",
+        "takeMelee": "cb9ba021"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "3f709c9dfaab1648d04016ce1f342fa8f96eb226a5711c258e93045db79f2bde"
+    },
+    {
+      "id": "M2-N02",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "424ab8ae",
+      "nativeStackedBits": "424ab8ae",
+      "nativeEffectiveQBits": "424ab8ae",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "c0006222",
+        "sum": "c30e0189",
+        "take": "c3a3d56c",
+        "damage": "c46cf2ea",
+        "deal": "c43e20d9",
+        "difficulty": "c4d87ab0",
+        "power": "c7ab6cfa",
+        "melee": "c882a9b9",
+        "takeMelee": "c7ebe0ff"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "3f709c9dfaab1648d04016ce1f342fa8f96eb226a5711c258e93045db79f2bde"
+    },
+    {
+      "id": "M2-N03",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "471e8f65",
+      "nativeStackedBits": "471e8f65",
+      "nativeEffectiveQBits": "471e8f65",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "bf840481",
+        "sum": "c30d0809",
+        "take": "c3a05ea8",
+        "damage": "c3b224b8",
+        "deal": "c3982c95",
+        "difficulty": "c43f30e3",
+        "power": "cbecd688",
+        "melee": "cc815a94",
+        "takeMelee": "cc86d05b"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "3f709c9dfaab1648d04016ce1f342fa8f96eb226a5711c258e93045db79f2bde"
+    },
+    {
+      "id": "M2-N04",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "40e20739",
+      "nativeStackedBits": "40e20739",
+      "nativeEffectiveQBits": "40e20738",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "c049a536",
+        "sum": "c30f2695",
+        "take": "c31871dc",
+        "damage": "c2fcb115",
+        "deal": "c3a2b155",
+        "difficulty": "c4565913",
+        "power": "c5bd40ae",
+        "melee": "c57fb195",
+        "takeMelee": "c5d6a76d"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "3f709c9dfaab1648d04016ce1f342fa8f96eb226a5711c258e93045db79f2bde"
+    },
+    {
+      "id": "M2-N05",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "48f4b2dc",
+      "nativeStackedBits": "48f4b2dc",
+      "nativeEffectiveQBits": "48f4b2dc",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "c020ae60",
+        "sum": "c30e82ba",
+        "take": "c3caa775",
+        "damage": "c48a39a4",
+        "deal": "c54f2048",
+        "difficulty": "c53ff9cd",
+        "power": "ceb78038",
+        "melee": "cf302c07",
+        "takeMelee": "cfae2ee7"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "3f709c9dfaab1648d04016ce1f342fa8f96eb226a5711c258e93045db79f2bde"
+    },
+    {
+      "id": "M2-N06",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "42a37b4d",
+      "nativeStackedBits": "42a37b4d",
+      "nativeEffectiveQBits": "42a37b4d",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "c0194f01",
+        "sum": "c30e653c",
+        "take": "c39a18aa",
+        "damage": "c4046913",
+        "deal": "c369e679",
+        "difficulty": "c42a0290",
+        "power": "c7592308",
+        "melee": "c81ef298",
+        "takeMelee": "c853be50"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "3f709c9dfaab1648d04016ce1f342fa8f96eb226a5711c258e93045db79f2bde"
+    },
+    {
+      "id": "M2-N07",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "42a37b51",
+      "nativeStackedBits": "42a37b51",
+      "nativeEffectiveQBits": "42a37b51",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "c0194f01",
+        "sum": "c30e653c",
+        "take": "c39a18aa",
+        "damage": "c4046913",
+        "deal": "c369e679",
+        "difficulty": "c42a0290",
+        "power": "c759230d",
+        "melee": "c81ef29c",
+        "takeMelee": "c853be56"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "3f709c9dfaab1648d04016ce1f342fa8f96eb226a5711c258e93045db79f2bde"
+    },
+    {
+      "id": "M2-N08",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "c01dcb5d",
+        "sum": "c30e772d",
+        "take": "c3325be7",
+        "damage": "c297f55d",
+        "deal": "c329b472",
+        "difficulty": "c3bfa2d2",
+        "power": "c3bfa2d2",
+        "melee": "c3a0d1b9",
+        "takeMelee": "80000000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "0c5870aea58f37deb26165bae8a43845fa430652d2935f09d3ae54037d20f325"
+    },
+    {
+      "id": "M2-N09",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "be8ff93e",
+        "sum": "c30c47fd",
+        "take": "c3318e9f",
+        "damage": "c349c3c5",
+        "deal": "c397d0b9",
+        "difficulty": "c42f3007",
+        "power": "c42f3007",
+        "melee": "c42a1b71",
+        "takeMelee": "00000000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "0c5870aea58f37deb26165bae8a43845fa430652d2935f09d3ae54037d20f325"
+    },
+    {
+      "id": "M2-N10",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "80000000",
+        "sum": "c30c0000",
+        "take": "840c0000",
+        "damage": "840c0000",
+        "deal": "840c0000",
+        "difficulty": "840c0000",
+        "power": "840c0000",
+        "melee": "840c0000",
+        "takeMelee": "80000000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "8a047e6d0a0590c0a52f4bce1fef98121994dee34995796c9bd73038915cfc64"
+    }
+  ],
+  "nativeArithmeticGuards": [
+    {
+      "terminalBits": "ff800000",
+      "state": "unsupported",
+      "id": "M2-G28",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "80000000",
+        "sum": "c30c0000",
+        "take": "c30c0000",
+        "damage": "ff800000",
+        "deal": "ff800000",
+        "difficulty": "ff800000",
+        "power": "ff800000",
+        "melee": "ff800000",
+        "takeMelee": "ff800000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "8a047e6d0a0590c0a52f4bce1fef98121994dee34995796c9bd73038915cfc64"
+    },
+    {
+      "terminalBits": "8008c000",
+      "state": "unsupported",
+      "id": "M2-G29",
+      "hitBaselineBits": "430c0000",
+      "nativeScalarBits": "3f800000",
+      "nativeStackedBits": "3f800000",
+      "nativeEffectiveQBits": "3f800000",
+      "checkpoints": {
+        "signedHit": "c30c0000",
+        "signedIncrease": "80000000",
+        "sum": "c30c0000",
+        "take": "840c0000",
+        "damage": "8008c000",
+        "deal": "8008c000",
+        "difficulty": "8008c000",
+        "power": "8008c000",
+        "melee": "8008c000",
+        "takeMelee": "8008c000"
+      },
+      "captureReads": [
+        {
+          "attribute": "DifficultyDealDamageMultiplier",
+          "descriptorOffset": "0xb8",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "attribute": "DealDamageMul",
+          "descriptorOffset": "0x90",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "attribute": "DamageMultiplier",
+          "descriptorOffset": "0x68",
+          "returnRva": "0x7af053"
+        },
+        {
+          "attribute": "TakeDamageMultiplier",
+          "descriptorOffset": "0x40",
+          "returnRva": "0x7af538"
+        },
+        {
+          "attribute": "MeleeAttackDamageIncrease",
+          "descriptorOffset": "0x130",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "attribute": "MeleeAttackDamageMultiplier",
+          "descriptorOffset": "0xe0",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "attribute": "MeleeAttackItemPowerFactor",
+          "descriptorOffset": "0x108",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "attribute": "TakeMeleeDamageMultiplier",
+          "descriptorOffset": "0x158",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "externalBindings": [
+        {
+          "operation": "resolved item object handle",
+          "returnRva": "0x9ef4b0"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x9f6777"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0x9f6789"
+        },
+        {
+          "operation": "ordinary ASC effect context",
+          "returnRva": "0x9befea"
+        },
+        {
+          "operation": "resolved existing ordinary spec and same-key map",
+          "returnRva": "0x9bf05a"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0x172d8c"
+        },
+        {
+          "operation": "one row backing allocation",
+          "returnRva": "0xb673e5"
+        },
+        {
+          "operation": "memory copy import",
+          "returnRva": "0xb673ff"
+        },
+        {
+          "operation": "backing allocation release",
+          "returnRva": "0xb6740d"
+        },
+        {
+          "operation": "resolved equipped melee item type",
+          "returnRva": "0xa64e1d"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af7c3"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7aef90"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af053"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7af538"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7cf3ac"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0408"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0427"
+        },
+        {
+          "operation": "resolved capture",
+          "returnRva": "0x7b0446"
+        }
+      ],
+      "soulSiphon": {
+        "tier": 1,
+        "fixedId": "16",
+        "chanceBits": "3e4ccccd",
+        "seedBefore": "00000001",
+        "seedAfter": "41cce7a0",
+        "branchRva": "0xac965d",
+        "signedWordPreserved": true
+      },
+      "instructionTraceSha256": "8a047e6d0a0590c0a52f4bce1fef98121994dee34995796c9bd73038915cfc64"
+    }
+  ],
+  "authenticCalculationVirtualReturnRva": "0x7b04c1",
+  "provider": "sdk-22621-sse2-mxcsr-1f80",
+  "referenceProviderTableReplay": {
+    "startedAt": "2026-12-01T23:30:47Z",
+    "verifiedAt": "2026-12-01T23:30:49Z",
+    "referenceRows": 269,
+    "nativeUniqueWordsVerified": 268,
+    "wordTraceSha256": "3eaf3ae6952623a35fa1007d01f9aa2ff071a497423905b15f57108df598aaff",
+    "wordTraceFormat": "concatenated big-endian ItemPower, scalar, stacked, effective Q words"
+  },
+  "descriptorIdentities": {
+    "MeleeModDamageCalculation": {
+      "referenceRva": "0xec70af",
+      "stringRva": "0x33e75e2"
+    },
+    "MeleeDamageGameplayEffect": {
+      "referenceRva": "0xf325df",
+      "stringRva": "0x3457302"
+    },
+    "MeleeDamageItemPowerGameplayEffect": {
+      "referenceRva": "0xf1afcf",
+      "stringRva": "0x3440992"
+    },
+    "ItemPowerMeleeDamageModCalculation": {
+      "referenceRva": "0xf1ba0f",
+      "stringRva": "0x3441a82"
+    },
+    "MeleeAttackDamageIncrease": {
+      "referenceRva": "0x7a240c",
+      "stringRva": "0x31b75c8"
+    },
+    "MeleeAttackDamageMultiplier": {
+      "referenceRva": "0x7c49d2",
+      "stringRva": "0x31b7430"
+    },
+    "MeleeAttackItemPowerFactor": {
+      "referenceRva": "0x7c4b52",
+      "stringRva": "0x31b73c0"
+    },
+    "TakeMeleeDamageMultiplier": {
+      "referenceRva": "0x7a239d",
+      "stringRva": "0x31b7020"
+    },
+    "DifficultyDealDamageMultiplier": {
+      "referenceRva": "0x7b23b2",
+      "stringRva": "0x31b4c58"
+    },
+    "DealDamageMul": {
+      "referenceRva": "0x7b21e2",
+      "stringRva": "0x31b4c10"
+    },
+    "DamageMultiplier": {
+      "referenceRva": "0x797abf",
+      "stringRva": "0x31b4c30"
+    },
+    "TakeDamageMultiplier": {
+      "referenceRva": "0x7bc532",
+      "stringRva": "0x31b6ff0"
+    },
+    "SoulSiphon.TriggerChance": {
+      "propertyRva": "0x4271270",
+      "offset": "0x200"
+    }
+  }
+}

@@ -28,6 +28,10 @@ import {
   RANGED_CUSTOM_MAGNITUDE_TERMINAL, calculateRangedCustomMagnitudeNative,
 } from '../src/domain/rangedCustomMagnitude.ts'
 import { RANGED_CUSTOM_MAGNITUDE_GRANTS } from '../src/core/rangedCustomMagnitude.ts'
+import {
+  isMeleePrimaryLungeId, MELEE_PRIMARY_LUNGE_SCOPE, MELEE_PRIMARY_LUNGE_TERMINAL, calculateMeleePrimaryLungeNative,
+} from '../src/domain/meleePrimaryLunge.ts'
+import { MELEE_PRIMARY_LUNGE_GRANTS } from '../src/core/meleePrimaryLunge.ts'
 import bootSupport from '../research/runtime/artifact-native-timing-support.json' with { type: 'json' }
 import {
   nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
@@ -44,6 +48,7 @@ const armorDodgeModule = 'src/core/armorDodgeRecharge.ts'
 const armorMaxHealthModule = 'src/core/armorMaxHealth.ts'
 const qualifiedCooldownModule = 'src/core/qualifiedItemCooldown.ts'
 const rangedMagnitudeModule = 'src/core/rangedCustomMagnitude.ts'
+const meleeLungeModule = 'src/core/meleePrimaryLunge.ts'
 const bootsSupportPath = 'research/runtime/artifact-native-timing-support.json'
 const additionalSupportPath = 'research/runtime/additional-artifact-timing-support.json'
 const armorArrowSupportPath = 'research/runtime/armor-arrow-pickup-support.json'
@@ -52,6 +57,7 @@ const armorMaxHealthSupportPath = 'research/runtime/armor-max-health-support.jso
 const powerReplayPath = 'research/native/ranged-final-20261101/verification.json'
 const qualifiedCooldownSupportPath = 'research/runtime/qualified-item-cooldown-support.json'
 const rangedMagnitudeSupportPath = 'research/runtime/ranged-custom-magnitude-support.json'
+const meleeLungeSupportPath = 'research/runtime/melee-primary-lunge-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
 
 interface NativeAdoptionRegistry {
@@ -266,6 +272,22 @@ function evaluateRangedMagnitude(claim: NativeClaim, input: HoldoutInput): Obser
   return { state: 'known', terminal: output.terminal, bits: output.bits }
 }
 
+function evaluateMeleeLunge(claim: NativeClaim, input: HoldoutInput): ObservedNativeOutput {
+  const { contract } = claim
+  assert(isMeleePrimaryLungeId(contract.scope.meleeId) && contract.consumer.exportName === 'calculateMeleePrimaryLunge'
+    && contract.consumer.resultKey === 'signedMagnitude' && contract.output.format === 'binary32'
+    && contract.output.unit === 'damage' && contract.terminal === MELEE_PRIMARY_LUNGE_TERMINAL,
+  `${claim.id}: unknown Melee Lunge consumer or output`)
+  const fields = ['internalPowerBits', 'provider', 'attack', 'powerEffect', 'attributes']
+  assert.deepEqual(contract.inputs.map(({ name }) => name), fields, `${claim.id}: input names or order mismatch`)
+  assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name) || fields.includes(name)), 'Unrecognized holdout input')
+  const request = { ...contract.scope, ...input }
+  if (request.meleeId !== contract.scope.meleeId) return { state: 'unsupported' }
+  const output = calculateMeleePrimaryLungeNative(request)
+  if (output.state !== 'known') return { state: output.state }
+  return { state: 'known', terminal: output.terminal, bits: output.bits }
+}
+
 export function requireNativeProductRegression(claim: NativeClaim, regression: ProductRegression, bundle?: PromotionBundle) {
   if (regression.status !== 'passed') {
     assert(!regression.native && !bundle, `${claim.id}: unpassed Product regression cannot carry a promotion`)
@@ -391,6 +413,18 @@ function requireRangedMagnitudeGrant(claim: NativeClaim, bundle: PromotionBundle
   requireConditionalCoverage(claim, bundle, RANGED_CUSTOM_MAGNITUDE_GRANTS.map(({ claimId }) => claimId))
 }
 
+function requireMeleeLungeGrant(claim: NativeClaim, bundle: PromotionBundle) {
+  assert(bundle.artifacts['support-manifest'].path === meleeLungeSupportPath, `${claim.id}: Melee support manifest mismatch`)
+  const support = JSON.parse(readPromotionPin(bundle.artifacts['support-manifest']).toString())
+  const scope = claim.contract.scope
+  assert(support.schemaVersion === 1 && Object.entries(MELEE_PRIMARY_LUNGE_SCOPE)
+    .every(([key, value]) => support[key] === value && scope[key as keyof typeof MELEE_PRIMARY_LUNGE_SCOPE] === value)
+    && support.surface === claim.contract.consumer.surface
+    && MELEE_PRIMARY_LUNGE_GRANTS.some((grant) => grant.id === scope.meleeId && grant.claimId === claim.id),
+  `${claim.id}: Melee support manifest binding mismatch`)
+  requireConditionalCoverage(claim, bundle, MELEE_PRIMARY_LUNGE_GRANTS.map(({ claimId }) => claimId))
+}
+
 const adapters = new Map([
   [bootsModule, { evaluate: evaluateBoots, evaluatorFiles: ['src/domain/bootsNativeTiming.ts', ...referenceFiles], requireGrant: requireBootsGrant }],
   [additionalModule, {
@@ -426,6 +460,11 @@ const adapters = new Map([
       powerReplayPath,
     ],
     requireGrant: requireRangedMagnitudeGrant,
+  }],
+  [meleeLungeModule, {
+    evaluate: evaluateMeleeLunge,
+    evaluatorFiles: ['src/domain/meleePrimaryLunge.ts', powerReplayPath],
+    requireGrant: requireMeleeLungeGrant,
   }],
 ])
 
@@ -481,9 +520,15 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     assert.deepEqual(entry.modes, RANGED_CUSTOM_MAGNITUDE_MODES[entry.id], `${entry.id}: Ranged grant mode drift`)
     return { resultKey: 'signedMagnitude', id: entry.claimId, module: rangedMagnitudeModule, identity: entry.id, key: 'rangedId' as const }
   })
+  const meleeIds = MELEE_PRIMARY_LUNGE_GRANTS.map(({ id }) => id)
+  assert(new Set(meleeIds).size === meleeIds.length, 'Duplicate Melee Lunge grant')
+  const meleeGrants = MELEE_PRIMARY_LUNGE_GRANTS.map((entry) => {
+    assert(isMeleePrimaryLungeId(entry.id) && entry.name.trim(), 'Invalid Melee Lunge grant')
+    return { resultKey: 'signedMagnitude', id: entry.claimId, module: meleeLungeModule, identity: entry.id, key: 'meleeId' as const }
+  })
   const grants = [
     ...activeBootsGrants, ...additionalGrants, ...armorGrants, ...dodgeGrants, ...maxHealthGrants,
-    ...qualifiedCooldownGrants, ...rangedGrants,
+    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants,
   ]
   for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey

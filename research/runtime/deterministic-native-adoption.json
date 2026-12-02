@@ -40,6 +40,10 @@
     {
       "path": "research/native/armor-max-health-adoption/authenticated-build.json",
       "sha256": "44f3e194c26cff18eafa6e6397b52bd9b1a4f7c577a44c1bdbc5e79b561834c3"
+    },
+    {
+      "path": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "sha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93"
     }
   ],
   "claims": [
@@ -5220,6 +5224,455 @@
           "sha256": "25508b673ec2567fe8fc0d3815391025bf48a27e77b58b0b1c7840f40e44c4cb"
         }
       }
+    },
+    {
+      "id": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "meleeId": "soul-knife",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-knife-ordinary-primary-lunge"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, reverse mapping and interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 UCRT, SSE2 dispatch 0, and MXCSR 0x1f80."
+          },
+          {
+            "name": "attack",
+            "format": "string literal",
+            "unit": "resolved attack scope",
+            "range": "ordinary-primary-lunge-no-damage-rewrite. Confirm the selected ordinary Lunge variant index 0, same primary target and accepted hit, no charge, guard, interception, immunity, critical change, secondary/splash target or additional event damage changes."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power effect scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults, existing standard Custom offsets and no lookup curve."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "MeleeAttackDamageIncrease in damage; six multipliers dimensionless",
+            "range": "Provide MeleeAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, MeleeAttackDamageMultiplier, TakeMeleeDamageMultiplier as the confirmed source/target effective captures, finite normal nonnegative or signed zero."
+          }
+        ],
+        "terminal": "melee-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Authenticate Soul Knife identity and own Cooked default Lunge row. The accepted row is TargetAndSplash with Damage 140. The shared normal item-to-component path 0x9ef4b3/0xb52c90/0x9f6660 enters the actual 0x1e0 array copy and index selection; 0x9d13d9..0x9d1443 is the active variant copy.",
+          "Bind the ordinary resolved primary event and same target. At 0x9cd8d7 select row Damage +0x54, skip the original splash multiplication at 0x9cda22/0x9cda25 for the same primary target, and carry the signed value from 0x9cdaa8/0x9cdaac through 0x9befa0/0x9bf0b4 to the actual 0x3ca070 set-by-caller write for key 0x4484498.",
+          "The selected Soul Knife path preserves the ordinary damage key. Soul attributes and later resource effects are outside the damage input boundary.",
+          "Run the verified Melee Power calculation 0x7b02e0/0xb88f20 with the genuine SDK powf, then actual 0x3d2510 and 0x3d30e0 single qualified Power calculation for the MeleeAttackItemPowerFactor descriptor (0x7c4af0).",
+          "Select MeleeModDamageCalculation at vtable 0x31b9648, native entry 0x7b0370. Use actual key reader 0x3b5140 and resolved attribute service inputs, including the Melee-specific capture members at +0xe0/+0x108/+0x130/+0x158. Execute the original order and observe signed XMM0 at the native return 0x7b04c1."
+        ],
+        "branches": [
+          "Same source and resolved target for one primary hit. Distinct target or a splash/secondary attack, interception, immunity, blocked/charged or changed event is outside the contract.",
+          "Use the confirmed ordinary damage key and explicitly resolved capture values; unresolved event changes are outside the successful path.",
+          "Confirmed normal/signed zero capture and result values. Out-of-range, subnormal intermediates, overflow, or NaN are rejected. An actual binary32 rounded zero is known."
+        ],
+        "externalDependencies": [
+          "Individually authenticated item, Native release and reference SDK artifacts. The actual loaded Windows CRT in the game process is outside this claim.",
+          "Already resolved event acceptance, target, same spec effect selection, source/target effective attributes and any RNG nonproc outcome are supplied conditions. No inferred damage multiplier or default capture values.",
+          "Capture descriptors are verified while external capture values are supplied. Successful assertion of this scope stops before Health application and all effects after native return."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Localization/Game/en/Game.locres",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/meleePrimaryLunge.ts",
+          "exportName": "calculateMeleePrimaryLunge",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, precise internal ItemPower, provider, attack or Power effect condition, or any required effective capture.",
+          "Actual health damage, soul generation, complete attack sequence and timing are not resolved from this conditional part."
+        ],
+        "unsupported": [
+          "Different build, provider, variant, target or effect branch; unverified fixed-effect outcome, malformed word or unsupported exact Power key.",
+          "Nonfinite, negative nonzero or subnormal input captures; nonzero subnormal or nonfinite intermediates/output."
+        ]
+      },
+      "holdoutGroup": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated same-build Melee identity, data and effective fixed-enchantment boundary, verified genuine SDK reference provider, original primary attack-to-calculator output, and per-weapon pre-frozen Native holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-12-01T13:09:52Z",
+        "evaluator": [
+          {
+            "path": "src/domain/meleePrimaryLunge.ts",
+            "sha256": "08786c00589ffef8de5379041a3cff0e27486d01718ec1cdd091769de7630306"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/melee-soul-knife-adoption/soul-knife-primary-lunge-holdout.json",
+          "sha256": "7a60707fb7d0992744783084fdd2288c6337b57f3f6ed96a51f820e8e1d61e9a"
+        },
+        "oracle": {
+          "path": "research/native/melee-soul-knife-adoption/melee-primary-lunge-oracle.py",
+          "sha256": "04d3de8f27025c91855b10dd97c3320bf0d0c6072dcf0917a16afb21416eb718"
+        },
+        "result": {
+          "path": "research/native/melee-soul-knife-adoption/soul-knife-primary-lunge-oracle-result.json",
+          "sha256": "85091743b9dbea4988fe878c51aa7d08156e48851563d41ce7a632a734b6a7a4"
+        },
+        "contractReview": {
+          "path": "research/native/melee-soul-knife-adoption/soul-knife-primary-lunge-contract-review.json",
+          "sha256": "e571e21131618e8bbe56268f1760219f186c896f9acad5d5d409ea5649675c9d"
+        }
+      }
+    },
+    {
+      "id": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "meleeId": "eternal-knife",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-knife-ordinary-primary-lunge"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, reverse mapping and interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 UCRT, SSE2 dispatch 0, and MXCSR 0x1f80."
+          },
+          {
+            "name": "attack",
+            "format": "string literal",
+            "unit": "resolved attack scope",
+            "range": "ordinary-primary-lunge-siphon-no-proc-no-damage-rewrite. Confirm the selected ordinary Lunge variant index 0, same primary target and accepted hit, no charge, guard, interception, immunity, critical change, secondary/splash target or additional event damage changes."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power effect scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults, existing standard Custom offsets and no lookup curve."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "MeleeAttackDamageIncrease in damage; six multipliers dimensionless",
+            "range": "Provide MeleeAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, MeleeAttackDamageMultiplier, TakeMeleeDamageMultiplier as the confirmed source/target effective captures, finite normal nonnegative or signed zero."
+          }
+        ],
+        "terminal": "melee-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Authenticate Eternal Knife identity and own Cooked default Lunge row. The accepted row is TargetAndSplash with Damage 140. The shared normal item-to-component path 0x9ef4b3/0xb52c90/0x9f6660 enters the actual 0x1e0 array copy and index selection; 0x9d13d9..0x9d1443 is the active variant copy.",
+          "Bind the ordinary resolved primary event and same target. At 0x9cd8d7 select row Damage +0x54, skip the original splash multiplication at 0x9cda22/0x9cda25 for the same primary target, and carry the signed value from 0x9cdaa8/0x9cdaac through 0x9befa0/0x9bf0b4 to the actual 0x3ca070 set-by-caller write for key 0x4484498.",
+          "The authenticated fixed Tier I Soul Siphon uses its Cooked TriggerChance override. Replay the original failed-proc branch (0xac940a/0xac9411 to 0xac965d) as a bounded Soul Siphon callback and verify that the bound ordinary set-by-caller entry is unchanged. The larger runtime event dispatcher and ordering are supplied scope.",
+          "Run the verified Melee Power calculation 0x7b02e0/0xb88f20 with the genuine SDK powf, then actual 0x3d2510 and 0x3d30e0 single qualified Power calculation for the MeleeAttackItemPowerFactor descriptor (0x7c4af0).",
+          "Select MeleeModDamageCalculation at vtable 0x31b9648, native entry 0x7b0370. Use actual key reader 0x3b5140 and resolved attribute service inputs, including the Melee-specific capture members at +0xe0/+0x108/+0x130/+0x158. Execute the original order and observe signed XMM0 at the native return 0x7b04c1."
+        ],
+        "branches": [
+          "Same source and resolved target for one primary hit. Distinct target or a splash/secondary attack, interception, immunity, blocked/charged or changed event is outside the contract.",
+          "Fixed Soul Siphon I must reach the nonproc branch; proc branches and soul changes are outside the claim.",
+          "Confirmed normal/signed zero capture and result values. Out-of-range, subnormal intermediates, overflow, or NaN are rejected. An actual binary32 rounded zero is known."
+        ],
+        "externalDependencies": [
+          "Individually authenticated item, Native release and reference SDK artifacts. The actual loaded Windows CRT in the game process is outside this claim.",
+          "Already resolved event acceptance, target, same spec effect selection, source/target effective attributes and any RNG nonproc outcome are supplied conditions. No inferred damage multiplier or default capture values.",
+          "Capture descriptors are verified while external capture values are supplied. Successful assertion of this scope stops before Health application and all effects after native return."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Localization/Game/en/Game.locres",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/meleePrimaryLunge.ts",
+          "exportName": "calculateMeleePrimaryLunge",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, precise internal ItemPower, provider, attack or Power effect condition, or any required effective capture.",
+          "Actual health damage, soul generation, complete attack sequence and timing are not resolved from this conditional part."
+        ],
+        "unsupported": [
+          "Different build, provider, variant, target or effect branch; unverified fixed-effect outcome, malformed word or unsupported exact Power key.",
+          "Nonfinite, negative nonzero or subnormal input captures; nonzero subnormal or nonfinite intermediates/output."
+        ]
+      },
+      "holdoutGroup": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated same-build Melee identity, data and effective fixed-enchantment boundary, verified genuine SDK reference provider, original primary attack-to-calculator output, and per-weapon pre-frozen Native holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex ranged_magnitude_native_oracle",
+        "frozenAt": "2026-12-01T13:09:52Z",
+        "evaluator": [
+          {
+            "path": "src/domain/meleePrimaryLunge.ts",
+            "sha256": "08786c00589ffef8de5379041a3cff0e27486d01718ec1cdd091769de7630306"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/melee-soul-knife-adoption/eternal-knife-primary-lunge-holdout.json",
+          "sha256": "c484e59b0ee301aa4ad6c7dd65d78edac26423f31d99d7c5aeea039eb3b6dcfd"
+        },
+        "oracle": {
+          "path": "research/native/melee-soul-knife-adoption/melee-primary-lunge-oracle.py",
+          "sha256": "04d3de8f27025c91855b10dd97c3320bf0d0c6072dcf0917a16afb21416eb718"
+        },
+        "result": {
+          "path": "research/native/melee-soul-knife-adoption/eternal-knife-primary-lunge-oracle-result.json",
+          "sha256": "7cf921b6c3a7851aecad81852a9eb236799ec282a96864c4286242d35a735696"
+        },
+        "contractReview": {
+          "path": "research/native/melee-soul-knife-adoption/eternal-knife-primary-lunge-contract-review.json",
+          "sha256": "716f8131686915a06821022bc4543cb72f201cfcda828293f75f4d1dc2e7997e"
+        }
+      }
+    },
+    {
+      "id": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "meleeId": "truthseeker",
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-knife-ordinary-primary-lunge"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 word, eight ASCII hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Exact key among 268 distinct approved reference words in [0,40]. Display Power, reverse mapping and interpolation are excluded."
+          },
+          {
+            "name": "provider",
+            "format": "string literal",
+            "unit": "reference math environment",
+            "range": "sdk-22621-sse2-mxcsr-1f80: genuine Microsoft SDK CPP 10.0.22621.1 UCRT, SSE2 dispatch 0, and MXCSR 0x1f80."
+          },
+          {
+            "name": "attack",
+            "format": "string literal",
+            "unit": "resolved attack scope",
+            "range": "ordinary-primary-lunge-committed-tier1-same-target. Confirm the selected ordinary Lunge variant index 0, same primary target and accepted hit, no charge, guard, interception, immunity, critical change, secondary/splash target or additional event damage changes."
+          },
+          {
+            "name": "powerEffect",
+            "format": "string literal",
+            "unit": "resolved Power effect scope",
+            "range": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults, existing standard Custom offsets and no lookup curve."
+          },
+          {
+            "name": "attributes",
+            "format": "effective attribute mapping to eight-digit hexadecimal binary32 words",
+            "unit": "MeleeAttackDamageIncrease in damage; six multipliers dimensionless",
+            "range": "Provide MeleeAttackDamageIncrease, TakeDamageMultiplier, DamageMultiplier, DealDamageMul, DifficultyDealDamageMultiplier, MeleeAttackDamageMultiplier, TakeMeleeDamageMultiplier as the confirmed source/target effective captures, finite normal nonnegative or signed zero."
+          },
+          {
+            "name": "targetHealthBits",
+            "format": "binary32 word",
+            "unit": "hp",
+            "range": "Confirmed effective Health of the same target at ordinary Tier I Committed."
+          },
+          {
+            "name": "targetMaxHealthBits",
+            "format": "binary32 word",
+            "unit": "hp",
+            "range": "Confirmed effective positive finite MaxHealth of the same target and read event."
+          }
+        ],
+        "terminal": "melee-signed-custom-magnitude-return",
+        "output": {
+          "format": "binary32",
+          "unit": "damage"
+        },
+        "path": [
+          "Authenticate Truthseeker identity and own Cooked default Lunge row. The accepted row is TargetAndSplash with Damage 140. The shared normal item-to-component path 0x9ef4b3/0xb52c90/0x9f6660 enters the actual 0x1e0 array copy and index selection; 0x9d13d9..0x9d1443 is the active variant copy.",
+          "Bind the ordinary resolved primary event and same target. At 0x9cd8d7 select row Damage +0x54, skip the original splash multiplication at 0x9cda22/0x9cda25 for the same primary target, and carry the signed value from 0x9cdaa8/0x9cdaac through 0x9befa0/0x9bf0b4 to the actual 0x3ca070 set-by-caller write for key 0x4484498.",
+          "The authenticated fixed Tier I Committed path 0xa6a710 and 0xa5c070 reads and modifies the same primary set-by-caller damage through 0xa6a837/0xa6a846/0xa6a859. Its effective target data and normal Tier callback must be independently closed.",
+          "Run the verified Melee Power calculation 0x7b02e0/0xb88f20 with the genuine SDK powf, then actual 0x3d2510 and 0x3d30e0 single qualified Power calculation for the MeleeAttackItemPowerFactor descriptor (0x7c4af0).",
+          "Select MeleeModDamageCalculation at vtable 0x31b9648, native entry 0x7b0370. Use actual key reader 0x3b5140 and resolved attribute service inputs, including the Melee-specific capture members at +0xe0/+0x108/+0x130/+0x158. Execute the original order and observe signed XMM0 at the native return 0x7b04c1."
+        ],
+        "branches": [
+          "Same source and resolved target for one primary hit. Distinct target or a splash/secondary attack, interception, immunity, blocked/charged or changed event is outside the contract.",
+          "Fixed Committed I rewrites the damage key. Confirm the normal player Tier callback and effective same-target Health/MaxHealth before selecting a supported branch.",
+          "Confirmed normal/signed zero capture and result values. Out-of-range, subnormal intermediates, overflow, or NaN are rejected. An actual binary32 rounded zero is known."
+        ],
+        "externalDependencies": [
+          "Individually authenticated item, Native release and reference SDK artifacts. The actual loaded Windows CRT in the game process is outside this claim.",
+          "Already resolved event acceptance, target, same spec effect selection, source/target effective attributes and any RNG nonproc outcome are supplied conditions. No inferred damage multiplier or default capture values.",
+          "Capture descriptors are verified while external capture values are supplied. Successful assertion of this scope stops before Health application and all effects after native return."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "recoveredImage",
+          "Dungeons/Content/Localization/Game/en/Game.locres",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/Animations/Player_Master_SpiritSwordStab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnife.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/Animations/Player_Master_SpiritKnifeUnique2Stab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/meleePrimaryLunge.ts",
+          "exportName": "calculateMeleePrimaryLunge",
+          "resultKey": "signedMagnitude",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Missing reviewed scope, precise internal ItemPower, provider, attack or Power effect condition, or any required effective capture.",
+          "Actual health damage, soul generation, complete attack sequence and timing are not resolved from this conditional part."
+        ],
+        "unsupported": [
+          "Different build, provider, variant, target or effect branch; unverified fixed-effect outcome, malformed word or unsupported exact Power key.",
+          "Nonfinite, negative nonzero or subnormal input captures; nonzero subnormal or nonfinite intermediates/output."
+        ]
+      },
+      "holdoutGroup": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "decision": {
+        "outcome": "held",
+        "blockers": [
+          "missing-committed-tier1-normal-player-callback-independent-path",
+          "missing-effective-same-target-health-max-health-and-committed-rewrite-holdout"
+        ],
+        "conflict": "clear",
+        "basis": "Authenticated Truthseeker fixed Tier I Committed reuses and rewrites the primary damage set-by-caller key. The actual normal player Tier dispatch and the same target effective Health/MaxHealth through that write are not yet independently validated."
+      },
+      "evidence": null
     }
   ]
 }

@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 39 · Eligible 37 · Promoted 37。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 42 · Eligible 39 · Promoted 39。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -47,6 +47,9 @@ Candidate 39 · Eligible 37 · Promoted 37。各対象のcoverageはatomic bundl
 | armor.full-metal-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/35/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/36) |
 | armor.cauldron-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/36/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/37) |
 | armor.stalwart-armor.max-health-property-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/37/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/38) |
+| melee.soul-knife.ordinary-primary-lunge-custom-magnitude | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/38/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/39) |
+| melee.eternal-knife.ordinary-primary-lunge-custom-magnitude | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/39/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/40) |
+| melee.truthseeker.ordinary-primary-lunge-custom-magnitude | mechanic | held | not-run | ineligible | adoption-held<br>value-unknown<br>regression-not-run<br>blocker:missing-committed-tier1-normal-player-callback-independent-path<br>blocker:missing-effective-same-target-health-max-health-and-committed-rewrite-holdout | [decision](../research/runtime/deterministic-native-adoption.json#/claims/40/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/41) |
 
 ## Independent gates
 
