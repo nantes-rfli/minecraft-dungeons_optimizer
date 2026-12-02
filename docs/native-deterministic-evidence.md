@@ -43,6 +43,14 @@ Gong と Totem の cooldown、Shadow の保存値の実行範囲は [独立 cool
 
 実効終了、再使用、対象・命中、最終ダメージ、稼働率は別の Evidence を要する。追加した終端の計算結果は装備単位の Runtime coverage、Optimizer の採点、保存データに使用しない。
 
+## Gong of Weakening の対象検索半径
+
+同じ製品ページで、通常発動から対象検索に進む経路を確認できる場合に、検索関数へ渡す半径を計算する。入力する内部 ItemPower は、同じ Gong が保持する binary32 の16進8桁。正規値または符号付きゼロで、範囲は0〜100。表示 Power の換算は扱わない。
+
+Cooked の基準半径500に Native の Power 係数を掛け、小数部を切り捨ててからゲーム内座標単位で返す。検索候補の選別、実際に効果がかかる対象、HP の変化、別経路の表示用半径には別の Evidence が必要。入力や経路を確認できない場合は Unknown、契約外なら Unsupported。
+
+[独立 Native 照合](../research/native/gong-search-radius-adoption/gong-search-radius-verification.md) は、検索関数入口の XMM2 を事前固定28件で比較した。範囲の判定34件を照合し、そのうち3件は範囲外の原コードも実行した。
+
 ## Shadow Shifter の手動解除時の cooldown
 
 同じ製品ページで、権限側で受理された手動解除について、同じ装備枠の cooldown provider に渡す秒数を計算する。解除処理後も有効な効果ハンドル、同一タイマーと所有者、装備枠の provider が必要。保存済み cooldown、解除処理後のタイマー残時間、解除処理後の有効 multiplier と override を入力する。

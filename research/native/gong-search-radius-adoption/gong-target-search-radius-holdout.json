@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-gong-ordinary-target-search",
+  "artifactId": "gong-of-weakening",
+  "frozenAt": "2026-12-02T06:13:47Z",
+  "criteria": {
+    "native": "Use the authenticated Gong CDO item and owner with actual activation dispatch, the native scalar, raw radius transport, CVTTSS2SI/MOVD/CVTDQ2PS and exact XMM2 just before 0xb464d1. Compare every intermediate and terminal with an independent rational binary32 evaluator.",
+    "guards": "Missing inputs report Unknown and explicitly malformed or unqualified scope reports Unsupported with no radius. Selected out-of-scope native values are diagnostic."
+  },
+  "nativeCases": [
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "00000000",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Positive zero stays on the clamped minimum-radius path",
+      "id": "N01"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "80000000",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Negative zero independently follows the same clamp",
+      "id": "N02"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "00800000",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Least positive normal word below normalization floor",
+      "id": "N03"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3F7FFFFF",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Last binary32 input below normalization floor 1",
+      "id": "N04"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f800001",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First input above normalization floor 1 before integer radius changes",
+      "id": "N05"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f83f2e6",
+        "searchContextConfirmed": true
+      },
+      "boundary": "One power word before the first 501 integer crossing",
+      "id": "N06"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f83f2e7",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 501",
+      "id": "N07"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f83f2e8",
+        "searchContextConfirmed": true
+      },
+      "boundary": "One power word after the first 501 integer crossing",
+      "id": "N08"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3fe080dc",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Immediately preceding the exact 523 boundary",
+      "id": "N09"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3fe080dd",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 523",
+      "id": "N10"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3fe080de",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Following neighbor of the 523 exact boundary",
+      "id": "N11"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "40445d9b",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Immediately preceding the exact 557 boundary",
+      "id": "N12"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "40445d9c",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 557",
+      "id": "N13"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "40e63c04",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Immediately preceding the exact 631 boundary",
+      "id": "N14"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "40e63c05",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 631",
+      "id": "N15"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "4122a1dd",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Immediately preceding the exact 666 boundary",
+      "id": "N16"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "4122a1de",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 666",
+      "id": "N17"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654330",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Immediately preceding the exact 701 boundary",
+      "id": "N18"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 701",
+      "id": "N19"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654332",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Following neighbor of the 701 exact boundary",
+      "id": "N20"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41a13106",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Immediately preceding the exact 734 boundary",
+      "id": "N21"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41a13107",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 734",
+      "id": "N22"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "423c9d88",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Immediately preceding the exact 800 boundary",
+      "id": "N23"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "423c9d89",
+        "searchContextConfirmed": true
+      },
+      "boundary": "First power word reaching exactly 800",
+      "id": "N24"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "423c9d8a",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Following neighbor of the 800 exact boundary",
+      "id": "N25"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "42741234",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Ordinary interior power with a fractional visual radius",
+      "id": "N26"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "42c7ffff",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Last in-scope interior binary32 word before the reviewed upper endpoint",
+      "id": "N27"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "42c80000",
+        "searchContextConfirmed": true
+      },
+      "boundary": "Exact reviewed upper endpoint 100",
+      "id": "N28"
+    }
+  ],
+  "guardCases": [
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "searchContextConfirmed": true
+      },
+      "state": "unknown",
+      "boundary": "Missing internal power",
+      "id": "G01"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331"
+      },
+      "state": "unknown",
+      "boundary": "Missing explicit search qualification",
+      "id": "G02"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {},
+      "state": "unknown",
+      "boundary": "Both declared inputs missing",
+      "id": "G03"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": null,
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Explicit null power",
+      "id": "G04"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": 12,
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Numeric rather than exact hex input",
+      "id": "G05"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": true,
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Boolean rather than exact hex input",
+      "id": "G06"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Empty hex input",
+      "id": "G07"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f80000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Seven hex digits",
+      "id": "G08"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "03f800000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Nine hex digits",
+      "id": "G09"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "0x3f800000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported hex prefix",
+      "id": "G10"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f80000z",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Nonhex terminal digit",
+      "id": "G11"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": " 3f800000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported leading whitespace",
+      "id": "G12"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f800000 ",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Unsupported trailing whitespace",
+      "id": "G13"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "3f80\n0000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Embedded newline",
+      "id": "G14"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "00000001",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Positive subnormal power",
+      "observeNative": "positive-subnormal",
+      "id": "G15"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "007fffff",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Largest positive subnormal power",
+      "id": "G16"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "80000001",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative subnormal power",
+      "id": "G17"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "80800000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative minimum normal power",
+      "id": "G18"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "bf000000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative normal power",
+      "observeNative": "negative-normal",
+      "id": "G19"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "42c80001",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "First power word beyond upper endpoint",
+      "observeNative": "above-range",
+      "id": "G20"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "7f7fffff",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Positive maximum finite exceeds reviewed interval",
+      "id": "G21"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "7f800000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Positive infinity",
+      "id": "G22"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "ff800000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Negative infinity",
+      "id": "G23"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "7fc00000",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Quiet NaN",
+      "id": "G24"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "7f800001",
+        "searchContextConfirmed": true
+      },
+      "state": "unsupported",
+      "boundary": "Signaling NaN",
+      "id": "G25"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": false
+      },
+      "state": "unsupported",
+      "boundary": "Explicitly unqualified search context",
+      "id": "G26"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": 0
+      },
+      "state": "unsupported",
+      "boundary": "Number does not qualify search",
+      "id": "G27"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": "true"
+      },
+      "state": "unsupported",
+      "boundary": "String does not qualify search",
+      "id": "G28"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": null
+      },
+      "state": "unsupported",
+      "boundary": "Null does not qualify search",
+      "id": "G29"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": true,
+        "context": "windows-x64-gong-visual-radius"
+      },
+      "state": "unsupported",
+      "boundary": "Presentation-only path outside target-search contract",
+      "id": "G30"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": true,
+        "platform": "linux-x64"
+      },
+      "state": "unsupported",
+      "boundary": "Unreviewed platform",
+      "id": "G31"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": true,
+        "gameVersion": "1.16.0.0"
+      },
+      "state": "unsupported",
+      "boundary": "Unreviewed game version",
+      "id": "G32"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": true,
+        "build": "other-build"
+      },
+      "state": "unsupported",
+      "boundary": "Unreviewed build",
+      "id": "G33"
+    },
+    {
+      "claim": "artifact.gong-of-weakening.target-search-radius-argument",
+      "input": {
+        "internalPowerBits": "41654331",
+        "searchContextConfirmed": true,
+        "artifactId": "shadow-shifter"
+      },
+      "state": "unsupported",
+      "boundary": "Unreviewed equipment identity",
+      "id": "G34"
+    }
+  ]
+}

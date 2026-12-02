@@ -1,0 +1,91 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Official Mojang HTTPS release index. Select the unique build row by version name and manifest URL."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Length and SHA-1 agree with the official release row. Store a separate SHA-256 identity."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Verified raw length and SHA-1 against the authenticated Mojang manifest."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Raw length and SHA-1 against the authenticated publisher manifest; independent SHA-256."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Replay of executable entry and private mapped-image reconstruction. The independent Native runner rehashed the retained image before evaluation."
+    },
+    "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset | stored entry at 142673920",
+      "sha256": "a77f775a32568bd9106ec4297733e11e5b25e010c8ec6fbcdd31c09bf0934d4c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Verified stored entry length, entry SHA-1 and SHA-256 from the individually authenticated PAK; strict Cooked CDO parse."
+    },
+    "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp | stored entry at 142677388",
+      "sha256": "c5dee720479131fb308abf8d88c87766fa06d6aa2ba40b6e304b63db67d4aea2",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Verified stored entry length, entry SHA-1 and SHA-256 from the individually authenticated PAK; strict Cooked CDO parse."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/gong-search-radius-adoption/gong-search-radius-source-read.json",
+      "sha256": "fe707acd564ed25207bef53ee97197679abafc63f880bb5e6c546c1f925b1cb0"
+    },
+    {
+      "path": "research/native/gong-search-radius-adoption/gong-search-radius-oracle.py",
+      "sha256": "9b70414a811f2990f25df57a0901e17f9fba0f06b4d9103b8fbae32197b8b87f"
+    },
+    {
+      "path": "research/native/gong-search-radius-adoption/gong-search-radius-sources.py",
+      "sha256": "9d3f69d0e44ed19051a880614f8e9ba778d5a2da909c69f0b7a531150468929a"
+    },
+    {
+      "path": "research/native/gong-search-radius-adoption/gong-search-radius-cdo.mjs",
+      "sha256": "addcf92b2e63f458b0d606c206fc0a45261b7c62443f1d906bb41d865d8b3ec4"
+    },
+    {
+      "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+      "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-oracle.py",
+      "sha256": "279dac39afd424c0dd8808d99009f20d04408e161aaac4d99a5015aa25fff04b"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/artifact-duration-oracle.py",
+      "sha256": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a"
+    },
+    {
+      "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-sources.py",
+      "sha256": "7f3d8b3d86496b39e9487a4c9f4ad7ddcdd20c2a3d3c8214e2247d72737f7745"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-gong-build.json",
+      "sha256": "a93f834599e52b740fa4e483fd8f4d6382ff59c2730b574ff0dd409ce47d4ef1"
+    }
+  ]
+}

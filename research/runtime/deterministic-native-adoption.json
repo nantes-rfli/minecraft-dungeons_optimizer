@@ -48,6 +48,10 @@
     {
       "path": "research/native/shadow-manual-cancel-adoption/authenticated-build.json",
       "sha256": "06c22292e67861d7cc6a199922e0735df991492e8faeb27be34c5c6894931928"
+    },
+    {
+      "path": "research/native/gong-search-radius-adoption/authenticated-build.json",
+      "sha256": "112c1438f576541120e9f13a676ba6a3b4cb1c79dbb1c84f501be1d06d3372b7"
     }
   ],
   "claims": [
@@ -5815,6 +5819,126 @@
         "contractReview": {
           "path": "research/native/shadow-manual-cancel-adoption/shadow-shifter-manual-cancel-contract-review.json",
           "sha256": "eb9e26a97af2019995fad22e52cda90c08c4cb5b60c471ebc82e03dceedb7016"
+        }
+      }
+    },
+    {
+      "id": "artifact.gong-of-weakening.target-search-radius-argument",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/gong-search-radius-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-gong-ordinary-target-search",
+          "artifactId": "gong-of-weakening"
+        },
+        "inputs": [
+          {
+            "name": "internalPowerBits",
+            "format": "binary32 rendered as eight hexadecimal digits",
+            "unit": "internal ItemPower",
+            "range": "Finite normal binary32 in [0, 100] or either sign of zero. The resolved Gong slot's internal +0x480 word."
+          },
+          {
+            "name": "searchContextConfirmed",
+            "format": "boolean",
+            "unit": "qualification",
+            "range": "True only for an authenticated Gong instance's ordinary accepted activation that enters its original target query with the same owner and world."
+          }
+        ],
+        "terminal": "gong-target-search-radius-argument",
+        "output": {
+          "format": "binary32",
+          "unit": "native-distance"
+        },
+        "path": [
+          "The official Chunk4 Gong Cooked instance CDO writes reflected WeakenRange +0x4f8 to int32 500, overriding the native constructor value 400.",
+          "Original caller 0xb06e38 dispatches at 0xb06e41 through the Gong instance vtable 0x32f8f88 slot +0x6d8 to 0xb41260. At 0xb4126f the actual instance +0x480 supplies internal ItemPower.",
+          "0xb949d0 uses original 0xa3fa50, 0xb8f610 and 0x753ef0 for the native power transform, low-value clamp and normalized binary32 range factor. The MULSS at 0xb4129c multiplies the factor by the Cooked base using rounded binary32.",
+          "At 0xb412f0/f9 XMM2 carries that product into original 0xb46420. 0xb46462 preserves it; 0xb464ba/be/c2 perform CVTTSS2SI, MOVD, and CVTDQ2PS.",
+          "The original call at 0xb464d1 delivers XMM2 unchanged as the final binary32 integer-valued radius on entry to target search 0x8212d0."
+        ],
+        "branches": [
+          "For F = round-to-nearest-even binary32, normalize with F(F(P - 1) / float32(0x4127b7b8)), then scale by F(18 * float32(0x3e1c9c9c)) with one binary32 multiplication and clamp to a nonnegative value.",
+          "Set h = F(1 + F(scaled * F(0.33))) and factor = F(1 + F(F(0.75) - F(F(0.75) / h))). Compute the rounded base product, truncate toward zero to signed int32 and convert back to binary32.",
+          "Context prerequisites require the original owner and world path to reach the query. Candidate traversal, eligibility and effect application occur after the terminal. The separate pre-truncation value used by 0xb51f30 is outside the contract."
+        ],
+        "externalDependencies": [
+          "Official executable and authenticated recovered image. Strict individually authenticated Chunk4 package and native descriptor/constructor identify the Gong and its effective WeakenRange.",
+          "Binary32 round-to-nearest-even, with native signed-int truncation. No external CRT power function is needed on this path.",
+          "Explicit engine bindings are the resolved owner class at 0xea7df0, the owner ASC service, the prepared effect-spec/context and world/controller service state at 0xb4e2c0 and 0x797100, and the 0x373440 cue side effect. A valid World qualifies the declared scope but its lookup inside the query at 0x82135e is past the terminal. The calculator does not derive these inputs or convert displayed Power."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "recoveredImage",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/gongSearchRadius.ts",
+          "exportName": "calculateGongSearchRadius",
+          "resultKey": "radius",
+          "surface": "/model/evidence/details"
+        },
+        "unknown": [
+          "Omitted identity, build, platform, use-path confirmation or internal Power word.",
+          "Actual target eligibility, debuff application, visual radius, hit count, damage and live outcome."
+        ],
+        "unsupported": [
+          "Wrong version, build, platform, item, explicit invalid context or a route that does not enter the original target search.",
+          "Malformed encoding, negative or above-100 Power, nonfinite Power, or a subnormal nonzero Power word."
+        ]
+      },
+      "holdoutGroup": "artifact.gong-of-weakening.target-search-radius-argument",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated same-build Gong Cooked range, original item dispatch, native Power arithmetic, truncation and the search call argument agree with pre-frozen independent Native holdouts."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex native_promotion_merge_review",
+        "frozenAt": "2026-12-02T06:13:47Z",
+        "evaluator": [
+          {
+            "path": "src/domain/gongSearchRadius.ts",
+            "sha256": "5ea20a1349b172fc862320d79a2e50919184ed3dcc838b0b5474165e2dd27fee"
+          },
+          {
+            "path": "src/domain/additionalArtifactNativeTiming.ts",
+            "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/gong-search-radius-adoption/gong-target-search-radius-holdout.json",
+          "sha256": "fcd0b29552933968d69ff060fcb9b69b7aea0b2f811a57e3fa3ce0bb05d0d525"
+        },
+        "oracle": {
+          "path": "research/native/gong-search-radius-adoption/gong-search-radius-oracle.py",
+          "sha256": "9b70414a811f2990f25df57a0901e17f9fba0f06b4d9103b8fbae32197b8b87f"
+        },
+        "result": {
+          "path": "research/native/gong-search-radius-adoption/gong-target-search-radius-oracle-result.json",
+          "sha256": "33e6d954dcc123fdfc7064e13f8ff465694886866d8fb2516cad1cc3aae7d2e7"
+        },
+        "contractReview": {
+          "path": "research/native/gong-search-radius-adoption/gong-target-search-radius-contract-review.json",
+          "sha256": "6e5f25e3ee8efa11374f76fb7a4696642c6bee8503841af7b4b20575fda717ff"
         }
       }
     }

@@ -16,6 +16,7 @@ import { ArmorMaxHealth } from './ArmorMaxHealth'
 import { ArtifactRuntimeSupportSection } from './ArtifactRuntimeSupport'
 import { DataCoverageSection } from './DataCoverage'
 import { DpsRegressionPanel } from './DpsRegressionPanel'
+import { GongSearchRadius } from './GongSearchRadius'
 import { MeleePrimaryLunge } from './MeleePrimaryLunge'
 import { QualifiedItemCooldown } from './QualifiedItemCooldown'
 import { RangedCustomMagnitude } from './RangedCustomMagnitude'
@@ -96,6 +97,7 @@ export function MethodologyPage() {
       <RuntimeSupportSection />
       <ArtifactRuntimeSupportSection />
       <AdditionalArtifactNativeTiming />
+      <GongSearchRadius />
       <ShadowManualCancel />
       <QualifiedItemCooldown />
       <ArmorArrowPickup />

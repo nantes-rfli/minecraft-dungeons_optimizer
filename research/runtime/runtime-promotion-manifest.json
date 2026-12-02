@@ -781,6 +781,23 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.target-search-radius-argument",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/42/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/43",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/gong-search-radius.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -2023,11 +2040,42 @@
         "strategy": "revert-commit",
         "note": "Revert the Shadow manual-cancel grant and its bundle together. Initial activation timing, scoring and inventory observations have separate contracts."
       }
+    },
+    {
+      "targetId": "artifact.gong-of-weakening.target-search-radius-argument",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/42/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/gongSearchRadius.ts",
+          "sha256": "73157448216ea1e527d8b4e7f757453d1db166ff2443db969943072232d93916"
+        },
+        "support-manifest": {
+          "path": "research/runtime/gong-search-radius-support.json",
+          "sha256": "96657ae44bae2d22bf38cafbfa1eaefb605e83e867f32d1d595fa760dd04f52d"
+        },
+        "explanation": {
+          "path": "src/views/GongSearchRadius.tsx",
+          "sha256": "9f513fc14664d74a17122229fdc0943836b1ec7d59d81d96dbd63f958926bcb9"
+        },
+        "coverage": {
+          "path": "research/runtime/gong-search-radius-coverage.json",
+          "sha256": "2dce36cb64504eeb24bfdbac3764e481afcaa16a02db8355f2a4bc67e30b133f"
+        },
+        "regression": {
+          "path": "e2e/gong-search-radius.spec.ts",
+          "sha256": "04ecd0d2fd38ceddb1f26818f18e4e5bf55b57162821776ad52306d47c3e1683"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Revert the Gong search-radius grant and its bundle together. Gong timing, scoring and inventory observations have separate contracts."
+      }
     }
   ],
   "summary": {
-    "candidates": 43,
-    "eligible": 40,
-    "promoted": 40
+    "candidates": 44,
+    "eligible": 41,
+    "promoted": 41
   }
 }
