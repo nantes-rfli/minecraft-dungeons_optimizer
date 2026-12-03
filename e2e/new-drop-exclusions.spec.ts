@@ -84,3 +84,41 @@ test('reports a staged Artifact excluded by Evidence policy as unevaluated', asy
   await expect(savedResults.locator('.drop-metric-deltas')).toHaveCount(0)
   expect(await page.evaluate((key) => localStorage.getItem(key), storageKey)).toBe(savedInventory)
 })
+
+test('retains a bow evaluated using stock from a selected saved condition', async ({ page }) => {
+  const inventory = {
+    weapons: [{ instanceId: 'ranged-trial-weapon', weaponId: 'double-axe', powerLevel: 251, observedDamagePerHit: 100, enchantmentSlots: [{ candidates: ['critical-hit'] }] }],
+    artifacts: [],
+  }
+  const scenario = { ...DEFAULT_SCENARIO, rangedTimeShare: 0.5, rangedStartingAmmo: 8 }
+  await page.addInitScript(({ scenario, inventory, storageKey }) => {
+    localStorage.setItem(storageKey, JSON.stringify({ version: 6, inventory }))
+    localStorage.setItem('minecraft-dungeons-optimizer.scenario-presets.v1', JSON.stringify({ version: 1, presets: [{ id: 'stocked', name: '開始時に矢8本', scenario }] }))
+  }, { scenario, inventory, storageKey })
+  await page.goto('/#/optimize')
+  const panel = page.getByRole('region', { name: '新しい装備を試す' })
+  await panel.getByRole('button', { name: '比較候補を選ぶ' }).click()
+  const drawer = page.getByRole('dialog', { name: '比較候補を選ぶ' })
+  await drawer.getByRole('button', { name: '遠距離', exact: true }).click()
+  await drawer.getByRole('searchbox', { name: '装備を検索' }).fill('Bow')
+  await drawer.getByRole('option', { name: /^弓、Bow$/ }).click()
+  await drawer.getByRole('button', { name: '比較候補に追加' }).click()
+
+  const editor = page.locator('details.trial-candidate-editor')
+  await editor.locator(':scope > summary').click()
+  await editor.locator('details.equipment-card > summary').click()
+  await editor.getByText('最適化に使う詳しい数値を入力する', { exact: true }).click()
+  await editor.getByRole('spinbutton', { name: / damage$/ }).fill('1000')
+  await editor.getByRole('spinbutton', { name: / cycle$/ }).fill('1')
+  await editor.getByRole('textbox', { name: / 観測メモ$/ }).fill('Synthetic bow for saved scenario test')
+  await editor.getByRole('button', { name: '観測値を適用', exact: true }).click()
+
+  await expect(panel.getByRole('button', { name: '現在の最良ビルドと比較' })).toBeDisabled()
+  await panel.getByLabel('開始時に矢8本').check()
+  await panel.getByRole('button', { name: '選んだ保存条件で比較' }).click()
+  await expect(panel.getByRole('status').filter({ hasText: '保存済み条件の比較が完了しました。' })).toBeVisible()
+  await panel.getByRole('button', { name: 'この候補をInventoryに追加' }).click()
+  await expect.poll(() => page.evaluate((key) => JSON.parse(localStorage.getItem(key)!).inventory.rangedWeapons, storageKey)).toEqual([
+    expect.objectContaining({ weaponId: 'bow', observation: { gameVersion: '1.17.0.0', mode: 'uncharged', projectileDamage: 1000, shotCycleSeconds: 1, sourceNote: 'Synthetic bow for saved scenario test' } }),
+  ])
+})

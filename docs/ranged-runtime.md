@@ -33,7 +33,7 @@ Every evaluated ranged instance requires `observation`:
 | mode | Bow / Shortbow / Purple Storm / Longbow / Power Bow / Elite Power Bow / Phantom Bow uncharged or charged; Crossbow / Azure Seeker / Heavy Crossbow / Rapid Crossbow single |
 | projectileDamage | Neutral damage of one normal projectile, before selectable Enchants, Armor, Strength and target DR; may be read from the matching card/neutral hit |
 | shotCycleSeconds | Complete measured cycle including charge, release, reload and recovery to the next ready state |
-| availableAmmo | Explicit finite number of normal arrows available in the encounter, no replenishment |
+| availableAmmo | Optional weapon-specific record of normal arrows available before the first shot |
 | sourceNote | User observation provenance; not a verification certificate |
 | arrowsConsumedPerShot | Required for Rapid Crossbow and the fixed Power I / Rapid Fire I variants: target mode-owned observed consumption must be 1. Missing is input-required; any explicit value other than 1 is unsupported on every registered Ranged weapon |
 
@@ -41,11 +41,13 @@ Power is stored as individual equipment metadata. There is no ranged Power curve
 
 Bow, Shortbow, Longbow, Power Bow, Elite Power Bow, Phantom Bow, and Purple Storm can keep a second independently entered observation for their other already-supported bow mode. Saving the pair confirms that both records belong to this item at its current Power. Each mode is a separate candidate for the whole reserved Ranged interval, using the same available normal-arrow stock; damage, complete cycle, source note, required per-shot consumption, and fixed-effect bindings remain specific to each mode. Changing the item Power clears the pair. A backup with one observation keeps its existing behavior.
 
-Each ranged candidate uses an explicit share strictly between 0 and 1. The primary share is stored in `scenario.rangedTimeShare`. The complementary share scales modeled melee action cadence. Switching/movement overhead must be included in the user's reserved time budget. This is a time-average scenario model, not a switching simulator. The optimizer can compare additional explicit fractions from `scenario.rangedTimeShareAlternatives`, using the same encounter and observed ammo stock for each candidate. Every ranged candidate uses one of these complete time allocations, includes its own arrow count in results, and counts toward the ordinary search budget. Pure ranged builds and automatic time allocation are not implemented.
+Each ranged candidate uses an explicit share strictly between 0 and 1. The primary share is stored in `scenario.rangedTimeShare`. The complementary share scales modeled melee action cadence. Switching/movement overhead must be included in the user's reserved time budget. This is a time-average scenario model, not a switching simulator. The optimizer can compare additional explicit fractions from `scenario.rangedTimeShareAlternatives`, using the same resolved starting stock for both modes and every time allocation of a weapon. Every ranged candidate uses one of these complete time allocations and counts toward the ordinary search budget. Pure ranged builds and automatic time allocation are not implemented.
+
+`scenario.rangedStartingAmmo` optionally sets a common stock for all ranged candidates at the start of evaluation, after any pickups and before firing. When the scenario field is omitted, the optimizer uses `observation.availableAmmo` for that weapon. Either source accepts zero and requires a nonnegative safe integer. Without either source the ranged candidate needs input. Results record the starting count and its source. Saved conditions retain their own explicit count, and legacy conditions continue using the weapon's record. The model consumes the given stock and does not calculate pickup bonuses, capacity conversion or replenishment.
 
 ```text
 completeShots = floor(encounterSeconds × rangedTimeShare / observedCompleteCycle)
-shots = min(completeShots, availableAmmo)
+shots = min(completeShots, startingAmmo)
 directRangedDps = neutralProjectileDamage × expectedModifiers × shots / encounterSeconds
 ```
 

@@ -672,6 +672,8 @@ export interface Scenario {
   readonly rangedTimeShare?: number
   /** Additional explicit attack-time reservations to compare as independent ranged candidates. */
   readonly rangedTimeShareAlternatives?: readonly number[]
+  /** Common normal-arrow stock at encounter start, after any prior pickups. */
+  readonly rangedStartingAmmo?: number
   /** External inputs; omission preserves compatibility with older scenarios. */
   readonly rollsPerSecond?: number
   readonly dynamoInitialStacks?: number

@@ -74,7 +74,7 @@ export function parseRangedWeapon(value: unknown): OwnedRangedWeapon {
   if (primary !== undefined && !record(primary)) return fail('Ranged observationのversion/modeが不正です。')
   const observation = primary && {
     ...parseRangedModeObservation(primary, weaponId),
-    availableAmmo: number(primary.availableAmmo, 'availableAmmo', 0, true),
+    ...(primary.availableAmmo === undefined ? {} : { availableAmmo: number(primary.availableAmmo, 'availableAmmo', 0, true) }),
   }
   let modeComparison: OwnedRangedWeapon['modeComparison']
   if (value.modeComparison !== undefined) {
@@ -99,11 +99,14 @@ export function rangedModeCandidates(weapon: OwnedRangedWeapon): readonly OwnedR
   const { observation, modeComparison } = weapon
   if (!observation || !modeComparison || modeComparison.powerLevel !== weapon.powerLevel) return [weapon]
   const primary = { ...weapon, modeComparison: undefined }
-  return [primary, { ...primary, observation: { ...modeComparison.observation, availableAmmo: observation.availableAmmo } }]
+  return [primary, { ...primary, observation: {
+    ...modeComparison.observation,
+    ...(observation.availableAmmo === undefined ? {} : { availableAmmo: observation.availableAmmo }),
+  } }]
 }
 
 /** All actionable/support blockers, shared by optimize and Inventory readiness. */
-export function rangedWeaponIssues(weapon: OwnedRangedWeapon): readonly ReadinessIssue[] {
+export function rangedWeaponIssues(weapon: OwnedRangedWeapon, scenario?: Pick<Scenario, 'rangedStartingAmmo'>): readonly ReadinessIssue[] {
   if (!isRuntimeRangedWeapon(weapon.weaponId)) return [{ kind: 'unsupported', message: `${weapon.weaponId}: Research-only。固有効果を無視した評価はできません。` }]
   const issues: ReadinessIssue[] = []
   if (weapon.modeComparison && weapon.modeComparison.powerLevel !== weapon.powerLevel) issues.push({
@@ -116,7 +119,7 @@ export function rangedWeaponIssues(weapon: OwnedRangedWeapon): readonly Readines
   const damageField = fixedPower ? '固定パワー I を含み、ほかの増幅を除いた同じ個体・現在のPower・同じ発射モードの1矢ダメージ' : '補正のない通常矢1本のダメージ（正の有限値）'
   const cycleInput = rapidFire ? '固定「速射 I」を含む完全発射周期' : '完全発射周期'
   const cycleField = `${cycleInput}（秒、charge/recovery込み、正の有限値）`
-  if (!weapon.observation) issues.push({ kind: 'input-required', message: `${weapon.weaponId}: ${damageInput}・${cycleInput}・矢数・観測メモが必要です。`, target: 'equipment', fields: [damageField, cycleField, '戦闘中の通常矢数（0以上の整数、補給なし）', '発射モードとゲーム版1.17.0.0の観測メモ / 出典'] })
+  if (!weapon.observation) issues.push({ kind: 'input-required', message: `${weapon.weaponId}: ${damageInput}・${cycleInput}・観測メモが必要です。`, target: 'equipment', fields: [damageField, cycleField, '発射モードとゲーム版1.17.0.0の観測メモ / 出典'] })
   else if (!RANGED_WEAPONS[weapon.weaponId]!.modes.includes(weapon.observation.mode)) issues.push({ kind: 'input-required', message: `${weapon.weaponId}: shot modeが一致しません。`, target: 'equipment', fields: [`発射モード: ${RANGED_WEAPONS[weapon.weaponId]!.modes.join(' / ')}`] })
   else if (weapon.weaponId !== 'bow' && weapon.weaponId !== 'crossbow' && !rangedReuseIsEligible(weapon.weaponId, weapon.observation.mode)) issues.push({ kind: 'unsupported', message: `${weapon.weaponId}: source-bound Limited reuse条件が一致しません。観測値だけでは解決しません。` })
   if (weapon.observation && !rangedObservationMatchesPower(weapon)) issues.push({ kind: 'input-required', message: fixedObservationMessage(weapon), target: 'equipment', fields: [fixedPower ? damageField : cycleField] })
@@ -132,6 +135,11 @@ export function rangedWeaponIssues(weapon: OwnedRangedWeapon): readonly Readines
   if (fixedPower && weapon.gilded?.enchantmentId === 'power') issues.push({ kind: 'unsupported', message: `${weapon.weaponId}: 固定パワー I と金色のパワーは併用できません。` })
   const researchIssue = rangedResearchIssue(weapon)
   if (researchIssue) issues.push({ kind: 'unsupported', message: researchIssue, target: 'equipment' })
+  if (scenario && scenario.rangedStartingAmmo === undefined && weapon.observation?.availableAmmo === undefined) issues.push({
+    kind: 'input-required', target: 'scenario',
+    message: '評価開始時に使える通常矢数が必要です。',
+    fields: ['条件で共通の開始矢数を入力するか、この武器に矢数を記録してください。'],
+  })
   return issues
 }
 
@@ -175,8 +183,8 @@ function rangedResearchIssue(weapon: OwnedRangedWeapon, selectedEnchantments?: r
   return undefined
 }
 
-export function rangedWeaponUnsupportedReason(weapon: OwnedRangedWeapon): string | null {
-  return rangedWeaponIssues(weapon)[0]?.message ?? null
+export function rangedWeaponUnsupportedReason(weapon: OwnedRangedWeapon, scenario?: Pick<Scenario, 'rangedStartingAmmo'>): string | null {
+  return rangedWeaponIssues(weapon, scenario)[0]?.message ?? null
 }
 
 export function rangedOptions(weapon: OwnedRangedWeapon): readonly SelectedRangedEnchantment[][] {
@@ -196,7 +204,7 @@ export function rangedCombinationUnsupportedReason(build: Build, scenario: Scena
   if (isObservedMeleeComboId(build.weapon.weaponId)) return '完全コンボの継続と遠距離への切り替えを併用する条件は未検証です。'
   const share = scenario.rangedTimeShare
   if (share === undefined || !Number.isFinite(share) || share <= 0 || share >= 1) return 'Ranged使用時は0より大きく1未満の遠距離時間割合を明示してください。近接なし専用buildは未対応です。'
-  const unsupported = rangedWeaponUnsupportedReason(build.rangedWeapon)
+  const unsupported = rangedWeaponUnsupportedReason(build.rangedWeapon, scenario)
   if (unsupported) return unsupported
   const researchReason = rangedResearchIssue(build.rangedWeapon, build.rangedEnchantments ?? [])
   if (researchReason) return researchReason
@@ -235,6 +243,8 @@ export function calculateRangedDamage(build: Build, scenario: Scenario): RangedD
   if (ammoIssue) fail(ammoIssue.message)
   if (!rangedObservationMatchesPower(build.rangedWeapon)) fail(fixedObservationMessage(build.rangedWeapon))
   const observation = build.rangedWeapon.observation!
+  const { rangedStartingAmmo } = scenario
+  const startingAmmo = number(rangedStartingAmmo === undefined ? observation.availableAmmo : rangedStartingAmmo, '評価開始時の通常矢数', 0, true)
   const fixedPower = isFixedPowerBow(build.rangedWeapon.weaponId)
   // Relative to the observed hit, remove its included Power I multiplier.
   // A legal build restores it once. The contribution counterfactual omits it.
@@ -243,7 +253,7 @@ export function calculateRangedDamage(build: Build, scenario: Scenario): RangedD
   const shotBudget = scenario.encounterDurationSeconds * share / observation.shotCycleSeconds
   if (!Number.isFinite(shotBudget) || shotBudget > Number.MAX_SAFE_INTEGER) fail('Ranged shot budgetが数値範囲を超えています。')
   const possibleShots = Math.floor(shotBudget + Math.min(1e-9, shotBudget * Number.EPSILON * 4))
-  const shots = Math.min(observation.availableAmmo, possibleShots)
+  const shots = Math.min(startingAmmo, possibleShots)
   const expectedMultiplier = (build.rangedEnchantments ?? []).reduce((multiplier, item) => {
     // Fixed Rapid Fire I is already present in the observed complete cycle.
     if (item.source === 'built-in' && item.enchantmentId === FIXED_RAPID_FIRE.enchantmentId) return multiplier
@@ -256,7 +266,8 @@ export function calculateRangedDamage(build: Build, scenario: Scenario): RangedD
   return { supportLevel: 'limited', weaponId: build.rangedWeapon.weaponId, mode: observation.mode,
     damageSource: fixedPower ? 'user-observed-projectile-including-fixed-power' : 'user-observed-unmodified-projectile', projectileDamage: observation.projectileDamage,
     shotCycleSeconds: observation.shotCycleSeconds, timeShare: share, shots, shotsPerSecond: shots / scenario.encounterDurationSeconds,
-    ammoConsumed: shots, ammoLimited: possibleShots > observation.availableAmmo,
+    startingAmmo, startingAmmoSource: rangedStartingAmmo === undefined ? 'weapon-observation' : 'scenario',
+    ammoConsumed: shots, ammoLimited: possibleShots > startingAmmo,
     directSingleTargetDps: directDps, directAoeDps: directDps, indirectSingleTargetDps: 0, indirectAoeDps: 0,
     expectedMultiplier, limitations: RANGED_LIMITATIONS }
 }

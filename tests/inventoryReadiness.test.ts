@@ -25,13 +25,20 @@ describe('Inventory readiness shares runtime evaluation and exclusions', () => {
     const before: Inventory = { ...readinessMelee, rangedWeapons: [{ ...ranged, observation: undefined }] }
     const entry = statusFor(before, id)
     expect(entry.status).toBe('input-required')
-    expect(entry.issues[0]).toMatchObject({ target: 'equipment', fields: expect.arrayContaining([expect.stringContaining('ダメージ'), expect.stringContaining('完全発射周期'), expect.stringContaining('矢数'), expect.stringContaining('観測メモ')]) })
+    expect(entry.issues[0]).toMatchObject({ target: 'equipment', fields: expect.arrayContaining([expect.stringContaining('ダメージ'), expect.stringContaining('完全発射周期'), expect.stringContaining('観測メモ')]) })
+    expect(entry.issues).toContainEqual(expect.objectContaining({
+      kind: 'input-required', target: 'scenario', fields: expect.arrayContaining([expect.stringContaining('開始矢数')]),
+    }))
     expect(() => optimize(before, scenario)).toThrow('No supported Ranged')
     const after = { ...before, rangedWeapons: [ranged] }
     expect(statusFor(after, id).status).toBe('evaluated')
     const best = optimize(after, scenario).best
     expect(evaluate(best.build, scenario)).toEqual(best)
     expect(best.damage.ranged?.supportLevel).toBe('limited')
+    const stockFromScenario = { ...after, rangedWeapons: [{ ...ranged, observation: { ...ranged.observation!, availableAmmo: undefined } }] }
+    const stocked = { ...scenario, rangedStartingAmmo: 0 }
+    expect(statusFor(stockFromScenario, id, stocked)).toMatchObject({ status: 'evaluated', issues: [] })
+    expect(optimize(stockFromScenario, stocked).best.damage.ranged).toMatchObject({ startingAmmoSource: 'scenario', shots: 0 })
   })
 
   it('never suggests filling observations to repair research-only intrinsic effects', () => {
@@ -47,7 +54,9 @@ describe('Inventory readiness shares runtime evaluation and exclusions', () => {
     const before = JSON.stringify(inventory)
     const entry = statusFor(inventory, 'bow')
     expect(entry.status).toBe('unsupported')
-    expect(entry.issues.map((issue) => issue.kind)).toEqual(['input-required', 'unsupported'])
+    const kinds = ['input-required', 'unsupported']
+    expect(entry.issues.map((issue) => issue.kind)).toEqual([...kinds, 'input-required'])
+    expect(statusFor(inventory, 'bow', { ...scenario, rangedStartingAmmo: 2 }).issues.map((issue) => issue.kind)).toEqual(kinds)
     expect(JSON.stringify(inventory)).toBe(before)
     const supported = { ...inventory, rangedWeapons: [{ ...ranged, observation: readinessRanged().observation, gilded: { enchantmentId: 'critical-hit', tier: 1 as const } }] }
     expect(statusFor(supported, 'bow').status).toBe('evaluated')

@@ -124,6 +124,9 @@ export function validateScenario(scenario: Scenario): void {
     throw new OptimizerInputError('INVALID_SCENARIO', 'evidencePolicyが不正です。')
   }
   if (scenario.rangedTimeShare !== undefined) assertRange('rangedTimeShare', scenario.rangedTimeShare, 0, 1)
+  if (scenario.rangedStartingAmmo !== undefined && (!Number.isSafeInteger(scenario.rangedStartingAmmo) || scenario.rangedStartingAmmo < 0)) {
+    throw new OptimizerInputError('INVALID_SCENARIO', '評価開始時の通常矢数は0以上の安全な整数で指定してください。')
+  }
   const alternatives = scenario.rangedTimeShareAlternatives
   if (alternatives !== undefined) {
     if (!Array.isArray(alternatives)) throw new OptimizerInputError('INVALID_SCENARIO', '遠距離の追加時間割合には配列を指定してください。')
