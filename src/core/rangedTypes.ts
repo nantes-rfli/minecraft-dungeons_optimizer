@@ -16,7 +16,8 @@ export interface RangedObservation {
   readonly shotCycleSeconds: number
   /** Own observed normal-arrow consumption per complete shot. No default is persisted. */
   readonly arrowsConsumedPerShot?: number
-  readonly availableAmmo: number
+  /** Observed stock used when the scenario does not supply a common starting stock. */
+  readonly availableAmmo?: number
   readonly sourceNote: string
 }
 
@@ -49,6 +50,8 @@ export interface RangedDamageState {
   readonly timeShare: number
   readonly shots: number
   readonly shotsPerSecond: number
+  readonly startingAmmo: number
+  readonly startingAmmoSource: 'scenario' | 'weapon-observation'
   readonly ammoConsumed: number
   readonly ammoLimited: boolean
   readonly directSingleTargetDps: number

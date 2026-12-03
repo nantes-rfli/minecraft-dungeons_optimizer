@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { optimize, optimizeForEquipment } from '../src/core/optimizer'
+import { inspectInventoryReadiness, optimize, optimizeForEquipment } from '../src/core/optimizer'
+import { assessEquipment } from '../src/core/equipmentAssessment'
+import { evaluate } from '../src/core/evaluate'
 import { parseRangedWeapon, supportsRangedModeComparison } from '../src/core/ranged'
 import type { OwnedRangedWeapon } from '../src/core/rangedTypes'
 import { estimateSearchCandidates } from '../src/core/searchBudget'
@@ -8,6 +10,8 @@ import { RANGED_WEAPONS } from '../src/data/ranged'
 import { DEFAULT_SCENARIO } from '../src/data/scenarios'
 import { deserializeInventory, serializeInventory } from '../src/inventory/storage'
 import { updateRangedPower } from '../src/inventory/updateRangedPower'
+import { deserializeScenarioPresets, serializeScenarioPresets } from '../src/scenario/presets'
+import { compareTrialAcrossConditions } from '../src/core/trialConditionComparison'
 
 const bow: OwnedRangedWeapon = {
   instanceId: 'my-bow', weaponId: 'bow', enchantmentSlots: [], powerLevel: 251,
@@ -69,6 +73,48 @@ describe('independent Ranged mode comparison', () => {
     expect(empty.best.damage.ranged).toMatchObject({ mode: 'uncharged', ammoConsumed: 0 })
     expect(empty.alternatives[0]?.damage.ranged).toMatchObject({ mode: 'charged', ammoConsumed: 0 })
     expect(empty.best.objectiveScore).toBe(empty.alternatives[0]?.objectiveScore)
+  })
+
+  it('compares the same inventory and reference build with saved opening stock', () => {
+    const saved = [
+      { id: 'low', name: 'one arrow', scenario: { ...scenario, rangedStartingAmmo: 1 } },
+      { id: 'high', name: 'twenty arrows', scenario: { ...scenario, rangedStartingAmmo: 20 } },
+    ]
+    const restored = deserializeScenarioPresets(serializeScenarioPresets(saved))
+    const [low, high] = assessEquipment(inventory, restored, true)
+    expect(low?.status).toBe('complete')
+    expect(high?.status).toBe('complete')
+    if (low?.status !== 'complete' || high?.status !== 'complete') throw new Error('test setup did not find each condition')
+    expect(low.best.damage.ranged).toMatchObject({ mode: 'charged', startingAmmo: 1, startingAmmoSource: 'scenario', shots: 1 })
+    expect(high.best.damage.ranged).toMatchObject({ mode: 'uncharged', startingAmmo: 20, shots: 16 })
+    expect(high.referenceBuild).toMatchObject({ status: 'evaluated', evaluation: { damage: { ranged: { startingAmmo: 20 } } } })
+    expect(evaluate(high.best.build, { ...scenario, rangedStartingAmmo: 0 }).damage.ranged).toMatchObject({
+      startingAmmo: 0, startingAmmoSource: 'scenario', shots: 0,
+    })
+    expect(evaluate(high.best.build, scenario).damage.ranged).toMatchObject({ startingAmmo: 1, startingAmmoSource: 'weapon-observation', shots: 1 })
+    expect(inventory.rangedWeapons?.[0]?.observation?.availableAmmo).toBe(1)
+  })
+
+  it('reuses both recorded modes without per-weapon stock and excludes them when the condition omits stock', () => {
+    const item = parseRangedWeapon({ ...bow, observation: { ...bow.observation!, availableAmmo: undefined } })
+    const updated = deserializeInventory(serializeInventory({ ...inventory, rangedWeapons: [item] }))
+    expect(updated.rangedWeapons?.[0]?.observation).not.toHaveProperty('availableAmmo')
+    expect(inspectInventoryReadiness(updated, scenario).equipment.find(({ instanceId }) => instanceId === item.instanceId)).toMatchObject({
+      status: 'input-required', issues: expect.arrayContaining([expect.objectContaining({ target: 'scenario' })]),
+    })
+    expect(() => optimize(updated, scenario)).toThrow(/開始時に使える通常矢数/)
+    const finite = { ...scenario, rangedStartingAmmo: 20 }
+    const best = optimize(updated, finite).best
+    expect(best.damage.ranged).toMatchObject({ mode: 'uncharged', startingAmmo: 20, shots: 16 })
+    expect(() => evaluate(best.build, scenario)).toThrow(/開始時に使える通常矢数/)
+    const baseline = { ...inventory, rangedWeapons: [] }
+    const [result] = compareTrialAcrossConditions(baseline, updated, item.instanceId, [{ id: 'finite', name: 'finite', scenario: finite }])
+    expect(result).toMatchObject({ status: 'complete', candidate: { status: 'evaluated', best: { damage: { ranged: { startingAmmo: 20 } } } } })
+  })
+
+  it.each([-1, 1.5, Number.NaN, Infinity, Number.MAX_SAFE_INTEGER + 1, null, '1'])('rejects invalid start stock %s without falling back to saved stock', (value) => {
+    const invalid = { ...scenario, rangedStartingAmmo: value } as Scenario
+    expect(() => optimize(inventory, invalid)).toThrow(/通常矢数/)
   })
 
   it('budgets each mode and explicit time reservation, with the empty Ranged slot counted once', () => {

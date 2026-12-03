@@ -363,7 +363,7 @@
       },
       "regression": {
         "path": "e2e/armor-arrow-pickup.spec.ts",
-        "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+        "sha256": "b625b596c36b929469488ae19cbf62ae54f77a886852b1d80334199e0c6cc138"
       }
     },
     "rollback": {
@@ -394,7 +394,7 @@
       },
       "regression": {
         "path": "e2e/armor-arrow-pickup.spec.ts",
-        "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+        "sha256": "b625b596c36b929469488ae19cbf62ae54f77a886852b1d80334199e0c6cc138"
       }
     },
     "rollback": {
@@ -425,7 +425,7 @@
       },
       "regression": {
         "path": "e2e/armor-arrow-pickup.spec.ts",
-        "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+        "sha256": "b625b596c36b929469488ae19cbf62ae54f77a886852b1d80334199e0c6cc138"
       }
     },
     "rollback": {

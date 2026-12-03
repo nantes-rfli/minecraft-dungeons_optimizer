@@ -431,7 +431,7 @@ function optimizeInternal(
     return modes.map((rangedWeapon) => ({ rangedWeapon, bothModes: modes.length > 1 }))
   })
   const buildsWithRanged = rangedCandidates.flatMap<Build>(({ rangedWeapon, bothModes }) => {
-    const issues = rangedWeaponIssues(rangedWeapon)
+    const issues = rangedWeaponIssues(rangedWeapon, firstRangedScenario)
     if (issues.length > 0) {
       for (const issue of issues) unsupportedChoices.record(rangedWeapon.instanceId, bothModes
         ? { ...issue, message: `${rangedWeapon.observation!.mode}: ${issue.message}` }
@@ -606,7 +606,7 @@ export function inspectInventoryReadiness(inventory: Inventory, scenario: Scenar
       const probe = new ExclusionLog()
       if (optionsForArmor(armor, probe).length === 0) for (const issue of probe.issues.get(armor.instanceId) ?? []) log.record(armor.instanceId, issue)
     }
-    for (const weapon of inventory.rangedWeapons ?? []) for (const issue of rangedWeaponIssues(weapon)) log.record(weapon.instanceId, issue)
+    for (const weapon of inventory.rangedWeapons ?? []) for (const issue of rangedWeaponIssues(weapon, scenario)) log.record(weapon.instanceId, issue)
     // This is the same mixed-scale requirement used by validateInventory.
     recordMissingDamageScale(log, missingLegacyObservedDamageInstanceIds(inventory))
     const execution = optimizeInternal(inventory, scenario, { includeEvaluationMetadata: true, unsupportedChoices: log })

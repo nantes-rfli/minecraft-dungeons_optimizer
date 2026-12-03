@@ -4,7 +4,7 @@ import type { Build, Evaluation, Inventory, Scenario } from '../core/types'
 import { useOptimizer } from '../optimizer/useOptimizer'
 import { estimateSearchCandidates, SEARCH_MAX_CANDIDATES } from '../core/searchBudget'
 import { inventoryGridItems } from '../inventory/gridPresentation'
-import { rangedWeaponUnsupportedReason } from '../core/ranged'
+import { rangedWeaponIssues, rangedWeaponUnsupportedReason } from '../core/ranged'
 import type { SavedScenarioPreset } from '../scenario/presets'
 import { BuildAlternative } from '../views/RecommendedBuild'
 import { ObjectiveWeightSummary } from '../views/ObjectiveWeightSummary'
@@ -98,7 +98,9 @@ export function NewDropComparison({
   const candidate = trial ? inventoryGridItems(trial.inventory).find((item) => item.instanceId === trial.instanceId) : undefined
   const researchOnly = trial?.inventory.catalogItems?.find((item) => item.instanceId === trial.instanceId)
   const rangedCandidate = trial?.inventory.rangedWeapons?.find((item) => item.instanceId === trial.instanceId)
-  const rangedBlocker = rangedCandidate ? rangedWeaponUnsupportedReason(rangedCandidate) : undefined
+  const rangedBlocker = rangedCandidate ? rangedWeaponUnsupportedReason(rangedCandidate, scenario) : undefined
+  const savedRangedBlocker = rangedCandidate && comparisonConditions.length > 0
+    && comparisonConditions.every(({ scenario: condition }) => rangedWeaponIssues(rangedCandidate, condition).length > 0)
   const candidateEstimate = trial ? Math.max(estimateSearchCandidates(inventory, scenario), estimateSearchCandidates(trial.inventory, scenario)) : 0
   const candidateOverBudget = trial !== null && candidateEstimate > SEARCH_MAX_CANDIDATES
   const overBudgetSavedConditions = trial ? comparisonConditions.filter((condition) =>
@@ -137,7 +139,7 @@ export function NewDropComparison({
   }
 
   const startSavedComparison = () => {
-    if (!trial || comparisonConditions.length === 0 || researchOnly || rangedBlocker || allSavedConditionsOverBudget) return
+    if (!trial || comparisonConditions.length === 0 || researchOnly || savedRangedBlocker || allSavedConditionsOverBudget) return
     savedComparison.start()
   }
 
@@ -163,9 +165,10 @@ export function NewDropComparison({
       <div className="drop-candidate-actions"><button className="secondary-button" type="button" onClick={onOpenPicker}>候補を変更</button><button type="button" onClick={onClearTrial}>候補を外す</button></div>
       {presets.length > 0 && <fieldset className="drop-condition-picker"><legend>保存済み条件でも比較</legend><p>選んだ条件では、現在のInventoryと候補追加後を別々に探索します。</p>{presets.map((preset) => <label key={preset.id}><input type="checkbox" checked={selectedPresetIds.includes(preset.id)} onChange={(event) => setSelectedPresetIds((current) => event.target.checked ? [...current, preset.id] : current.filter((id) => id !== preset.id))} />{preset.name}</label>)}</fieldset>}
       {blocker && <p className="drop-comparison-warning" role="note">{blocker}</p>}
+      {savedRangedBlocker && !blocker && <p className="drop-comparison-warning" role="note">選んだ保存条件には開始矢数がありません。</p>}
       {candidateOverBudget && <p className="drop-comparison-warning" role="alert">現在の条件では追加前後の探索上限 {SEARCH_MAX_CANDIDATES.toLocaleString()} 通りを超えます。候補を減らしてください。</p>}
       {overBudgetSavedConditions.length > 0 && <p className="drop-comparison-warning" role="alert">{overBudgetSavedConditions.map((condition) => condition.name).join(" / ")}は追加前後の探索上限 {SEARCH_MAX_CANDIDATES.toLocaleString()} 通りを超えます。上限内の保存条件は比較できます。</p>}
-      <div className="drop-comparison-actions"><button className="primary-button" type="button" onClick={startComparison} disabled={running || Boolean(blocker) || candidateOverBudget || candidateExcluded}>現在の最良ビルドと比較</button>{comparisonConditions.length > 0 && <button type="button" onClick={startSavedComparison} disabled={running || Boolean(blocker) || allSavedConditionsOverBudget}>選んだ保存条件で比較</button>}</div>
+      <div className="drop-comparison-actions"><button className="primary-button" type="button" onClick={startComparison} disabled={running || Boolean(blocker) || candidateOverBudget || candidateExcluded}>現在の最良ビルドと比較</button>{comparisonConditions.length > 0 && <button type="button" onClick={startSavedComparison} disabled={running || Boolean(researchOnly) || savedRangedBlocker || allSavedConditionsOverBudget}>選んだ保存条件で比較</button>}</div>
       <p className="drop-comparison-status" role="status">{candidateExcluded ? '仮候補は今回の探索で評価されませんでした。' : waitingForBaseline ? '現在のInventoryを探索しています…' : comparisonStatus === 'working' ? '仮追加後の候補を探索しています…' : comparisonStatus === 'complete' ? '比較が完了しました。' : comparisonStatus === 'error' || (pendingBaseline?.instanceId === trial.instanceId && baseline.status === 'error') ? '比較できませんでした。' : blocker ? '入力条件を確認してください。' : '同じ目的と条件で比較します。'}</p>
       {candidateExcluded && <p className="drop-comparison-warning" role="alert">{candidateExclusionMessage}</p>}
       {baseline.error && pendingBaseline?.instanceId === trial.instanceId && <p className="drop-comparison-warning" role="alert">{baseline.error}</p>}
@@ -206,8 +209,8 @@ export function NewDropComparison({
           <p>候補を必須にした最良スコア: {numberFormat.format(equipmentEvaluation!.objectiveScore)} · 仮追加後の全体最良との差 {formatGap(comparisonResult.best.objectiveScore - equipmentEvaluation!.objectiveScore)}pt</p>
           <details className="drop-build-details"><summary>候補を使う構成と全体最良との差を見る</summary><BuildAlternative title="候補を使う最良構成" evaluation={equipmentEvaluation!} best={comparisonResult.best} weights={scenario.weights} /></details>
         </section>
-        <button className="primary-button" type="button" onClick={onKeepCandidate}>この候補をInventoryに追加</button>
       </>}
+      {(resultsReady || (rangedCandidate && savedCandidateEvaluated)) && <button className="primary-button" type="button" onClick={onKeepCandidate}>この候補をInventoryに追加</button>}
     </>}
   </section>
 }

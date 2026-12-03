@@ -163,6 +163,7 @@ export function evaluate(build: Build, scenario: Scenario): Evaluation {
   if (core.damage.ranged) {
     const state = core.damage.ranged
     reasons.push(`${RANGED_WEAPONS[state.weaponId]!.name.en}: Limited / ${state.mode} / 時間${(state.timeShare * 100).toFixed(1)}%、${state.shots}射（矢消費${state.ammoConsumed}${state.ammoLimited ? '・弾数上限' : ''}）→ direct ranged ${state.directSingleTargetDps.toFixed(2)} DPS。indirect ranged 0（対応効果を選択していない）。`)
+    reasons.push(`開始時の通常矢 ${state.startingAmmo}本（${state.startingAmmoSource === 'scenario' ? 'この条件で指定した共通の開始矢数' : '武器に保存した観測値'}）。`)
     if (isFixedRapidFireWeapon(state.weaponId)) reasons.push(`固定「速射 I」込みの完全発射周期は観測 ${state.shotCycleSeconds} 秒です。固定効果を外した周期は未観測のため、単独の寄与は算出対象外です。`)
     reasons.push(`近接時間${((1 - state.timeShare) * 100).toFixed(1)}%。Ranged撃破は近接Leeching・Refreshment・Guardingの発動に流用しません。`)
     reasons.push(...state.limitations, RANGED_WEAPONS[state.weaponId]!.intrinsic)

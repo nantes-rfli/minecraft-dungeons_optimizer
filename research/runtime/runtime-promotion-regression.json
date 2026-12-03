@@ -896,11 +896,11 @@
         "claimContractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
-          "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+          "sha256": "b625b596c36b929469488ae19cbf62ae54f77a886852b1d80334199e0c6cc138"
         },
         "testedArtifacts": [
           {
@@ -937,7 +937,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/screens/DataBrowserPage.tsx",
@@ -971,11 +971,11 @@
         "claimContractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
-          "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+          "sha256": "b625b596c36b929469488ae19cbf62ae54f77a886852b1d80334199e0c6cc138"
         },
         "testedArtifacts": [
           {
@@ -1012,7 +1012,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/screens/DataBrowserPage.tsx",
@@ -1046,11 +1046,11 @@
         "claimContractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/armor-arrow-pickup.spec.ts",
-          "sha256": "557bc62c0752a23291f78ab478fbce60912382c63bff5681d21743a6dac21e8d"
+          "sha256": "b625b596c36b929469488ae19cbf62ae54f77a886852b1d80334199e0c6cc138"
         },
         "testedArtifacts": [
           {
@@ -1087,7 +1087,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/screens/DataBrowserPage.tsx",
@@ -1437,7 +1437,7 @@
         "claimContractSha256": "7738b3c459d80e2bc998e9a6c2e52d2ad3d4b56f7305f8c74f6bab5e7eff48a7",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1494,7 +1494,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/inventory/storage.ts",
@@ -1506,7 +1506,7 @@
           },
           {
             "path": "src/core/ranged.ts",
-            "sha256": "020d7d0737702f2bdbc161e336c6a7a76ed1aed7ad9ccb47fc64e7a99e217757"
+            "sha256": "f5d2a1a460e138ed65b006c1638bf3999c5e188505126b59ad0886bd77aba900"
           },
           {
             "path": "research/analysis/evidence-coverage-dashboard.json",
@@ -1528,7 +1528,7 @@
         "claimContractSha256": "aa7023560fa36eadc302ef121bbd5505614d1fb21c4df4d9e94aed94645a5a0b",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1585,7 +1585,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/inventory/storage.ts",
@@ -1597,7 +1597,7 @@
           },
           {
             "path": "src/core/ranged.ts",
-            "sha256": "020d7d0737702f2bdbc161e336c6a7a76ed1aed7ad9ccb47fc64e7a99e217757"
+            "sha256": "f5d2a1a460e138ed65b006c1638bf3999c5e188505126b59ad0886bd77aba900"
           },
           {
             "path": "research/analysis/evidence-coverage-dashboard.json",
@@ -1619,7 +1619,7 @@
         "claimContractSha256": "cc1a26d336307b5952a54aef6c9e91df091122cce380c5046222c3e76a81d7c7",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1676,7 +1676,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/inventory/storage.ts",
@@ -1688,7 +1688,7 @@
           },
           {
             "path": "src/core/ranged.ts",
-            "sha256": "020d7d0737702f2bdbc161e336c6a7a76ed1aed7ad9ccb47fc64e7a99e217757"
+            "sha256": "f5d2a1a460e138ed65b006c1638bf3999c5e188505126b59ad0886bd77aba900"
           },
           {
             "path": "research/analysis/evidence-coverage-dashboard.json",
@@ -1710,7 +1710,7 @@
         "claimContractSha256": "fa4e295cb238fede82ed40a69d7afef8d1c94140ea995591088ce28853f93663",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1767,7 +1767,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/inventory/storage.ts",
@@ -1779,7 +1779,7 @@
           },
           {
             "path": "src/core/ranged.ts",
-            "sha256": "020d7d0737702f2bdbc161e336c6a7a76ed1aed7ad9ccb47fc64e7a99e217757"
+            "sha256": "f5d2a1a460e138ed65b006c1638bf3999c5e188505126b59ad0886bd77aba900"
           },
           {
             "path": "research/analysis/evidence-coverage-dashboard.json",
@@ -1801,7 +1801,7 @@
         "claimContractSha256": "5f83140c5b2cb93899a423aaf1afda013550ff6079e2410407f3f8375d2cf059",
         "author": "Codex pr252_independent_review",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-03T00:34:32Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/ranged-custom-magnitude.spec.ts",
@@ -1858,7 +1858,7 @@
           },
           {
             "path": "src/views/RangedEquipment.tsx",
-            "sha256": "61d60645ac77fca9928a56f736aeda2c74c33a27d2b3374a64d20971b73fb626"
+            "sha256": "4618cca638de63e86a4e5ec4ae95c557c2bf13d70c2d01169097d7ed6d50cf50"
           },
           {
             "path": "src/inventory/storage.ts",
@@ -1870,7 +1870,7 @@
           },
           {
             "path": "src/core/ranged.ts",
-            "sha256": "020d7d0737702f2bdbc161e336c6a7a76ed1aed7ad9ccb47fc64e7a99e217757"
+            "sha256": "f5d2a1a460e138ed65b006c1638bf3999c5e188505126b59ad0886bd77aba900"
           },
           {
             "path": "research/analysis/evidence-coverage-dashboard.json",

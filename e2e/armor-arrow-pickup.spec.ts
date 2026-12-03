@@ -130,7 +130,7 @@ test('Arrow bonus preserves the saved Ranged observation and Armor equipment reg
   const bow = page.locator('details[data-instance-id="arrow-observation"]')
   await bow.locator(':scope > summary').click()
   await bow.getByText('最適化に使う詳しい数値を入力する', { exact: true }).click()
-  await expect(bow.getByText('戦闘中に使える通常矢数（補給なし）', { exact: true })).toBeVisible()
+  await expect(bow.getByText('通常矢数（条件が未指定の場合に使用）', { exact: true })).toBeVisible()
   await expect(bow.getByRole('spinbutton', { name: 'arrow-observation ammo', exact: true })).toHaveValue('47')
 
   await page.goto('/#/data/armor')
