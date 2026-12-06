@@ -15,7 +15,10 @@ function LungeInputs({ meleeId }: { readonly meleeId: MeleePrimaryLungeId }) {
   const [siphonDidNotProc, setSiphonDidNotProc] = useState(false)
   const [powerEffectConfirmed, setPowerEffectConfirmed] = useState(false)
   const [captures, setCaptures] = useState<Readonly<Record<string, string>>>({})
+  const [targetHealth, setTargetHealth] = useState('')
+  const [targetMaxHealth, setTargetMaxHealth] = useState('')
   const requiresSiphonCheck = meleeId === 'eternal-knife'
+  const requiresCommittedHealth = meleeId === 'truthseeker'
   const confirmedAttack = attackConfirmed && (!requiresSiphonCheck || siphonDidNotProc)
   const result = calculateMeleePrimaryLunge({
     ...MELEE_PRIMARY_LUNGE_SCOPE,
@@ -25,13 +28,16 @@ function LungeInputs({ meleeId }: { readonly meleeId: MeleePrimaryLungeId }) {
     attack: confirmedAttack ? MELEE_PRIMARY_LUNGE_PROFILES[meleeId].attack : undefined,
     powerEffect: powerEffectConfirmed ? MELEE_PRIMARY_LUNGE_POWER_EFFECT : undefined,
     attributes: Object.fromEntries(MELEE_PRIMARY_LUNGE_CAPTURES.map((name) => [name, captures[name]?.trim() || undefined])),
+    ...(requiresCommittedHealth ? { targetHealthBits: targetHealth.trim() || undefined, targetMaxHealthBits: targetMaxHealth.trim() || undefined } : {}),
   })
 
   return <>
     <label><input type="checkbox" checked={referenceConfirmed} onChange={(event) => setReferenceConfirmed(event.target.checked)} />
       SDK 22621 の参照 CRT、SSE2、MXCSR 0x1f80 を使う条件付き計算</label>
     <label><input type="checkbox" checked={attackConfirmed} onChange={(event) => setAttackConfirmed(event.target.checked)} />
-      受理済みの通常 Lunge が一次対象1体に届き、範囲・追加命中、ガード、クリティカル、命中値の書き換えがないと確認した</label>
+      {requiresCommittedHealth
+        ? '通常プレイヤーの通常 Lunge が一次対象1体に受理され、新規付与した固定 Committed I 1件だけが命中値を書き換えることを確認した。チャージ、範囲・追加命中、迎撃・無効化、ガード、クリティカルは含めない'
+        : '受理済みの通常 Lunge が一次対象1体に届き、範囲・追加命中、ガード、クリティカル、命中値の書き換えがないと確認した'}</label>
     {requiresSiphonCheck && <label>
       <input type="checkbox" checked={siphonDidNotProc} onChange={(event) => setSiphonDidNotProc(event.target.checked)} />
       固定 Soul Siphon I が発動しなかったことを確認した
@@ -41,6 +47,11 @@ function LungeInputs({ meleeId }: { readonly meleeId: MeleePrimaryLungeId }) {
     <div className="boots-native-timing-fields">
       <label>内部 ItemPower（16進8桁）<input value={power} onChange={(event) => setPower(event.target.value)} /></label>
     </div>
+    {requiresCommittedHealth && <fieldset className="boots-native-timing-fields">
+      <legend>Committed I が読む同じ一次対象の有効HP</legend>
+      <label>対象の現在 Health（16進8桁）<input value={targetHealth} onChange={(event) => setTargetHealth(event.target.value)} /></label>
+      <label>対象の MaxHealth（16進8桁）<input value={targetMaxHealth} onChange={(event) => setTargetMaxHealth(event.target.value)} /></label>
+    </fieldset>}
     <fieldset className="boots-native-timing-fields">
       <legend>確認済みの有効属性（各 binary32、16進8桁）</legend>
       <div className="method-grid">

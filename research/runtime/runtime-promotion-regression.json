@@ -2920,13 +2920,13 @@
       "sourceRef": "e2e/melee-primary-lunge.spec.ts",
       "native": {
         "claimContractSha256": "1430efa2647a7adc056ba454d1617847e89022bab3087b6fa0ff292447c93927",
-        "author": "Codex pr252_independent_review",
+        "author": "Codex truthseeker_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-05T14:16:39.299Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/melee-primary-lunge.spec.ts",
-          "sha256": "9625f3d7059e2f4a62e982837982ceef1c605200994e5fff777d2427d550d211"
+          "sha256": "ff7892b6b7a6dd5231cac9fca4139dcb8139d3990cca6a6758692adf1e4faa09"
         },
         "testedArtifacts": [
           {
@@ -2935,7 +2935,7 @@
           },
           {
             "path": "src/domain/meleePrimaryLunge.ts",
-            "sha256": "08786c00589ffef8de5379041a3cff0e27486d01718ec1cdd091769de7630306"
+            "sha256": "1a6b33135a435ec41771a64c91e268c68bbca0ea71378f882d2870e6c0010723"
           },
           {
             "path": "research/native/ranged-final-20261101/verification.json",
@@ -2943,15 +2943,15 @@
           },
           {
             "path": "src/views/MeleePrimaryLunge.tsx",
-            "sha256": "46608538432a33aa48c4c8c52186f0472cd24c7effcede174f6bd65905d96d52"
+            "sha256": "93d73f74c34ec02da0b27d2864aebe543d076d3115e9402f9b59f31ffb00f410"
           },
           {
             "path": "research/runtime/melee-primary-lunge-support.json",
-            "sha256": "18d810df9ef3e5831a4041c50ca30e1de3fb150996680ec1e0e6ab881f6f9703"
+            "sha256": "f45d5084f54af28fec19abaaf0e051de58cb276234ee88155e2b9c2827f2f093"
           },
           {
             "path": "research/runtime/melee-primary-lunge-coverage.json",
-            "sha256": "843106ec717e8c41c1b1aeb22a96c48fbd36a1de934060e4721196c7dcc9ee4c"
+            "sha256": "ee34e18fb3de282e01cfbdd6bfe2c258c32739887be4bc949772ba4f3ac4cab6"
           },
           {
             "path": "src/views/MethodologyPage.tsx",
@@ -2995,13 +2995,13 @@
       "sourceRef": "e2e/melee-primary-lunge.spec.ts",
       "native": {
         "claimContractSha256": "a596e80d0f22b1c7a767a06d6fb361615b6615f7e0a639c23f3ce63040de259b",
-        "author": "Codex pr252_independent_review",
+        "author": "Codex truthseeker_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-02T11:50:39Z",
+        "passedAt": "2026-12-05T14:16:39.299Z",
         "testsPassed": 4,
         "spec": {
           "path": "e2e/melee-primary-lunge.spec.ts",
-          "sha256": "9625f3d7059e2f4a62e982837982ceef1c605200994e5fff777d2427d550d211"
+          "sha256": "ff7892b6b7a6dd5231cac9fca4139dcb8139d3990cca6a6758692adf1e4faa09"
         },
         "testedArtifacts": [
           {
@@ -3010,7 +3010,7 @@
           },
           {
             "path": "src/domain/meleePrimaryLunge.ts",
-            "sha256": "08786c00589ffef8de5379041a3cff0e27486d01718ec1cdd091769de7630306"
+            "sha256": "1a6b33135a435ec41771a64c91e268c68bbca0ea71378f882d2870e6c0010723"
           },
           {
             "path": "research/native/ranged-final-20261101/verification.json",
@@ -3018,15 +3018,15 @@
           },
           {
             "path": "src/views/MeleePrimaryLunge.tsx",
-            "sha256": "46608538432a33aa48c4c8c52186f0472cd24c7effcede174f6bd65905d96d52"
+            "sha256": "93d73f74c34ec02da0b27d2864aebe543d076d3115e9402f9b59f31ffb00f410"
           },
           {
             "path": "research/runtime/melee-primary-lunge-support.json",
-            "sha256": "18d810df9ef3e5831a4041c50ca30e1de3fb150996680ec1e0e6ab881f6f9703"
+            "sha256": "f45d5084f54af28fec19abaaf0e051de58cb276234ee88155e2b9c2827f2f093"
           },
           {
             "path": "research/runtime/melee-primary-lunge-coverage.json",
-            "sha256": "843106ec717e8c41c1b1aeb22a96c48fbd36a1de934060e4721196c7dcc9ee4c"
+            "sha256": "ee34e18fb3de282e01cfbdd6bfe2c258c32739887be4bc949772ba4f3ac4cab6"
           },
           {
             "path": "src/views/MethodologyPage.tsx",
@@ -3065,9 +3065,78 @@
     },
     {
       "targetId": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
-      "status": "not-run",
+      "status": "passed",
       "gameVersion": "1.17.0.0",
-      "sourceRef": null
+      "sourceRef": "e2e/truthseeker-primary-lunge.spec.ts",
+      "native": {
+        "claimContractSha256": "ec3ea2dd081a7b0eb5b8fcdd2fda5ba0867f31e05a8f877e6491ded65dec7a9d",
+        "author": "Codex truthseeker_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-05T14:16:39.299Z",
+        "testsPassed": 4,
+        "spec": {
+          "path": "e2e/truthseeker-primary-lunge.spec.ts",
+          "sha256": "998be6802ec8f3e4dbc5c66d4d8b0d485a25c34c1241f4954d4a95eba65adec8"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/meleePrimaryLunge.ts",
+            "sha256": "56fcf61abd9293d8ac042460776fcc082a38304081b087cfb0ea6a7d13f686f1"
+          },
+          {
+            "path": "src/domain/meleePrimaryLunge.ts",
+            "sha256": "1a6b33135a435ec41771a64c91e268c68bbca0ea71378f882d2870e6c0010723"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          },
+          {
+            "path": "src/views/MeleePrimaryLunge.tsx",
+            "sha256": "93d73f74c34ec02da0b27d2864aebe543d076d3115e9402f9b59f31ffb00f410"
+          },
+          {
+            "path": "research/runtime/melee-primary-lunge-support.json",
+            "sha256": "f45d5084f54af28fec19abaaf0e051de58cb276234ee88155e2b9c2827f2f093"
+          },
+          {
+            "path": "research/runtime/melee-primary-lunge-coverage.json",
+            "sha256": "ee34e18fb3de282e01cfbdd6bfe2c258c32739887be4bc949772ba4f3ac4cab6"
+          },
+          {
+            "path": "src/views/MethodologyPage.tsx",
+            "sha256": "cfe5b153a6699bf99f6938c5e09f4aa09f89cd6a2f6770fceee2a969e19a8fac"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+          },
+          {
+            "path": "src/data/weapons.ts",
+            "sha256": "2b8abcce50df772172f597b73b88debd4bef4fed8960578bb0efc9898071848b"
+          },
+          {
+            "path": "src/data/plainMelee.ts",
+            "sha256": "0d7cd470d2ab170c4a314b7f10f00bc3c0d121d325710875d09bee4252dfc7f0"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/WorkspaceApp.tsx",
+            "sha256": "94e6bf85ca0eb33c7b76fe91e00bebd5d93f1a843fc15211e3afc37574a19429"
+          },
+          {
+            "path": "research/analysis/evidence-coverage-dashboard.json",
+            "sha256": "3a6531c853e6ed95db025cdf2c5622f907a20b38dd9d6feb29a13b7ff8056814"
+          },
+          {
+            "path": "src/screens/DataBrowserPage.tsx",
+            "sha256": "d2a14fc942bcd93ed7634752e00e335d1cf76b54e76a6ade6a6ecf842f69402e"
+          }
+        ]
+      }
     },
     {
       "targetId": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",

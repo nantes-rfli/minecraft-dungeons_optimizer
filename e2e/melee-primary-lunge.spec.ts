@@ -47,8 +47,7 @@ async function expectMagnitude(output: Locator, value: string, bits: string) {
 
 test('Soul Knife and Eternal Knife use their own ordinary primary Lunge scopes', async ({ page }) => {
   const timing = await openCalculator(page)
-  await expect(timing.weapon.getByRole('option')).toHaveCount(2)
-  await expect(timing.weapon.getByRole('option', { name: 'Truthseeker', exact: true })).toHaveCount(0)
+  await expect(timing.weapon.getByRole('option')).toHaveText(['Soul Knife', 'Eternal Knife', 'Truthseeker'])
   await expect(timing.calculator).toContainText('Windows x64 版 1.17.0.0')
   await expect(timing.calculator).toContainText('268種類のビット列')
   await expect(timing.calculator).toContainText(/実際の HP 減少、ソウル獲得量、攻撃周期、DPS は未確認/)
@@ -58,9 +57,11 @@ test('Soul Knife and Eternal Knife use their own ordinary primary Lunge scopes',
   // effective Power factor 7.063381195068359 after single-stack/channel rounding.
   await timing.weapon.selectOption({ label: 'Soul Knife' })
   await expect(timing.siphon).toHaveCount(0)
+  await expect(timing.calculator.getByRole('group', { name: 'Committed I が読む同じ一次対象の有効HP' })).toHaveCount(0)
   await fillExplicitInputs(timing, unityPower)
   await expectMagnitude(timing.result, '-17.8125', 'c18e8000')
   await timing.weapon.selectOption({ label: 'Eternal Knife' })
+  await expect(timing.calculator.getByRole('group', { name: 'Committed I が読む同じ一次対象の有効HP' })).toHaveCount(0)
   for (const confirmation of timing.confirmations) await expect(confirmation).not.toBeChecked()
   await expect(timing.siphon).not.toBeChecked()
   await expect(timing.power).toHaveValue('')

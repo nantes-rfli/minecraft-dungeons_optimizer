@@ -1157,19 +1157,19 @@
       },
       "support-manifest": {
         "path": "research/runtime/melee-primary-lunge-support.json",
-        "sha256": "18d810df9ef3e5831a4041c50ca30e1de3fb150996680ec1e0e6ab881f6f9703"
+        "sha256": "f45d5084f54af28fec19abaaf0e051de58cb276234ee88155e2b9c2827f2f093"
       },
       "explanation": {
         "path": "src/views/MeleePrimaryLunge.tsx",
-        "sha256": "46608538432a33aa48c4c8c52186f0472cd24c7effcede174f6bd65905d96d52"
+        "sha256": "93d73f74c34ec02da0b27d2864aebe543d076d3115e9402f9b59f31ffb00f410"
       },
       "coverage": {
         "path": "research/runtime/melee-primary-lunge-coverage.json",
-        "sha256": "843106ec717e8c41c1b1aeb22a96c48fbd36a1de934060e4721196c7dcc9ee4c"
+        "sha256": "ee34e18fb3de282e01cfbdd6bfe2c258c32739887be4bc949772ba4f3ac4cab6"
       },
       "regression": {
         "path": "e2e/melee-primary-lunge.spec.ts",
-        "sha256": "9625f3d7059e2f4a62e982837982ceef1c605200994e5fff777d2427d550d211"
+        "sha256": "ff7892b6b7a6dd5231cac9fca4139dcb8139d3990cca6a6758692adf1e4faa09"
       }
     },
     "rollback": {
@@ -1188,19 +1188,50 @@
       },
       "support-manifest": {
         "path": "research/runtime/melee-primary-lunge-support.json",
-        "sha256": "18d810df9ef3e5831a4041c50ca30e1de3fb150996680ec1e0e6ab881f6f9703"
+        "sha256": "f45d5084f54af28fec19abaaf0e051de58cb276234ee88155e2b9c2827f2f093"
       },
       "explanation": {
         "path": "src/views/MeleePrimaryLunge.tsx",
-        "sha256": "46608538432a33aa48c4c8c52186f0472cd24c7effcede174f6bd65905d96d52"
+        "sha256": "93d73f74c34ec02da0b27d2864aebe543d076d3115e9402f9b59f31ffb00f410"
       },
       "coverage": {
         "path": "research/runtime/melee-primary-lunge-coverage.json",
-        "sha256": "843106ec717e8c41c1b1aeb22a96c48fbd36a1de934060e4721196c7dcc9ee4c"
+        "sha256": "ee34e18fb3de282e01cfbdd6bfe2c258c32739887be4bc949772ba4f3ac4cab6"
       },
       "regression": {
         "path": "e2e/melee-primary-lunge.spec.ts",
-        "sha256": "9625f3d7059e2f4a62e982837982ceef1c605200994e5fff777d2427d550d211"
+        "sha256": "ff7892b6b7a6dd5231cac9fca4139dcb8139d3990cca6a6758692adf1e4faa09"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the support grant and its bundle together; the Melee catalogue, scores and inventory observation use their existing contract."
+    }
+  },
+  {
+    "targetId": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/40/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/meleePrimaryLunge.ts",
+        "sha256": "56fcf61abd9293d8ac042460776fcc082a38304081b087cfb0ea6a7d13f686f1"
+      },
+      "support-manifest": {
+        "path": "research/runtime/melee-primary-lunge-support.json",
+        "sha256": "f45d5084f54af28fec19abaaf0e051de58cb276234ee88155e2b9c2827f2f093"
+      },
+      "explanation": {
+        "path": "src/views/MeleePrimaryLunge.tsx",
+        "sha256": "93d73f74c34ec02da0b27d2864aebe543d076d3115e9402f9b59f31ffb00f410"
+      },
+      "coverage": {
+        "path": "research/runtime/melee-primary-lunge-coverage.json",
+        "sha256": "ee34e18fb3de282e01cfbdd6bfe2c258c32739887be4bc949772ba4f3ac4cab6"
+      },
+      "regression": {
+        "path": "e2e/truthseeker-primary-lunge.spec.ts",
+        "sha256": "998be6802ec8f3e4dbc5c66d4d8b0d485a25c34c1241f4954d4a95eba65adec8"
       }
     },
     "rollback": {

@@ -297,6 +297,7 @@ function evaluateMeleeLunge(claim: NativeClaim, input: HoldoutInput): ObservedNa
     && contract.output.unit === 'damage' && contract.terminal === MELEE_PRIMARY_LUNGE_TERMINAL,
   `${claim.id}: unknown Melee Lunge consumer or output`)
   const fields = ['internalPowerBits', 'provider', 'attack', 'powerEffect', 'attributes']
+  if (contract.scope.meleeId === 'truthseeker') fields.push('targetHealthBits', 'targetMaxHealthBits')
   assert.deepEqual(contract.inputs.map(({ name }) => name), fields, `${claim.id}: input names or order mismatch`)
   assert(Object.keys(input).every((name) => Object.hasOwn(contract.scope, name) || fields.includes(name)), 'Unrecognized holdout input')
   const request = { ...contract.scope, ...input }

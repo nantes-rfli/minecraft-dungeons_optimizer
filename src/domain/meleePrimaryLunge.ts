@@ -13,6 +13,7 @@ export const MELEE_PRIMARY_LUNGE_TERMINAL = 'melee-signed-custom-magnitude-retur
 export const MELEE_PRIMARY_LUNGE_PROFILES = {
   'soul-knife': { attack: 'ordinary-primary-lunge-no-damage-rewrite', baseDamage: 140 },
   'eternal-knife': { attack: 'ordinary-primary-lunge-siphon-no-proc-no-damage-rewrite', baseDamage: 140 },
+  truthseeker: { attack: 'ordinary-primary-lunge-committed-tier1-same-target', baseDamage: 140 },
 } as const
 
 export const MELEE_PRIMARY_LUNGE_CAPTURES = [
@@ -34,6 +35,8 @@ export interface MeleePrimaryLungeRequest {
   readonly attack?: unknown
   readonly powerEffect?: unknown
   readonly attributes?: unknown
+  readonly targetHealthBits?: unknown
+  readonly targetMaxHealthBits?: unknown
 }
 
 type LungeResult =
@@ -98,7 +101,28 @@ export function calculateMeleePrimaryLungeNative(request: MeleePrimaryLungeReque
     values.TakeDamageMultiplier, values.DamageMultiplier, values.DealDamageMul, values.DifficultyDealDamageMultiplier,
     fromBits(qWord), values.MeleeAttackDamageMultiplier, values.TakeMeleeDamageMultiplier,
   ]
-  let magnitude = F(-values.MeleeAttackDamageIncrease - profile.baseDamage)
+  let hit = -profile.baseDamage
+  if (meleeId === 'truthseeker') {
+    const { targetHealthBits, targetMaxHealthBits } = request
+    if (targetHealthBits === undefined || targetMaxHealthBits === undefined) {
+      return { state: 'unknown', reason: 'missing-committed-target-health' }
+    }
+    if (typeof targetHealthBits !== 'string' || !bitsPattern.test(targetHealthBits)
+      || typeof targetMaxHealthBits !== 'string' || !bitsPattern.test(targetMaxHealthBits)) {
+      return { state: 'unsupported', reason: 'malformed-committed-target-health-word' }
+    }
+    const current = fromBits(targetHealthBits)
+    const maximum = fromBits(targetMaxHealthBits)
+    if (!normalOrZero(current) || !normalOrZero(maximum) || current < 0 || maximum <= 0 || current > maximum) {
+      return { state: 'unsupported', reason: 'committed-target-health-outside-range' }
+    }
+    const healthFraction = F(current / maximum)
+    if (!normalOrZero(healthFraction)) return { state: 'unsupported', reason: 'melee-arithmetic-outside-normal-range' }
+    // A single qualifying Tier I callback rewrites the signed hit before Increase or captures are applied.
+    const factor = F(1 + F(F(1 - healthFraction) * 0.5))
+    hit = F(hit * factor)
+  }
+  let magnitude = F(-values.MeleeAttackDamageIncrease + hit)
   for (const multiplier of multipliers) {
     magnitude = F(magnitude * multiplier)
     if (!normalOrZero(magnitude)) return { state: 'unsupported', reason: 'melee-arithmetic-outside-normal-range' }

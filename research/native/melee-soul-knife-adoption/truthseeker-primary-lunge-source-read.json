@@ -1,0 +1,106 @@
+{
+  "authenticatedPaks": [
+    0,
+    4,
+    5
+  ],
+  "selectedMembers": {
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "offset": 1042886656,
+      "bytes": 391734,
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6",
+      "storedSha1": "0e4104c0b556f3c3cb470e1920de1dbbe2c871c7"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76787712,
+      "bytes": 3605,
+      "sha256": "54a0fd7d7d41b296156a315378191367368f8470d0de91a1cad3f51a1fb3a83f",
+      "storedSha1": "abef0a21a1b219e4c2e054210b65cd88fc589e81"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/Animations/Player_Master_SpiritKnifeUnique1Stab1.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76791367,
+      "bytes": 3046,
+      "sha256": "5284b798271f7d389a24c0d4cc943f09a24661ae9efb7eb80b75b44cf6fc784f",
+      "storedSha1": "2b74a7abd6a48a0cc47ec780c399698d8364a54f"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76795904,
+      "bytes": 4843,
+      "sha256": "4e2c937436fd2e9e31c9e65475b4e3bcbf0cc789be18221ae2efcbafde298b4a",
+      "storedSha1": "6fd7f6be859e9f912af9a71da5f71362b5b4d836"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76800797,
+      "bytes": 3127,
+      "sha256": "5508ba1639d110ededa1958421cb2cc86f9adb8619fd3d1bd485b600ab213ac5",
+      "storedSha1": "e981dde8a699c15ca10379f5e640396fbec4f860"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76804096,
+      "bytes": 4975,
+      "sha256": "2d9b9e4995d88305ca6c9b60f314e93944fbe008fca0a2fce9200b438c08d19a",
+      "storedSha1": "7a6f12b71a54d5dd46d06995310538d0c092fbb4"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "offset": 76809121,
+      "bytes": 1871,
+      "sha256": "50dfaa4ca82e1454cdd9b69123bf8ffdf8a269ae7b01f25c854dd30528ea24cd",
+      "storedSha1": "0a23c0dbb15dee582ac5e58c63d9a4546c53ae5b"
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 3870720,
+      "bytes": 1048,
+      "sha256": "d217e6e58bc954d99f79c014edd570f0a64075abaade0574eb8efd569a2f710b",
+      "storedSha1": "79187fef50982ff457fa4ea343ad6ea72a6f7a01"
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "offset": 3871818,
+      "bytes": 88,
+      "sha256": "38bcd057d0a0022b6a201bee460599e8d221c6f3752c7a245898fd22d0cda6a7",
+      "storedSha1": "9228f0330adb1a67316b578ab2388989ccd380cc"
+    }
+  },
+  "cooked": [
+    {
+      "parent": "BP_SoulKnifeInstance_C",
+      "itemId": "SoulKnife_Unique1",
+      "gearActor": "BP_SoulKnife_Unique1_C",
+      "animation": "Player_Master_SpiritKnifeUnique1Stab1",
+      "name": "Lunge",
+      "type": "EMeleeAttackVariantType::TargetAndSplash",
+      "damage": {
+        "bits": "430c0000",
+        "range": [
+          809,
+          813
+        ]
+      },
+      "splash": {
+        "bits": "3f800000",
+        "range": [
+          928,
+          932
+        ]
+      },
+      "delay": {
+        "bits": "3e19999a",
+        "range": [
+          780,
+          784
+        ]
+      }
+    },
+    {
+      "parent": "Committed"
+    }
+  ]
+}
