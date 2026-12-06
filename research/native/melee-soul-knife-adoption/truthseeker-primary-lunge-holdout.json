@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "meleeId": "truthseeker",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "context": "windows-x64-soul-knife-ordinary-primary-lunge",
+  "frozenAt": "2026-12-05T14:11:40.334Z",
+  "criteria": {
+    "native": "For each accepted ordinary primary Lunge, execute the authenticated primary damage read and original signed writer, one freshly installed Truthseeker Committed I dispatch for the same spec and target, the original SDK Power/stack/channel path, and the Melee custom return at 0x7b04c1. Match exact words from an independent staged binary32 oracle. The accepted-hit provenance and the seven effective captures are explicit conditions.",
+    "guards": "Missing scope/input is Unknown. Malformed words, nonfinite and nonzero subnormal target HP, nonpositive MaxHealth, Health outside its interval, uncatalogued internal Power or unreviewed provider/attack/duplicate routing are Unsupported."
+  },
+  "nativeCases": [
+    {
+      "id": "TS-N01",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "43960000",
+        "targetMaxHealthBits": "43fa0000"
+      },
+      "boundary": "Declared 300/500 regression: neutral captures and reference Power one."
+    },
+    {
+      "id": "TS-N02",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41883543",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3fa00000",
+          "DealDamageMul": "3f200000",
+          "DamageMultiplier": "3fb80000",
+          "TakeDamageMultiplier": "3f840000",
+          "MeleeAttackDamageIncrease": "40cc0000",
+          "MeleeAttackDamageMultiplier": "3f980000",
+          "TakeMeleeDamageMultiplier": "3f480000"
+        },
+        "targetHealthBits": "4546d000",
+        "targetMaxHealthBits": "4546d000"
+      },
+      "boundary": "Full Health with nonneutral effective multipliers and a non-landmark exact Power word."
+    },
+    {
+      "id": "TS-N03",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "42077f44",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f900000",
+          "DealDamageMul": "3fe00000",
+          "DamageMultiplier": "3f200000",
+          "TakeDamageMultiplier": "3f780000",
+          "MeleeAttackDamageIncrease": "41540000",
+          "MeleeAttackDamageMultiplier": "3f880000",
+          "TakeMeleeDamageMultiplier": "3f400000"
+        },
+        "targetHealthBits": "00000000",
+        "targetMaxHealthBits": "44400000"
+      },
+      "boundary": "Zero Health is a mathematical scope endpoint; the game acceptance remains a supplied condition."
+    },
+    {
+      "id": "TS-N04",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "3f800001",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "457fffff",
+        "targetMaxHealthBits": "45800000"
+      },
+      "boundary": "One binary32 word below full Health; the callback factor can round to unity."
+    },
+    {
+      "id": "TS-N05",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "42126b92",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f600000",
+          "DealDamageMul": "3fe80000",
+          "DamageMultiplier": "3f900000",
+          "TakeDamageMultiplier": "3f300000",
+          "MeleeAttackDamageIncrease": "3f480000",
+          "MeleeAttackDamageMultiplier": "3f940000",
+          "TakeMeleeDamageMultiplier": "3f780000"
+        },
+        "targetHealthBits": "422c0000",
+        "targetMaxHealthBits": "439e8000"
+      },
+      "boundary": "Inexact Health ratio and nonneutral effective multipliers; verifies the damage increase follows the rewrite."
+    },
+    {
+      "id": "TS-N06",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "41b7201f",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f8c0000",
+          "DealDamageMul": "3f600000",
+          "DamageMultiplier": "3f900000",
+          "TakeDamageMultiplier": "3f820000",
+          "MeleeAttackDamageIncrease": "3f000000",
+          "MeleeAttackDamageMultiplier": "3fa00000",
+          "TakeMeleeDamageMultiplier": "00000000"
+        },
+        "targetHealthBits": "80000000",
+        "targetMaxHealthBits": "44290000"
+      },
+      "boundary": "Negative zero Health and a positive actual zero take-melee multiplier; preserve the signed output zero."
+    },
+    {
+      "id": "TS-N07",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "input": {
+        "internalPowerBits": "40fcf624",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "00800000",
+        "targetMaxHealthBits": "3f800000"
+      },
+      "boundary": "Smallest positive normal Health, with a normal division intermediate and independent exact Power."
+    }
+  ],
+  "guardCases": [
+    {
+      "id": "TS-G01-missing-health",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unknown",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G02-missing-max",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unknown",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000"
+      }
+    },
+    {
+      "id": "TS-G03-missing-provider",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unknown",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G04-zero-max",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "00000000"
+      }
+    },
+    {
+      "id": "TS-G05-negative-zero-max",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "80000000"
+      }
+    },
+    {
+      "id": "TS-G06-negative-health",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "bf800000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G07-over-max",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41d00000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G08-health-subnormal",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "00000001",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G09-max-subnormal",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "007fffff"
+      }
+    },
+    {
+      "id": "TS-G10-health-infinity",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "7f800000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G11-max-nan",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "7fc00000"
+      }
+    },
+    {
+      "id": "TS-G12-invalid-word",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "not-word",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G13-unreviewed-attack",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier2-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G14-unreviewed-power",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "80000000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G15-other-provider",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "live-unresolved-provider",
+        "attack": "ordinary-primary-lunge-committed-tier1-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    },
+    {
+      "id": "TS-G16-duplicate-fixed-effect",
+      "claim": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "state": "unsupported",
+      "input": {
+        "internalPowerBits": "3f800000",
+        "provider": "sdk-22621-sse2-mxcsr-1f80",
+        "attack": "ordinary-primary-lunge-committed-duplicate-same-target",
+        "powerEffect": "one-qualified-modifier-one-stack-one-channel-base1-custom-defaults",
+        "attributes": {
+          "DifficultyDealDamageMultiplier": "3f800000",
+          "DealDamageMul": "3f800000",
+          "DamageMultiplier": "3f800000",
+          "TakeDamageMultiplier": "3f800000",
+          "MeleeAttackDamageIncrease": "00000000",
+          "MeleeAttackDamageMultiplier": "3f800000",
+          "TakeMeleeDamageMultiplier": "3f800000"
+        },
+        "targetHealthBits": "41880000",
+        "targetMaxHealthBits": "41c80000"
+      }
+    }
+  ]
+}

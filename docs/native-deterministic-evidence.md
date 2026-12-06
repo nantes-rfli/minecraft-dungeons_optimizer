@@ -121,6 +121,8 @@ Soul Knife と Eternal Knife の通常 Lunge が受理された一次対象1体�
 
 明示した符号付きゼロは、終端ビットとともに表示する。入力や経路の確認が欠けていれば Unknown、未収録 Power、別の経路や不正な値は Unsupported。実際の HP 減少、ソウル獲得量、攻撃周期、DPS には別の Evidence が必要。
 
-Truthseeker は固定 Committed I が命中値を同じキーに書き戻すため保留する。通常プレイヤーでの Tier I の取得、対象の有効 Health と MaxHealth、同じ書き込みキーから後段へ渡る値の独立照合が必要。
+Truthseeker は、通常プレイヤーの新規付与で装備自身の固定 Committed I が1件だけ働く通常 Lunge に対応する。効果が読む同じ一次対象の有効 Health と MaxHealth を binary32 で指定する。Health は0からMaxHealthまで、MaxHealth は正の有限 normal。原コードは係数0.5を使って符号付きの基準命中を同じキーへ一度書き戻し、その後に加算と有効倍率を適用する。固定効果が重複する経路は対象外。Optimizer は従来どおり満HPの対象への観測値と時間経過に伴うHPモデルを使う。
 
-[独立 Native 照合](../research/native/melee-soul-knife-adoption/melee-primary-lunge-verification.md) では、2武器の事前固定20件で返却ビットが一致した。適用範囲58件と Native 算術の範囲外4件、参照 Power 268種類を照合した。
+Soul Knife と Eternal Knife の事前固定20件で返却ビットが一致した。適用範囲58件と Native 算術の範囲外4件、参照 Power 268種類を照合した。[2武器の独立 Native 照合](../research/native/melee-soul-knife-adoption/melee-primary-lunge-verification.md)
+
+Truthseeker の事前固定7件は、同じ一次対象の HP、固定効果の書き込み、Health 適用前の返却を照合した。HP 0 は算術境界として扱う。[Truthseeker の独立 Native 実行](../research/native/melee-soul-knife-adoption/truthseeker-primary-lunge-oracle-result.json)

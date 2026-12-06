@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex truthseeker_contract_review",
+  "reviewedAt": "2026-12-06T02:28:02.980Z",
+  "resultSha256": "4d730bef17dc7ff19ce124536ac96d4c64484f4731f227a33cff887921a897ce",
+  "claims": [
+    {
+      "id": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
+      "contractSha256": "ec3ea2dd081a7b0eb5b8fcdd2fda5ba0867f31e05a8f877e6491ded65dec7a9d"
+    }
+  ]
+}

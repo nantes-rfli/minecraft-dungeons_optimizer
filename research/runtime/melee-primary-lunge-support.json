@@ -7,6 +7,7 @@
   "surface": "/model/evidence/details",
   "entries": [
     { "id": "soul-knife", "name": "Soul Knife", "claimId": "melee.soul-knife.ordinary-primary-lunge-custom-magnitude" },
-    { "id": "eternal-knife", "name": "Eternal Knife", "claimId": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude" }
+    { "id": "eternal-knife", "name": "Eternal Knife", "claimId": "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude" },
+    { "id": "truthseeker", "name": "Truthseeker", "claimId": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude" }
   ]
 }

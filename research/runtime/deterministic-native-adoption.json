@@ -5367,7 +5367,7 @@
         "evaluator": [
           {
             "path": "src/domain/meleePrimaryLunge.ts",
-            "sha256": "08786c00589ffef8de5379041a3cff0e27486d01718ec1cdd091769de7630306"
+            "sha256": "1a6b33135a435ec41771a64c91e268c68bbca0ea71378f882d2870e6c0010723"
           },
           {
             "path": "research/native/ranged-final-20261101/verification.json",
@@ -5522,7 +5522,7 @@
         "evaluator": [
           {
             "path": "src/domain/meleePrimaryLunge.ts",
-            "sha256": "08786c00589ffef8de5379041a3cff0e27486d01718ec1cdd091769de7630306"
+            "sha256": "1a6b33135a435ec41771a64c91e268c68bbca0ea71378f882d2870e6c0010723"
           },
           {
             "path": "research/native/ranged-final-20261101/verification.json",
@@ -5576,7 +5576,7 @@
             "name": "attack",
             "format": "string literal",
             "unit": "resolved attack scope",
-            "range": "ordinary-primary-lunge-committed-tier1-same-target. Confirm the selected ordinary Lunge variant index 0, same primary target and accepted hit, no charge, guard, interception, immunity, critical change, secondary/splash target or additional event damage changes."
+            "range": "ordinary-primary-lunge-committed-tier1-same-target. Confirm a normal player with a freshly attached, single fixed Committed Tier I from this Truthseeker. The accepted Lunge variant index 0 uses the same primary target, without charge, guard, interception, immunity, critical change, secondary/splash damage, another damage rewrite, or duplicate Committed attachment."
           },
           {
             "name": "powerEffect",
@@ -5594,13 +5594,13 @@
             "name": "targetHealthBits",
             "format": "binary32 word",
             "unit": "hp",
-            "range": "Confirmed effective Health of the same target at ordinary Tier I Committed."
+            "range": "Confirmed effective Health from the same primary target and read event. Finite normal binary32 or signed zero, 0 ≤ Health ≤ MaxHealth."
           },
           {
             "name": "targetMaxHealthBits",
             "format": "binary32 word",
             "unit": "hp",
-            "range": "Confirmed effective positive finite MaxHealth of the same target and read event."
+            "range": "Confirmed effective MaxHealth from the same primary target and read event. Positive finite normal binary32."
           }
         ],
         "terminal": "melee-signed-custom-magnitude-return",
@@ -5609,20 +5609,20 @@
           "unit": "damage"
         },
         "path": [
-          "Authenticate Truthseeker identity and own Cooked default Lunge row. The accepted row is TargetAndSplash with Damage 140. The shared normal item-to-component path 0x9ef4b3/0xb52c90/0x9f6660 enters the actual 0x1e0 array copy and index selection; 0x9d13d9..0x9d1443 is the active variant copy.",
+          "Authenticate Truthseeker identity and own Cooked default Lunge row TargetAndSplash with Damage 140. Establish the shared item-to-component and active variant selection through the existing source map (0x9ef4b3/0xb52c90/0x9f6660 and 0x9d13d9..0x9d1443). The independent oracle supplies the resolved same target and Cooked index 0 row, then executes the original primary-hit read, signed write and subsequent processing.",
           "Bind the ordinary resolved primary event and same target. At 0x9cd8d7 select row Damage +0x54, skip the original splash multiplication at 0x9cda22/0x9cda25 for the same primary target, and carry the signed value from 0x9cdaa8/0x9cdaac through 0x9befa0/0x9bf0b4 to the actual 0x3ca070 set-by-caller write for key 0x4484498.",
-          "The authenticated fixed Tier I Committed path 0xa6a710 and 0xa5c070 reads and modifies the same primary set-by-caller damage through 0xa6a837/0xa6a846/0xa6a859. Its effective target data and normal Tier callback must be independently closed.",
+          "Truthseeker’s fixed ID 0x15/Tier I passes from the original 0x1729e0 entry and 0xb67390 catalog copy to 0xb45dc0, 0x985630 and 0x9b4100 → 0xa74c20 for a fresh attachment. Require one matching callback from 0x9a0120 → 0x9a6fb5. The real 0xa6a710 → 0xa5c070 path reads effective Health/MaxHealth of the same resolved target with normal-player Tier coefficient 0.5. It reads the signed damage key at 0xa6a841, multiplies at 0xa6a846 and rewrites the same spec/key at 0xa6a859. Duplicate registered callbacks repeat the rewrite and are outside the contract.",
           "Run the verified Melee Power calculation 0x7b02e0/0xb88f20 with the genuine SDK powf, then actual 0x3d2510 and 0x3d30e0 single qualified Power calculation for the MeleeAttackItemPowerFactor descriptor (0x7c4af0).",
           "Select MeleeModDamageCalculation at vtable 0x31b9648, native entry 0x7b0370. Use actual key reader 0x3b5140 and resolved attribute service inputs, including the Melee-specific capture members at +0xe0/+0x108/+0x130/+0x158. Execute the original order and observe signed XMM0 at the native return 0x7b04c1."
         ],
         "branches": [
           "Same source and resolved target for one primary hit. Distinct target or a splash/secondary attack, interception, immunity, blocked/charged or changed event is outside the contract.",
-          "Fixed Committed I rewrites the damage key. Confirm the normal player Tier callback and effective same-target Health/MaxHealth before selecting a supported branch.",
+          "One fixed Tier I Committed callback rewrites the damage key. Confirm fresh, ordinary player Tier dispatch, a single attachment, and effective Health/MaxHealth of the same target. Existing or repeated attachments, other Tiers or owners, and unresolved targets are outside scope.",
           "Confirmed normal/signed zero capture and result values. Out-of-range, subnormal intermediates, overflow, or NaN are rejected. An actual binary32 rounded zero is known."
         ],
         "externalDependencies": [
           "Individually authenticated item, Native release and reference SDK artifacts. The actual loaded Windows CRT in the game process is outside this claim.",
-          "Already resolved event acceptance, target, same spec effect selection, source/target effective attributes and any RNG nonproc outcome are supplied conditions. No inferred damage multiplier or default capture values.",
+          "Already resolved event acceptance, same source and target, same-spec effect selection, one fixed Committed attachment and effective capture words are supplied conditions. No inferred eligible modifier, damage multiplier or default capture value.",
           "Capture descriptors are verified while external capture values are supplied. Successful assertion of this scope stops before Health application and all effects after native return."
         ],
         "sources": [
@@ -5666,25 +5666,53 @@
           "surface": "/model/evidence/details"
         },
         "unknown": [
-          "Missing reviewed scope, precise internal ItemPower, provider, attack or Power effect condition, or any required effective capture.",
+          "Missing reviewed scope, precise internal ItemPower, provider, attack or Power effect condition, either same-target Health/MaxHealth input, or any required effective capture.",
           "Actual health damage, soul generation, complete attack sequence and timing are not resolved from this conditional part."
         ],
         "unsupported": [
-          "Different build, provider, variant, target or effect branch; unverified fixed-effect outcome, malformed word or unsupported exact Power key.",
-          "Nonfinite, negative nonzero or subnormal input captures; nonzero subnormal or nonfinite intermediates/output."
+          "Different build, provider, variant, target, owner, fixed Tier, attachment count or effect branch; malformed word, invalid Health/MaxHealth relation or unsupported exact Power key.",
+          "Nonfinite, negative nonzero or nonzero subnormal captures or Health words, nonpositive MaxHealth or Health greater than MaxHealth. Nonzero subnormal or nonfinite checked intermediates/output are unsupported. An actual binary32 rounded zero is known."
         ]
       },
       "holdoutGroup": "melee.truthseeker.ordinary-primary-lunge-custom-magnitude",
       "decision": {
-        "outcome": "held",
-        "blockers": [
-          "missing-committed-tier1-normal-player-callback-independent-path",
-          "missing-effective-same-target-health-max-health-and-committed-rewrite-holdout"
-        ],
+        "outcome": "accepted",
+        "blockers": [],
         "conflict": "clear",
-        "basis": "Authenticated Truthseeker fixed Tier I Committed reuses and rewrites the primary damage set-by-caller key. The actual normal player Tier dispatch and the same target effective Health/MaxHealth through that write are not yet independently validated."
+        "basis": "Independent original execution validates Truthseeker’s fresh fixed Tier I, one same-target damage-key rewrite and signed primary Lunge return for explicit effective inputs. Actual HP, cadence and scoring remain outside this contract."
       },
-      "evidence": null
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex root",
+        "verifier": "Codex independent_held_review",
+        "frozenAt": "2026-12-05T14:11:40.334Z",
+        "evaluator": [
+          {
+            "path": "src/domain/meleePrimaryLunge.ts",
+            "sha256": "1a6b33135a435ec41771a64c91e268c68bbca0ea71378f882d2870e6c0010723"
+          },
+          {
+            "path": "research/native/ranged-final-20261101/verification.json",
+            "sha256": "47f76e7c6b1e10b7cec4b51cbb8afc086811234d631bc056b4e12e3434cc43b9"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/melee-soul-knife-adoption/truthseeker-primary-lunge-holdout.json",
+          "sha256": "a2587c98f9144d0077cd6df42a192cacd3316f04b91724d8a69d7ef309d0b962"
+        },
+        "oracle": {
+          "path": "research/native/melee-soul-knife-adoption/truthseeker-primary-lunge-oracle.py",
+          "sha256": "595df1178e2b46d1949de2ba2f7162e5fc8570cb2f06948ae4c0baac8f8796fa"
+        },
+        "result": {
+          "path": "research/native/melee-soul-knife-adoption/truthseeker-primary-lunge-oracle-result.json",
+          "sha256": "4d730bef17dc7ff19ce124536ac96d4c64484f4731f227a33cff887921a897ce"
+        },
+        "contractReview": {
+          "path": "research/native/melee-soul-knife-adoption/truthseeker-primary-lunge-contract-review.json",
+          "sha256": "980576ba0e2a73ed2d6af5c314777da8e1fedabc84d9d27f681ef28d2aebd2f6"
+        }
+      }
     },
     {
       "id": "artifact.shadow-shifter.manual-cancel-cooldown-provider-argument",
