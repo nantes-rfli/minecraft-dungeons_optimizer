@@ -1,12 +1,14 @@
 "use client"
 
 import { useRef, useState, type ReactNode } from 'react'
+import { PurposeEvaluationPage } from '../screens/PurposeEvaluationPage'
 import { hrefFor, routeTitle, type AppRoute } from './routes'
 
 const groups: { label: string; items: { route: AppRoute; label: string; icon: string }[] }[] = [
   { label: 'ツール', items: [
     { route: '/inventory', label: '装備', icon: '◇' },
     { route: '/optimize', label: '最適化', icon: '◎' },
+    { route: '/purpose', label: '用途別評価', icon: '↔' },
     { route: '/research', label: '調査クエスト', icon: '⌁' },
   ] },
   { label: '情報', items: [
@@ -48,6 +50,7 @@ export function AppShell({ route, children }: { route: AppRoute; children: React
     <div className="app-body">
       <header className="topbar"><p>{routeTitle(route)}</p><span>Minecraft Dungeons · 1.17.0.0</span></header>
       {children}
+      {route === '/purpose' && <PurposeEvaluationPage />}
     </div>
   </div>
 }

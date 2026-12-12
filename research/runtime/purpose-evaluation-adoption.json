@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "decisions": [
+    {
+      "claimId": "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+      "metricId": "ordinary-arrow-budget",
+      "outcome": "accepted",
+      "consumerRevision": "ordinary-arrow-budget/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458",
+      "nativeResultSha256": "4334559f888af42d96e509e6a16b5613a298eceb830271aabed47aaeecee3beb",
+      "review": {
+        "path": "research/runtime/arrow-budget-purpose-contract-review.json",
+        "sha256": "caa553b6d55d3dc31e123343f29238bb138c1fad84a7a6cbf5a0621dc13b4ed6"
+      }
+    },
+    {
+      "claimId": "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+      "metricId": "ordinary-arrow-budget",
+      "outcome": "accepted",
+      "consumerRevision": "ordinary-arrow-budget/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd",
+      "nativeResultSha256": "51e456cb152e105c0c4ddd14ceb450e2648cf041018aaddde235a02643adf1cc",
+      "review": {
+        "path": "research/runtime/arrow-budget-purpose-contract-review.json",
+        "sha256": "caa553b6d55d3dc31e123343f29238bb138c1fad84a7a6cbf5a0621dc13b4ed6"
+      }
+    },
+    {
+      "claimId": "armor.archer-s-armor.ordinary-arrow-pickup-bonus",
+      "metricId": "ordinary-arrow-budget",
+      "outcome": "accepted",
+      "consumerRevision": "ordinary-arrow-budget/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b",
+      "nativeResultSha256": "59d9b3e682c37eb2eaf513aabcf248b0ea1c8f9501642d18f15fd90466bab8b3",
+      "review": {
+        "path": "research/runtime/arrow-budget-purpose-contract-review.json",
+        "sha256": "caa553b6d55d3dc31e123343f29238bb138c1fad84a7a6cbf5a0621dc13b4ed6"
+      }
+    }
+  ]
+}

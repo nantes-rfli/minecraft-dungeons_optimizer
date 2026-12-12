@@ -7,6 +7,7 @@ import regressionArtifact from '../research/runtime/runtime-promotion-regression
 import bundleArtifact from '../research/runtime/runtime-promotion-bundles.json' with { type: 'json' }
 import { buildRuntimePromotionManifest, collectRuntimePromotionErrors, collectRuntimePromotionRegressionSourceErrors, PROMOTION_ARTIFACT_KINDS, type PromotionBundle, type PromotionRegressionResult, type RuntimePromotionRegressionArtifact } from '../src/research/runtimePromotion.ts'
 import { loadNativeAdoptions, readPromotionPin } from './runtime-native-promotion.ts'
+import { requirePurposeEvaluationPromotions } from './purpose-evaluation-promotion.ts'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const manifestArtifactPath = 'research/runtime/runtime-promotion-manifest.json'
@@ -56,6 +57,7 @@ An already-Limited calculation may be reused for another source-backed equipment
 }
 
 const manifest = buildCurrentRuntimePromotionManifest()
+const purposeGrants = requirePurposeEvaluationPromotions()
 const manifestText = `${JSON.stringify(manifest, null, 2)}\n`
 const reportText = report(manifest)
 const outputs = new Map([
@@ -70,3 +72,4 @@ for (const promotion of manifest.promotions) for (const kind of PROMOTION_ARTIFA
 if (process.argv.includes('--write')) for (const [file, contents] of outputs) fs.writeFileSync(path.join(root, file), contents)
 for (const [file, contents] of outputs) assert.equal(fs.readFileSync(path.join(root, file), 'utf8'), contents, `${file} drift; run generate:runtime-promotion`)
 console.log(`Runtime promotion audit passed: candidates ${manifest.summary.candidates}, eligible ${manifest.summary.eligible}, promoted ${manifest.summary.promoted}; atomic artifacts ${PROMOTION_ARTIFACT_KINDS.length}.`)
+console.log(`Purpose evaluation audit passed: ${purposeGrants} consumer grants.`)
