@@ -112,6 +112,90 @@
         "path": "research/runtime/arrow-inventory-purpose-contract-review.json",
         "sha256": "49f7eac1e18ed76fa8e183da4d0af8acbe41e9f04240d0a863e18f47fa86f7ba"
       }
+    },
+    {
+      "claimId": "artifact.gong-of-weakening.custom-duration",
+      "metricId": "artifact-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "reviewer": "Codex artifact_scope_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "08ffdd1327636ec440081d9d67375a7cc7a2191a1f9d5e59abda0c2d200342bf",
+      "nativeResultSha256": "6a0b0f49bcf49d3c3e257a49ab1ffe46352fbf220e0bd67dc2302b612afb3cb4",
+      "review": {
+        "path": "research/runtime/artifact-purpose-timing-contract-review.json",
+        "sha256": "b7ff68b223e27f11df6d22a29eeff6453c900b35f122a66b811a0428a856350f"
+      }
+    },
+    {
+      "claimId": "artifact.gong-of-weakening.ordinary-cooldown-getter",
+      "metricId": "artifact-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "reviewer": "Codex artifact_scope_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "24531a4fede8852785c1ac8aa97f2d1bf7930733629a06edff9f804d9ea453da",
+      "nativeResultSha256": "21b7a0b458072f8e15d2730e51485457d2b5cf514e8a8c6b4fd91a23567f66b5",
+      "review": {
+        "path": "research/runtime/artifact-purpose-timing-contract-review.json",
+        "sha256": "b7ff68b223e27f11df6d22a29eeff6453c900b35f122a66b811a0428a856350f"
+      }
+    },
+    {
+      "claimId": "artifact.shadow-shifter.custom-duration",
+      "metricId": "artifact-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "reviewer": "Codex artifact_scope_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "7de05fd825f6375e84495409248b72d7e09f264a541f56c639f1633e719ca4e1",
+      "nativeResultSha256": "0be9e933c71408c289a4a75abb0fa371637c9795aaf04f1f63f5ff14d8e45544",
+      "review": {
+        "path": "research/runtime/artifact-purpose-timing-contract-review.json",
+        "sha256": "b7ff68b223e27f11df6d22a29eeff6453c900b35f122a66b811a0428a856350f"
+      }
+    },
+    {
+      "claimId": "artifact.shadow-shifter.initial-cooldown-candidate",
+      "metricId": "artifact-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "reviewer": "Codex artifact_scope_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "2eceeb181aa7e58dee5d907de51b18ad1686d6b745cde665c73f76b84994a1d0",
+      "nativeResultSha256": "e78bf3d2089896d22f988b925061b0002b8f3e5ff72d7ec1266270f16412e6f9",
+      "review": {
+        "path": "research/runtime/artifact-purpose-timing-contract-review.json",
+        "sha256": "b7ff68b223e27f11df6d22a29eeff6453c900b35f122a66b811a0428a856350f"
+      }
+    },
+    {
+      "claimId": "artifact.totem-of-shielding.shield-actor-timer-input",
+      "metricId": "artifact-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "reviewer": "Codex artifact_scope_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "5e8f7fde8239e8fb5b65799f0210339e7773ba46e34c927b7b77fe6130412203",
+      "nativeResultSha256": "aa6ca918f916c6b14e36fd3dc90325b4db5f695e4da187d72aa23e6c421632cc",
+      "review": {
+        "path": "research/runtime/artifact-purpose-timing-contract-review.json",
+        "sha256": "b7ff68b223e27f11df6d22a29eeff6453c900b35f122a66b811a0428a856350f"
+      }
+    },
+    {
+      "claimId": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+      "metricId": "artifact-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "reviewer": "Codex artifact_scope_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "303aaa05570df6035797f0a9d941991f88e4f3b04ce8aede1ff63b2a6d3c8674",
+      "nativeResultSha256": "90b3e64b076118a97091a3c425a97d19867fd18da9b9cebb19c44b8227f0d9f3",
+      "review": {
+        "path": "research/runtime/artifact-purpose-timing-contract-review.json",
+        "sha256": "b7ff68b223e27f11df6d22a29eeff6453c900b35f122a66b811a0428a856350f"
+      }
     }
   ]
 }

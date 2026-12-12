@@ -7,6 +7,8 @@ import bootsSupport from '../research/runtime/boots-purpose-support.json' with {
 import bootsCoverage from '../research/runtime/boots-purpose-coverage.json' with { type: 'json' }
 import inventorySupport from '../research/runtime/arrow-inventory-purpose-support.json' with { type: 'json' }
 import inventoryCoverage from '../research/runtime/arrow-inventory-purpose-coverage.json' with { type: 'json' }
+import artifactSupport from '../research/runtime/artifact-purpose-timing-support.json' with { type: 'json' }
+import artifactCoverage from '../research/runtime/artifact-purpose-timing-coverage.json' with { type: 'json' }
 import native from '../research/runtime/deterministic-native-adoption.json' with { type: 'json' }
 import {
   ARROW_BUDGET_CANDIDATES, ARROW_BUDGET_GRANTS, ARROW_BUDGET_METRIC, ARROW_BUDGET_REVISION,
@@ -18,6 +20,10 @@ import {
 import {
   ARROW_INVENTORY_FIXED_REVISION, ARROW_INVENTORY_GRANTS, ARROW_INVENTORY_METRIC, ARROW_INVENTORY_REVISION, ARROW_INVENTORY_SURFACE, type ArrowInventoryGrant,
 } from '../src/core/purpose/arrowInventory.ts'
+import {
+  ARTIFACT_PURPOSE_GRANTS, ARTIFACT_PURPOSE_METRIC, ARTIFACT_PURPOSE_PROFILES, ARTIFACT_PURPOSE_REVISION, ARTIFACT_PURPOSE_SURFACE, type ArtifactPurposeGrant,
+} from '../src/core/purpose/artifactTiming.ts'
+import { ADDITIONAL_ARTIFACT_TIMING_SCOPE } from '../src/domain/additionalArtifactNativeTiming.ts'
 import { BOOTS_TIMING_SCOPE } from '../src/domain/bootsNativeTiming.ts'
 import { ARMOR_ARROW_PICKUP_SCOPE } from '../src/domain/armorArrowPickup.ts'
 import { nativeContractSha256, type NativeClaim, type NativeContractReview } from '../src/research/deterministicNativeAdoption.ts'
@@ -44,7 +50,14 @@ const inventoryPaths = {
   coverage: 'research/runtime/arrow-inventory-purpose-coverage.json',
 } as const
 
-type PurposeGrant = ArrowBudgetGrant | BootsPurposeGrant | ArrowInventoryGrant
+const artifactPaths = {
+  runtime: 'src/core/purpose/artifactTiming.ts',
+  'support-manifest': 'research/runtime/artifact-purpose-timing-support.json',
+  explanation: 'docs/artifact-purpose-timing.md',
+  coverage: 'research/runtime/artifact-purpose-timing-coverage.json',
+} as const
+
+type PurposeGrant = ArrowBudgetGrant | BootsPurposeGrant | ArrowInventoryGrant | ArtifactPurposeGrant
 
 interface PurposeProduct {
   readonly metricId: string
@@ -52,7 +65,7 @@ interface PurposeProduct {
   readonly surface: '/purpose' | '/purpose/armor'
   readonly support: { readonly schemaVersion: number; readonly grants: readonly unknown[] }
   readonly grants: readonly PurposeGrant[]
-  readonly coverage: typeof coverage | typeof bootsCoverage | typeof inventoryCoverage
+  readonly coverage: typeof coverage | typeof bootsCoverage | typeof inventoryCoverage | typeof artifactCoverage
   readonly paths: Readonly<Record<Exclude<PromotionArtifactKind, 'regression'>, string>>
   readonly testedFiles: readonly string[]
 }
@@ -71,6 +84,10 @@ const products: readonly PurposeProduct[] = [{
   support: inventorySupport, grants: ARROW_INVENTORY_GRANTS, coverage: inventoryCoverage, paths: inventoryPaths,
   testedFiles: [...testedPurposeShell, arrowPaths.runtime, arrowPaths['support-manifest'], 'src/screens/ArrowBudgetInventoryPage.tsx',
     'src/components/InventoryReadinessPanel.tsx', 'src/inventory/storage.ts', 'src/inventory/gridPresentation.ts'],
+}, {
+  metricId: ARTIFACT_PURPOSE_METRIC, revision: ARTIFACT_PURPOSE_REVISION, surface: ARTIFACT_PURPOSE_SURFACE,
+  support: artifactSupport, grants: ARTIFACT_PURPOSE_GRANTS, coverage: artifactCoverage, paths: artifactPaths,
+  testedFiles: [...testedPurposeShell, 'src/screens/ArtifactPurposeTiming.tsx', 'src/views/nativeTimingPresentation.ts'],
 }]
 
 interface PurposeDecision {
@@ -94,6 +111,7 @@ interface PurposeBundle {
   readonly rollback: { readonly strategy: 'revert-commit'; readonly note: string }
   readonly regression: {
     readonly author: string
+    readonly runner?: string
     readonly harness: 'playwright-chromium'
     readonly passedAt: string
     readonly testsPassed: number
@@ -105,12 +123,19 @@ const idSet = (ids: readonly string[]) => [...new Set(ids)].sort()
 
 function matchesNativeScope(grant: PurposeGrant, claim: NativeClaim) {
   const contract = claim.contract
-  if (grant.metricId !== BOOTS_PURPOSE_ID) {
+  if (grant.metricId === ARROW_BUDGET_METRIC || grant.metricId === ARROW_INVENTORY_METRIC) {
     return ARROW_BUDGET_CANDIDATES.includes(grant.armorId) && contract.scope.armorId === grant.armorId
       && contract.scope.context === ARMOR_ARROW_PICKUP_SCOPE.context
       && Object.entries(ARROW_BUDGET_SCOPE).every(([key, value]) => contract.scope[key as keyof typeof ARROW_BUDGET_SCOPE] === value)
       && contract.terminal === ARROW_BUDGET_TERMINAL && contract.output.unit === 'arrows'
       && contract.output.format === 'int32' && contract.inputs.some((input) => input.name === 'afterBaseBeforeBonus')
+  }
+  if (grant.metricId === ARTIFACT_PURPOSE_METRIC) {
+    const parts = Object.values(ARTIFACT_PURPOSE_PROFILES[grant.artifactId])
+    return parts.some((part) => part.output === grant.output && part.terminal === contract.terminal)
+      && Object.entries(ADDITIONAL_ARTIFACT_TIMING_SCOPE).every(([key, value]) => contract.scope[key as keyof typeof ADDITIONAL_ARTIFACT_TIMING_SCOPE] === value)
+      && contract.scope.artifactId === grant.artifactId && contract.consumer.resultKey === grant.output
+      && contract.output.unit === 'seconds' && contract.output.format === 'binary32'
   }
   return Object.entries(BOOTS_TIMING_SCOPE).every(([key, value]) => contract.scope[key as keyof typeof BOOTS_TIMING_SCOPE] === value)
     && contract.terminal === BOOTS_PURPOSE_TERMINALS[grant.output] && contract.consumer.resultKey === grant.output
@@ -173,8 +198,8 @@ function requirePurposeProduct(
   const { metricId, revision, surface, coverage, grants, paths } = purpose
   assert(purpose.support.schemaVersion === 1 && coverage.schemaVersion === 1,
     'Unknown purpose promotion schema')
-  const resultIds = grants.map((grant) => grant.metricId === BOOTS_PURPOSE_ID ? grant.output : grant.armorId)
-  const equipment = [...new Set(grants.map((grant) => grant.metricId === BOOTS_PURPOSE_ID ? grant.artifactId : grant.armorId))]
+  const resultIds = grants.map((grant) => 'armorId' in grant ? grant.armorId : `${grant.artifactId}:${grant.output}`)
+  const equipment = [...new Set(grants.map((grant) => 'armorId' in grant ? grant.armorId : grant.artifactId))]
   assert(grants.length === purpose.support.grants.length && idSet(resultIds).length === grants.length,
     'Unknown, stale, or duplicate purpose grants')
   const ids = grants.map(({ claimId }) => claimId)
@@ -220,8 +245,10 @@ function requirePurposeProduct(
     assert(evidence.evaluator.every((nativePin) => regression.testedArtifacts.some((pin) =>
       pin.path === nativePin.path && pin.sha256 === nativePin.sha256)), `${grant.claimId}: Product regression did not pin the Native evaluator`)
     const nativeReview = JSON.parse(readPromotionPin(evidence.contractReview).toString()) as NativeContractReview
-    assert(![decision.reviewer, decision.implementer, evidence.implementer, evidence.verifier, nativeReview.verifier].includes(regression.author),
-      `${grant.claimId}: Product regression authorship is not independent`)
+    const evidenceActors = [decision.reviewer, decision.implementer, evidence.implementer, evidence.verifier, nativeReview.verifier]
+    assert(!evidenceActors.includes(regression.author), `${grant.claimId}: Product regression authorship is not independent`)
+    assert(regression.runner === undefined || (regression.runner.trim() && !evidenceActors.includes(regression.runner)),
+      `${grant.claimId}: Product regression runner is not independent`)
     for (const research of [evidence.oracle, evidence.holdout, evidence.result, evidence.contractReview, ...evidence.evaluator, decision.review]) {
       assert(bundle.artifacts.regression.path !== research.path && bundle.artifacts.regression.sha256 !== research.sha256,
         `${grant.claimId}: Product regression reuses Research Evidence`)
