@@ -5,6 +5,8 @@ import support from '../research/runtime/purpose-evaluation-support.json' with {
 import coverage from '../research/runtime/arrow-budget-purpose-coverage.json' with { type: 'json' }
 import bootsSupport from '../research/runtime/boots-purpose-support.json' with { type: 'json' }
 import bootsCoverage from '../research/runtime/boots-purpose-coverage.json' with { type: 'json' }
+import inventorySupport from '../research/runtime/arrow-inventory-purpose-support.json' with { type: 'json' }
+import inventoryCoverage from '../research/runtime/arrow-inventory-purpose-coverage.json' with { type: 'json' }
 import native from '../research/runtime/deterministic-native-adoption.json' with { type: 'json' }
 import {
   ARROW_BUDGET_CANDIDATES, ARROW_BUDGET_GRANTS, ARROW_BUDGET_METRIC, ARROW_BUDGET_REVISION,
@@ -13,6 +15,9 @@ import {
 import {
   BOOTS_PURPOSE_GRANTS, BOOTS_PURPOSE_ID, BOOTS_PURPOSE_REVISION, BOOTS_PURPOSE_SURFACE, BOOTS_PURPOSE_TERMINALS, type BootsPurposeGrant,
 } from '../src/core/purpose/bootsTiming.ts'
+import {
+  ARROW_INVENTORY_FIXED_REVISION, ARROW_INVENTORY_GRANTS, ARROW_INVENTORY_METRIC, ARROW_INVENTORY_REVISION, ARROW_INVENTORY_SURFACE, type ArrowInventoryGrant,
+} from '../src/core/purpose/arrowInventory.ts'
 import { BOOTS_TIMING_SCOPE } from '../src/domain/bootsNativeTiming.ts'
 import { ARMOR_ARROW_PICKUP_SCOPE } from '../src/domain/armorArrowPickup.ts'
 import { nativeContractSha256, type NativeClaim, type NativeContractReview } from '../src/research/deterministicNativeAdoption.ts'
@@ -32,15 +37,22 @@ const bootsPaths = {
   coverage: 'research/runtime/boots-purpose-coverage.json',
 } as const
 
-type PurposeGrant = ArrowBudgetGrant | BootsPurposeGrant
+const inventoryPaths = {
+  runtime: 'src/core/purpose/arrowInventory.ts',
+  'support-manifest': 'research/runtime/arrow-inventory-purpose-support.json',
+  explanation: 'docs/arrow-inventory-purpose.md',
+  coverage: 'research/runtime/arrow-inventory-purpose-coverage.json',
+} as const
+
+type PurposeGrant = ArrowBudgetGrant | BootsPurposeGrant | ArrowInventoryGrant
 
 interface PurposeProduct {
   readonly metricId: string
   readonly revision: string
-  readonly surface: '/purpose'
+  readonly surface: '/purpose' | '/purpose/armor'
   readonly support: { readonly schemaVersion: number; readonly grants: readonly unknown[] }
   readonly grants: readonly PurposeGrant[]
-  readonly coverage: typeof coverage | typeof bootsCoverage
+  readonly coverage: typeof coverage | typeof bootsCoverage | typeof inventoryCoverage
   readonly paths: Readonly<Record<Exclude<PromotionArtifactKind, 'regression'>, string>>
   readonly testedFiles: readonly string[]
 }
@@ -54,6 +66,11 @@ const products: readonly PurposeProduct[] = [{
   metricId: BOOTS_PURPOSE_ID, revision: BOOTS_PURPOSE_REVISION, surface: BOOTS_PURPOSE_SURFACE,
   support: bootsSupport, grants: BOOTS_PURPOSE_GRANTS, coverage: bootsCoverage, paths: bootsPaths,
   testedFiles: [...testedPurposeShell, 'src/screens/BootsPurposeTiming.tsx', 'src/views/nativeTimingPresentation.ts'],
+}, {
+  metricId: ARROW_INVENTORY_METRIC, revision: ARROW_INVENTORY_REVISION, surface: ARROW_INVENTORY_SURFACE,
+  support: inventorySupport, grants: ARROW_INVENTORY_GRANTS, coverage: inventoryCoverage, paths: inventoryPaths,
+  testedFiles: [...testedPurposeShell, arrowPaths.runtime, arrowPaths['support-manifest'], 'src/screens/ArrowBudgetInventoryPage.tsx',
+    'src/components/InventoryReadinessPanel.tsx', 'src/inventory/storage.ts', 'src/inventory/gridPresentation.ts'],
 }]
 
 interface PurposeDecision {
@@ -88,7 +105,7 @@ const idSet = (ids: readonly string[]) => [...new Set(ids)].sort()
 
 function matchesNativeScope(grant: PurposeGrant, claim: NativeClaim) {
   const contract = claim.contract
-  if (grant.metricId === ARROW_BUDGET_METRIC) {
+  if (grant.metricId !== BOOTS_PURPOSE_ID) {
     return ARROW_BUDGET_CANDIDATES.includes(grant.armorId) && contract.scope.armorId === grant.armorId
       && contract.scope.context === ARMOR_ARROW_PICKUP_SCOPE.context
       && Object.entries(ARROW_BUDGET_SCOPE).every(([key, value]) => contract.scope[key as keyof typeof ARROW_BUDGET_SCOPE] === value)
@@ -105,6 +122,10 @@ function requireReviewedGrant(grant: PurposeGrant, decision: PurposeDecision, pr
   const claim = claims[nativeIndex]
   assert(claim?.evidence && claim.decision.outcome === 'accepted' && claim.decision.blockers.length === 0,
     `${grant.claimId}: purpose grant requires an accepted Native claim`)
+  if (grant.metricId === ARROW_INVENTORY_METRIC) {
+    assert(ARROW_BUDGET_GRANTS.some((fixed) => fixed.armorId === grant.armorId && fixed.claimId === grant.claimId
+      && fixed.nativeContractSha256 === grant.nativeContractSha256 && fixed.consumerRevision === ARROW_INVENTORY_FIXED_REVISION), `${grant.claimId}: inventory purpose requires the matching fixed purpose grant`)
+  }
   assert(matchesNativeScope(grant, claim) && grant.claimEvidence === `${nativeRegistryPath}#/claims/${nativeIndex}`,
     `${grant.claimId}: incompatible Native claim scope`)
   assert(decision.metricId === grant.metricId && decision.claimId === grant.claimId && decision.outcome === 'accepted'
@@ -126,6 +147,7 @@ function requireReviewedGrant(grant: PurposeGrant, decision: PurposeDecision, pr
     readonly acceptedClaims: Readonly<Record<string, { readonly nativeContractSha256: string; readonly nativeResultSha256: string }>>
     readonly reviewedRuntime: PromotionArtifact
     readonly reviewedExplanation: PromotionArtifact
+    readonly fixedPurposeDependency?: { readonly consumerRevision: string; readonly runtime: PromotionArtifact }
   }
   assert(review.schemaVersion === 1 && review.outcome === 'accepted'
     && review.reviewer === decision.reviewer && review.consumerRevision === grant.consumerRevision
@@ -136,6 +158,12 @@ function requireReviewedGrant(grant: PurposeGrant, decision: PurposeDecision, pr
   `${grant.claimId}: purpose review record differs from the accepted scope`)
   readPromotionPin(review.reviewedRuntime)
   readPromotionPin(review.reviewedExplanation)
+  if (grant.metricId === ARROW_INVENTORY_METRIC) {
+    const fixed = review.fixedPurposeDependency
+    assert(fixed?.consumerRevision === ARROW_INVENTORY_FIXED_REVISION && fixed.runtime.path === arrowPaths.runtime,
+      `${grant.claimId}: range review must pin the approved fixed budget revision`)
+    readPromotionPin(fixed.runtime)
+  }
   return claim.evidence
 }
 
@@ -145,8 +173,8 @@ function requirePurposeProduct(
   const { metricId, revision, surface, coverage, grants, paths } = purpose
   assert(purpose.support.schemaVersion === 1 && coverage.schemaVersion === 1,
     'Unknown purpose promotion schema')
-  const resultIds = grants.map((grant) => grant.metricId === ARROW_BUDGET_METRIC ? grant.armorId : grant.output)
-  const equipment = [...new Set(grants.map((grant) => grant.metricId === ARROW_BUDGET_METRIC ? grant.armorId : grant.artifactId))]
+  const resultIds = grants.map((grant) => grant.metricId === BOOTS_PURPOSE_ID ? grant.output : grant.armorId)
+  const equipment = [...new Set(grants.map((grant) => grant.metricId === BOOTS_PURPOSE_ID ? grant.artifactId : grant.armorId))]
   assert(grants.length === purpose.support.grants.length && idSet(resultIds).length === grants.length,
     'Unknown, stale, or duplicate purpose grants')
   const ids = grants.map(({ claimId }) => claimId)

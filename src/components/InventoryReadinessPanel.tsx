@@ -38,7 +38,7 @@ export function InventoryReadinessPanel({ inventory, scenario, onEdit, onOpenSce
           return <li key={entry.instanceId}>
             <strong>{item?.catalog.name.ja ?? entry.instanceId} · {READINESS_LABELS[entry.status]}</strong>
             <small>{entry.instanceId}{item ? ` · Power ${item.powerLevel}` : ''}</small>
-            {entry.status === 'evaluated' ? <p>この個体を含む構成を評価できました。最適化・用途別評価でスコアと構成を比較できます。</p> : <ul>{entry.issues.map((issue, index) => <li key={index}>
+            {entry.status === 'evaluated' ? <p>この個体を含む構成を評価できました。最適化でスコアと構成を比較できます。</p> : <ul>{entry.issues.map((issue, index) => <li key={index}>
               <p>{READINESS_LABELS[issue.kind]}: {issue.message}</p>
               {issue.fields && <p>入力する項目: {issue.fields.join(' / ')}</p>}
             </li>)}</ul>}
@@ -48,6 +48,7 @@ export function InventoryReadinessPanel({ inventory, scenario, onEdit, onOpenSce
         })}</ul>
       </details>
     </>}
+    <p><a href="#/purpose/armor">所持防具の矢予算を比較</a></p>
     <a href="#/optimize">最適化・装備比較へ進む</a>
   </section>
 }

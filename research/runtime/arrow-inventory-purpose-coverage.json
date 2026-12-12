@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "metricId": "ordinary-arrow-inventory-plan",
+  "surface": "/purpose/armor",
+  "equipment": [
+    "hunter-s-armor",
+    "guard-s-armor",
+    "archer-s-armor"
+  ],
+  "optimizerEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

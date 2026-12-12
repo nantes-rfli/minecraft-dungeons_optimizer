@@ -1,6 +1,7 @@
 "use client"
 
 import { useRef, useState, type ReactNode } from 'react'
+import { ArrowBudgetInventoryPage } from '../screens/ArrowBudgetInventoryPage'
 import { PurposeEvaluationPage } from '../screens/PurposeEvaluationPage'
 import { hrefFor, routeTitle, type AppRoute } from './routes'
 
@@ -51,6 +52,7 @@ export function AppShell({ route, children }: { route: AppRoute; children: React
       <header className="topbar"><p>{routeTitle(route)}</p><span>Minecraft Dungeons · 1.17.0.0</span></header>
       {children}
       {route === '/purpose' && <PurposeEvaluationPage />}
+      {route === '/purpose/armor' && <ArrowBudgetInventoryPage />}
     </div>
   </div>
 }
