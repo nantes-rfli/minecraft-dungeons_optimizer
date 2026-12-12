@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "metricId": "boots-nominal-timing",
+  "surface": "/purpose",
+  "equipment": [
+    "boots-of-swiftness"
+  ],
+  "optimizerEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

@@ -6,7 +6,7 @@ export type MetricResult<Detail extends object = Record<never, never>> =
   | { readonly state: 'unknown' | 'unsupported'; readonly reasons: readonly string[] }
 
 export interface ProofRef {
-  readonly method: 'exact-integer'
+  readonly method: 'exact-integer' | 'native-binary32'
   readonly formula: string
   readonly consumerRevision: string
   readonly claimId: string
@@ -16,9 +16,10 @@ export interface ProofRef {
 export interface BoundInput {
   readonly id: string
   readonly terminal: string
-  readonly unit: 'arrows' | 'shots' | 'predicate'
+  readonly unit: 'arrows' | 'shots' | 'predicate' | 'seconds' | 'binary32' | 'multiplier'
   readonly role: 'user-assumption' | 'authenticated-fact' | 'observation'
-  readonly value: number | boolean | undefined
+  readonly value: number | boolean | string | undefined
+  readonly binary32Bits?: string
 }
 
 export interface PurposeScope {

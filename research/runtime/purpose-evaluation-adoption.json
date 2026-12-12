@@ -42,6 +42,34 @@
         "path": "research/runtime/arrow-budget-purpose-contract-review.json",
         "sha256": "caa553b6d55d3dc31e123343f29238bb138c1fad84a7a6cbf5a0621dc13b4ed6"
       }
+    },
+    {
+      "claimId": "artifact.boots-of-swiftness.custom-duration",
+      "metricId": "boots-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "boots-nominal-timing/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29",
+      "nativeResultSha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1",
+      "review": {
+        "path": "research/runtime/boots-purpose-contract-review.json",
+        "sha256": "88d2488f571d8b188362ce9649fe2c43c226b7d70685c66e1d1de71f711ae7d1"
+      }
+    },
+    {
+      "claimId": "artifact.boots-of-swiftness.cooldown-getter",
+      "metricId": "boots-nominal-timing",
+      "outcome": "accepted",
+      "consumerRevision": "boots-nominal-timing/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28",
+      "nativeResultSha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1",
+      "review": {
+        "path": "research/runtime/boots-purpose-contract-review.json",
+        "sha256": "88d2488f571d8b188362ce9649fe2c43c226b7d70685c66e1d1de71f711ae7d1"
+      }
     }
   ]
 }

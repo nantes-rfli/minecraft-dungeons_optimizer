@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "Codex purpose_r3_review",
+  "reviewedAt": "2026-12-12T03:59:31.489Z",
+  "baseline": "1e55f0e6b56bc379c1790dd3a55a07b49533ef31",
+  "metricId": "boots-nominal-timing",
+  "surface": "/purpose",
+  "consumerRevision": "boots-nominal-timing/v1",
+  "outcome": "accepted",
+  "acceptedClaims": {
+    "artifact.boots-of-swiftness.custom-duration": {
+      "nativeContractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29",
+      "nativeResultSha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/0",
+      "terminal": "status-duration-mod-calculation-return",
+      "authenticatedBuild": {
+        "path": "research/native/boots-timing-adoption/authenticated-build.json",
+        "sha256": "aa867a0a71de4ba9344fa7ac7031925fbeeef1b647a622a93f1c3ffb79beed78"
+      },
+      "holdout": {
+        "path": "research/native/boots-timing-adoption/boots-native-holdout.json",
+        "sha256": "58efc9665c9f3e4b2adf9474a147cbe52f5659a5cb7fccf0eebb0ac951caa5fb"
+      },
+      "oracle": {
+        "path": "research/native/boots-timing-adoption/boots-native-oracle.py",
+        "sha256": "bff3c36d8a36173f66bc4d60d2909ac4c3d812ef94598d5c7ca27e7f93d8bb25"
+      },
+      "originalResult": {
+        "path": "research/native/boots-timing-adoption/boots-native-oracle-result.json",
+        "sha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1"
+      },
+      "originalContractReview": {
+        "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
+        "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T03:57:05Z",
+        "completedAt": "2026-12-12T03:57:09Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 13,
+        "matchingDomainEvaluatorGuards": 12
+      }
+    },
+    "artifact.boots-of-swiftness.cooldown-getter": {
+      "nativeContractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28",
+      "nativeResultSha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/1",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "authenticatedBuild": {
+        "path": "research/native/boots-timing-adoption/authenticated-build.json",
+        "sha256": "aa867a0a71de4ba9344fa7ac7031925fbeeef1b647a622a93f1c3ffb79beed78"
+      },
+      "holdout": {
+        "path": "research/native/boots-timing-adoption/boots-native-holdout.json",
+        "sha256": "58efc9665c9f3e4b2adf9474a147cbe52f5659a5cb7fccf0eebb0ac951caa5fb"
+      },
+      "oracle": {
+        "path": "research/native/boots-timing-adoption/boots-native-oracle.py",
+        "sha256": "bff3c36d8a36173f66bc4d60d2909ac4c3d812ef94598d5c7ca27e7f93d8bb25"
+      },
+      "originalResult": {
+        "path": "research/native/boots-timing-adoption/boots-native-oracle-result.json",
+        "sha256": "717cba7b7da0a9197c4f338f5a614b49c7b5adccedbee71f6870ef1dd337f6e1"
+      },
+      "originalContractReview": {
+        "path": "research/native/boots-timing-adoption/boots-native-contract-review.json",
+        "sha256": "735e1d4e2a06c8e812aa8b8bdbd7c99ac544fcb583325e9e787efe79ccaf4de5"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T03:57:05Z",
+        "completedAt": "2026-12-12T03:57:09Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 14,
+        "matchingDomainEvaluatorGuards": 9
+      }
+    }
+  },
+  "reviewedRuntime": {
+    "path": "src/core/purpose/bootsTiming.ts",
+    "sha256": "811d712e6d6690cb891b9add653ab219fd411ea1bf1acdb3c9b0897a38b8f953"
+  },
+  "reviewedExplanation": {
+    "path": "docs/boots-purpose-evaluation.md",
+    "sha256": "aa2f69ff6ce95fd8155d11d71d9a79b3588e1f36375894571e57a80c1be16e37"
+  },
+  "reviewedScreen": {
+    "path": "src/screens/BootsPurposeTiming.tsx",
+    "sha256": "5068bc75a1bcfa85755489dd7b70c499c808d81a72a49012b925ad4b4aabdf3a"
+  },
+  "reviewedInputParser": {
+    "path": "src/views/nativeTimingPresentation.ts",
+    "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+  },
+  "nativeEvaluator": [
+    {
+      "path": "src/domain/bootsNativeTiming.ts",
+      "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+    },
+    {
+      "path": "src/domain/artifactNativeTiming.ts",
+      "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+    },
+    {
+      "path": "research/domain/artifact-native-timing.json",
+      "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+    }
+  ],
+  "sourceRecords": [
+    {
+      "path": "research/native/boots-timing-adoption/authenticated-build.json",
+      "sha256": "aa867a0a71de4ba9344fa7ac7031925fbeeef1b647a622a93f1c3ffb79beed78"
+    },
+    {
+      "path": "research/native/boots-timing-adoption/boots-cdo-provenance.json",
+      "sha256": "932ee52c957d0397b3b04f1877973926c80147a57ae5a091fead7ff9e2c6c5a8"
+    },
+    {
+      "path": "research/native/boots-timing-adoption/boots-native-verification.md",
+      "sha256": "e586ae4e9fcd013407b88b084e6b99c10a583eb210edb5fa0d6e7ac783e6376a"
+    }
+  ],
+  "evidenceSummary": {
+    "findings": [
+      "Re-ran the existing pinned oracle from the publisher release index and manifest, original Shipping executable, PAK 4, and retained recovered image. Verified the reconstruction record binding between the original and mapped-image digests. The four authenticated Cooked package digests matched the original result and provenance.",
+      "The Boots instance CDO points to the Boots GameplayEffect and inherits the Native values. The effect CDO supplies UIData. Neither CDO provides a timing override.",
+      "The Custom duration path starts with the authenticated Boots profile and explicit internal ItemPower. Its Power callback and same-key SetByCaller write lead to the self Positive duration calculation with the supplied already effective owner capture. The reviewed return is low binary32 XMM0 at 0x7b0ce8. The Power factor clamps before the strictly positive Custom return.",
+      "The ordinary, uncached getter uses the same resolved Boots and owner attributes. The rounded base product is required to be in range first. A strictly lower positive override replaces it. Negative, signed-zero, equal and greater override return the product. The reviewed return is low binary32 XMM0 at 0xaecc7c and preserves zero sign."
+    ],
+    "matchingNativeReturns": 27,
+    "matchingDomainEvaluatorGuards": 21
+  },
+  "consumerDerivation": {
+    "scope": "One hypothetical Boots and resolved owner on the authenticated Windows x64 1.17.0.0 default path for build 12688467_cert_bugfixpatch1_2022-11-23. The client declares this scope, the self Positive spec or ordinary noncached getter as applicable, and the inputs as assumptions. Each output depends on its own approved claim, input set and threshold.",
+    "comparison": [
+      "The verified binary32 Custom duration return is exactly representable in JavaScript and satisfies the requirement iff it is greater than or equal to the supplied finite nonnegative seconds threshold.",
+      "The verified binary32 ordinary getter return is exactly representable in JavaScript and satisfies the requirement iff it is less than or equal to the supplied finite nonnegative seconds threshold. Both zero signs compare as zero and the binary32 bits retain the original sign.",
+      "Thresholds stay as the numbers obtained from user input. There is no binary32 threshold conversion or display rounding in the predicate. Missing thresholds leave the conditional Native values available with the requirement unspecified. An invalid threshold on one output cannot suppress or supply the other output.",
+      "The collective sentence evaluates both stated requirements only when both independent outputs are known and specified. It adds no new time quantity and makes no prediction about either path in gameplay."
+    ],
+    "exclusions": "Actual application, expiration, cooldown start or provider, accepted reuse, uptime, movement distance, or resolving effective attributes or ItemPower from equipment, enchantment or displayed Power require separate evidence. The current replay used the adopted deterministic fixture bindings."
+  },
+  "reviewedCounterexamples": {
+    "state": "Limited each grant in turn, both present and both absent. Checked missing scope, unconfirmed and excluded route, changed build/platform/version, and peer independence with missing and unsupported inputs or thresholds.",
+    "arithmetic": "Checked signed zero for ItemPower and getter multiplier, exact threshold equality and neighboring binary64 values, a positive override below/equal/above the rounded product, negative and signed-zero overrides, and rejection of unoverridden overflow or subnormal override.",
+    "clientParsing": "Checked blank, explicit signed zero, invalid decimal, exponent overflow, and nonzero decimal underflow handling. The display preserves negative getter zero.",
+    "knownAssertions": 36,
+    "unknownAssertions": 12,
+    "unsupportedAssertions": 18,
+    "decimalParserAssertions": 9
+  }
+}

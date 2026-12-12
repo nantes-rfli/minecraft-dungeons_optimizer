@@ -18,8 +18,8 @@ afterEach(() => {
 })
 
 describe('purpose promotion audit', () => {
-  it('validates the three published claim-specific grants', async () => {
-    await expect(audit()).resolves.toBe(3)
+  it('validates the five published claim-specific grants', async () => {
+    await expect(audit()).resolves.toBe(5)
   })
 
   it('refuses grants without their own accepted decision', async () => {
@@ -30,6 +30,29 @@ describe('purpose promotion audit', () => {
   it('refuses grants without the atomic bundle', async () => {
     vi.doMock(bundlePath, () => ({ default: { ...product, bundles: [] } }))
     await expect(audit()).rejects.toThrow('Purpose grants require an atomic bundle')
+  })
+
+  it('requires a separate Boots bundle when the arrow bundle is present', async () => {
+    vi.doMock(bundlePath, () => ({
+      default: { ...product, bundles: product.bundles.filter((bundle) => bundle.metricId !== 'boots-nominal-timing') },
+    }))
+    await expect(audit()).rejects.toThrow('Purpose grants require an atomic bundle')
+  })
+
+  it('requires Product to pin the underlying Boots evaluator', async () => {
+    vi.doMock(bundlePath, () => ({
+      default: {
+        ...product,
+        bundles: product.bundles.map((bundle) => bundle.metricId === 'boots-nominal-timing' ? {
+          ...bundle,
+          regression: {
+            ...bundle.regression,
+            testedArtifacts: bundle.regression.testedArtifacts.filter((pin) => pin.path !== 'src/domain/bootsNativeTiming.ts'),
+          },
+        } : bundle),
+      },
+    }))
+    await expect(audit()).rejects.toThrow('Product regression did not pin the Native evaluator')
   })
 
   it('refuses artifact drift', async () => {

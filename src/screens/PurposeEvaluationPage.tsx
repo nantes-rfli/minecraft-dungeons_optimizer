@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import styles from './purposeEvaluation.module.css'
+import { BootsPurposeTiming } from './BootsPurposeTiming'
 import {
   ARROW_BUDGET_CANDIDATES, ARROW_BUDGET_SCOPE, compareForPurpose,
   type ArrowBudgetEvaluation,
@@ -53,7 +54,7 @@ export function PurposeEvaluationPage() {
   return <main id="main-content" tabIndex={-1} className="page-main">
     <header className="page-intro">
       <h1>用途別評価</h1>
-      <p>防具3種を同じ矢の予算で比較します。入力条件はこの画面での試算に使います。</p>
+      <p>必要な矢数や名目時間を指定して、装備が用途の条件を満たすか確認します。入力はこの画面での試算に使います。</p>
     </header>
     <section className="panel method-card" aria-labelledby="arrow-budget-title">
       <h2 id="arrow-budget-title">通常矢の拾得後に何射分を賄えるか</h2>
@@ -84,5 +85,6 @@ export function PurposeEvaluationPage() {
       </div>
       <p>比較できるのは、受理済みの1回の拾得直後に得た矢で賄える予定射撃です。実戦での拾得回数・命中・ダメージは未評価です。</p>
     </section>
+    <BootsPurposeTiming />
   </main>
 }
