@@ -39,7 +39,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-12T03:41:30Z",
+        "passedAt": "2026-12-12T04:01:14Z",
         "testsPassed": 5,
         "testedArtifacts": [
           {
@@ -64,7 +64,7 @@
           },
           {
             "path": "src/core/purpose/types.ts",
-            "sha256": "cd95b6e09784a095eceed33d44a39c89f63af3b516fa32eb8c3726dd89df04bb"
+            "sha256": "0222b6505dee89826167afb3c03281a3c7840aeb9e8e529c81f2127be91e8b9a"
           },
           {
             "path": "src/domain/armorArrowPickup.ts",
@@ -72,11 +72,114 @@
           },
           {
             "path": "src/screens/PurposeEvaluationPage.tsx",
-            "sha256": "8e811f9f9d0222e4030bf33b046413775ca7a52251c3b1ae2801eaf6bf555aa5"
+            "sha256": "c998829a751088e3133124027eae0c51c5edabe787343b81b00e399a9c9d4570"
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
             "sha256": "375b067fa0e5eb285ab34462eac7dfabe2ee1883f0fbe66ad379aa3d4325b662"
+          },
+          {
+            "path": "src/app/AppShell.tsx",
+            "sha256": "b02bf4e9c8fe6226c30e386d919867333bc0c2ba1fe23eea905682dcc31cb6b1"
+          },
+          {
+            "path": "src/app/routes.ts",
+            "sha256": "077b2a85e5b149e16550e67a0ae45860541b03d3cfb85182f5ad02f4c5308794"
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "boots-nominal-timing",
+      "surface": "/purpose",
+      "consumerRevision": "boots-nominal-timing/v1",
+      "claimIds": [
+        "artifact.boots-of-swiftness.custom-duration",
+        "artifact.boots-of-swiftness.cooldown-getter"
+      ],
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/bootsTiming.ts",
+          "sha256": "811d712e6d6690cb891b9add653ab219fd411ea1bf1acdb3c9b0897a38b8f953"
+        },
+        "support-manifest": {
+          "path": "research/runtime/boots-purpose-support.json",
+          "sha256": "3c50ca4ae2644b7ae3e422a9b40a4e18a1d6c5228dddd369c1f63d8f3265d5a4"
+        },
+        "explanation": {
+          "path": "docs/boots-purpose-evaluation.md",
+          "sha256": "aa2f69ff6ce95fd8155d11d71d9a79b3588e1f36375894571e57a80c1be16e37"
+        },
+        "coverage": {
+          "path": "research/runtime/boots-purpose-coverage.json",
+          "sha256": "f5ffb0f378c4fe2577e1f122039c52b466d8ccc676df0d307ddccf32f47c1cb2"
+        },
+        "regression": {
+          "path": "e2e/purpose-boots-timing.spec.ts",
+          "sha256": "f70d5f92d5f462e1117e246d3085c7dc7146903c5a9b8d9c52c71b9d6252cca3"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw the timing grant and its atomic artifacts together. When keeping the other timing terminal, rerun Product coverage and re-pin the surviving bundle."
+      },
+      "regression": {
+        "author": "Codex purpose_product_regression",
+        "harness": "playwright-chromium",
+        "passedAt": "2026-12-12T04:01:14Z",
+        "testsPassed": 6,
+        "testedArtifacts": [
+          {
+            "path": "src/core/purpose/bootsTiming.ts",
+            "sha256": "811d712e6d6690cb891b9add653ab219fd411ea1bf1acdb3c9b0897a38b8f953"
+          },
+          {
+            "path": "research/runtime/boots-purpose-support.json",
+            "sha256": "3c50ca4ae2644b7ae3e422a9b40a4e18a1d6c5228dddd369c1f63d8f3265d5a4"
+          },
+          {
+            "path": "docs/boots-purpose-evaluation.md",
+            "sha256": "aa2f69ff6ce95fd8155d11d71d9a79b3588e1f36375894571e57a80c1be16e37"
+          },
+          {
+            "path": "research/runtime/boots-purpose-coverage.json",
+            "sha256": "f5ffb0f378c4fe2577e1f122039c52b466d8ccc676df0d307ddccf32f47c1cb2"
+          },
+          {
+            "path": "e2e/purpose-boots-timing.spec.ts",
+            "sha256": "f70d5f92d5f462e1117e246d3085c7dc7146903c5a9b8d9c52c71b9d6252cca3"
+          },
+          {
+            "path": "src/core/purpose/types.ts",
+            "sha256": "0222b6505dee89826167afb3c03281a3c7840aeb9e8e529c81f2127be91e8b9a"
+          },
+          {
+            "path": "src/domain/bootsNativeTiming.ts",
+            "sha256": "6c06276c645920a7ae5daba4b99ef32f3725197dadb4b564ca2764bb121d76b4"
+          },
+          {
+            "path": "src/domain/artifactNativeTiming.ts",
+            "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+          },
+          {
+            "path": "research/domain/artifact-native-timing.json",
+            "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+          },
+          {
+            "path": "src/screens/BootsPurposeTiming.tsx",
+            "sha256": "5068bc75a1bcfa85755489dd7b70c499c808d81a72a49012b925ad4b4aabdf3a"
+          },
+          {
+            "path": "src/screens/PurposeEvaluationPage.tsx",
+            "sha256": "c998829a751088e3133124027eae0c51c5edabe787343b81b00e399a9c9d4570"
+          },
+          {
+            "path": "src/screens/purposeEvaluation.module.css",
+            "sha256": "375b067fa0e5eb285ab34462eac7dfabe2ee1883f0fbe66ad379aa3d4325b662"
+          },
+          {
+            "path": "src/views/nativeTimingPresentation.ts",
+            "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
           },
           {
             "path": "src/app/AppShell.tsx",

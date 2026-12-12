@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "grants": [
+    {
+      "metricId": "boots-nominal-timing",
+      "artifactId": "boots-of-swiftness",
+      "output": "customDuration",
+      "claimId": "artifact.boots-of-swiftness.custom-duration",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/0",
+      "nativeContractSha256": "08244bb467d6cd5cddd2916c03d0e341dd2cfe83fa20eaf98fa3deeb90a12b29",
+      "consumerRevision": "boots-nominal-timing/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "boots-nominal-timing",
+      "artifactId": "boots-of-swiftness",
+      "output": "cooldownGetter",
+      "claimId": "artifact.boots-of-swiftness.cooldown-getter",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/1",
+      "nativeContractSha256": "8ba29ee867adb97674af71888c0df3c43f8e9e93b3cc7d0ec2b493e95725bf28",
+      "consumerRevision": "boots-nominal-timing/v1",
+      "surface": "/purpose"
+    }
+  ]
+}
