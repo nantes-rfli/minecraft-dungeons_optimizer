@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "grants": [
+    {
+      "metricId": "ordinary-arrow-budget",
+      "armorId": "hunter-s-armor",
+      "claimId": "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/12",
+      "nativeContractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458",
+      "consumerRevision": "ordinary-arrow-budget/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "ordinary-arrow-budget",
+      "armorId": "guard-s-armor",
+      "claimId": "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/13",
+      "nativeContractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd",
+      "consumerRevision": "ordinary-arrow-budget/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "ordinary-arrow-budget",
+      "armorId": "archer-s-armor",
+      "claimId": "armor.archer-s-armor.ordinary-arrow-pickup-bonus",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/14",
+      "nativeContractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b",
+      "consumerRevision": "ordinary-arrow-budget/v1",
+      "surface": "/purpose"
+    }
+  ]
+}

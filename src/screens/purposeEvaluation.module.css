@@ -1,0 +1,9 @@
+.assumptions { display: grid; gap: 10px; margin: 16px 0; padding: 12px; }
+.assumptions label { display: flex; gap: 8px; align-items: baseline; }
+.fields label { display: grid; gap: 6px; min-width: 0; }
+.fields input { width: 100%; min-width: 0; }
+.candidates { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin: 16px 0; padding: 0; list-style: none; }
+.candidates > li { padding: 14px; border: 1px solid var(--line); border-radius: 8px; }
+.candidates h3 { margin: 0; }
+.candidates dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 8px; margin-top: 8px; }
+.candidates dd { margin: 0; font-weight: 650; }

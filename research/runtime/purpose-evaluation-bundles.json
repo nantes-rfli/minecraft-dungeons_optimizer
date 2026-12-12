@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "bundles": [
+    {
+      "metricId": "ordinary-arrow-budget",
+      "consumerRevision": "ordinary-arrow-budget/v1",
+      "surface": "/purpose",
+      "claimIds": [
+        "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+        "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+        "armor.archer-s-armor.ordinary-arrow-pickup-bonus"
+      ],
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/arrowBudget.ts",
+          "sha256": "bda1f29f234f0ed6d691282895524133c545c0a9565f8e20fad125221e467e74"
+        },
+        "support-manifest": {
+          "path": "research/runtime/purpose-evaluation-support.json",
+          "sha256": "c9a7bd69eabf4f5211dea79566d2d044e36eaefc624c430e60e823c61549cf01"
+        },
+        "explanation": {
+          "path": "docs/purpose-evaluation.md",
+          "sha256": "c2636f4586b3f0cd3c95a5af7fa216e6c87bc3b6abe2046b4906996f3cc9e235"
+        },
+        "coverage": {
+          "path": "research/runtime/arrow-budget-purpose-coverage.json",
+          "sha256": "9e7c66c6650fe0827a0377c6b18b8d9acfd143bd4d17f0fd7bc9553575b3d08d"
+        },
+        "regression": {
+          "path": "e2e/purpose-arrow-budget.spec.ts",
+          "sha256": "9f96dc8b1ea5a25ef52ddaf7ea754c05b6ad31f831102b42dc244238526f1619"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Remove the purpose grant and its atomic artifacts together. To withdraw one claim, revalidate the remaining grant set and re-pin coverage and the regression. The Evidence reference and Inventory data remain independently governed."
+      },
+      "regression": {
+        "author": "Codex purpose_product_regression",
+        "harness": "playwright-chromium",
+        "passedAt": "2026-12-12T03:41:30Z",
+        "testsPassed": 5,
+        "testedArtifacts": [
+          {
+            "path": "src/core/purpose/arrowBudget.ts",
+            "sha256": "bda1f29f234f0ed6d691282895524133c545c0a9565f8e20fad125221e467e74"
+          },
+          {
+            "path": "research/runtime/purpose-evaluation-support.json",
+            "sha256": "c9a7bd69eabf4f5211dea79566d2d044e36eaefc624c430e60e823c61549cf01"
+          },
+          {
+            "path": "docs/purpose-evaluation.md",
+            "sha256": "c2636f4586b3f0cd3c95a5af7fa216e6c87bc3b6abe2046b4906996f3cc9e235"
+          },
+          {
+            "path": "research/runtime/arrow-budget-purpose-coverage.json",
+            "sha256": "9e7c66c6650fe0827a0377c6b18b8d9acfd143bd4d17f0fd7bc9553575b3d08d"
+          },
+          {
+            "path": "e2e/purpose-arrow-budget.spec.ts",
+            "sha256": "9f96dc8b1ea5a25ef52ddaf7ea754c05b6ad31f831102b42dc244238526f1619"
+          },
+          {
+            "path": "src/core/purpose/types.ts",
+            "sha256": "cd95b6e09784a095eceed33d44a39c89f63af3b516fa32eb8c3726dd89df04bb"
+          },
+          {
+            "path": "src/domain/armorArrowPickup.ts",
+            "sha256": "f388bf71e1fe9e2fc3a7ab695e0e07de30e49e25f254babc8d1ab5d985c22a99"
+          },
+          {
+            "path": "src/screens/PurposeEvaluationPage.tsx",
+            "sha256": "8e811f9f9d0222e4030bf33b046413775ca7a52251c3b1ae2801eaf6bf555aa5"
+          },
+          {
+            "path": "src/screens/purposeEvaluation.module.css",
+            "sha256": "375b067fa0e5eb285ab34462eac7dfabe2ee1883f0fbe66ad379aa3d4325b662"
+          },
+          {
+            "path": "src/app/AppShell.tsx",
+            "sha256": "b02bf4e9c8fe6226c30e386d919867333bc0c2ba1fe23eea905682dcc31cb6b1"
+          },
+          {
+            "path": "src/app/routes.ts",
+            "sha256": "077b2a85e5b149e16550e67a0ae45860541b03d3cfb85182f5ad02f4c5308794"
+          }
+        ]
+      }
+    }
+  ]
+}

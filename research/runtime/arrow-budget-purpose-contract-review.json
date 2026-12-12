@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "Codex purpose_r3_review",
+  "reviewedAt": "2026-12-12T03:37:46.860Z",
+  "baseline": "2abb526ab440711f87c25fea8c7ae60288ebec52",
+  "metricId": "ordinary-arrow-budget",
+  "surface": "/purpose",
+  "consumerRevision": "ordinary-arrow-budget/v1",
+  "outcome": "accepted",
+  "acceptedClaims": {
+    "armor.hunter-s-armor.ordinary-arrow-pickup-bonus": {
+      "nativeContractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458",
+      "nativeResultSha256": "4334559f888af42d96e509e6a16b5613a298eceb830271aabed47aaeecee3beb",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/12",
+      "authenticatedBuild": {
+        "path": "research/native/armor-arrow-pickup-adoption/authenticated-build.json",
+        "sha256": "e07ed7eb32bda440c2b97179a20cce18de115536619dd4c6e4a93208e671e4b2"
+      },
+      "holdout": {
+        "path": "research/native/armor-arrow-pickup-adoption/hunter-s-armor-arrow-bonus-holdout.json",
+        "sha256": "536f4364dc6954ef5e88168bc592586c0dbbd77d3aa5f5f843f9768f0e6aa717"
+      },
+      "oracle": {
+        "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-oracle.py",
+        "sha256": "79b66faac895e274164f3aa3ab8b071b2f594d54a5810b205ea24a1739d5f505"
+      },
+      "originalResult": {
+        "path": "research/native/armor-arrow-pickup-adoption/hunter-s-armor-arrow-bonus-oracle-result.json",
+        "sha256": "4334559f888af42d96e509e6a16b5613a298eceb830271aabed47aaeecee3beb"
+      },
+      "originalContractReview": {
+        "path": "research/native/armor-arrow-pickup-adoption/hunter-s-armor-arrow-bonus-contract-review.json",
+        "sha256": "32a9ace23f4402a713a8e5bbc2d7a1fd9d916b9205b9f07699fbf17f99ee6fab"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T02:27:11Z",
+        "completedAt": "2026-12-12T02:28:04Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalStores": 7
+      }
+    },
+    "armor.guard-s-armor.ordinary-arrow-pickup-bonus": {
+      "nativeContractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd",
+      "nativeResultSha256": "51e456cb152e105c0c4ddd14ceb450e2648cf041018aaddde235a02643adf1cc",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/13",
+      "authenticatedBuild": {
+        "path": "research/native/armor-arrow-pickup-adoption/authenticated-build.json",
+        "sha256": "e07ed7eb32bda440c2b97179a20cce18de115536619dd4c6e4a93208e671e4b2"
+      },
+      "holdout": {
+        "path": "research/native/armor-arrow-pickup-adoption/guard-s-armor-arrow-bonus-holdout.json",
+        "sha256": "ecb403ea24b73c7ccc03c8b2d8e6aa4c307bd146a2146d4ce7857fd14bb26867"
+      },
+      "oracle": {
+        "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-oracle.py",
+        "sha256": "79b66faac895e274164f3aa3ab8b071b2f594d54a5810b205ea24a1739d5f505"
+      },
+      "originalResult": {
+        "path": "research/native/armor-arrow-pickup-adoption/guard-s-armor-arrow-bonus-oracle-result.json",
+        "sha256": "51e456cb152e105c0c4ddd14ceb450e2648cf041018aaddde235a02643adf1cc"
+      },
+      "originalContractReview": {
+        "path": "research/native/armor-arrow-pickup-adoption/guard-s-armor-arrow-bonus-contract-review.json",
+        "sha256": "a71c619e61214c0a4eb56d8993608d2ca6eaad138bcb009cf00a50402ed36123"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T02:27:11Z",
+        "completedAt": "2026-12-12T02:28:04Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalStores": 7
+      }
+    },
+    "armor.archer-s-armor.ordinary-arrow-pickup-bonus": {
+      "nativeContractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b",
+      "nativeResultSha256": "59d9b3e682c37eb2eaf513aabcf248b0ea1c8f9501642d18f15fd90466bab8b3",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/14",
+      "authenticatedBuild": {
+        "path": "research/native/armor-arrow-pickup-adoption/authenticated-archer-build.json",
+        "sha256": "bc22a2bd805cf29ea0f1db6cfcb0dff64b7c92629f49d1feb0323e7dd69d385a"
+      },
+      "holdout": {
+        "path": "research/native/armor-arrow-pickup-adoption/archer-s-armor-arrow-bonus-holdout.json",
+        "sha256": "5604c983445b8f00211dc03f067f189311e80d32a0b3b9d5f10a3a63048480ea"
+      },
+      "oracle": {
+        "path": "research/native/armor-arrow-pickup-adoption/archer-arrow-bonus-oracle.py",
+        "sha256": "ab371f7881420b6ed872fba9891da86e2db8286b534b1c22af0e4b0a49b5e380"
+      },
+      "originalResult": {
+        "path": "research/native/armor-arrow-pickup-adoption/archer-s-armor-arrow-bonus-oracle-result.json",
+        "sha256": "59d9b3e682c37eb2eaf513aabcf248b0ea1c8f9501642d18f15fd90466bab8b3"
+      },
+      "originalContractReview": {
+        "path": "research/native/armor-arrow-pickup-adoption/archer-s-armor-arrow-bonus-contract-review.json",
+        "sha256": "d8b6df6bb2fc0a6350ad26cc83d9166e37a9c7be4b300372339139203f20dabb"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T02:27:11Z",
+        "completedAt": "2026-12-12T02:28:05Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalStores": 7,
+        "inheritance": {
+          "nativeParentArmorPropertyIds": [
+            8,
+            11
+          ],
+          "nativeChildArmorPropertyIds": [
+            13,
+            8,
+            11
+          ],
+          "childPropertyId8Inherited": true
+        }
+      }
+    }
+  },
+  "reviewedRuntime": {
+    "path": "src/core/purpose/arrowBudget.ts",
+    "sha256": "bda1f29f234f0ed6d691282895524133c545c0a9565f8e20fad125221e467e74"
+  },
+  "reviewedExplanation": {
+    "path": "docs/purpose-evaluation.md",
+    "sha256": "c2636f4586b3f0cd3c95a5af7fa216e6c87bc3b6abe2046b4906996f3cc9e235"
+  },
+  "nativeEvaluator": {
+    "path": "src/domain/armorArrowPickup.ts",
+    "sha256": "f388bf71e1fe9e2fc3a7ab695e0e07de30e49e25f254babc8d1ab5d985c22a99"
+  },
+  "sourceRecords": [
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-source-read.json",
+      "sha256": "889dd3421d15786938279bb240d69e7cf701709a478b6e3e4eb93f61a5039ec8"
+    },
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-cdo-provenance.json",
+      "sha256": "85c259a716084f1f44c9addd46638059395fa51b17cd155cba67265d3160b203"
+    },
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/archer-arrow-bonus-source-read.json",
+      "sha256": "6b50395d0fc2a3de1ab8724cd2e73eaeaafa28e7aabd6d520d1e40568127b84c"
+    },
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/armor-arrow-bonus-verification.md",
+      "sha256": "c498f8dbf7056ed77882c0e1c533c84c4abfb1a2cd982efef762af5f423228a9"
+    },
+    {
+      "path": "research/native/armor-arrow-pickup-adoption/archer-arrow-bonus-independent-review.md",
+      "sha256": "77c931b152490312171e68f0ac253a0395b483340c5880ae1bdfcc2238b66b2e"
+    }
+  ],
+  "evidenceSummary": {
+    "reusedTerminal": "ordinary-arrow-bonus-current-stock-store",
+    "findings": [
+      "Ran the existing pinned oracles with the authenticated publisher release index, manifest, original executable, PAKs 0, 4 and 5, and retained mapped image. The replayed source records and original terminal bit patterns matched the committed evidence.",
+      "Hunter binds ID 8 through ArchersStrappings and Guard binds it through CowardsArmor. Archer keeps ID 13 and inherits ID 8 and ID 11 from ArchersStrappings. The selected official registry entry binds ID 8 to the Cooked ArrowIncreaseAmount of 10.",
+      "The scope begins at 0xb5099e after one accepted physical source 0 pickup, its base stock write and immediate refresh. It binds the same authoritative owner, equipped ordinary Arrow in slot 1 and one live matching delegate, with no history or competing write. Source 1 leads to the same-identity bonus store at 0xb50992, slot + 0x1fc. The store accepts equipped zero stock and applies no conversion-capacity clamp."
+    ],
+    "matchingNativeStores": 21,
+    "matchingPerClaimEvaluatorGuards": 42
+  },
+  "consumerDerivation": {
+    "scope": "The catalog candidates share an exact build, pre-bonus stock, and fixed demand. The hypothetical plan starts with the exact verified stock for the same owner, slot and ordinary Arrow. Each planned shot spends one Arrow. Stock and identity are otherwise fixed from the store through the plan.",
+    "domain": "Let s be an integer stock in [0, 2147483637] and d a nonnegative safe integer demand. Native stock T = s + 10 is a nonnegative int32. All operands and arithmetic in the plan are exact JavaScript safe integers.",
+    "proof": [
+      "Feasible shot counts n satisfy 0 <= n <= d and n <= T. The greatest count is funded = min(d, T). The shortage in arrows is d - funded.",
+      "The base-only counterfactual uses the same demand and one-arrow cost starting with s. Extra funded shots = min(d, T) - min(d, s), between 0 and 10 inclusive. This keeps the already included base bundle in both plans.",
+      "All three claims have the same increment, giving equal stock, funded count, shortage and extra funded shots under common conditions. The comparison requires matching known results across all candidates being compared."
+    ],
+    "exclusions": "The grant ends at the approved stock terminal and its separate hypothetical plan. Pickup acceptance and base conversion, actual subsequent shot acceptance, frequency and damage, other routes or stock writers, observed or starting ammunition, and existing Optimizer scoring remain outside this grant."
+  },
+  "reviewedCounterexamples": {
+    "scope": "Checked missing and false route predicates, absent stock or demand, wrong version/build/platform, unsupported armor, fractional, negative and overflowing values. Numeric output is absent for unknown and unsupported results in the checked cases.",
+    "arithmetic": "Checked independently chosen stock and demand pairs with BigInt feasibility inequalities, including zero, base-only fulfillment, partial benefit, excess demand, maximum signed store and maximum safe demand. Checked shared plan equality with all inputs, a false predicate and a missing predicate.",
+    "knownCases": 255,
+    "unknownCases": 21,
+    "unsupportedCases": 58
+  }
+}
