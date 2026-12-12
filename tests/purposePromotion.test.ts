@@ -4,6 +4,7 @@ import product from '../research/runtime/purpose-evaluation-bundles.json'
 
 const adoptionPath = '../research/runtime/purpose-evaluation-adoption.json'
 const bundlePath = '../research/runtime/purpose-evaluation-bundles.json'
+const pinPath = '../scripts/runtime-native-promotion.ts'
 
 async function audit() {
   vi.resetModules()
@@ -14,12 +15,13 @@ async function audit() {
 afterEach(() => {
   vi.doUnmock(adoptionPath)
   vi.doUnmock(bundlePath)
+  vi.doUnmock(pinPath)
   vi.resetModules()
 })
 
 describe('purpose promotion audit', () => {
-  it('validates the five published claim-specific grants', async () => {
-    await expect(audit()).resolves.toBe(5)
+  it('validates the eight published claim-specific grants', async () => {
+    await expect(audit()).resolves.toBe(8)
   })
 
   it('refuses grants without their own accepted decision', async () => {
@@ -53,6 +55,23 @@ describe('purpose promotion audit', () => {
       },
     }))
     await expect(audit()).rejects.toThrow('Product regression did not pin the Native evaluator')
+  })
+
+  it('requires the range review to pin the fixed Purpose revision', async () => {
+    vi.doMock(pinPath, async (loadOriginal) => {
+      const original = await loadOriginal<typeof import('../scripts/runtime-native-promotion.ts')>()
+      return {
+        ...original,
+        readPromotionPin: (pin: Parameters<typeof original.readPromotionPin>[0]) => {
+          const bytes = original.readPromotionPin(pin)
+          if (!pin.path.endsWith('/arrow-inventory-purpose-contract-review.json')) return bytes
+          const record = JSON.parse(bytes.toString())
+          record.fixedPurposeDependency.consumerRevision = 'ordinary-arrow-budget/v2'
+          return Buffer.from(JSON.stringify(record))
+        },
+      }
+    })
+    await expect(audit()).rejects.toThrow('range review must pin the approved fixed budget revision')
   })
 
   it('refuses artifact drift', async () => {

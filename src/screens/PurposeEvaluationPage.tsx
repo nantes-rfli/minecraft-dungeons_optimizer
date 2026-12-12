@@ -55,6 +55,7 @@ export function PurposeEvaluationPage() {
     <header className="page-intro">
       <h1>用途別評価</h1>
       <p>必要な矢数や名目時間を指定して、装備が用途の条件を満たすか確認します。入力はこの画面での試算に使います。</p>
+      <a href="#/purpose/armor">所持防具と入手候補を射数の範囲で比較</a>
     </header>
     <section className="panel method-card" aria-labelledby="arrow-budget-title">
       <h2 id="arrow-budget-title">通常矢の拾得後に何射分を賄えるか</h2>

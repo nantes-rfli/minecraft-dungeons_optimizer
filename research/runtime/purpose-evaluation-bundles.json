@@ -39,7 +39,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-12T04:01:14Z",
+        "passedAt": "2026-12-12T04:25:27Z",
         "testsPassed": 5,
         "testedArtifacts": [
           {
@@ -72,7 +72,7 @@
           },
           {
             "path": "src/screens/PurposeEvaluationPage.tsx",
-            "sha256": "c998829a751088e3133124027eae0c51c5edabe787343b81b00e399a9c9d4570"
+            "sha256": "660f20d83d97d96e0dd70b3ae80f36f04ffcaa6d917dc7e97e2e6bf8f1ad31ce"
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
@@ -80,11 +80,11 @@
           },
           {
             "path": "src/app/AppShell.tsx",
-            "sha256": "b02bf4e9c8fe6226c30e386d919867333bc0c2ba1fe23eea905682dcc31cb6b1"
+            "sha256": "c73438ea4e676407d74509b2710c1b6c290873352e48ceac362486db2e9f3ccd"
           },
           {
             "path": "src/app/routes.ts",
-            "sha256": "077b2a85e5b149e16550e67a0ae45860541b03d3cfb85182f5ad02f4c5308794"
+            "sha256": "3f4b199954be049175d85bf4017fce2d8c315929eba24adba6981ac009283053"
           }
         ]
       }
@@ -126,7 +126,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-12T04:01:14Z",
+        "passedAt": "2026-12-12T04:25:27Z",
         "testsPassed": 6,
         "testedArtifacts": [
           {
@@ -171,7 +171,7 @@
           },
           {
             "path": "src/screens/PurposeEvaluationPage.tsx",
-            "sha256": "c998829a751088e3133124027eae0c51c5edabe787343b81b00e399a9c9d4570"
+            "sha256": "660f20d83d97d96e0dd70b3ae80f36f04ffcaa6d917dc7e97e2e6bf8f1ad31ce"
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
@@ -183,11 +183,123 @@
           },
           {
             "path": "src/app/AppShell.tsx",
-            "sha256": "b02bf4e9c8fe6226c30e386d919867333bc0c2ba1fe23eea905682dcc31cb6b1"
+            "sha256": "c73438ea4e676407d74509b2710c1b6c290873352e48ceac362486db2e9f3ccd"
           },
           {
             "path": "src/app/routes.ts",
-            "sha256": "077b2a85e5b149e16550e67a0ae45860541b03d3cfb85182f5ad02f4c5308794"
+            "sha256": "3f4b199954be049175d85bf4017fce2d8c315929eba24adba6981ac009283053"
+          }
+        ]
+      }
+    },
+    {
+      "metricId": "ordinary-arrow-inventory-plan",
+      "surface": "/purpose/armor",
+      "consumerRevision": "ordinary-arrow-inventory-plan/v1",
+      "claimIds": [
+        "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+        "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+        "armor.archer-s-armor.ordinary-arrow-pickup-bonus"
+      ],
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/arrowInventory.ts",
+          "sha256": "8772ee2a8f4d145fe547dfbb2413268b6607c2742dde0d76eeb872242a45ad11"
+        },
+        "support-manifest": {
+          "path": "research/runtime/arrow-inventory-purpose-support.json",
+          "sha256": "2bac089637de0bd4fc924c2fea4cf8d8effdb544ce1931e04039ca1c83734e20"
+        },
+        "explanation": {
+          "path": "docs/arrow-inventory-purpose.md",
+          "sha256": "9a0e1337ccb3cd6a5e603fdeb35bc599668b3aac6c3603eca80c4763751f03fc"
+        },
+        "coverage": {
+          "path": "research/runtime/arrow-inventory-purpose-coverage.json",
+          "sha256": "1c0b33e8535f1fbeb88974c5920de471687c58c958ab448ca8042ca1c1865d65"
+        },
+        "regression": {
+          "path": "e2e/purpose-arrow-inventory.spec.ts",
+          "sha256": "c0f783f54c6f50ada5a3c4640803410ccac8dc322158c45e674a524402babcfe"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw the Inventory range grant and its atomic artifacts together. Any change to the pinned fixed purpose dependency requires re-review or withdrawal. Revalidate the remaining product if withdrawing one claim."
+      },
+      "regression": {
+        "author": "Codex purpose_product_regression",
+        "harness": "playwright-chromium",
+        "passedAt": "2026-12-12T04:25:27Z",
+        "testsPassed": 6,
+        "testedArtifacts": [
+          {
+            "path": "src/core/purpose/arrowInventory.ts",
+            "sha256": "8772ee2a8f4d145fe547dfbb2413268b6607c2742dde0d76eeb872242a45ad11"
+          },
+          {
+            "path": "research/runtime/arrow-inventory-purpose-support.json",
+            "sha256": "2bac089637de0bd4fc924c2fea4cf8d8effdb544ce1931e04039ca1c83734e20"
+          },
+          {
+            "path": "docs/arrow-inventory-purpose.md",
+            "sha256": "9a0e1337ccb3cd6a5e603fdeb35bc599668b3aac6c3603eca80c4763751f03fc"
+          },
+          {
+            "path": "research/runtime/arrow-inventory-purpose-coverage.json",
+            "sha256": "1c0b33e8535f1fbeb88974c5920de471687c58c958ab448ca8042ca1c1865d65"
+          },
+          {
+            "path": "e2e/purpose-arrow-inventory.spec.ts",
+            "sha256": "c0f783f54c6f50ada5a3c4640803410ccac8dc322158c45e674a524402babcfe"
+          },
+          {
+            "path": "src/core/purpose/types.ts",
+            "sha256": "0222b6505dee89826167afb3c03281a3c7840aeb9e8e529c81f2127be91e8b9a"
+          },
+          {
+            "path": "src/domain/armorArrowPickup.ts",
+            "sha256": "f388bf71e1fe9e2fc3a7ab695e0e07de30e49e25f254babc8d1ab5d985c22a99"
+          },
+          {
+            "path": "src/core/purpose/arrowBudget.ts",
+            "sha256": "bda1f29f234f0ed6d691282895524133c545c0a9565f8e20fad125221e467e74"
+          },
+          {
+            "path": "src/screens/ArrowBudgetInventoryPage.tsx",
+            "sha256": "51e3d72c4c192572df5966d5cd7571d4048e791e45200a57e2b0cc8f4ef8e497"
+          },
+          {
+            "path": "src/screens/PurposeEvaluationPage.tsx",
+            "sha256": "660f20d83d97d96e0dd70b3ae80f36f04ffcaa6d917dc7e97e2e6bf8f1ad31ce"
+          },
+          {
+            "path": "src/screens/purposeEvaluation.module.css",
+            "sha256": "375b067fa0e5eb285ab34462eac7dfabe2ee1883f0fbe66ad379aa3d4325b662"
+          },
+          {
+            "path": "src/app/AppShell.tsx",
+            "sha256": "c73438ea4e676407d74509b2710c1b6c290873352e48ceac362486db2e9f3ccd"
+          },
+          {
+            "path": "src/app/routes.ts",
+            "sha256": "3f4b199954be049175d85bf4017fce2d8c315929eba24adba6981ac009283053"
+          },
+          {
+            "path": "src/components/InventoryReadinessPanel.tsx",
+            "sha256": "149b09eefeb590371673839214310e17985d7f9e81918d58f87e3bec3d9297f5"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "research/runtime/purpose-evaluation-support.json",
+            "sha256": "c9a7bd69eabf4f5211dea79566d2d044e36eaefc624c430e60e823c61549cf01"
           }
         ]
       }

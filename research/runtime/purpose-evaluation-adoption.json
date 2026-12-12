@@ -70,6 +70,48 @@
         "path": "research/runtime/boots-purpose-contract-review.json",
         "sha256": "88d2488f571d8b188362ce9649fe2c43c226b7d70685c66e1d1de71f711ae7d1"
       }
+    },
+    {
+      "claimId": "armor.hunter-s-armor.ordinary-arrow-pickup-bonus",
+      "metricId": "ordinary-arrow-inventory-plan",
+      "outcome": "accepted",
+      "consumerRevision": "ordinary-arrow-inventory-plan/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "af4fef33dbc49d63af62d461d8e5cbe56f2f08980b6d8698bd5a5e62b385f458",
+      "nativeResultSha256": "4334559f888af42d96e509e6a16b5613a298eceb830271aabed47aaeecee3beb",
+      "review": {
+        "path": "research/runtime/arrow-inventory-purpose-contract-review.json",
+        "sha256": "49f7eac1e18ed76fa8e183da4d0af8acbe41e9f04240d0a863e18f47fa86f7ba"
+      }
+    },
+    {
+      "claimId": "armor.guard-s-armor.ordinary-arrow-pickup-bonus",
+      "metricId": "ordinary-arrow-inventory-plan",
+      "outcome": "accepted",
+      "consumerRevision": "ordinary-arrow-inventory-plan/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "f031d2e8ef5c9b1789e18503f30df190951c932bb9c895226f43aa140d135bdd",
+      "nativeResultSha256": "51e456cb152e105c0c4ddd14ceb450e2648cf041018aaddde235a02643adf1cc",
+      "review": {
+        "path": "research/runtime/arrow-inventory-purpose-contract-review.json",
+        "sha256": "49f7eac1e18ed76fa8e183da4d0af8acbe41e9f04240d0a863e18f47fa86f7ba"
+      }
+    },
+    {
+      "claimId": "armor.archer-s-armor.ordinary-arrow-pickup-bonus",
+      "metricId": "ordinary-arrow-inventory-plan",
+      "outcome": "accepted",
+      "consumerRevision": "ordinary-arrow-inventory-plan/v1",
+      "reviewer": "Codex purpose_r3_review",
+      "implementer": "Codex purpose evaluation implementer",
+      "nativeContractSha256": "c0aab30bc0641029d997b7495b7121d7f12d1031a7b5a98e8047fe4d8ceb973b",
+      "nativeResultSha256": "59d9b3e682c37eb2eaf513aabcf248b0ea1c8f9501642d18f15fd90466bab8b3",
+      "review": {
+        "path": "research/runtime/arrow-inventory-purpose-contract-review.json",
+        "sha256": "49f7eac1e18ed76fa8e183da4d0af8acbe41e9f04240d0a863e18f47fa86f7ba"
+      }
     }
   ]
 }
