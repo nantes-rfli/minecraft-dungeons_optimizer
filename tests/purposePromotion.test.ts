@@ -1,7 +1,9 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import adoption from '../research/runtime/purpose-evaluation-adoption.json'
 import product from '../research/runtime/purpose-evaluation-bundles.json'
+import artifactSupport from '../research/runtime/artifact-purpose-timing-support.json'
 
+const artifactSupportPath = '../research/runtime/artifact-purpose-timing-support.json'
 const adoptionPath = '../research/runtime/purpose-evaluation-adoption.json'
 const bundlePath = '../research/runtime/purpose-evaluation-bundles.json'
 const pinPath = '../scripts/runtime-native-promotion.ts'
@@ -13,6 +15,7 @@ async function audit() {
 }
 
 afterEach(() => {
+  vi.doUnmock(artifactSupportPath)
   vi.doUnmock(adoptionPath)
   vi.doUnmock(bundlePath)
   vi.doUnmock(pinPath)
@@ -20,8 +23,8 @@ afterEach(() => {
 })
 
 describe('purpose promotion audit', () => {
-  it('validates the eight published claim-specific grants', async () => {
-    await expect(audit()).resolves.toBe(8)
+  it('validates the fourteen published claim-specific grants', async () => {
+    await expect(audit()).resolves.toBe(14)
   })
 
   it('refuses grants without their own accepted decision', async () => {
@@ -74,6 +77,24 @@ describe('purpose promotion audit', () => {
     await expect(audit()).rejects.toThrow('range review must pin the approved fixed budget revision')
   })
 
+  it('refuses to apply another Artifact claim to a same-unit timing field', async () => {
+    vi.doMock(artifactSupportPath, () => ({
+      default: {
+        ...artifactSupport,
+        grants: artifactSupport.grants.map((grant) => {
+          if (grant.claimId === 'artifact.gong-of-weakening.ordinary-cooldown-getter') {
+            return { ...grant, claimId: 'artifact.totem-of-shielding.ordinary-cooldown-getter' }
+          }
+          if (grant.claimId === 'artifact.totem-of-shielding.ordinary-cooldown-getter') {
+            return { ...grant, claimId: 'artifact.gong-of-weakening.ordinary-cooldown-getter' }
+          }
+          return grant
+        }),
+      },
+    }))
+    await expect(audit()).rejects.toThrow('incompatible Native claim scope')
+  })
+
   it('refuses artifact drift', async () => {
     vi.doMock(bundlePath, () => ({
       default: {
@@ -85,6 +106,18 @@ describe('purpose promotion audit', () => {
       },
     }))
     await expect(audit()).rejects.toThrow('artifact drift')
+  })
+
+  it('requires an independent runner when Product records a rerun', async () => {
+    const implementer = adoption.decisions[0]?.implementer
+    expect(implementer).toBeTruthy()
+    vi.doMock(bundlePath, () => ({
+      default: {
+        ...product,
+        bundles: product.bundles.map((bundle) => ({ ...bundle, regression: { ...bundle.regression, runner: implementer } })),
+      },
+    }))
+    await expect(audit()).rejects.toThrow('Product regression runner is not independent')
   })
 
   it('requires an independent Product author', async () => {

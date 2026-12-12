@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import styles from './purposeEvaluation.module.css'
+import { ArtifactPurposeTiming } from './ArtifactPurposeTiming'
 import { BootsPurposeTiming } from './BootsPurposeTiming'
 import {
   ARROW_BUDGET_CANDIDATES, ARROW_BUDGET_SCOPE, compareForPurpose,
@@ -87,5 +88,6 @@ export function PurposeEvaluationPage() {
       <p>比較できるのは、受理済みの1回の拾得直後に得た矢で賄える予定射撃です。実戦での拾得回数・命中・ダメージは未評価です。</p>
     </section>
     <BootsPurposeTiming />
+    <ArtifactPurposeTiming />
   </main>
 }

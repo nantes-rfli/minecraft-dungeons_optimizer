@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "grants": [
+    {
+      "metricId": "artifact-nominal-timing",
+      "artifactId": "gong-of-weakening",
+      "output": "customDuration",
+      "claimId": "artifact.gong-of-weakening.custom-duration",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/11",
+      "nativeContractSha256": "08ffdd1327636ec440081d9d67375a7cc7a2191a1f9d5e59abda0c2d200342bf",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "artifact-nominal-timing",
+      "artifactId": "gong-of-weakening",
+      "output": "cooldownCandidate",
+      "claimId": "artifact.gong-of-weakening.ordinary-cooldown-getter",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/2",
+      "nativeContractSha256": "24531a4fede8852785c1ac8aa97f2d1bf7930733629a06edff9f804d9ea453da",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "artifact-nominal-timing",
+      "artifactId": "shadow-shifter",
+      "output": "customDuration",
+      "claimId": "artifact.shadow-shifter.custom-duration",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/9",
+      "nativeContractSha256": "7de05fd825f6375e84495409248b72d7e09f264a541f56c639f1633e719ca4e1",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "artifact-nominal-timing",
+      "artifactId": "shadow-shifter",
+      "output": "cooldownCandidate",
+      "claimId": "artifact.shadow-shifter.initial-cooldown-candidate",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/4",
+      "nativeContractSha256": "2eceeb181aa7e58dee5d907de51b18ad1686d6b745cde665c73f76b84994a1d0",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "artifact-nominal-timing",
+      "artifactId": "totem-of-shielding",
+      "output": "durationInput",
+      "claimId": "artifact.totem-of-shielding.shield-actor-timer-input",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/6",
+      "nativeContractSha256": "5e8f7fde8239e8fb5b65799f0210339e7773ba46e34c927b7b77fe6130412203",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "surface": "/purpose"
+    },
+    {
+      "metricId": "artifact-nominal-timing",
+      "artifactId": "totem-of-shielding",
+      "output": "cooldownCandidate",
+      "claimId": "artifact.totem-of-shielding.ordinary-cooldown-getter",
+      "claimEvidence": "research/runtime/deterministic-native-adoption.json#/claims/3",
+      "nativeContractSha256": "303aaa05570df6035797f0a9d941991f88e4f3b04ce8aede1ff63b2a6d3c8674",
+      "consumerRevision": "artifact-nominal-timing/v1",
+      "surface": "/purpose"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "metricId": "artifact-nominal-timing",
+  "surface": "/purpose",
+  "equipment": [
+    "gong-of-weakening",
+    "shadow-shifter",
+    "totem-of-shielding"
+  ],
+  "optimizerEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

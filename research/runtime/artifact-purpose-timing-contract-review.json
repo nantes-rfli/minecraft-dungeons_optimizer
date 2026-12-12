@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "Codex artifact_scope_review",
+  "reviewedAt": "2026-12-12T12:22:09.295Z",
+  "baseline": "a7dff661b0dd969ccfd7d810731c94eab1b63d5e",
+  "metricId": "artifact-nominal-timing",
+  "surface": "/purpose",
+  "consumerRevision": "artifact-nominal-timing/v1",
+  "outcome": "accepted",
+  "acceptedClaims": {
+    "artifact.gong-of-weakening.custom-duration": {
+      "nativeContractSha256": "08ffdd1327636ec440081d9d67375a7cc7a2191a1f9d5e59abda0c2d200342bf",
+      "nativeResultSha256": "6a0b0f49bcf49d3c3e257a49ab1ffe46352fbf220e0bd67dc2302b612afb3cb4",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/11",
+      "terminal": "gong-negative-custom-duration-return",
+      "authenticatedBuild": {
+        "path": "research/native/additional-artifact-duration-adoption/authenticated-gong-build.json",
+        "sha256": "a93f834599e52b740fa4e483fd8f4d6382ff59c2730b574ff0dd409ce47d4ef1"
+      },
+      "holdout": {
+        "path": "research/native/additional-artifact-duration-adoption/gong-native-holdout.json",
+        "sha256": "51de089679864b071eb3d8f4e1fb555111a40a4d861199f6728814e492a1a184"
+      },
+      "oracle": {
+        "path": "research/native/additional-artifact-duration-adoption/gong-duration-oracle.py",
+        "sha256": "05eef0eb220ffe29a1bc48080d511de17af47a6549e1337393a828736c4557f9"
+      },
+      "originalResult": {
+        "path": "research/native/additional-artifact-duration-adoption/gong-native-result.json",
+        "sha256": "6a0b0f49bcf49d3c3e257a49ab1ffe46352fbf220e0bd67dc2302b612afb3cb4"
+      },
+      "originalContractReview": {
+        "path": "research/native/additional-artifact-duration-adoption/gong-native-contract-review.json",
+        "sha256": "6c8c088842f397f959c3d105ca00091f9c2ab26cb04531001ffdaebfc1be81bd"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T12:18:52.805Z",
+        "completedAt": "2026-12-12T12:18:58.890Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 12,
+        "matchingDomainEvaluatorGuards": 17
+      }
+    },
+    "artifact.gong-of-weakening.ordinary-cooldown-getter": {
+      "nativeContractSha256": "24531a4fede8852785c1ac8aa97f2d1bf7930733629a06edff9f804d9ea453da",
+      "nativeResultSha256": "21b7a0b458072f8e15d2730e51485457d2b5cf514e8a8c6b4fd91a23567f66b5",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/2",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "authenticatedBuild": {
+        "path": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+        "sha256": "86575711cb109880e2fa167a4724115e2fdaa1b18156fbca190f306a4bea5cd8"
+      },
+      "holdout": {
+        "path": "research/native/additional-artifact-cooldown-adoption/gong-of-weakening-cooldown-holdout.json",
+        "sha256": "4a5d51ff3734f68740c709ae7795fac385861d0a76b861c8f479b0442ea278fb"
+      },
+      "oracle": {
+        "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+        "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+      },
+      "originalResult": {
+        "path": "research/native/additional-artifact-cooldown-adoption/gong-of-weakening-cooldown-oracle-result.json",
+        "sha256": "21b7a0b458072f8e15d2730e51485457d2b5cf514e8a8c6b4fd91a23567f66b5"
+      },
+      "originalContractReview": {
+        "path": "research/native/additional-artifact-cooldown-adoption/gong-of-weakening-cooldown-contract-review.json",
+        "sha256": "a619cd246ff66a713f4523f73e9afa5d7ff4d2bd486a1ec1ac743c629ae59816"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T12:18:52Z",
+        "completedAt": "2026-12-12T12:19:02Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 12,
+        "matchingDomainEvaluatorGuards": 13
+      }
+    },
+    "artifact.shadow-shifter.custom-duration": {
+      "nativeContractSha256": "7de05fd825f6375e84495409248b72d7e09f264a541f56c639f1633e719ca4e1",
+      "nativeResultSha256": "0be9e933c71408c289a4a75abb0fa371637c9795aaf04f1f63f5ff14d8e45544",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/9",
+      "terminal": "shadow-positive-custom-duration-return",
+      "authenticatedBuild": {
+        "path": "research/native/additional-artifact-duration-adoption/authenticated-shadow-build.json",
+        "sha256": "ad8274b086fe8ef2932def7c3a03d676127eb738ac0e3b29ed05681f6c79d31d"
+      },
+      "holdout": {
+        "path": "research/native/additional-artifact-duration-adoption/shadow-native-holdout.json",
+        "sha256": "53dd1a2e29807e8812ff00c568942f7c1b94792d08b1d477d9a6daf7015a730a"
+      },
+      "oracle": {
+        "path": "research/native/additional-artifact-duration-adoption/shadow-duration-oracle.py",
+        "sha256": "e82f617a28d298c1c95b8bc92ffc966fc2b264355d1a33ef3f98bf73ecf1fc87"
+      },
+      "originalResult": {
+        "path": "research/native/additional-artifact-duration-adoption/shadow-native-result.json",
+        "sha256": "0be9e933c71408c289a4a75abb0fa371637c9795aaf04f1f63f5ff14d8e45544"
+      },
+      "originalContractReview": {
+        "path": "research/native/additional-artifact-duration-adoption/shadow-native-contract-review.json",
+        "sha256": "71cd3e1c351d78b90cdf17b7fd0c0f21d2725448f7d74aed26aa495db32e8c32"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T12:18:52.805Z",
+        "completedAt": "2026-12-12T12:18:58.662Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 12,
+        "matchingDomainEvaluatorGuards": 17
+      }
+    },
+    "artifact.shadow-shifter.initial-cooldown-candidate": {
+      "nativeContractSha256": "2eceeb181aa7e58dee5d907de51b18ad1686d6b745cde665c73f76b84994a1d0",
+      "nativeResultSha256": "e78bf3d2089896d22f988b925061b0002b8f3e5ff72d7ec1266270f16412e6f9",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/4",
+      "terminal": "shadow-initial-cooldown-candidate-store",
+      "authenticatedBuild": {
+        "path": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+        "sha256": "86575711cb109880e2fa167a4724115e2fdaa1b18156fbca190f306a4bea5cd8"
+      },
+      "holdout": {
+        "path": "research/native/additional-artifact-cooldown-adoption/shadow-shifter-cooldown-holdout.json",
+        "sha256": "747f9f6e54fa547320152d928fe89937c4d162daf6e918d355f881fc1fcee67c"
+      },
+      "oracle": {
+        "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+        "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+      },
+      "originalResult": {
+        "path": "research/native/additional-artifact-cooldown-adoption/shadow-shifter-cooldown-oracle-result.json",
+        "sha256": "e78bf3d2089896d22f988b925061b0002b8f3e5ff72d7ec1266270f16412e6f9"
+      },
+      "originalContractReview": {
+        "path": "research/native/additional-artifact-cooldown-adoption/shadow-shifter-cooldown-contract-review.json",
+        "sha256": "bfeacfa4326a58817d2af92fa06603e9230ac63e6981356acb930b889572f730"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T12:18:52Z",
+        "completedAt": "2026-12-12T12:19:02Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 12,
+        "matchingDomainEvaluatorGuards": 13
+      }
+    },
+    "artifact.totem-of-shielding.shield-actor-timer-input": {
+      "nativeContractSha256": "5e8f7fde8239e8fb5b65799f0210339e7773ba46e34c927b7b77fe6130412203",
+      "nativeResultSha256": "aa6ca918f916c6b14e36fd3dc90325b4db5f695e4da187d72aa23e6c421632cc",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/6",
+      "terminal": "shield-actor-duration-write",
+      "authenticatedBuild": {
+        "path": "research/native/additional-artifact-duration-adoption/authenticated-build.json",
+        "sha256": "1c9b6bc2ab335800d319e24ce23ccdee8cbd947581aa1d853def3efb81c3f6d1"
+      },
+      "holdout": {
+        "path": "research/native/additional-artifact-duration-adoption/totem-native-holdout.json",
+        "sha256": "23781eb5f47fabd5840827f175ae23312964e300caf2821b39aa56c5fa643779"
+      },
+      "oracle": {
+        "path": "research/native/additional-artifact-duration-adoption/artifact-duration-oracle.py",
+        "sha256": "3c0d768cf1da32ac88cfbbf9d1f923c623deaa2d8d55bc745bd4cd0127820d0a"
+      },
+      "originalResult": {
+        "path": "research/native/additional-artifact-duration-adoption/totem-native-result.json",
+        "sha256": "aa6ca918f916c6b14e36fd3dc90325b4db5f695e4da187d72aa23e6c421632cc"
+      },
+      "originalContractReview": {
+        "path": "research/native/additional-artifact-duration-adoption/totem-native-contract-review.json",
+        "sha256": "24e3cfe764f694fa0fe6ace3233dfa2a638720614d02d46c3a16a087b11d743e"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T12:18:52.805Z",
+        "completedAt": "2026-12-12T12:18:58.887Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 12,
+        "matchingDomainEvaluatorGuards": 12
+      }
+    },
+    "artifact.totem-of-shielding.ordinary-cooldown-getter": {
+      "nativeContractSha256": "303aaa05570df6035797f0a9d941991f88e4f3b04ce8aede1ff63b2a6d3c8674",
+      "nativeResultSha256": "90b3e64b076118a97091a3c425a97d19867fd18da9b9cebb19c44b8227f0d9f3",
+      "nativeClaim": "research/runtime/deterministic-native-adoption.json#/claims/3",
+      "terminal": "ordinary-item-cooldown-getter-return",
+      "authenticatedBuild": {
+        "path": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+        "sha256": "86575711cb109880e2fa167a4724115e2fdaa1b18156fbca190f306a4bea5cd8"
+      },
+      "holdout": {
+        "path": "research/native/additional-artifact-cooldown-adoption/totem-of-shielding-cooldown-holdout.json",
+        "sha256": "817535587879e62c91f5de275af74485e080b3d33435b0be14d633445fc00e48"
+      },
+      "oracle": {
+        "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-oracle.py",
+        "sha256": "1f474de2ac0982f4036cfe195dc20f25be63070308f375b9df00f1a9315091ba"
+      },
+      "originalResult": {
+        "path": "research/native/additional-artifact-cooldown-adoption/totem-of-shielding-cooldown-oracle-result.json",
+        "sha256": "90b3e64b076118a97091a3c425a97d19867fd18da9b9cebb19c44b8227f0d9f3"
+      },
+      "originalContractReview": {
+        "path": "research/native/additional-artifact-cooldown-adoption/totem-of-shielding-cooldown-contract-review.json",
+        "sha256": "eb6c9fde0ad576f07be7551994c0bd101362e2cfbd41fa0ed08471de8001624a"
+      },
+      "replay": {
+        "startedAt": "2026-12-12T12:18:52Z",
+        "completedAt": "2026-12-12T12:19:02Z",
+        "engine": "Unicorn 2.1.4",
+        "identicalTerminalReturns": 12,
+        "matchingDomainEvaluatorGuards": 13
+      }
+    }
+  },
+  "reviewedRuntime": {
+    "path": "src/core/purpose/artifactTiming.ts",
+    "sha256": "126f7e1899b7ce13d5eda6429bf903bf1aa2596b220aef8c93f027480121a267"
+  },
+  "reviewedExplanation": {
+    "path": "docs/artifact-purpose-timing.md",
+    "sha256": "c648b6a630587775cfc15398b4aa515bd14522712aff3e42f483b729d2d94d6d"
+  },
+  "reviewedScreen": {
+    "path": "src/screens/ArtifactPurposeTiming.tsx",
+    "sha256": "486482c8600348eb8fe1b241c4ca165839ac386e0f4bf2e3d407e27291dccbaa"
+  },
+  "reviewedInputParser": {
+    "path": "src/views/nativeTimingPresentation.ts",
+    "sha256": "3e0c1e0415b1a2ae371d939d11a6ef3124ded75e5c932dcf7c04370a2eb8586b"
+  },
+  "nativeEvaluator": [
+    {
+      "path": "src/domain/additionalArtifactNativeTiming.ts",
+      "sha256": "cc7e108fd0042e6d7541310add5c4b851e989c7f91c72abffb4faddbcae02be5"
+    },
+    {
+      "path": "src/domain/artifactNativeTiming.ts",
+      "sha256": "58a2481b59f5427ff8fe2f223c7d99922bdeb8efbc36b3f519c9913de0baa823"
+    },
+    {
+      "path": "research/domain/artifact-native-timing.json",
+      "sha256": "158ef467a8fcb82663042321b22e829aa3817f55b6d59963c4d4a6ce06891e22"
+    }
+  ],
+  "sourceRecords": [
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-gong-build.json",
+      "sha256": "a93f834599e52b740fa4e483fd8f4d6382ff59c2730b574ff0dd409ce47d4ef1"
+    },
+    {
+      "path": "research/native/additional-artifact-cooldown-adoption/authenticated-build.json",
+      "sha256": "86575711cb109880e2fa167a4724115e2fdaa1b18156fbca190f306a4bea5cd8"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-shadow-build.json",
+      "sha256": "ad8274b086fe8ef2932def7c3a03d676127eb738ac0e3b29ed05681f6c79d31d"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/authenticated-build.json",
+      "sha256": "1c9b6bc2ab335800d319e24ce23ccdee8cbd947581aa1d853def3efb81c3f6d1"
+    },
+    {
+      "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-source-read.json",
+      "sha256": "1804df70af5f7ad830bac315a62d6512a18255c7ff4824166372995aa1540ba7"
+    },
+    {
+      "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-cdo-provenance.json",
+      "sha256": "76e2eedec7e3a5e518ba21f203adb9dfdf8843d19fe4e608474872790dd0f376"
+    },
+    {
+      "path": "research/native/additional-artifact-cooldown-adoption/artifact-cooldown-verification.md",
+      "sha256": "1ec136572658cc12121e4cc15887849e4b1d00baa5a59e25eeb75a7f3ba1fed2"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/artifact-duration-cdo-provenance.json",
+      "sha256": "df12639829cddd06eb4f7539f4116640b93c0eed285ca81fb9027f34df44832d"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/artifact-duration-verification.md",
+      "sha256": "4f9209cf18b7fbbd8ac97b387cdc214ff9982de733479d69209f51b8d53ad8da"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/artifact-status-duration-cdo-provenance.json",
+      "sha256": "7b632b13e4792f35d08a33d75faca9400c7fef987f38cc75db8c57a2d4322387"
+    },
+    {
+      "path": "research/native/additional-artifact-duration-adoption/artifact-status-duration-verification.md",
+      "sha256": "246db3eeab5d573ada076a6dc9b9aa72859c5293fe56e317820ed3af3516aaf4"
+    }
+  ],
+  "evidenceSummary": {
+    "findings": [
+      "Ran all four existing pinned Native oracle invocations again against the retained publisher index and manifest, Shipping executable, both relevant PAKs, and recovered image. Their source-digest maps and terminal bits matched the six existing result files exactly. The two spec-duration outputs that also ran in the Gong and Shadow holdouts remain outside the new consumer.",
+      "The Gong Negative Custom return uses the resolved Weaken spec and Duration slot, explicit ItemPower, and the already evaluated Negative capture from its eligible target. It has no dependency on an inferred owner Positive attribute. The Gong cooldown ordinary getter is a separate scoped entry with explicit effective owner multiplier and override.",
+      "The Shadow Positive Custom return uses the bound initial self-effect spec and the already evaluated owner Positive capture after the accepted owner and Soul conditions. The cooldown endpoint is the same initial activation store after the self-effect call with explicit effective owner getter attributes. It does not use the later manual-cancel provider or predict reuse.",
+      "The Totem duration endpoint is the effect-timer input written to the resolved, already spawned shield Actor using the selected Totem ItemPower. No Status Duration capture participates. The Totem cooldown is the separate ordinary getter on the bound owner attributes.",
+      "The native source authentication and deterministic terminal bounds remain adopted evidence. This review adds a separate one-terminal threshold consumer and uses the original frozen holdouts for evidence continuity. It establishes no new gameplay event or effective outcome."
+    ],
+    "freshNativeOracleReturns": 96,
+    "matchingReusedNativeReturns": 72,
+    "matchingDomainEvaluatorGuards": 85
+  },
+  "consumerDerivation": {
+    "scope": "Same selected Artifact and owner on the authenticated Windows x64 1.17.0.0 build 12688467_cert_bugfixpatch1_2022-11-23. Each terminal requires an independent route binding, bounded explicit input and matching grant. The target capture is bound to the eligible target for Gong; the self-effect capture is bound to the owner for Shadow. The duration for Totem is an Actor input without a capture.",
+    "comparison": [
+      "A duration requirement is met exactly when the verified binary32 seconds value is at least the finite nonnegative lower threshold. A cooldown requirement is met exactly when the verified binary32 seconds value is at most the finite nonnegative upper threshold. JavaScript represents each binary32 return exactly and the user threshold is compared before display formatting.",
+      "An absent threshold leaves a known conditional return or store with the requirement unspecified. A confirmed signed zero remains a known value with its original binary32 bits. A missing scope, route or Numeric input or a withdrawn grant does not supply zero. A known alternate path, invalid Numeric input or threshold produces an unsupported result for that term.",
+      "The route booleans, claim evidence, input dependencies and grant lookup are separate. A selected Artifact change mounts a new keyed input form. No combination, ranking or recommendation follows from the independent time quantities."
+    ],
+    "exclusions": "Effect application, target search or selection, target lifetime, actual expiration or deflection, cooldown starts, accepted reuse, uptime and deriving effective attributes from equipment, Enchantments or displayed Power are outside the six named operations."
+  },
+  "reviewedCounterexamples": {
+    "state": "Rechecked Native input and scope guard fixtures, unsupported alternate path and invalid thresholds, and known independent counterpart when one route or input is missing. Exhaustively toggled the six purpose grants without changing any source evaluator or Evidence grant.",
+    "arithmetic": "Checked exact binary32 bits, inclusive thresholds, immediately adjacent binary64 thresholds, signed zero and absent thresholds in independently repeated game-oracle cases.",
+    "clientParsing": "Checked blanks, explicit signed zero, decimal precision, nonzero decimal underflow and an invalid decimal. Reviewed the scoped inputs, separate confirmation checkboxes and keyed Artifact form.",
+    "purposeFixtureGuards": 73,
+    "thresholdAssertions": 288,
+    "scopeAndPeerAssertions": 67,
+    "grantAvailabilityAssertions": 384,
+    "decimalParserAssertions": 8
+  }
+}
