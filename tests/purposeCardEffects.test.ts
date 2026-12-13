@@ -1,0 +1,52 @@
+import { describe, expect, it } from 'vitest'
+import { evaluateCardEffect } from '../src/core/purpose/cardEffects'
+import { CARD_EFFECT_GRANTS } from '../src/core/purpose/cardEffectSupport'
+import { CARD_EFFECT_GAME_VERSION, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
+
+const gameVersion = CARD_EFFECT_GAME_VERSION
+
+describe('equipment card purpose', () => {
+  it('compares the maximum confirmed single value and preserves every separate source', () => {
+    const result = evaluateCardEffect({
+      kind: 'owned', instanceId: 'owned', category: 'armor', equipmentId: 'emerald-gear',
+      enchantmentSlots: [{ candidates: ['prospector'], selected: { enchantmentId: 'prospector', tier: 2 } }],
+      gilded: { enchantmentId: 'prospector', tier: 1 },
+    }, { effectId: 'emerald-drop-bonus', gameVersion, minimum: 250 })
+    expect(result).toMatchObject({ state: 'known', value: 200, meetsRequirement: false,
+      facts: [{ source: 'selected', value: 200 }, { source: 'gilded', value: 100 }] })
+  })
+
+  it('keeps fixed and selectable Soul properties bound to the exact supported candidate', () => {
+    const request = { gameVersion, effectId: 'soul-siphon-pickups' as const }
+    expect(evaluateCardEffect({ kind: 'catalog', category: 'melee', equipmentId: 'eternal-knife' }, request))
+      .toMatchObject({ state: 'known', value: 1, facts: [{ source: 'built-in', tier: 1 }] })
+    expect(evaluateCardEffect({
+      kind: 'trial', category: 'melee', equipmentId: 'pickaxe', enchantment: { enchantmentId: 'soul-siphon', tier: 3 },
+    }, request)).toEqual({ state: 'unknown', reason: 'no-confirmed-property' })
+    expect(evaluateCardEffect({
+      kind: 'trial', category: 'melee', equipmentId: 'missing-id', enchantment: { enchantmentId: 'soul-siphon', tier: 3 },
+    }, request)).toEqual({ state: 'unsupported', reason: 'equipment' })
+  })
+
+  it('does not produce a value for an uninterpreted tier or fail a supported zero threshold', () => {
+    const candidate = { kind: 'trial', category: 'armor', equipmentId: 'emerald-gear' } as const
+    const request = { gameVersion, effectId: 'enchant-artifact-cooldown', minimum: 0 } as const
+    expect(evaluateCardEffect({ ...candidate, enchantment: { enchantmentId: 'cool-down', tier: 3 } }, request))
+      .toEqual({ state: 'unknown', reason: 'no-confirmed-property' })
+    expect(evaluateCardEffect({ ...candidate, enchantment: { enchantmentId: 'cool-down', tier: 2 } }, request))
+      .toMatchObject({ state: 'known', value: 29, meetsRequirement: true })
+    expect(evaluateCardEffect(candidate, { ...request, gameVersion: '1.0' })).toMatchObject({ state: 'unsupported', reason: 'version' })
+    expect(evaluateCardEffect(candidate, { ...request, minimum: Infinity })).toMatchObject({ state: 'unsupported', reason: 'threshold' })
+  })
+
+  it('recomputes fixed coverage from the granted effects and deduplicates equipment', () => {
+    const coverage = equipmentCardCoverage(CARD_EFFECT_GRANTS)
+    expect(new Set(coverage.fixed).size).toBe(coverage.fixed.length)
+    expect(coverage.fixed).toContain('melee:eternal-knife')
+    expect(coverage.fixed).not.toContain('armor:vanguard-armor')
+    expect(equipmentCardCoverage(['exploration-emeralds']).fixed).toEqual([
+      'armor:emerald-gear', 'armor:gilded-glory', 'armor:opulent-armor',
+    ])
+    expect(equipmentCardCoverage([])).toEqual({ fixed: [], purposes: [], enchantments: [] })
+  })
+})

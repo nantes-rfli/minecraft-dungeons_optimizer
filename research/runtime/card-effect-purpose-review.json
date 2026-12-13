@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "revision": "equipment-card-effect-v1",
+  "surface": "/purpose/card",
+  "gameVersion": "1.17.0.0",
+  "reviewer": "Codex card_effect_evidence_review",
+  "implementer": "Codex campaign implementer",
+  "reviewedAt": "2026-12-13T01:23:43Z",
+  "acceptedEffectIds": [
+    "exploration-emeralds",
+    "emerald-drop-bonus",
+    "soul-gathering-bonus",
+    "flat-soul-gathering",
+    "soul-siphon-pickups",
+    "negate-hit-chance",
+    "armor-damage-reduction",
+    "protection-reduction",
+    "potion-barrier-seconds",
+    "life-steal-aura",
+    "potion-heals-allies",
+    "artifact-activation-healing",
+    "soul-pickup-healing",
+    "movement-speed-aura",
+    "roll-speed",
+    "roll-teleport",
+    "post-roll-speed",
+    "positive-status-duration",
+    "armor-artifact-cooldown",
+    "enchant-artifact-cooldown",
+    "potion-resets-artifacts"
+  ],
+  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities.",
+  "held": [
+    "Cool Down III has conflicting published 37% and 38% values.",
+    "Ranged Soul Siphon and Anima Conduit are held for terminal and value conflicts.",
+    "Fixed Prospector tier for Diamond Pickaxe and The Last Laugh lacks an eligible ownership bridge.",
+    "Distinct damage-negation wording is kept outside the hit-negation scope.",
+    "Mystery Armor random intrinsic effects and unobtainable armor are out of scope.",
+    "Event frequency, composition, actual resource yield, and effective combat outcome are outside the card terminal."
+  ],
+  "sources": [
+    {
+      "path": "research/armor-audit.json",
+      "sha256": "1dc1f5027be4ddc39450cd276ff5204a43d799a57d3b032d863936c9ebfebdc3"
+    },
+    {
+      "path": "research/armor-enchantment-audit.json",
+      "sha256": "61274355ce7b6e0d28a328344778ca50d6ddeb3572eaf2271a6e8ac14ba4316f"
+    },
+    {
+      "path": "research/melee-enchantment-audit.json",
+      "sha256": "c85f7af489a443361ccc9f762b289fe33a6473b4292d6f055cde6a507f5b5ace"
+    },
+    {
+      "path": "research/ranged-enchantment-audit.json",
+      "sha256": "4829f110526280ec7646ad06ddeb21f954d11c5431d1093b56b34e7cfe5832b0"
+    },
+    {
+      "path": "research/sources/observed-soul-siphon-knife.json",
+      "sha256": "38ec34493f250dddb15e6c6070e75e08fe06c8e6d1dc5c1d5f293a65777b0e04"
+    }
+  ],
+  "reviewedArtifacts": [
+    {
+      "path": "src/domain/equipmentCardEffects.ts",
+      "sha256": "1ffc557b1fec086d1aaa0ebb55d5f6d6ac70bf7486f3daeb0e963dac4ab090b1"
+    },
+    {
+      "path": "src/core/purpose/cardEffects.ts",
+      "sha256": "37628809b04892c92bb9b660cf7af48d6992fc87ce7381dea751edaa0b041101"
+    },
+    {
+      "path": "docs/card-effect-purpose.md",
+      "sha256": "51ce7119fc3aa0f4417776a7987ea0d7d3327305e49c9f9a4337e06349da9fc7"
+    }
+  ]
+}

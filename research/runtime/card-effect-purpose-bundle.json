@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "bundle": {
+    "revision": "equipment-card-effect-v1",
+    "surface": "/purpose/card",
+    "effectIds": [
+      "exploration-emeralds",
+      "emerald-drop-bonus",
+      "soul-gathering-bonus",
+      "flat-soul-gathering",
+      "soul-siphon-pickups",
+      "negate-hit-chance",
+      "armor-damage-reduction",
+      "protection-reduction",
+      "potion-barrier-seconds",
+      "life-steal-aura",
+      "potion-heals-allies",
+      "artifact-activation-healing",
+      "soul-pickup-healing",
+      "movement-speed-aura",
+      "roll-speed",
+      "roll-teleport",
+      "post-roll-speed",
+      "positive-status-duration",
+      "armor-artifact-cooldown",
+      "enchant-artifact-cooldown",
+      "potion-resets-artifacts"
+    ],
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/cardEffects.ts",
+        "sha256": "37628809b04892c92bb9b660cf7af48d6992fc87ce7381dea751edaa0b041101"
+      },
+      "support-manifest": {
+        "path": "research/runtime/card-effect-purpose-support.json",
+        "sha256": "d69881f774c51d5004fceb5ac94f947c15394d8271bf256a30c6282a6cf0d6dc"
+      },
+      "explanation": {
+        "path": "docs/card-effect-purpose.md",
+        "sha256": "51ce7119fc3aa0f4417776a7987ea0d7d3327305e49c9f9a4337e06349da9fc7"
+      },
+      "coverage": {
+        "path": "research/runtime/card-effect-purpose-coverage.json",
+        "sha256": "e542905c3ef744f311d28bd45fe68f93acd339c08346009259ff14c9060426f5"
+      },
+      "regression": {
+        "path": "e2e/card-effect-purpose.spec.ts",
+        "sha256": "14e99076fc7c697276cd6f5b871d3afe500762e877dbfe5ac965e58072faf24d"
+      }
+    },
+    "independentReview": {
+      "path": "research/runtime/card-effect-purpose-review.json",
+      "sha256": "75c65d27d3008b87f15b25cabe0998db50e11f1898cfccf63c444a531c9bb54d"
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw the relevant effect grant and reconcile the reviewed scope, coverage and regression pins atomically. For total rollback, revert the work unit."
+    },
+    "regression": {
+      "harness": "playwright-chromium",
+      "author": "Codex card_effect_product_regression",
+      "runner": "Codex card_effect_product_regression",
+      "passedAt": "2026-12-13T01:26:06.062Z",
+      "testsPassed": 6,
+      "testedArtifacts": [
+        {
+          "path": "src/core/purpose/cardEffects.ts",
+          "sha256": "37628809b04892c92bb9b660cf7af48d6992fc87ce7381dea751edaa0b041101"
+        },
+        {
+          "path": "research/runtime/card-effect-purpose-support.json",
+          "sha256": "d69881f774c51d5004fceb5ac94f947c15394d8271bf256a30c6282a6cf0d6dc"
+        },
+        {
+          "path": "docs/card-effect-purpose.md",
+          "sha256": "51ce7119fc3aa0f4417776a7987ea0d7d3327305e49c9f9a4337e06349da9fc7"
+        },
+        {
+          "path": "research/runtime/card-effect-purpose-coverage.json",
+          "sha256": "e542905c3ef744f311d28bd45fe68f93acd339c08346009259ff14c9060426f5"
+        },
+        {
+          "path": "e2e/card-effect-purpose.spec.ts",
+          "sha256": "14e99076fc7c697276cd6f5b871d3afe500762e877dbfe5ac965e58072faf24d"
+        },
+        {
+          "path": "src/domain/equipmentCardEffects.ts",
+          "sha256": "1ffc557b1fec086d1aaa0ebb55d5f6d6ac70bf7486f3daeb0e963dac4ab090b1"
+        },
+        {
+          "path": "src/core/purpose/cardEffectSupport.ts",
+          "sha256": "2d0888d811f9d022595592d5b59f889af84069e5003efb5d00c709957c63dbfa"
+        },
+        {
+          "path": "src/screens/CardEffectPurposePage.tsx",
+          "sha256": "f976fa0e4a8a5edc389e427bba70b39094e717a22f96d6856e715c6308a09389"
+        },
+        {
+          "path": "src/app/routes.ts",
+          "sha256": "ddf36f9dd8f1e4517412fe99986a5c60c66a4d080130066182d35b2d251ed62e"
+        },
+        {
+          "path": "src/app/AppShell.tsx",
+          "sha256": "df4355f48d55a79f212878fb456437e8a6d9d3244880f5857c090ee527ba119c"
+        },
+        {
+          "path": "src/screens/PurposeEvaluationPage.tsx",
+          "sha256": "d989daf1b7e3b03ee012b5e53da44a8e64efcc9e7cfe275c42ebfd8efdc0016e"
+        },
+        {
+          "path": "src/screens/purposeEvaluation.module.css",
+          "sha256": "a7b19693078bc38544f438850d696c33f31faa5d49124df1bb89e8e138e6823f"
+        },
+        {
+          "path": "src/components/InventoryGameGrid.tsx",
+          "sha256": "cf784a824c224d57540605ab4b2d099e27a3d464a588014b5fa35a73e06a3ff3"
+        },
+        {
+          "path": "src/inventory/gridPresentation.ts",
+          "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+        },
+        {
+          "path": "src/inventory/storage.ts",
+          "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+        },
+        {
+          "path": "src/data/equipmentCatalog.ts",
+          "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+        },
+        {
+          "path": "src/data/enchantmentCatalog.ts",
+          "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+        }
+      ]
+    }
+  }
+}

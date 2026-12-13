@@ -1,0 +1,137 @@
+import armorAudit from '../../research/armor-audit.json' with { type: 'json' }
+import armorEnchantAudit from '../../research/armor-enchantment-audit.json' with { type: 'json' }
+import meleeEnchantAudit from '../../research/melee-enchantment-audit.json' with { type: 'json' }
+import rangedEnchantAudit from '../../research/ranged-enchantment-audit.json' with { type: 'json' }
+import eternalKnifeAudit from '../../research/sources/observed-soul-siphon-knife.json' with { type: 'json' }
+import type { EquipmentCategory, EnchantmentTier } from '../core/types'
+
+export const CARD_EFFECT_GAME_VERSION = '1.17.0.0'
+
+const armorSource = 'research/armor-audit.json'
+const armorEnchantSource = 'research/armor-enchantment-audit.json'
+const meleeEnchantSource = 'research/melee-enchantment-audit.json'
+const eternalKnifeSource = 'research/sources/observed-soul-siphon-knife.json'
+const rangedEnchantSource = 'research/ranged-enchantment-audit.json'
+
+const armorRule = (kind: string, texts: readonly string[], value: number) => ({ kind, texts, value })
+const enchantRule = (id: string, categories: readonly EquipmentCategory[], tiers: readonly [number, number, number | undefined]) =>
+  ({ id, categories, tiers })
+
+// Each entry names one card property. Different triggers, units, and endpoints
+// have distinct IDs, even if they contribute to the same player goal.
+export const CARD_EFFECTS = {
+  'exploration-emeralds': { purpose: 'emeralds', unit: 'emeralds', enchantment: enchantRule('lucky-explorer', ['armor'], [1, 3, 5]) },
+  'emerald-drop-bonus': { purpose: 'emeralds', unit: '%', enchantment: enchantRule('prospector', ['melee', 'armor', 'ranged'], [100, 200, 300]) },
+  'soul-gathering-bonus': { purpose: 'souls', unit: '%', armor: armorRule('soul-gathering', ['+50% souls gathered', '+50% soul gathering'], 50) },
+  'flat-soul-gathering': { purpose: 'souls', unit: 'soul-gathering', armor: armorRule('soul-gathering', ['+2 soul gathering'], 2) },
+  'soul-siphon-pickups': { purpose: 'souls', unit: 'pickups', enchantment: enchantRule('soul-siphon', ['melee'], [1, 3, 5]) },
+  'negate-hit-chance': { purpose: 'defense', unit: '%', armor: armorRule('chance-to-negate-hit', ['30% chance to negate hits'], 30) },
+  'armor-damage-reduction': { purpose: 'defense', unit: '%', armor: armorRule('damage-reduction', ['35% damage reduction'], 35) },
+  'protection-reduction': { purpose: 'defense', unit: '%', enchantment: enchantRule('protection', ['armor'], [6, 11, 15]) },
+  'potion-barrier-seconds': { purpose: 'defense', unit: 'seconds', enchantment: enchantRule('potion-barrier', ['armor'], [5, 7, 9]) },
+  'life-steal-aura': { purpose: 'healing', unit: '%', armor: armorRule('life-steal-aura', ['6% life steal aura'], 6) },
+  'potion-heals-allies': { purpose: 'healing', unit: 'property', armor: armorRule('potion-heals-allies', ['health potions heal nearby allies'], 1) },
+  'artifact-activation-healing': { purpose: 'healing', unit: '%', enchantment: enchantRule('health-synergy', ['armor'], [3, 4, 5]) },
+  'soul-pickup-healing': { purpose: 'healing', unit: '%', enchantment: enchantRule('anima-conduit', ['melee'], [2, 4, 6]) },
+  'movement-speed-aura': { purpose: 'movement', unit: '%', armor: armorRule('move-speed-aura', ['15% movespeed aura', '+15% movespeed aura'], 15) },
+  'roll-speed': { purpose: 'movement', unit: '%', armor: armorRule('roll-speed', ['50% faster roll'], 50) },
+  'roll-teleport': { purpose: 'movement', unit: 'property', armor: armorRule('roll-teleport', ['roll to teleport'], 1) },
+  'post-roll-speed': { purpose: 'movement', unit: '%', enchantment: enchantRule('swiftfooted', ['armor'], [30, 40, 50]) },
+  'positive-status-duration': { purpose: 'artifact-use', unit: '%', armor: armorRule('positive-status-duration', ['+30% positive status effect duration'], 30) },
+  'armor-artifact-cooldown': { purpose: 'artifact-use', unit: '%', armor: armorRule('artifact-cooldown', ['-40% artifact cooldown'], 40) },
+  'enchant-artifact-cooldown': { purpose: 'artifact-use', unit: '%', enchantment: enchantRule('cool-down', ['armor'], [18, 29, undefined]) },
+  'potion-resets-artifacts': { purpose: 'artifact-use', unit: 'property', armor: armorRule('artifact-reset-on-potion', ['reset artifact cooldown on potion use'], 1) },
+} as const
+
+export type CardEffectId = keyof typeof CARD_EFFECTS
+export type CardEffectPurpose = typeof CARD_EFFECTS[CardEffectId]['purpose']
+export const CARD_EFFECT_IDS = Object.keys(CARD_EFFECTS) as CardEffectId[]
+
+export interface CardEffectFact {
+  readonly value: number
+  readonly evidence: readonly string[]
+  readonly source: 'intrinsic' | 'built-in' | 'selected' | 'gilded' | 'trial'
+  readonly tier?: EnchantmentTier
+}
+
+const armorRows = new Map(armorAudit.entries.map((entry, index) => [entry.id, { entry, index }]))
+const enchantAudits = {
+  armor: { audit: armorEnchantAudit, path: armorEnchantSource },
+  melee: { audit: meleeEnchantAudit, path: meleeEnchantSource },
+  ranged: { audit: rangedEnchantAudit, path: rangedEnchantSource },
+}
+
+export const CARD_EFFECT_SOURCE_PATHS = [armorSource, armorEnchantSource, meleeEnchantSource, rangedEnchantSource, eternalKnifeSource]
+
+function armorCardEffects(effectId: CardEffectId, armorId: string): CardEffectFact[] {
+  const row = armorRows.get(armorId)
+  if (!row?.entry.obtainable || row.entry.gameVersion !== CARD_EFFECT_GAME_VERSION || row.entry.mysteryArmor !== null) return []
+  const effect = CARD_EFFECTS[effectId]
+  if ('armor' in effect) {
+    const rule = effect.armor
+    return row.entry.intrinsicProperties.flatMap(({ kind, raw }, index) =>
+      kind === rule.kind && rule.texts.includes(raw.trim().toLowerCase()) ? [{
+        value: rule.value, evidence: [`${armorSource}#/entries/${row.index}/intrinsicProperties/${index}`], source: 'intrinsic',
+      }] : [])
+  }
+  return row.entry.builtInEnchantments.flatMap((enchantment, index) => {
+    if (enchantment.classification !== 'armor-enchantment') return []
+    const fact = enchantmentCardEffect(effectId, 'armor', enchantment.enchantmentId, enchantment.tier, 'built-in')
+    return fact ? [{ ...fact, evidence: [`${armorSource}#/entries/${row.index}/builtInEnchantments/${index}`, ...fact.evidence] }] : []
+  })
+}
+
+export function enchantmentCardEffect(
+  effectId: CardEffectId, category: EquipmentCategory, enchantmentId: string, tier: number,
+  source: Exclude<CardEffectFact['source'], 'intrinsic'>,
+): CardEffectFact | undefined {
+  const effect = CARD_EFFECTS[effectId]
+  if (!('enchantment' in effect) || category === 'artifact' || (tier !== 1 && tier !== 2 && tier !== 3)) return
+  const rule = effect.enchantment
+  if (rule.id !== enchantmentId || !rule.categories.includes(category)) return
+  const { audit, path } = enchantAudits[category]
+  if (audit.gameVersion !== CARD_EFFECT_GAME_VERSION) return
+  const index = audit.entries.findIndex(({ id }) => id === enchantmentId)
+  if (index < 0) return
+  const value = rule.tiers[tier - 1]
+  if (value === undefined) return
+  return { value, tier, source, evidence: [`${path}#/entries/${index}`] }
+}
+
+export function fixedEquipmentCardEffects(effectId: CardEffectId, category: EquipmentCategory, equipmentId: string): CardEffectFact[] {
+  if (category === 'armor') return armorCardEffects(effectId, equipmentId)
+  if (category !== 'melee' || eternalKnifeAudit.gameVersion !== CARD_EFFECT_GAME_VERSION) return []
+  const index = eternalKnifeAudit.rows.findIndex(({ id }) => id === equipmentId)
+  const row = eternalKnifeAudit.rows[index]
+  if (!row) return []
+  const location = `${eternalKnifeSource}#/rows/${index}`
+  if (effectId === 'flat-soul-gathering' && row.intrinsicFacts.includes('+2 Soul gathering') && row.soul.publishedTotalSoulGathering === 2) {
+    return [{ value: 2, source: 'intrinsic', evidence: [`${location}/soul/publishedTotalSoulGathering`] }]
+  }
+  const fact = enchantmentCardEffect(effectId, category, row.fixed.enchantmentId, row.fixed.tier, 'built-in')
+  return fact && fact.value === row.fixed.extraPickupCount
+    ? [{ ...fact, evidence: [`${location}/fixed`, ...fact.evidence] }] : []
+}
+
+export function cardEquipmentIsObtainable(category: EquipmentCategory, id: string) {
+  return category !== 'armor' || armorRows.get(id)?.entry.obtainable === true
+}
+
+const FIXED_CARD_CANDIDATES = [
+  ...armorAudit.entries.map(({ id }) => ({ category: 'armor' as const, id })),
+  ...eternalKnifeAudit.rows.map(({ id }) => ({ category: 'melee' as const, id })),
+]
+
+export function equipmentCardCoverage(grants: readonly CardEffectId[]) {
+  const fixed = FIXED_CARD_CANDIDATES.filter(({ category, id }) =>
+    grants.some((effectId) => fixedEquipmentCardEffects(effectId, category, id).length > 0))
+    .map(({ category, id }) => `${category}:${id}`).sort()
+  return {
+    fixed,
+    purposes: [...new Set(grants.map((id) => CARD_EFFECTS[id].purpose))],
+    enchantments: [...new Set(grants.flatMap((id) => {
+      const effect = CARD_EFFECTS[id]
+      return 'enchantment' in effect ? [effect.enchantment.id] : []
+    }))],
+  }
+}
