@@ -3,10 +3,12 @@
   "revision": "equipment-card-effect-v1",
   "surface": "/purpose/card",
   "gameVersion": "1.17.0.0",
-  "reviewer": "Codex armor_health_r3_review",
+  "reviewer": "Codex weapon_r3_review",
   "implementer": "Codex campaign implementer",
-  "reviewedAt": "2026-12-13T13:27:57Z",
+  "reviewedAt": "2026-12-13T14:38:35Z",
   "acceptedEffectIds": [
+    "melee-card-damage",
+    "ranged-card-damage",
     "observed-armor-card-health",
     "published-artifact-cooldown",
     "exploration-emeralds",
@@ -31,7 +33,7 @@
     "enchant-artifact-cooldown",
     "potion-resets-artifacts"
   ],
-  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive. Observed armor card HP supports the 71 obtainable version 1.17.0.0 armor IDs. The reviewer independently checked 1,850 observation cases and 17,886 previous card cases. Owned data is bound to an exact equipment ID, instance ID and positive integer visible Power, and prospective observations are one-off. The optional nonnegative minimum is inclusive.",
+  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive. Observed armor card HP supports the 71 obtainable version 1.17.0.0 armor IDs. The reviewer independently checked 1,850 observation cases and 17,886 previous card cases. Owned data is bound to an exact equipment ID, instance ID and positive integer visible Power, and prospective observations are one-off. The optional nonnegative minimum is inclusive. Version 1.17.0.0 melee/ranged displayed damage is scoped to player-transcribed integers and common category and display shape. Both endpoints of printed ranges are retained; the optional threshold tests the printed lower endpoint. Owned bindings require exact item identity and integer Power. An existing melee scalar is eligible only after explicit confirmation against the current card. Audit metadata describes the roster and ranged firing mode. Independent review included 3,706 new cases and 165,669 existing-grant equivalence cases.",
   "held": [
     "Cool Down III has conflicting published 37% and 38% values.",
     "Ranged Soul Siphon and Anima Conduit are held for terminal and value conflicts.",
@@ -42,7 +44,8 @@
     "Harvester and Lightning Rod have conflicting published baseline cooldown values.",
     "Corrupted Seeds has no comparable value from the same index.",
     "Published baseline cooldown does not establish effective cooldown, start, duration, Soul expenditure, usage rate, or a Native terminal.",
-    "No Power-based Health fallback, inferred or final hero health, damage mitigation, or combined recovery calculation is granted."
+    "No Power-based Health fallback, inferred or final hero health, damage mitigation, or combined recovery calculation is granted.",
+    "No adaptation to a native strike, damage event, neutral projectile, combo total, attack cadence, projectile multiplier, or DPS is granted from card damage."
   ],
   "sources": [
     {
@@ -72,20 +75,28 @@
     {
       "path": "research/armor-health-audit.json",
       "sha256": "e68ecf8a50034a0527f351e2dcec534ebdac1b2f071294639dacf7705845bdf9"
+    },
+    {
+      "path": "research/melee-attack-profile-audit.json",
+      "sha256": "811848e0e1d8270bce9ebbee001b3fdb1069cfd5399a0772e7918808cc1adc45"
+    },
+    {
+      "path": "research/ranged-weapon-audit.json",
+      "sha256": "c441e974cda0f12bbcf3b011e365c77a25f73d55211d28878ddd8bec745bf792"
     }
   ],
   "reviewedArtifacts": [
     {
       "path": "src/domain/equipmentCardEffects.ts",
-      "sha256": "92a029317e9c90f9dacb425aa2adabfa4a537a6ef2642ed3438822ad027d5720"
+      "sha256": "a57443cb670f689dac709f733fb16471cf5ba1af5e92f616b3ea86279723f6c6"
     },
     {
       "path": "src/core/purpose/cardEffects.ts",
-      "sha256": "44597be246133343cd4382e99e3820a7f2bd143c6d425e3e010bb045cdfcfb57"
+      "sha256": "f5a7a9a4b76ce9eb43c186415d5ea0d5de23f418ce2c560337ca0f3c045be443"
     },
     {
       "path": "docs/card-effect-purpose.md",
-      "sha256": "f25b594aad929f0115560e5f14f810730a23ffddbaf0c64724575d48a6cde565"
+      "sha256": "d6cd69ccfe02a374f023f5df6ab7093a2f06fa7d469a54a062e30de69857d55b"
     }
   ]
 }

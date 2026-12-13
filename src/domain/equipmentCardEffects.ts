@@ -1,6 +1,8 @@
 import artifactAudit from '../../research/artifact-audit.json' with { type: 'json' }
 import armorAudit from '../../research/armor-audit.json' with { type: 'json' }
 import armorEnchantAudit from '../../research/armor-enchantment-audit.json' with { type: 'json' }
+import meleeWeaponAudit from '../../research/melee-attack-profile-audit.json' with { type: 'json' }
+import rangedWeaponAudit from '../../research/ranged-weapon-audit.json' with { type: 'json' }
 import meleeEnchantAudit from '../../research/melee-enchantment-audit.json' with { type: 'json' }
 import rangedEnchantAudit from '../../research/ranged-enchantment-audit.json' with { type: 'json' }
 import eternalKnifeAudit from '../../research/sources/observed-soul-siphon-knife.json' with { type: 'json' }
@@ -10,6 +12,11 @@ export const CARD_EFFECT_GAME_VERSION = '1.17.0.0'
 export const OBSERVED_ARMOR_CARD_HEALTH = 'observed-armor-card-health'
 export const PUBLISHED_ARTIFACT_COOLDOWN = 'published-artifact-cooldown'
 
+export const MELEE_CARD_DAMAGE = 'melee-card-damage'
+export const RANGED_CARD_DAMAGE = 'ranged-card-damage'
+
+const meleeWeaponSource = 'research/melee-attack-profile-audit.json'
+const rangedWeaponSource = 'research/ranged-weapon-audit.json'
 const artifactSource = 'research/artifact-audit.json'
 export const ARMOR_CARD_HEALTH_EVIDENCE = 'research/armor-health-audit.json'
 const armorSource = 'research/armor-audit.json'
@@ -25,6 +32,8 @@ const enchantRule = (id: string, categories: readonly EquipmentCategory[], tiers
 // Each entry names one card property. Different triggers, units, and endpoints
 // have distinct IDs, even if they contribute to the same player goal.
 export const CARD_EFFECTS = {
+  [MELEE_CARD_DAMAGE]: { purpose: 'weapon-damage', unit: 'damage', weaponCategory: 'melee' },
+  [RANGED_CARD_DAMAGE]: { purpose: 'weapon-damage', unit: 'damage', weaponCategory: 'ranged' },
   [OBSERVED_ARMOR_CARD_HEALTH]: { purpose: 'defense', unit: 'health' },
   [PUBLISHED_ARTIFACT_COOLDOWN]: { purpose: 'artifact-timing', unit: 'seconds' },
   'exploration-emeralds': { purpose: 'emeralds', unit: 'emeralds', enchantment: enchantRule('lucky-explorer', ['armor'], [1, 3, 5]) },
@@ -69,7 +78,10 @@ const enchantAudits = {
   ranged: { audit: rangedEnchantAudit, path: rangedEnchantSource },
 }
 
-export const CARD_EFFECT_SOURCE_PATHS = [artifactSource, armorSource, ARMOR_CARD_HEALTH_EVIDENCE, armorEnchantSource, meleeEnchantSource, rangedEnchantSource, eternalKnifeSource]
+const meleeWeaponRows = new Map(meleeWeaponAudit.weapons.map((entry, index) => [entry.weaponId, { entry, index }]))
+const rangedWeaponRows = new Map(rangedWeaponAudit.entries.map((entry, index) => [entry.id, { entry, index }]))
+
+export const CARD_EFFECT_SOURCE_PATHS = [meleeWeaponSource, rangedWeaponSource, artifactSource, armorSource, ARMOR_CARD_HEALTH_EVIDENCE, armorEnchantSource, meleeEnchantSource, rangedEnchantSource, eternalKnifeSource]
 
 function armorCardEffects(effectId: CardEffectId, armorId: string): CardEffectFact[] {
   const row = armorRows.get(armorId)
@@ -159,12 +171,39 @@ export function isArmorCardHealthCandidate(id: string): boolean {
   return row?.entry.obtainable === true && row.entry.gameVersion === CARD_EFFECT_GAME_VERSION
 }
 
+export function weaponCardProfile(category: EquipmentCategory, equipmentId: string) {
+  if (category === 'melee') {
+    const row = meleeWeaponRows.get(equipmentId)
+    if (!row || meleeWeaponAudit.gameVersion !== CARD_EFFECT_GAME_VERSION) return
+    return { family: row.entry.family, evidence: `${meleeWeaponSource}#/weapons/${row.index}` }
+  }
+  if (category !== 'ranged') return
+  const row = rangedWeaponRows.get(equipmentId)
+  if (!row?.entry.heroAccessible || !row.entry.obtainable || row.entry.gameVersion !== CARD_EFFECT_GAME_VERSION) return
+  return { family: row.entry.family, firingMode: row.entry.firingMode, evidence: `${rangedWeaponSource}#/entries/${row.index}` }
+}
+
+export type WeaponCardDamage =
+  | { readonly format: 'single'; readonly lower: number }
+  | { readonly format: 'range'; readonly lower: number; readonly upper: number }
+
+export function isWeaponCardDamageReading(damage: WeaponCardDamage): boolean {
+  return Number.isSafeInteger(damage.lower) && damage.lower >= 0
+    && (damage.format === 'single' || (damage.format === 'range' && Number.isSafeInteger(damage.upper) && damage.upper >= damage.lower))
+}
+
 export function equipmentCardCoverage(grants: readonly CardEffectId[]) {
   const fixed = FIXED_CARD_CANDIDATES.filter(({ category, id }) =>
     grants.some((effectId) => fixedEquipmentCardEffects(effectId, category, id).length > 0))
     .map(({ category, id }) => `${category}:${id}`).sort()
   return {
     fixed,
+    observedWeaponDamage: [
+      ...(grants.includes(MELEE_CARD_DAMAGE) ? meleeWeaponAudit.weapons.flatMap(({ weaponId }) =>
+        weaponCardProfile('melee', weaponId) ? [`melee:${weaponId}`] : []) : []),
+      ...(grants.includes(RANGED_CARD_DAMAGE) ? rangedWeaponAudit.entries.flatMap(({ id }) =>
+        weaponCardProfile('ranged', id) ? [`ranged:${id}`] : []) : []),
+    ].sort(),
     observedArmorHealth: grants.includes(OBSERVED_ARMOR_CARD_HEALTH) ? armorAudit.entries
       .filter(({ id }) => isArmorCardHealthCandidate(id)).map(({ id }) => `armor:${id}`).sort() : [],
     purposes: [...new Set(grants.map((id) => CARD_EFFECTS[id].purpose))],

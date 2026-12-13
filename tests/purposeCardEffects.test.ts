@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { evaluateCardEffect } from '../src/core/purpose/cardEffects'
 import { CARD_EFFECT_GRANTS } from '../src/core/purpose/cardEffectSupport'
-import { CARD_EFFECT_GAME_VERSION, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
+import { CARD_EFFECT_GAME_VERSION, MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
 
 const gameVersion = CARD_EFFECT_GAME_VERSION
 
@@ -97,6 +97,33 @@ describe('equipment card purpose', () => {
       .toEqual({ state: 'unsupported', reason: 'equipment' })
   })
 
+  it('keeps both printed endpoints and applies the requirement to the printed lower value', () => {
+    const request = { gameVersion, effectId: RANGED_CARD_DAMAGE, damageFormat: 'range', minimum: 100 } as const
+    const trial = { kind: 'trial', category: 'ranged', equipmentId: 'harp-crossbow' } as const
+    const reading = { format: 'range', lower: 100, upper: 250 } as const
+    const candidate = { ...trial, weaponDamageObservation: { equipmentId: 'harp-crossbow', reading } }
+    expect(evaluateCardEffect(candidate, request)).toMatchObject({
+      state: 'known', displayedDamage: reading, value: 100, meetsRequirement: true,
+    })
+    expect(evaluateCardEffect(candidate, { ...request, minimum: 101 })).toMatchObject({ meetsRequirement: false })
+    expect(evaluateCardEffect(candidate, { ...request, damageFormat: 'single' }))
+      .toEqual({ state: 'unknown', reason: 'damage-observation-mismatch' })
+    expect(evaluateCardEffect(candidate, { ...request, effectId: MELEE_CARD_DAMAGE })).toEqual({ state: 'unsupported', reason: 'equipment' })
+    expect(evaluateCardEffect(trial, request)).toEqual({ state: 'unknown', reason: 'damage-observation-missing' })
+    expect(evaluateCardEffect({
+      ...trial, weaponDamageObservation: { equipmentId: 'harp-crossbow', reading: { ...reading, upper: 90 } },
+    }, request)).toEqual({ state: 'unsupported', reason: 'damage-observation-invalid' })
+  })
+
+  it('requires the current owned weapon binding and preserves an explicitly observed zero', () => {
+    const request = { gameVersion, effectId: MELEE_CARD_DAMAGE, damageFormat: 'single', minimum: 0 } as const
+    const weapon = { kind: 'owned', category: 'melee', equipmentId: 'diamond-pickaxe', instanceId: 'owned', powerLevel: 222, enchantmentSlots: [] } as const
+    const weaponDamageObservation = { equipmentId: 'diamond-pickaxe', reading: { format: 'single', lower: 0 }, owned: { powerLevel: 222, instanceId: 'owned' } } as const
+    expect(evaluateCardEffect({ ...weapon, weaponDamageObservation }, request)).toMatchObject({ state: 'known', value: 0, meetsRequirement: true })
+    expect(evaluateCardEffect({ ...weapon, powerLevel: 223, weaponDamageObservation }, request))
+      .toEqual({ state: 'unknown', reason: 'damage-observation-mismatch' })
+  })
+
   it('recomputes fixed coverage from the granted effects and deduplicates equipment', () => {
     const coverage = equipmentCardCoverage(CARD_EFFECT_GRANTS)
     expect(new Set(coverage.fixed).size).toBe(coverage.fixed.length)
@@ -105,9 +132,11 @@ describe('equipment card purpose', () => {
     expect(equipmentCardCoverage(['exploration-emeralds']).fixed).toEqual([
       'armor:emerald-gear', 'armor:gilded-glory', 'armor:opulent-armor',
     ])
+    expect(coverage.observedWeaponDamage.filter((id) => id.startsWith('melee:'))).toHaveLength(82)
+    expect(coverage.observedWeaponDamage.filter((id) => id.startsWith('ranged:'))).toHaveLength(71)
     expect(coverage.observedArmorHealth).toHaveLength(71)
     expect(coverage.observedArmorHealth).toContain('armor:mystery-armor')
     expect(coverage.observedArmorHealth).not.toContain('armor:vanguard-armor')
-    expect(equipmentCardCoverage([])).toEqual({ fixed: [], observedArmorHealth: [], purposes: [], enchantments: [] })
+    expect(equipmentCardCoverage([])).toEqual({ fixed: [], observedWeaponDamage: [], observedArmorHealth: [], purposes: [], enchantments: [] })
   })
 })
