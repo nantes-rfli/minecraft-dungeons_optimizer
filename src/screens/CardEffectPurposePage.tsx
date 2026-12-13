@@ -5,7 +5,7 @@ import { cardEnchantForEquipment, evaluateCardEffect, type CardEffectCandidate }
 import type { EnchantmentTier } from '../core/types'
 import { EQUIPMENT_CATALOG, type EquipmentCatalogEntry } from '../data/equipmentCatalog'
 import { resolveEnchantment } from '../data/enchantmentCatalog'
-import { CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, PUBLISHED_ARTIFACT_COOLDOWN, cardEquipmentIsObtainable, type CardEffectFact, type CardEffectId, type CardEffectPurpose } from '../domain/equipmentCardEffects'
+import { CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, cardEquipmentIsObtainable, type CardEffectFact, type CardEffectId, type CardEffectPurpose } from '../domain/equipmentCardEffects'
 import { inventoryGridItems, type InventoryGridItem } from '../inventory/gridPresentation'
 import { loadInventoryState } from '../inventory/storage'
 import styles from './purposeEvaluation.module.css'
@@ -19,6 +19,7 @@ const purposeLabels: Record<CardEffectPurpose, string> = {
 }
 const enchantLabel = (id: string, fallback: string) => resolveEnchantment(id)?.name.ja ?? fallback
 const effectLabels: Record<CardEffectId, string> = {
+  [OBSERVED_ARMOR_CARD_HEALTH]: '防具カードの追加HP',
   [PUBLISHED_ARTIFACT_COOLDOWN]: 'Artifactの公表基準クールダウン',
   'exploration-emeralds': `${enchantLabel('lucky-explorer', 'Lucky Explorer')}の生成数`,
   'emerald-drop-bonus': `${enchantLabel('prospector', 'Prospector')}のドロップ確率への補正`,
@@ -44,16 +45,16 @@ const effectLabels: Record<CardEffectId, string> = {
 }
 const sourceLabels: Record<CardEffectFact['source'], string> = {
   intrinsic: '固有効果', 'built-in': '固有Enchant', selected: '保存済みの選択Enchant',
-  gilded: '金色Enchant', trial: '候補カードのEnchant', published: '公表基準値',
+  gilded: '金色Enchant', trial: '候補カードのEnchant', published: '公表基準値', observation: '確認したカードの追加HP',
 }
-const units = { '%': '%', emeralds: '個', pickups: '個', seconds: '秒', 'soul-gathering': ' Soul Gathering', property: '' }
+const units = { health: ' HP', '%': '%', emeralds: '個', pickups: '個', seconds: '秒', 'soul-gathering': ' Soul Gathering', property: '' }
 
 function equipmentFields(catalog: EquipmentCatalogEntry) {
   return { category: catalog.category, equipmentId: catalog.id }
 }
 
 function ownedCandidate(item: InventoryGridItem): CardEffectCandidate {
-  return { ...equipmentFields(item.catalog), kind: 'owned', instanceId: item.instanceId,
+  return { ...equipmentFields(item.catalog), kind: 'owned', instanceId: item.instanceId, powerLevel: item.powerLevel,
     enchantmentSlots: item.enchantmentSlots, gilded: item.gildedEnchantment }
 }
 
@@ -62,10 +63,18 @@ function formatValue(id: CardEffectId, value: number) {
   return unit === 'property' ? '効果を確認' : `${value}${units[unit]}`
 }
 
+function observedHealth(text: string | undefined) {
+  const normalized = text?.trim().normalize('NFKC')
+  if (!normalized) return undefined
+  if (!/^\+?(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?$/.test(normalized)) return Number.NaN
+  return Number(normalized.replaceAll(',', ''))
+}
+
 function routeEffect(): CardEffectId | undefined {
   const selected = readRouteEffect()
   return CARD_EFFECT_GRANTS.find((id) => id === selected)
-    ?? CARD_EFFECT_GRANTS.find((id) => id !== PUBLISHED_ARTIFACT_COOLDOWN) ?? CARD_EFFECT_GRANTS[0]
+    ?? CARD_EFFECT_GRANTS.find((id) => id !== PUBLISHED_ARTIFACT_COOLDOWN && id !== OBSERVED_ARMOR_CARD_HEALTH)
+    ?? CARD_EFFECT_GRANTS[0]
 }
 
 export function CardEffectPurposePage() {
@@ -76,44 +85,75 @@ export function CardEffectPurposePage() {
   const [tier, setTier] = useState<EnchantmentTier>()
   const [effectId, setEffectId] = useState<CardEffectId | undefined>(routeEffect)
   const [threshold, setThreshold] = useState('')
+  const [ownedHealth, setOwnedHealth] = useState<Record<string, string>>({})
+  const [trialHealth, setTrialHealth] = useState('')
+  const usesHealth = effectId === OBSERVED_ARMOR_CARD_HEALTH
   const cooldown = effectId === PUBLISHED_ARTIFACT_COOLDOWN
-  const owned = useMemo(() => inventoryGridItems(snapshot.inventory)
-    .filter(({ category }) => (category === 'artifact') === cooldown), [snapshot.inventory, cooldown])
-  const options = equipment.filter(({ category }) => (category === 'artifact') === cooldown)
+  const items = useMemo(() => inventoryGridItems(snapshot.inventory), [snapshot.inventory])
+  const applicableCategory = (category: EquipmentCatalogEntry['category']) =>
+    usesHealth ? category === 'armor' : (category === 'artifact') === cooldown
+  const owned = items.filter(({ category }) => applicableCategory(category))
+  const options = equipment.filter(({ category }) => applicableCategory(category))
 
   useEffect(() => {
-    const refresh = () => setSnapshot(loadInventoryState(emptyInventory))
+    const refresh = () => {
+      const next = loadInventoryState(emptyInventory)
+      if (next.storedJson === snapshot.storedJson && next.error === snapshot.error) return
+      setSnapshot(next)
+      setOwnedHealth({})
+    }
     const selectFromRoute = () => {
       setEffectId(routeEffect())
       setFirst(readRouteItem() ?? '')
       setSecond('')
       setTrial('')
+      setTrialHealth('')
+      setOwnedHealth({})
       setTier(undefined)
       setThreshold('')
     }
-    refresh()
     window.addEventListener('storage', refresh)
     window.addEventListener('hashchange', selectFromRoute)
     return () => {
       window.removeEventListener('storage', refresh)
       window.removeEventListener('hashchange', selectFromRoute)
     }
-  }, [])
+  }, [snapshot.storedJson, snapshot.error])
 
   const trialItem = options.find((entry) => equipmentKey(entry) === trial)
   const effect = effectId ? CARD_EFFECTS[effectId] : undefined
   const trialEnchantId = trialItem && effectId ? cardEnchantForEquipment(effectId, trialItem) : undefined
   const trialEnchant = trialEnchantId ? resolveEnchantment(trialEnchantId) : undefined
-  const candidates = [...new Set([first, second])].flatMap((instanceId) => {
+  const ownedChoices = [...new Set([first, second])].flatMap((instanceId) => {
     const item = owned.find((entry) => entry.instanceId === instanceId)
-    return item ? [{ id: instanceId, title: item.catalog.name.ja ?? item.catalog.name.en,
-      caption: `所持 · Power ${item.powerLevel} · ${instanceId}${cooldown && item.catalog.soulGear ? ' · Soulが必要' : ''}`, candidate: ownedCandidate(item) }] : []
+    return item ? [item] : []
   })
-  if (trialItem) candidates.push({
-    id: `trial:${trial}`, title: trialItem.name.ja ?? trialItem.name.en, caption: cooldown && trialItem.soulGear ? '入手候補 · Soulが必要' : '入手候補',
-    candidate: { ...equipmentFields(trialItem), kind: 'trial',
-      enchantment: tier && trialEnchant ? { enchantmentId: trialEnchant.id, tier } : undefined },
+  const healthKey = (item: InventoryGridItem) => JSON.stringify([item.instanceId, item.powerLevel])
+  const candidates = ownedChoices.map((item) => {
+    const { instanceId, powerLevel } = item
+    const hitPoints = usesHealth ? observedHealth(ownedHealth[healthKey(item)]) : undefined
+    const candidate = {
+      ...ownedCandidate(item),
+      ...(hitPoints === undefined ? {} : { healthObservation: {
+        armorId: item.catalogId, hitPoints, owned: { instanceId, powerLevel },
+      } }),
+    }
+    return {
+      id: `owned:${instanceId}`, title: item.catalog.name.ja ?? item.catalog.name.en,
+      caption: `所持 · Power ${powerLevel} · ${instanceId}${cooldown && item.catalog.soulGear ? ' · Soulが必要' : ''}`, candidate,
+    }
   })
+  if (trialItem) {
+    const hitPoints = usesHealth ? observedHealth(trialHealth) : undefined
+    candidates.push({
+      id: `trial:${trial}`, title: trialItem.name.ja ?? trialItem.name.en,
+      caption: cooldown && trialItem.soulGear ? '入手候補 · Soulが必要' : '入手候補',
+      candidate: { ...equipmentFields(trialItem), kind: 'trial',
+        enchantment: tier && trialEnchant ? { enchantmentId: trialEnchant.id, tier } : undefined,
+        ...(hitPoints === undefined ? {} : { healthObservation: { armorId: trialItem.id, hitPoints } }),
+      },
+    })
+  }
   const thresholdValue = threshold.trim() === '' || effect?.unit === 'property' ? undefined : Number(threshold)
   const invalidThreshold = thresholdValue !== undefined && (!Number.isFinite(thresholdValue) || thresholdValue < 0)
   const request: Parameters<typeof evaluateCardEffect>[1] | undefined = effectId && {
@@ -132,7 +172,7 @@ export function CardEffectPurposePage() {
   return <main id="main-content" tabIndex={-1} className="page-main">
     <header className="page-intro">
       <h1>装備カードの用途比較</h1>
-      <p>装備名とカード上のEnchantのTierで、同じ効果を比較できます。所持装備は保存済みのTierを使います。Powerは個体の識別に使います。</p>
+      <p>装備名、EnchantのTier、防具カードの追加HPから、同じ効果を比較できます。所持装備は保存済みのTierを使います。Powerは個体の識別に使います。</p>
     </header>
     <section className="panel method-card" aria-labelledby="card-effects-compare">
       <h2 id="card-effects-compare">比較する効果と装備</h2>
@@ -150,6 +190,8 @@ export function CardEffectPurposePage() {
             setEffectId(id)
           }
           setThreshold('')
+          setOwnedHealth({})
+          setTrialHealth('')
           setTier(undefined)
         }}>
           {Object.entries(purposeLabels).map(([purpose, label]) => <optgroup key={purpose} label={label}>
@@ -166,7 +208,7 @@ export function CardEffectPurposePage() {
         <label>所持装備 2<select value={second} onChange={(event) => setSecond(event.target.value)}>
           <option value="">選択なし</option>{ownedOptions}
         </select></label>
-        <label>入手候補<select value={trial} onChange={(event) => { setTrial(event.target.value); setTier(undefined) }}>
+        <label>入手候補<select value={trial} onChange={(event) => { setTrial(event.target.value); setTrialHealth(''); setTier(undefined) }}>
           <option value="">選択なし</option>
           {options.map((item) => <option key={equipmentKey(item)} value={equipmentKey(item)}>{item.name.ja ?? item.name.en} · {item.name.en}</option>)}
         </select></label>
@@ -177,6 +219,28 @@ export function CardEffectPurposePage() {
           <option value="">未入力</option><option value={1}>I</option><option value={2}>II</option><option value={3}>III</option>
         </select></label>}
       </div>
+      {usesHealth && <fieldset className={`${styles.assumptions} ${styles.fields}`}>
+        <legend>現在の防具カードに表示される追加HP</legend>
+        <p>版1.17.0.0で、選んだ個体の現在のカードにある「+HP」を使います。Powerが違う場合は、それぞれの現在値の比較になります。</p>
+        {ownedChoices.map((item) => {
+          const key = healthKey(item)
+          const recorded = snapshot.inventory.armors?.find(({ instanceId, armorId, powerLevel }) =>
+            instanceId === item.instanceId && armorId === item.catalogId && powerLevel === item.powerLevel)?.observedHealthBonus
+          return <div key={key}>
+            <label>{item.catalog.name.ja ?? item.catalog.name.en} · Power {item.powerLevel} · {item.instanceId} の追加HP
+              <input inputMode="decimal" value={ownedHealth[key] ?? ''} onChange={(event) => {
+                const value = event.target.value
+                setOwnedHealth((previous) => ({ ...previous, [key]: value }))
+              }} />
+            </label>
+            {recorded !== undefined && <button type="button" onClick={() =>
+              setOwnedHealth((previous) => ({ ...previous, [key]: recorded.toLocaleString('en-US', { useGrouping: false, maximumSignificantDigits: 17 }) }))}>
+              現在のカードと一致を確認して保存値 {recorded} HPを使う
+            </button>}
+          </div>
+        })}
+        {trialItem && <label>入手候補の追加HP<input inputMode="decimal" value={trialHealth} onChange={(event) => setTrialHealth(event.target.value)} /></label>}
+      </fieldset>}
       {invalidThreshold && <p role="alert">{cooldown ? '上限' : '下限'}には0以上の有限な値を入力してください。</p>}
       {cooldown ? <p>1.17.0.0の資料にある基準秒数を比べます。入力は装備名と任意の上限です。今回の比較では、短縮効果、開始時点、効果の継続、Soulの残量、実際の再使用時刻は未評価です。</p>
         : <p>同じ効果について、確認できた1つ分ずつを比べます。複数の効果の合計や、発動頻度、実際の獲得量、ダメージ、移動時間は未評価です。</p>}
@@ -196,10 +260,13 @@ export function CardEffectPurposePage() {
               {sourceLabels[fact.source]}{fact.tier ? ` Tier ${fact.tier}` : ''} · {formatValue(effectId, fact.value)}
             </li>)}</ul>
             {result.meetsRequirement !== undefined && <p>{result.meetsRequirement ? '表示値の要件を充足' : cooldown ? '公表基準値は上限超過' : '確認できた表示値は下限未満'}</p>}
-            {result.meetsRequirement !== false && <p><strong>{candidate.kind === 'owned' ? 'この用途で残す理由' : 'この用途で入手を検討する理由'}</strong><br />
+            {result.value > 0 && result.meetsRequirement !== false && <p><strong>{candidate.kind === 'owned' ? 'この用途で残す理由' : 'この用途で入手を検討する理由'}</strong><br />
               {effectLabels[effectId]} · {formatValue(effectId, result.value)}</p>}
-          </> : <p>{result.state === 'unsupported' ? (result.reason === 'equipment' ? '対応範囲外 · この装備は用途で評価できません。' : '対応範囲外 · 入力した要件を確認してください。') : result.reason === 'conflicting-source' ? '未評価 · 公表資料のクールダウン値が一致しません。'
+          </> : <p>{result.state === 'unsupported' ? (result.reason === 'equipment' ? '対応範囲外 · この装備は用途で評価できません。'
+            : result.reason === 'health-observation-invalid' ? '対応範囲外 · 追加HPには0以上の数値を入力してください。'
+              : '対応範囲外 · 入力した要件を確認してください。') : result.reason === 'conflicting-source' ? '未評価 · 公表資料のクールダウン値が一致しません。'
               : cooldown ? '未評価 · このArtifactの公表基準値を確認できません。'
+                : usesHealth ? '未評価 · 現在のカードに表示された追加HPを確認してください。'
                 : '未評価 · 対応する固有効果または選択済みEnchantとTierを確認できません。'}</p>}
           {candidate.kind === 'owned' && !cooldown && <details><summary>この個体で確認できる効果</summary>
             <ul>{CARD_EFFECT_GRANTS.flatMap((id) => {

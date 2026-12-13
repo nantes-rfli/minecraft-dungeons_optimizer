@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { evaluateCardEffect } from '../src/core/purpose/cardEffects'
 import { CARD_EFFECT_GRANTS } from '../src/core/purpose/cardEffectSupport'
-import { CARD_EFFECT_GAME_VERSION, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
+import { CARD_EFFECT_GAME_VERSION, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
 
 const gameVersion = CARD_EFFECT_GAME_VERSION
 
@@ -63,6 +63,40 @@ describe('equipment card purpose', () => {
     expect(evaluateCardEffect({ ...artifact, kind: 'catalog' }, request)).toEqual({ state: 'unsupported', reason: 'equipment' })
   })
 
+  it('checks only the observed card HP bound to the selected armor and its current Power', () => {
+    const request = { gameVersion, effectId: OBSERVED_ARMOR_CARD_HEALTH, minimum: 10_400 } as const
+    const armor = {
+      kind: 'owned', category: 'armor', equipmentId: 'mystery-armor', instanceId: 'copy-a',
+      powerLevel: 251, enchantmentSlots: [],
+    } as const
+    const healthObservation = { armorId: 'mystery-armor', hitPoints: 10_400, owned: { instanceId: 'copy-a', powerLevel: 251 } }
+    expect(evaluateCardEffect(armor, request)).toEqual({ state: 'unknown', reason: 'health-observation-missing' })
+    expect(evaluateCardEffect({ ...armor, healthObservation }, request)).toMatchObject({
+      state: 'known', value: 10_400, meetsRequirement: true, facts: [{ source: 'observation' }],
+    })
+    expect(evaluateCardEffect({ ...armor, powerLevel: 252, healthObservation }, request))
+      .toEqual({ state: 'unknown', reason: 'health-observation-mismatch' })
+    expect(evaluateCardEffect({ ...armor, instanceId: 'copy-b', healthObservation }, request))
+      .toEqual({ state: 'unknown', reason: 'health-observation-mismatch' })
+    expect(evaluateCardEffect({ ...armor, powerLevel: 251.5,
+      healthObservation: { ...healthObservation, owned: { ...healthObservation.owned, powerLevel: 251.5 } } }, request))
+      .toEqual({ state: 'unknown', reason: 'health-observation-mismatch' })
+    expect(evaluateCardEffect({ ...armor, equipmentId: 'cave-crawler', healthObservation }, request))
+      .toEqual({ state: 'unknown', reason: 'health-observation-mismatch' })
+  })
+
+  it('supports a prospective card and preserves missing, invalid and zero values', () => {
+    const request = { gameVersion, effectId: OBSERVED_ARMOR_CARD_HEALTH, minimum: 0 } as const
+    const trial = { kind: 'trial', category: 'armor', equipmentId: 'shulker-armor' } as const
+    expect(evaluateCardEffect(trial, request)).toEqual({ state: 'unknown', reason: 'health-observation-missing' })
+    expect(evaluateCardEffect({ ...trial, healthObservation: { armorId: 'shulker-armor', hitPoints: Number.NaN } }, request))
+      .toEqual({ state: 'unsupported', reason: 'health-observation-invalid' })
+    expect(evaluateCardEffect({ ...trial, healthObservation: { armorId: 'shulker-armor', hitPoints: 0 } }, request))
+      .toMatchObject({ state: 'known', value: 0, meetsRequirement: true })
+    expect(evaluateCardEffect({ ...trial, equipmentId: 'ender-armor' }, request))
+      .toEqual({ state: 'unsupported', reason: 'equipment' })
+  })
+
   it('recomputes fixed coverage from the granted effects and deduplicates equipment', () => {
     const coverage = equipmentCardCoverage(CARD_EFFECT_GRANTS)
     expect(new Set(coverage.fixed).size).toBe(coverage.fixed.length)
@@ -71,6 +105,9 @@ describe('equipment card purpose', () => {
     expect(equipmentCardCoverage(['exploration-emeralds']).fixed).toEqual([
       'armor:emerald-gear', 'armor:gilded-glory', 'armor:opulent-armor',
     ])
-    expect(equipmentCardCoverage([])).toEqual({ fixed: [], purposes: [], enchantments: [] })
+    expect(coverage.observedArmorHealth).toHaveLength(71)
+    expect(coverage.observedArmorHealth).toContain('armor:mystery-armor')
+    expect(coverage.observedArmorHealth).not.toContain('armor:vanguard-armor')
+    expect(equipmentCardCoverage([])).toEqual({ fixed: [], observedArmorHealth: [], purposes: [], enchantments: [] })
   })
 })

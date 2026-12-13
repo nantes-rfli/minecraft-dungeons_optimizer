@@ -7,9 +7,11 @@ import eternalKnifeAudit from '../../research/sources/observed-soul-siphon-knife
 import type { EquipmentCategory, EnchantmentTier } from '../core/types'
 
 export const CARD_EFFECT_GAME_VERSION = '1.17.0.0'
+export const OBSERVED_ARMOR_CARD_HEALTH = 'observed-armor-card-health'
 export const PUBLISHED_ARTIFACT_COOLDOWN = 'published-artifact-cooldown'
 
 const artifactSource = 'research/artifact-audit.json'
+export const ARMOR_CARD_HEALTH_EVIDENCE = 'research/armor-health-audit.json'
 const armorSource = 'research/armor-audit.json'
 const armorEnchantSource = 'research/armor-enchantment-audit.json'
 const meleeEnchantSource = 'research/melee-enchantment-audit.json'
@@ -23,6 +25,7 @@ const enchantRule = (id: string, categories: readonly EquipmentCategory[], tiers
 // Each entry names one card property. Different triggers, units, and endpoints
 // have distinct IDs, even if they contribute to the same player goal.
 export const CARD_EFFECTS = {
+  [OBSERVED_ARMOR_CARD_HEALTH]: { purpose: 'defense', unit: 'health' },
   [PUBLISHED_ARTIFACT_COOLDOWN]: { purpose: 'artifact-timing', unit: 'seconds' },
   'exploration-emeralds': { purpose: 'emeralds', unit: 'emeralds', enchantment: enchantRule('lucky-explorer', ['armor'], [1, 3, 5]) },
   'emerald-drop-bonus': { purpose: 'emeralds', unit: '%', enchantment: enchantRule('prospector', ['melee', 'armor', 'ranged'], [100, 200, 300]) },
@@ -54,7 +57,7 @@ export const CARD_EFFECT_IDS = Object.keys(CARD_EFFECTS) as CardEffectId[]
 export interface CardEffectFact {
   readonly value: number
   readonly evidence: readonly string[]
-  readonly source: 'intrinsic' | 'built-in' | 'selected' | 'gilded' | 'trial' | 'published'
+  readonly source: 'intrinsic' | 'built-in' | 'selected' | 'gilded' | 'trial' | 'published' | 'observation'
   readonly tier?: EnchantmentTier
 }
 
@@ -66,7 +69,7 @@ const enchantAudits = {
   ranged: { audit: rangedEnchantAudit, path: rangedEnchantSource },
 }
 
-export const CARD_EFFECT_SOURCE_PATHS = [artifactSource, armorSource, armorEnchantSource, meleeEnchantSource, rangedEnchantSource, eternalKnifeSource]
+export const CARD_EFFECT_SOURCE_PATHS = [artifactSource, armorSource, ARMOR_CARD_HEALTH_EVIDENCE, armorEnchantSource, meleeEnchantSource, rangedEnchantSource, eternalKnifeSource]
 
 function armorCardEffects(effectId: CardEffectId, armorId: string): CardEffectFact[] {
   const row = armorRows.get(armorId)
@@ -151,12 +154,19 @@ const FIXED_CARD_CANDIDATES = [
   ...eternalKnifeAudit.rows.map(({ id }) => ({ category: 'melee' as const, id })),
 ]
 
+export function isArmorCardHealthCandidate(id: string): boolean {
+  const row = armorRows.get(id)
+  return row?.entry.obtainable === true && row.entry.gameVersion === CARD_EFFECT_GAME_VERSION
+}
+
 export function equipmentCardCoverage(grants: readonly CardEffectId[]) {
   const fixed = FIXED_CARD_CANDIDATES.filter(({ category, id }) =>
     grants.some((effectId) => fixedEquipmentCardEffects(effectId, category, id).length > 0))
     .map(({ category, id }) => `${category}:${id}`).sort()
   return {
     fixed,
+    observedArmorHealth: grants.includes(OBSERVED_ARMOR_CARD_HEALTH) ? armorAudit.entries
+      .filter(({ id }) => isArmorCardHealthCandidate(id)).map(({ id }) => `armor:${id}`).sort() : [],
     purposes: [...new Set(grants.map((id) => CARD_EFFECTS[id].purpose))],
     enchantments: [...new Set(grants.flatMap((id) => {
       const effect = CARD_EFFECTS[id]
