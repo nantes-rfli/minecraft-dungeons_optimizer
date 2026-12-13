@@ -75,8 +75,8 @@ const nativePurposeBundlesPath = 'research/runtime/purpose-evaluation-bundles.js
 const nativePurposeCoveragePaths = [
   { category: 'armor', purpose: '通常矢の予算', path: 'research/runtime/arrow-budget-purpose-coverage.json' },
   { category: 'armor', purpose: '通常矢の予算', path: 'research/runtime/arrow-inventory-purpose-coverage.json' },
-  { category: 'artifact', purpose: 'Artifactの名目時間', path: 'research/runtime/boots-purpose-coverage.json' },
-  { category: 'artifact', purpose: 'Artifactの名目時間', path: 'research/runtime/artifact-purpose-timing-coverage.json' },
+  { category: 'artifact', purpose: 'artifact-timing', path: 'research/runtime/boots-purpose-coverage.json' },
+  { category: 'artifact', purpose: 'artifact-timing', path: 'research/runtime/artifact-purpose-timing-coverage.json' },
 ]
 
 function purposeSnapshot() {

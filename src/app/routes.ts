@@ -44,6 +44,11 @@ export function readRouteItem(): string | null {
   return hashLocation().search.get('item')
 }
 
+export function readRouteEffect(): string | null {
+  if (typeof window === 'undefined') return null
+  return hashLocation().search.get('effect')
+}
+
 export function readRoute(): AppRoute {
   if (typeof window === 'undefined') return '/inventory'
   const hash = hashLocation().route

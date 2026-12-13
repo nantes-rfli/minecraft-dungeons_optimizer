@@ -4,6 +4,7 @@
     "revision": "equipment-card-effect-v1",
     "surface": "/purpose/card",
     "effectIds": [
+      "published-artifact-cooldown",
       "exploration-emeralds",
       "emerald-drop-bonus",
       "soul-gathering-bonus",
@@ -29,28 +30,28 @@
     "artifacts": {
       "runtime": {
         "path": "src/core/purpose/cardEffects.ts",
-        "sha256": "37628809b04892c92bb9b660cf7af48d6992fc87ce7381dea751edaa0b041101"
+        "sha256": "9f3c7993154af6fc3233cda1941d2ca3e5f58d45fe6529cb2b9f3ae9bffc3c5c"
       },
       "support-manifest": {
         "path": "research/runtime/card-effect-purpose-support.json",
-        "sha256": "d69881f774c51d5004fceb5ac94f947c15394d8271bf256a30c6282a6cf0d6dc"
+        "sha256": "f2cf5c576ea282145426de812aad328eb3c4855a6aaa0e6851a35907e5498487"
       },
       "explanation": {
         "path": "docs/card-effect-purpose.md",
-        "sha256": "51ce7119fc3aa0f4417776a7987ea0d7d3327305e49c9f9a4337e06349da9fc7"
+        "sha256": "8514ec2e8b7faa92ee9dc06b7f76a3c0383ad2815145c098d80fff12ad58726d"
       },
       "coverage": {
         "path": "research/runtime/card-effect-purpose-coverage.json",
-        "sha256": "e542905c3ef744f311d28bd45fe68f93acd339c08346009259ff14c9060426f5"
+        "sha256": "ca579cdbcf2015d161283dcd83150f9b7fa7a6881a59813fee5f372268711263"
       },
       "regression": {
         "path": "e2e/card-effect-purpose.spec.ts",
-        "sha256": "14e99076fc7c697276cd6f5b871d3afe500762e877dbfe5ac965e58072faf24d"
+        "sha256": "53321f04f52caa41be2c47476eed40e2e5d48da4e211c3afed33e16e056e6e7e"
       }
     },
     "independentReview": {
       "path": "research/runtime/card-effect-purpose-review.json",
-      "sha256": "75c65d27d3008b87f15b25cabe0998db50e11f1898cfccf63c444a531c9bb54d"
+      "sha256": "74b185cf82b9e567b3d7322df71d54ce464f04d6d27776e599712cedc4bc6ee7"
     },
     "rollback": {
       "strategy": "revert-commit",
@@ -60,44 +61,44 @@
       "harness": "playwright-chromium",
       "author": "Codex card_effect_product_regression",
       "runner": "Codex card_effect_product_regression",
-      "passedAt": "2026-12-13T01:26:06.062Z",
-      "testsPassed": 6,
+      "passedAt": "2026-12-13T01:47:34.987Z",
+      "testsPassed": 10,
       "testedArtifacts": [
         {
           "path": "src/core/purpose/cardEffects.ts",
-          "sha256": "37628809b04892c92bb9b660cf7af48d6992fc87ce7381dea751edaa0b041101"
+          "sha256": "9f3c7993154af6fc3233cda1941d2ca3e5f58d45fe6529cb2b9f3ae9bffc3c5c"
         },
         {
           "path": "research/runtime/card-effect-purpose-support.json",
-          "sha256": "d69881f774c51d5004fceb5ac94f947c15394d8271bf256a30c6282a6cf0d6dc"
+          "sha256": "f2cf5c576ea282145426de812aad328eb3c4855a6aaa0e6851a35907e5498487"
         },
         {
           "path": "docs/card-effect-purpose.md",
-          "sha256": "51ce7119fc3aa0f4417776a7987ea0d7d3327305e49c9f9a4337e06349da9fc7"
+          "sha256": "8514ec2e8b7faa92ee9dc06b7f76a3c0383ad2815145c098d80fff12ad58726d"
         },
         {
           "path": "research/runtime/card-effect-purpose-coverage.json",
-          "sha256": "e542905c3ef744f311d28bd45fe68f93acd339c08346009259ff14c9060426f5"
+          "sha256": "ca579cdbcf2015d161283dcd83150f9b7fa7a6881a59813fee5f372268711263"
         },
         {
           "path": "e2e/card-effect-purpose.spec.ts",
-          "sha256": "14e99076fc7c697276cd6f5b871d3afe500762e877dbfe5ac965e58072faf24d"
+          "sha256": "53321f04f52caa41be2c47476eed40e2e5d48da4e211c3afed33e16e056e6e7e"
         },
         {
           "path": "src/domain/equipmentCardEffects.ts",
-          "sha256": "1ffc557b1fec086d1aaa0ebb55d5f6d6ac70bf7486f3daeb0e963dac4ab090b1"
+          "sha256": "a0e96416ddce2ecdabfb879ff0079c8e6fe9fd02972341f89718df4daa85b0a1"
         },
         {
           "path": "src/core/purpose/cardEffectSupport.ts",
-          "sha256": "2d0888d811f9d022595592d5b59f889af84069e5003efb5d00c709957c63dbfa"
+          "sha256": "8e194e1767c0813918ae1c62496c6339b831d8b993300efe80132fcb48c5bbd8"
         },
         {
           "path": "src/screens/CardEffectPurposePage.tsx",
-          "sha256": "f976fa0e4a8a5edc389e427bba70b39094e717a22f96d6856e715c6308a09389"
+          "sha256": "c18bc0d411d041661915ef143869c9d2ef17d2247da3298e13856ced8cc59ef5"
         },
         {
           "path": "src/app/routes.ts",
-          "sha256": "ddf36f9dd8f1e4517412fe99986a5c60c66a4d080130066182d35b2d251ed62e"
+          "sha256": "b8ed165b65fd6e3377e6060990f963dd4f51971658c08713379e676b2c7e414f"
         },
         {
           "path": "src/app/AppShell.tsx",
@@ -105,7 +106,7 @@
         },
         {
           "path": "src/screens/PurposeEvaluationPage.tsx",
-          "sha256": "d989daf1b7e3b03ee012b5e53da44a8e64efcc9e7cfe275c42ebfd8efdc0016e"
+          "sha256": "b28e8e68be5cc20b793c7818e8ff1baa49821b70e3323b8bac6c2e840fe35224"
         },
         {
           "path": "src/screens/purposeEvaluation.module.css",
@@ -113,7 +114,7 @@
         },
         {
           "path": "src/components/InventoryGameGrid.tsx",
-          "sha256": "cf784a824c224d57540605ab4b2d099e27a3d464a588014b5fa35a73e06a3ff3"
+          "sha256": "48546d8a3b99f7d0c397145400d834279c630847ac8833753b5c634d193f1b40"
         },
         {
           "path": "src/inventory/gridPresentation.ts",

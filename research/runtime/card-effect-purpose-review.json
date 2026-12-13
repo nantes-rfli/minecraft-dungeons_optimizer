@@ -5,8 +5,9 @@
   "gameVersion": "1.17.0.0",
   "reviewer": "Codex card_effect_evidence_review",
   "implementer": "Codex campaign implementer",
-  "reviewedAt": "2026-12-13T01:23:43Z",
+  "reviewedAt": "2026-12-13T01:45:10Z",
   "acceptedEffectIds": [
+    "published-artifact-cooldown",
     "exploration-emeralds",
     "emerald-drop-bonus",
     "soul-gathering-bonus",
@@ -29,16 +30,23 @@
     "enchant-artifact-cooldown",
     "potion-resets-artifacts"
   ],
-  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities.",
+  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive.",
   "held": [
     "Cool Down III has conflicting published 37% and 38% values.",
     "Ranged Soul Siphon and Anima Conduit are held for terminal and value conflicts.",
     "Fixed Prospector tier for Diamond Pickaxe and The Last Laugh lacks an eligible ownership bridge.",
     "Distinct damage-negation wording is kept outside the hit-negation scope.",
     "Mystery Armor random intrinsic effects and unobtainable armor are out of scope.",
-    "Event frequency, composition, actual resource yield, and effective combat outcome are outside the card terminal."
+    "Event frequency, composition, actual resource yield, and effective combat outcome are outside the card terminal.",
+    "Harvester and Lightning Rod have conflicting published baseline cooldown values.",
+    "Corrupted Seeds has no comparable value from the same index.",
+    "Published baseline cooldown does not establish effective cooldown, start, duration, Soul expenditure, usage rate, or a Native terminal."
   ],
   "sources": [
+    {
+      "path": "research/artifact-audit.json",
+      "sha256": "ece9c342b2f7b2ae3a96606c05c34b50a039e96fc99b91807af24ea2a37602e7"
+    },
     {
       "path": "research/armor-audit.json",
       "sha256": "1dc1f5027be4ddc39450cd276ff5204a43d799a57d3b032d863936c9ebfebdc3"
@@ -63,15 +71,15 @@
   "reviewedArtifacts": [
     {
       "path": "src/domain/equipmentCardEffects.ts",
-      "sha256": "1ffc557b1fec086d1aaa0ebb55d5f6d6ac70bf7486f3daeb0e963dac4ab090b1"
+      "sha256": "a0e96416ddce2ecdabfb879ff0079c8e6fe9fd02972341f89718df4daa85b0a1"
     },
     {
       "path": "src/core/purpose/cardEffects.ts",
-      "sha256": "37628809b04892c92bb9b660cf7af48d6992fc87ce7381dea751edaa0b041101"
+      "sha256": "9f3c7993154af6fc3233cda1941d2ca3e5f58d45fe6529cb2b9f3ae9bffc3c5c"
     },
     {
       "path": "docs/card-effect-purpose.md",
-      "sha256": "51ce7119fc3aa0f4417776a7987ea0d7d3327305e49c9f9a4337e06349da9fc7"
+      "sha256": "8514ec2e8b7faa92ee9dc06b7f76a3c0383ad2815145c098d80fff12ad58726d"
     }
   ]
 }
