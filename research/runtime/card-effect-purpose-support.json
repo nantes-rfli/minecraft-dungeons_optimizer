@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "revision": "equipment-card-effect-v1",
   "effectIds": [
+    "published-artifact-cooldown",
     "exploration-emeralds",
     "emerald-drop-bonus",
     "soul-gathering-bonus",

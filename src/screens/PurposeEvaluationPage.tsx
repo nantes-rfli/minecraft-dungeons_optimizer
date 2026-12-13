@@ -6,6 +6,7 @@ import {
   ARROW_BUDGET_CANDIDATES, ARROW_BUDGET_SCOPE, compareForPurpose,
   type ArrowBudgetEvaluation,
 } from '../core/purpose/arrowBudget'
+import { HAS_PUBLISHED_ARTIFACT_COOLDOWN } from '../core/purpose/cardEffectSupport'
 import { getEquipmentCatalogEntry } from '../data/equipmentCatalog'
 
 const number = new Intl.NumberFormat('ja-JP')
@@ -88,6 +89,7 @@ export function PurposeEvaluationPage() {
       </div>
       <p>比較できるのは、受理済みの1回の拾得直後に得た矢で賄える予定射撃です。実戦での拾得回数・命中・ダメージは未評価です。</p>
     </section>
+    {HAS_PUBLISHED_ARTIFACT_COOLDOWN && <p><a href="#/purpose/card?effect=published-artifact-cooldown">装備名からArtifactの公表基準クールダウンを比較</a></p>}
     <BootsPurposeTiming />
     <ArtifactPurposeTiming />
   </main>

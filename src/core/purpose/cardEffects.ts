@@ -1,6 +1,7 @@
 import { CARD_EFFECT_GRANTS } from './cardEffectSupport'
 import {
-  CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, cardEquipmentIsObtainable, enchantmentCardEffect, fixedEquipmentCardEffects,
+  CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, PUBLISHED_ARTIFACT_COOLDOWN, cardEquipmentIsObtainable, enchantmentCardEffect,
+  fixedEquipmentCardEffects, hasPublishedCooldownConflict, isPublishedCooldownCandidate,
   type CardEffectFact, type CardEffectId,
 } from '../../domain/equipmentCardEffects.ts'
 import { getEquipmentCatalogEntry, type EquipmentCatalogEntry } from '../../data/equipmentCatalog'
@@ -29,7 +30,7 @@ export type CardEffectCandidate = CardEquipment & (
 
 export type CardEffectResult =
   | { readonly state: 'known'; readonly value: number; readonly facts: readonly CardEffectFact[]; readonly meetsRequirement: boolean | undefined }
-  | { readonly state: 'unknown' | 'unsupported'; readonly reason: 'grant' | 'no-confirmed-property' | 'version' | 'threshold' | 'equipment' }
+  | { readonly state: 'unknown' | 'unsupported'; readonly reason: 'grant' | 'no-confirmed-property' | 'conflicting-source' | 'version' | 'threshold' | 'equipment' }
 
 export function cardEnchantForEquipment(effectId: CardEffectId, equipment: EquipmentCatalogEntry): string | undefined {
   const effect = CARD_EFFECTS[effectId]
@@ -39,14 +40,24 @@ export function cardEnchantForEquipment(effectId: CardEffectId, equipment: Equip
 }
 
 export function evaluateCardEffect(
-  candidate: CardEffectCandidate, request: { readonly effectId: CardEffectId; readonly gameVersion: string; readonly minimum?: number },
+  candidate: CardEffectCandidate, request: { readonly effectId: CardEffectId; readonly gameVersion: string; readonly minimum?: number; readonly maximum?: number },
 ): CardEffectResult {
-  const { effectId, gameVersion, minimum } = request
+  const { effectId, gameVersion, minimum, maximum } = request
   if (gameVersion !== CARD_EFFECT_GAME_VERSION) return { state: 'unsupported', reason: 'version' }
   if (!CARD_EFFECT_GRANTS.includes(effectId)) return { state: 'unknown', reason: 'grant' }
-  if (minimum !== undefined && (!Number.isFinite(minimum) || minimum < 0 || CARD_EFFECTS[effectId].unit === 'property')) return { state: 'unsupported', reason: 'threshold' }
+  const cooldown = effectId === PUBLISHED_ARTIFACT_COOLDOWN
+  const threshold = cooldown ? maximum : minimum
+  const mismatchedThreshold = cooldown ? minimum : maximum
+  if (mismatchedThreshold !== undefined || (threshold !== undefined
+    && (!Number.isFinite(threshold) || threshold < 0 || CARD_EFFECTS[effectId].unit === 'property'))) {
+    return { state: 'unsupported', reason: 'threshold' }
+  }
   const equipment = getEquipmentCatalogEntry(candidate.category, candidate.equipmentId)
-  if (!equipment || !cardEquipmentIsObtainable(candidate.category, candidate.equipmentId)) return { state: 'unsupported', reason: 'equipment' }
+  const { category, equipmentId, kind } = candidate
+  const eligibleExistingArtifact = cooldown && category === 'artifact' && kind === 'owned' && isPublishedCooldownCandidate(equipmentId)
+  if (!equipment || (cooldown && category !== 'artifact')
+    || (!eligibleExistingArtifact && !cardEquipmentIsObtainable(category, equipmentId))) return { state: 'unsupported', reason: 'equipment' }
+  if (cooldown && hasPublishedCooldownConflict(equipmentId)) return { state: 'unknown', reason: 'conflicting-source' }
   const facts = fixedEquipmentCardEffects(effectId, candidate.category, candidate.equipmentId)
   const applicableEnchant = cardEnchantForEquipment(effectId, equipment)
   const add = (enchantment: { readonly enchantmentId: string; readonly tier?: number }, source: 'selected' | 'gilded' | 'trial') => {
@@ -63,5 +74,6 @@ export function evaluateCardEffect(
   if (candidate.kind === 'trial' && candidate.enchantment) add(candidate.enchantment, 'trial')
   if (!facts.length) return { state: 'unknown', reason: 'no-confirmed-property' }
   const value = Math.max(...facts.map((fact) => fact.value))
-  return { state: 'known', value, facts, meetsRequirement: minimum === undefined ? undefined : value >= minimum }
+  const meetsRequirement = threshold === undefined ? undefined : cooldown ? value <= threshold : value >= threshold
+  return { state: 'known', value, facts, meetsRequirement }
 }

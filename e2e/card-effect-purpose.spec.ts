@@ -2,6 +2,8 @@ import { readFile } from 'node:fs/promises'
 import { expect, test, type Page } from '@playwright/test'
 
 const inventoryKey = 'minecraft-dungeons-optimizer.inventory.v1'
+const publishedCooldown = 'published-artifact-cooldown'
+const publishedLink = '装備名からArtifactの公表基準クールダウンを比較'
 const inventory = {
   weapons: [],
   artifacts: [],
@@ -25,6 +27,8 @@ const inventory = {
     { instanceId: 'card-emerald', category: 'armor', catalogId: 'emerald-gear', powerLevel: 240 },
     { instanceId: 'card-highland', category: 'armor', catalogId: 'highland-armor', powerLevel: 237 },
     { instanceId: 'card-stalwart', category: 'armor', catalogId: 'stalwart-armor', powerLevel: 242 },
+    { instanceId: 'card-boots-owned', category: 'artifact', catalogId: 'boots-of-swiftness', powerLevel: 214 },
+    { instanceId: 'card-pumpkin-owned', category: 'artifact', catalogId: 'corrupted-pumpkin', powerLevel: 113 },
   ],
 }
 
@@ -39,12 +43,15 @@ function comparison(page: Page) {
   const status = region.getByRole('status')
   const cards = status.locator('ul').first().locator(':scope > li')
   return {
+    region,
     effect: region.getByRole('combobox', { name: '比較する効果', exact: true }),
     first: region.getByRole('combobox', { name: '所持装備 1', exact: true }),
     second: region.getByRole('combobox', { name: '所持装備 2', exact: true }),
     trial: region.getByRole('combobox', { name: '入手候補', exact: true }),
     tier: region.getByRole('combobox', { name: /^候補カードの.*Tier$/ }),
     minimum: region.getByRole('spinbutton', { name: /必要な表示値の下限/ }),
+    maximum: region.getByRole('spinbutton', { name: /公表基準クールダウンの上限/ }),
+    acquisition: region.locator('details').filter({ has: page.getByText(/^公表基準値が上限以内の入手候補/) }),
     card: (instanceId: string) => cards.filter({ hasText: instanceId }),
     trialCard: cards.filter({ has: page.getByText('入手候補', { exact: true }) }),
     cards,
@@ -198,18 +205,23 @@ test('another tab changing the same inventory copy refreshes the purpose result'
   await expect(view.card('card-hunter-selected')).not.toContainText('この用途で残す理由')
 })
 
-test('withdrawing a card effect removes its UI and keep reason while peer grants remain usable', async ({ page }) => {
-  await seed(page)
+async function withdrawCardEffect(page: Page, withdrawn: string) {
   const manifest = JSON.parse(await readFile(new URL('../research/runtime/card-effect-purpose-support.json', import.meta.url), 'utf8'))
-  const withdrawn = 'post-roll-speed'
   expect(manifest.effectIds).toContain(withdrawn)
+  const retained = (manifest.effectIds as string[]).filter((id) => id !== withdrawn)
   await page.route(/\/card-effect-purpose-support\.json(?:\?.*)?$/, (route) => route.fulfill({
     contentType: 'application/javascript',
     body: 'export default ' + JSON.stringify({
       ...manifest,
-      effectIds: manifest.effectIds.filter((id: string) => id !== withdrawn),
+      effectIds: retained,
     }),
   }))
+  return retained
+}
+
+test('withdrawing a card effect removes its UI and keep reason while peer grants remain usable', async ({ page }) => {
+  await seed(page)
+  await withdrawCardEffect(page, 'post-roll-speed')
 
   await page.goto('/#/purpose/card?item=card-highland')
   const view = comparison(page)
@@ -220,4 +232,131 @@ test('withdrawing a card effect removes its UI and keep reason while peer grants
   await highland.getByText('この個体で確認できる効果', { exact: true }).click()
   await expect(highland).not.toContainText('30%')
   await expect(highland).toContainText('この用途で残す理由')
+})
+
+test('an owned Boots and a Gong trial meet one inclusive baseline limit without internal input or saving', async ({ page }) => {
+  await seed(page)
+  await page.goto('/#/inventory')
+  const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
+  await grid.getByRole('option', { name: /Boots of Swiftness/ }).click()
+  const detail = page.getByRole('complementary', { name: '選択した装備の詳細', exact: true })
+  await detail.getByRole('link', { name: 'カードの用途を見る', exact: true }).click()
+  await expect(page).toHaveURL(/#\/purpose\/card\?item=card-boots-owned&effect=published-artifact-cooldown$/)
+  const view = comparison(page)
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await expect(view.effect).toHaveValue(publishedCooldown)
+  await expect(view.first).toHaveValue('card-boots-owned')
+  await expect(view.first.locator('option[value="card-hunter-selected"]')).toHaveCount(0)
+  await expect(view.trial.locator('option[value="armor:guard-s-armor"]')).toHaveCount(0)
+  await expect(view.region.getByRole('spinbutton')).toHaveCount(1)
+  await expect(view.region.getByRole('checkbox')).toHaveCount(0)
+  await expect(view.region.getByRole('textbox')).toHaveCount(0)
+  await expect(view.tier).toHaveCount(0)
+  await expect(view.acquisition).toHaveCount(0)
+
+  const boots = view.card('card-boots-owned')
+  await expect(boots).toContainText('Power 214')
+  await expect(boots).toContainText(/公表基準値.*5秒/)
+  await expect(boots).not.toContainText('要件を充足')
+  await view.trial.selectOption('artifact:gong-of-weakening')
+  await expect(view.trialCard).toContainText(/公表基準値.*20秒/)
+  const gong = await view.trialCard.getByRole('heading').innerText()
+  await view.maximum.fill('20')
+  await expect(view.acquisition).toContainText('24件')
+  await view.acquisition.getByText(/^公表基準値が上限以内の入手候補/).click()
+  await expect(view.acquisition.getByRole('listitem')).toContainText([gong + ' · 20秒'])
+  await expect(view.acquisition.getByRole('listitem').first()).toContainText('1.5秒')
+  await expect(view.acquisition.getByRole('listitem').last()).toContainText('20秒')
+  await expect(view.acquisition.getByRole('listitem').filter({ hasText: 'Soulが必要' }).first()).toContainText('2.5秒')
+  await expect(boots).toContainText('要件を充足')
+  await expect(view.trialCard).toContainText('要件を充足')
+  await expect(view.trialCard).toContainText('この用途で入手を検討する理由')
+
+  await view.maximum.fill('19.99')
+  await expect(view.acquisition).toContainText('22件')
+  await expect(view.acquisition.getByRole('listitem').filter({ hasText: gong })).toHaveCount(0)
+  await expect(boots).toContainText('要件を充足')
+  await expect(view.trialCard).toContainText('上限超過')
+  await expect(view.trialCard).not.toContainText('この用途で入手を検討する理由')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+
+  await page.reload()
+  await expect(view.first).toHaveValue('card-boots-owned')
+  await expect(view.trial).toHaveValue('')
+  await expect(view.maximum).toHaveValue('')
+  await expect(view.acquisition).toHaveCount(0)
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('conflicting cooldowns stay unscored and a legacy artifact is evaluated only as owned', async ({ page }) => {
+  await seed(page)
+  await page.goto('/#/purpose')
+  await page.getByRole('link', { name: publishedLink, exact: true }).click()
+  const view = comparison(page)
+  await expect(view.effect).toHaveValue(publishedCooldown)
+  await view.first.selectOption('card-pumpkin-owned')
+  await view.maximum.fill('30')
+  const pumpkin = view.card('card-pumpkin-owned')
+  await expect(pumpkin).toContainText('Soulが必要')
+  await expect(pumpkin).toContainText(/公表基準値.*2\.5秒/)
+  await expect(pumpkin).toContainText('要件を充足')
+  await expect(view.trial.locator('option[value="artifact:corrupted-pumpkin"]')).toHaveCount(0)
+  await expect(view.acquisition).toContainText('41件')
+  await view.acquisition.getByText(/^公表基準値が上限以内の入手候補/).click()
+  const excluded = [await pumpkin.getByRole('heading').innerText()]
+  for (const id of ['harvester', 'lightning-rod']) {
+    await view.trial.selectOption('artifact:' + id)
+    const trial = view.cards.filter({ has: page.getByText('入手候補 · Soulが必要', { exact: true }) })
+    await expect(trial).toContainText('公表資料のクールダウン値が一致しません')
+    await expect(trial).not.toContainText(/公表基準値|要件を充足|この用途で入手を検討する理由/)
+    await expect(view.hold).toBeVisible()
+    excluded.push(await trial.getByRole('heading').innerText())
+  }
+  await view.trial.selectOption('artifact:corrupted-seeds')
+  await expect(view.trialCard).toContainText('このArtifactの公表基準値を確認できません')
+  excluded.push(await view.trialCard.getByRole('heading').innerText())
+  for (const name of excluded) {
+    await expect(view.acquisition.getByRole('listitem').filter({ hasText: name })).toHaveCount(0)
+  }
+  await expect(pumpkin).toContainText('この用途で残す理由')
+})
+
+test('a missing, invalid and explicit zero cooldown limit have distinct search states', async ({ page }) => {
+  await page.goto('/#/purpose/card?effect=' + publishedCooldown)
+  const view = comparison(page)
+  await expect(view.maximum).toHaveValue('')
+  await expect(view.acquisition).toHaveCount(0)
+  await view.maximum.fill('-1')
+  await expect(view.region.getByText('上限には0以上の有限な値を入力してください。', { exact: true })).toBeVisible()
+  await expect(view.acquisition).toHaveCount(0)
+  await view.maximum.fill('0')
+  await expect(view.acquisition).toContainText('0件')
+  await view.trial.selectOption('artifact:gong-of-weakening')
+  await expect(view.trialCard).toContainText('上限超過')
+  await view.maximum.fill('')
+  await expect(view.acquisition).toHaveCount(0)
+  await expect(view.trialCard).toContainText(/公表基準値.*20秒/)
+  await expect(view.trialCard).not.toContainText(/上限超過|要件を充足/)
+})
+
+test('withdrawing the baseline cooldown leaves all prior card effect options and removes its entry links', async ({ page }) => {
+  await seed(page)
+  const retained = await withdrawCardEffect(page, publishedCooldown)
+  expect(retained).toHaveLength(21)
+  await page.goto('/#/purpose')
+  await expect(page.getByRole('link', { name: publishedLink, exact: true })).toHaveCount(0)
+  await page.getByRole('link', { name: '装備カードの用途比較', exact: true }).click()
+  const view = comparison(page)
+  await expect(view.effect.getByRole('option')).toHaveCount(retained.length)
+  await expect(view.effect.locator('option[value="' + publishedCooldown + '"]')).toHaveCount(0)
+  await view.effect.selectOption('armor-damage-reduction')
+  await view.first.selectOption('card-highland')
+  await expect(view.card('card-highland')).toContainText('35%')
+
+  await page.getByRole('link', { name: '装備', exact: true }).click()
+  const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
+  await grid.getByRole('option', { name: /Boots of Swiftness/ }).click()
+  const detail = page.getByRole('complementary', { name: '選択した装備の詳細', exact: true })
+  await expect(detail.getByRole('link', { name: 'カードの用途を見る', exact: true })).toHaveCount(0)
 })
