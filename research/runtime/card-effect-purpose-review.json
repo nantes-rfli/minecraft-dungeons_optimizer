@@ -3,10 +3,11 @@
   "revision": "equipment-card-effect-v1",
   "surface": "/purpose/card",
   "gameVersion": "1.17.0.0",
-  "reviewer": "Codex card_effect_evidence_review",
+  "reviewer": "Codex armor_health_r3_review",
   "implementer": "Codex campaign implementer",
-  "reviewedAt": "2026-12-13T01:45:10Z",
+  "reviewedAt": "2026-12-13T13:27:57Z",
   "acceptedEffectIds": [
+    "observed-armor-card-health",
     "published-artifact-cooldown",
     "exploration-emeralds",
     "emerald-drop-bonus",
@@ -30,7 +31,7 @@
     "enchant-artifact-cooldown",
     "potion-resets-artifacts"
   ],
-  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive.",
+  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive. Observed armor card HP supports the 71 obtainable version 1.17.0.0 armor IDs. The reviewer independently checked 1,850 observation cases and 17,886 previous card cases. Owned data is bound to an exact equipment ID, instance ID and positive integer visible Power, and prospective observations are one-off. The optional nonnegative minimum is inclusive.",
   "held": [
     "Cool Down III has conflicting published 37% and 38% values.",
     "Ranged Soul Siphon and Anima Conduit are held for terminal and value conflicts.",
@@ -40,7 +41,8 @@
     "Event frequency, composition, actual resource yield, and effective combat outcome are outside the card terminal.",
     "Harvester and Lightning Rod have conflicting published baseline cooldown values.",
     "Corrupted Seeds has no comparable value from the same index.",
-    "Published baseline cooldown does not establish effective cooldown, start, duration, Soul expenditure, usage rate, or a Native terminal."
+    "Published baseline cooldown does not establish effective cooldown, start, duration, Soul expenditure, usage rate, or a Native terminal.",
+    "No Power-based Health fallback, inferred or final hero health, damage mitigation, or combined recovery calculation is granted."
   ],
   "sources": [
     {
@@ -66,20 +68,24 @@
     {
       "path": "research/sources/observed-soul-siphon-knife.json",
       "sha256": "38ec34493f250dddb15e6c6070e75e08fe06c8e6d1dc5c1d5f293a65777b0e04"
+    },
+    {
+      "path": "research/armor-health-audit.json",
+      "sha256": "e68ecf8a50034a0527f351e2dcec534ebdac1b2f071294639dacf7705845bdf9"
     }
   ],
   "reviewedArtifacts": [
     {
       "path": "src/domain/equipmentCardEffects.ts",
-      "sha256": "a0e96416ddce2ecdabfb879ff0079c8e6fe9fd02972341f89718df4daa85b0a1"
+      "sha256": "92a029317e9c90f9dacb425aa2adabfa4a537a6ef2642ed3438822ad027d5720"
     },
     {
       "path": "src/core/purpose/cardEffects.ts",
-      "sha256": "9f3c7993154af6fc3233cda1941d2ca3e5f58d45fe6529cb2b9f3ae9bffc3c5c"
+      "sha256": "44597be246133343cd4382e99e3820a7f2bd143c6d425e3e010bb045cdfcfb57"
     },
     {
       "path": "docs/card-effect-purpose.md",
-      "sha256": "8514ec2e8b7faa92ee9dc06b7f76a3c0383ad2815145c098d80fff12ad58726d"
+      "sha256": "f25b594aad929f0115560e5f14f810730a23ffddbaf0c64724575d48a6cde565"
     }
   ]
 }

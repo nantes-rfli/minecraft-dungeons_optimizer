@@ -1,7 +1,7 @@
 import { CARD_EFFECT_GRANTS } from './cardEffectSupport'
 import {
-  CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, PUBLISHED_ARTIFACT_COOLDOWN, cardEquipmentIsObtainable, enchantmentCardEffect,
-  fixedEquipmentCardEffects, hasPublishedCooldownConflict, isPublishedCooldownCandidate,
+  ARMOR_CARD_HEALTH_EVIDENCE, CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, cardEquipmentIsObtainable, enchantmentCardEffect,
+  fixedEquipmentCardEffects, hasPublishedCooldownConflict, isArmorCardHealthCandidate, isPublishedCooldownCandidate,
   type CardEffectFact, type CardEffectId,
 } from '../../domain/equipmentCardEffects.ts'
 import { getEquipmentCatalogEntry, type EquipmentCatalogEntry } from '../../data/equipmentCatalog'
@@ -12,6 +12,12 @@ interface CardEquipment {
   readonly equipmentId: string
 }
 
+interface ArmorCardHealthObservation {
+  readonly armorId: string
+  readonly hitPoints: number
+  readonly owned?: { readonly instanceId: string; readonly powerLevel: number }
+}
+
 interface SeatedEnchantment {
   readonly enchantmentId: string
   readonly tier: EnchantmentTier
@@ -19,10 +25,12 @@ interface SeatedEnchantment {
 
 export type CardEffectCandidate = CardEquipment & (
   | { readonly kind: 'catalog' }
-  | { readonly kind: 'trial'; readonly enchantment?: SeatedEnchantment }
+  | { readonly kind: 'trial'; readonly enchantment?: SeatedEnchantment; readonly healthObservation?: ArmorCardHealthObservation }
   | {
     readonly kind: 'owned'
     readonly instanceId: string
+    readonly powerLevel?: number
+    readonly healthObservation?: ArmorCardHealthObservation
     readonly enchantmentSlots: readonly OwnedEnchantmentSlot<string>[]
     readonly gilded?: SeatedEnchantment
   }
@@ -30,7 +38,7 @@ export type CardEffectCandidate = CardEquipment & (
 
 export type CardEffectResult =
   | { readonly state: 'known'; readonly value: number; readonly facts: readonly CardEffectFact[]; readonly meetsRequirement: boolean | undefined }
-  | { readonly state: 'unknown' | 'unsupported'; readonly reason: 'grant' | 'no-confirmed-property' | 'conflicting-source' | 'version' | 'threshold' | 'equipment' }
+  | { readonly state: 'unknown' | 'unsupported'; readonly reason: 'grant' | 'no-confirmed-property' | 'health-observation-missing' | 'health-observation-mismatch' | 'health-observation-invalid' | 'conflicting-source' | 'version' | 'threshold' | 'equipment' }
 
 export function cardEnchantForEquipment(effectId: CardEffectId, equipment: EquipmentCatalogEntry): string | undefined {
   const effect = CARD_EFFECTS[effectId]
@@ -57,6 +65,22 @@ export function evaluateCardEffect(
   const eligibleExistingArtifact = cooldown && category === 'artifact' && kind === 'owned' && isPublishedCooldownCandidate(equipmentId)
   if (!equipment || (cooldown && category !== 'artifact')
     || (!eligibleExistingArtifact && !cardEquipmentIsObtainable(category, equipmentId))) return { state: 'unsupported', reason: 'equipment' }
+  if (effectId === OBSERVED_ARMOR_CARD_HEALTH) {
+    if (category !== 'armor' || !isArmorCardHealthCandidate(equipmentId)) return { state: 'unsupported', reason: 'equipment' }
+    const observation = kind === 'catalog' ? undefined : candidate.healthObservation
+    if (!observation) return { state: 'unknown', reason: 'health-observation-missing' }
+    const binding = observation.owned
+    if (observation.armorId !== equipmentId || (kind === 'owned'
+      ? !binding || binding.instanceId !== candidate.instanceId || binding.powerLevel !== candidate.powerLevel
+        || !Number.isInteger(binding.powerLevel) || binding.powerLevel < 1
+      : binding !== undefined)) return { state: 'unknown', reason: 'health-observation-mismatch' }
+    const value = observation.hitPoints
+    if (!Number.isFinite(value) || value < 0) return { state: 'unsupported', reason: 'health-observation-invalid' }
+    return {
+      state: 'known', value, meetsRequirement: minimum === undefined ? undefined : value >= minimum,
+      facts: [{ value, source: 'observation', evidence: [`${ARMOR_CARD_HEALTH_EVIDENCE}#/runtimePolicy`] }],
+    }
+  }
   if (cooldown && hasPublishedCooldownConflict(equipmentId)) return { state: 'unknown', reason: 'conflicting-source' }
   const facts = fixedEquipmentCardEffects(effectId, candidate.category, candidate.equipmentId)
   const applicableEnchant = cardEnchantForEquipment(effectId, equipment)

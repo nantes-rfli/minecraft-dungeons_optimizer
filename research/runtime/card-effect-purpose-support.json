@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "revision": "equipment-card-effect-v1",
   "effectIds": [
+    "observed-armor-card-health",
     "published-artifact-cooldown",
     "exploration-emeralds",
     "emerald-drop-bonus",
