@@ -401,7 +401,7 @@ test('a missing, invalid and explicit zero cooldown limit have distinct search s
 test('withdrawing the baseline cooldown leaves all prior card effect options and removes its entry links', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, publishedCooldown)
-  expect(retained).toHaveLength(26)
+  expect(retained).toHaveLength(34)
   await page.goto('/#/purpose')
   await expect(page.getByRole('link', { name: publishedLink, exact: true })).toHaveCount(0)
   await page.getByRole('link', { name: '装備カードの用途比較', exact: true }).click()
@@ -562,7 +562,7 @@ test('research-only and Mystery Armor trials use card HP independently of random
 test('withdrawing only observed armor HP leaves all peer grants and the selected owned route usable', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, observedArmorHealth)
-  expect(retained).toHaveLength(26)
+  expect(retained).toHaveLength(34)
   await page.goto('/#/purpose/card?item=card-highland&effect=' + observedArmorHealth)
   const view = comparison(page)
   const stored = await page.evaluate(() => ({ ...localStorage }))
@@ -737,7 +737,7 @@ for (const { withdrawn, ownedId, ownedName, ownedPower, peer, peerTrial } of [
   test('withdrawing ' + withdrawn + ' leaves the peer and the prior card effects usable', async ({ page }) => {
     await seed(page, weaponInventory)
     const retained = await withdrawCardEffect(page, withdrawn)
-    expect(retained).toHaveLength(26)
+    expect(retained).toHaveLength(34)
     await page.goto('/#/inventory')
     const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
     await grid.getByRole('option', { name: ownedName }).filter({ hasText: ownedPower }).click()
@@ -1062,4 +1062,257 @@ test('withdrawing a comparison grant leaves the original single-effect result an
   await expect(view.axis(2).locator('option[value="emerald-drop-bonus"]')).toHaveCount(0)
   await view.axis(2).selectOption('flat-soul-gathering')
   await expect(view.axis(2)).toHaveValue('flat-soul-gathering')
+})
+
+const leeching = 'leeching-max-health-fraction'
+const guardingStrike = 'guarding-strike-shield-seconds'
+const refreshment = 'refreshment-potion-seconds'
+const weakening = 'weakening-enemy-attack'
+const infinity = 'infinity-arrow-save-chance'
+const tempoTheft = 'tempo-theft-stolen-speed'
+const rushdown = 'rushdown-speed-burst-seconds'
+const looting = 'looting-consumable-drop-bonus'
+const meleePreset = '近接の撃破回復と防護'
+const rangedPreset = '遠距離の矢節約と移動'
+
+const utilityInventory: Inventory = {
+  ...inventory,
+  weapons: [
+    {
+      instanceId: 'utility-axe', weaponId: 'double-axe', powerLevel: 236,
+      enchantmentSlots: [selectedRoll('looting', 3)], gilded: { enchantmentId: 'looting', tier: 2 },
+    },
+  ],
+  rangedWeapons: [
+    {
+      instanceId: 'utility-hunter', weaponId: 'hunter-s-promise', powerLevel: 238,
+      enchantmentSlots: [selectedRoll('tempo-theft', 2)],
+    },
+    {
+      instanceId: 'utility-bow', weaponId: 'bow', powerLevel: 245,
+      enchantmentSlots: [selectedRoll('infinity', 2), selectedRoll('tempo-theft', 2)],
+    },
+  ],
+  catalogItems: [
+    ...inventory.catalogItems,
+    {
+      instanceId: 'utility-heartstealer', category: 'melee', catalogId: 'heartstealer', powerLevel: 232,
+      enchantmentSlots: [selectedRoll('guarding-strike', 2), { candidates: ['weakening', 'refreshment'] }],
+    },
+    { instanceId: 'utility-spear', category: 'melee', catalogId: 'fortune-spear', powerLevel: 239 },
+    {
+      instanceId: 'utility-spear-duplicate', category: 'melee', catalogId: 'fortune-spear', powerLevel: 243,
+      enchantmentSlots: [selectedRoll('looting', 3)],
+    },
+  ],
+}
+
+test('the melee weapon preset carries the selected copy and compares fixed healing with a confirmed shield', async ({ page }) => {
+  await seed(page, utilityInventory)
+  await page.goto('/#/inventory')
+  const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
+  await grid.getByRole('option', { name: /、Heartstealer、選択済み/ }).click()
+  const detail = page.getByRole('complementary', { name: '選択した装備の詳細', exact: true })
+  await detail.getByRole('link', { name: 'カードの用途を見る', exact: true }).click()
+  await expect(page).toHaveURL(/#\/purpose\/card\?item=utility-heartstealer&effect=melee-card-damage$/)
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+  const owned = view.card('utility-heartstealer')
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await view.region.getByRole('button', { name: meleePreset, exact: true }).click()
+  await expect(view.effect).toHaveValue(leeching)
+  await expect(view.first).toHaveValue('utility-heartstealer')
+  await expect(view.combinations).toBeChecked()
+  await expect(view.axis(2)).toHaveValue(guardingStrike)
+  await expect(owned).toContainText('固有Enchant Tier 1 · 5%')
+  await expect(owned).toContainText('保存済みの選択Enchant Tier 2 · 3秒')
+  await expect(view.region.getByText(/軽減率50%の盾/)).toBeVisible()
+  await expect(view.first.locator('option[value="utility-bow"]')).toHaveCount(0)
+
+  await view.trial.selectOption('melee:heartstealer')
+  await expect(fields.selected('吸血')).toHaveCount(0)
+  await expect(fields.gilded.locator('option[value="leeching"]:enabled')).toHaveCount(0)
+  await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 5%')
+  await expect(view.trialCard).toContainText('未評価')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await view.minimum.fill('5')
+  await view.axisMinimum(2).fill('3')
+  await fields.selected('ガードストライク').selectOption('1')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 1 · 2秒')
+  await expect(view.trialCard).toContainText('確認できた表示値は下限未満')
+  await expect(view.trialCard).not.toContainText('指定した複数の効果で入手を検討する理由')
+  await expect(view.pairs).toContainText('utility-heartstealer）が指定した効果で優越')
+
+  await fields.selected('ガードストライク').selectOption('2')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 3秒')
+  await expect(view.pairs).toContainText('指定した効果は同等')
+  await expect(owned).toContainText('指定した複数の効果で残す理由')
+  await expect(view.trialCard).toContainText('指定した複数の効果で入手を検討する理由')
+  await fields.selected('ガードストライク').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 4秒')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+  await expect(fields.gilded.locator('option[value="guarding-strike"]:enabled')).toHaveCount(0)
+
+  await view.axis(3).selectOption(weakening)
+  await fields.selected('弱体化').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 40%')
+  await expect(owned).toContainText('未評価')
+  await expect(owned).not.toContainText('指定した複数の効果で残す理由')
+  await expect(view.pairs).toContainText('比較保留')
+  await view.axis(3).selectOption(refreshment)
+  await fields.selected('リフレッシュ').selectOption('2')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 2秒')
+  await expect(owned).toContainText('未評価')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await view.effect.selectOption(weakening)
+  await expect(view.first).toHaveValue('utility-heartstealer')
+  await expect(view.trial).toHaveValue('melee:heartstealer')
+  await expect(view.axis(2)).toHaveValue('')
+  await expect(view.minimum).toHaveValue('')
+  await expect(fields.selected('弱体化')).toHaveValue('')
+  await view.region.getByRole('button', { name: rangedPreset, exact: true }).click()
+  await expect(view.first).toHaveValue('')
+  await expect(view.trial).toHaveValue('')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('the ranged utility preset keeps fixed and ordinary rolls distinct and holds different firing styles', async ({ page }) => {
+  await seed(page, utilityInventory)
+  await page.goto('/#/inventory')
+  const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
+  await grid.getByRole('option', { name: /、Hunter's Promise、選択済み/ }).click()
+  const detail = page.getByRole('complementary', { name: '選択した装備の詳細', exact: true })
+  await detail.getByRole('link', { name: 'カードの用途を見る', exact: true }).click()
+  await expect(page).toHaveURL(/#\/purpose\/card\?item=utility-hunter&effect=ranged-card-damage$/)
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+  const hunter = view.card('utility-hunter')
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await view.region.getByRole('button', { name: rangedPreset, exact: true }).click()
+  await expect(view.first).toHaveValue('utility-hunter')
+  await expect(view.effect).toHaveValue(infinity)
+  await expect(view.axis(2)).toHaveValue(tempoTheft)
+  await expect(hunter).toContainText('固有Enchant Tier 1 · 16%')
+  await expect(hunter).toContainText('保存済みの選択Enchant Tier 2 · 33%')
+  await expect(hunter).toContainText('資料上の発射方式 · チャージ')
+
+  await view.trial.selectOption('ranged:hunter-s-promise')
+  await expect(fields.selected('無限')).toHaveCount(0)
+  await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 16%')
+  await expect(view.pairs).toContainText('比較保留')
+  await fields.selected('テンポ セフト').selectOption('2')
+  await expect(view.pairs).toContainText('指定した効果は同等')
+
+  await view.trial.selectOption('ranged:bow')
+  await fields.selected('無限').selectOption('3')
+  await fields.selected('テンポ セフト').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 48%')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 50%')
+  await expect(fields.gilded.locator('option[value="tempo-theft"]:enabled')).toHaveCount(0)
+  await expect(view.pairs).toContainText('比較保留')
+  await view.first.selectOption('utility-bow')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+
+  await view.trial.selectOption('ranged:crossbow')
+  await expect(fields.selected('無限')).toHaveValue('')
+  await expect(fields.selected('テンポ セフト')).toHaveValue('')
+  await fields.selected('無限').selectOption('3')
+  await fields.selected('テンポ セフト').selectOption('3')
+  await expect(view.trialCard).toContainText('資料上の発射方式 · 単発')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 48%')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 50%')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await view.trial.selectOption('ranged:nocturnal-bow')
+  await expect(fields.selected('テンポ セフト')).toHaveCount(0)
+  await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 17%')
+  await fields.selected('無限').selectOption('2')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 32%')
+  await expect(view.pairs).toContainText('比較保留')
+  await view.effect.selectOption(tempoTheft)
+  await expect(view.first).toHaveValue('utility-bow')
+  await expect(view.trial).toHaveValue('ranged:nocturnal-bow')
+  await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 17%')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('Looting preserves independent fixed and ordinary slots while Rushdown remains fixed-only', async ({ page }) => {
+  await seed(page, utilityInventory)
+  await page.goto('/#/inventory')
+  await expect(page.getByRole('listbox', { name: '所持装備', exact: true })).toBeVisible()
+  await page.goto('/#/purpose/card?item=utility-spear&effect=' + looting)
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await expect(view.card('utility-spear')).toContainText('固有Enchant Tier 1 · 100%')
+  await view.combinations.check()
+  await view.trial.selectOption('melee:fortune-spear')
+  await expect(fields.group).toHaveCount(0)
+  await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 100%')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await view.first.selectOption('utility-spear-duplicate')
+  const duplicate = view.card('utility-spear-duplicate')
+  await expect(duplicate).toContainText('固有Enchant Tier 1 · 100%')
+  await expect(duplicate).toContainText('未評価')
+  await expect(duplicate).not.toContainText('保存済みの選択Enchant Tier 3 · 300%')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await view.first.selectOption('utility-axe')
+  await view.trial.selectOption('melee:double-axe')
+  await fields.selected('アイテムボーナス').selectOption('3')
+  await expect(view.pairs).toContainText('比較保留')
+  await fields.gilded.selectOption('looting')
+  await fields.gildedTier.selectOption('2')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 300%')
+  await expect(view.trialCard).toContainText('金色Enchant Tier 2 · 200%')
+  await expect(view.trialCard).not.toContainText('500%')
+  await expect(view.pairs).toContainText('指定した効果は同等')
+
+  await view.effect.selectOption(rushdown)
+  await expect(view.first).toHaveValue('utility-axe')
+  await expect(view.trial).toHaveValue('melee:double-axe')
+  await expect(view.trialCard).toContainText('未評価')
+  await expect(fields.group).toHaveCount(0)
+  await view.trial.selectOption('melee:swift-striker')
+  await expect(view.trialCard).toContainText('未評価')
+  for (const weapon of ['tempest-knife', 'chill-gale-knife', 'resolute-tempest-knife']) {
+    await view.trial.selectOption('melee:' + weapon)
+    await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 1秒')
+    await expect(fields.group).toHaveCount(0)
+    await expect(view.pairs).toContainText('比較保留')
+  }
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('a withdrawn weapon comparison effect hides its preset and leaves the other preset and single effect', async ({ page }) => {
+  await seed(page, utilityInventory)
+  const manifest = JSON.parse(await readFile(new URL('../research/runtime/card-effect-purpose-support.json', import.meta.url), 'utf8'))
+  expect(manifest.effectIds).toContain(guardingStrike)
+  expect(manifest.comparison.effectIds).toContain(guardingStrike)
+  await page.route(/\/card-effect-purpose-support\.json(?:\?.*)?$/, (route) => route.fulfill({
+    contentType: 'application/javascript',
+    body: 'export default ' + JSON.stringify({
+      ...manifest,
+      comparison: {
+        ...manifest.comparison,
+        effectIds: (manifest.comparison.effectIds as string[]).filter((id) => id !== guardingStrike),
+      },
+    }),
+  }))
+  await page.goto('/#/purpose/card?item=utility-heartstealer&effect=' + guardingStrike)
+  const view = comparison(page)
+  await expect(view.effect).toHaveValue(guardingStrike)
+  await expect(view.card('utility-heartstealer')).toContainText('保存済みの選択Enchant Tier 2 · 3秒')
+  await expect(view.combinations).toHaveCount(0)
+  await expect(view.region.getByRole('button', { name: meleePreset, exact: true })).toHaveCount(0)
+  await view.region.getByRole('button', { name: rangedPreset, exact: true }).click()
+  await expect(view.effect).toHaveValue(infinity)
+  await expect(view.axis(2)).toHaveValue(tempoTheft)
+  await expect(view.first).toHaveValue('')
 })

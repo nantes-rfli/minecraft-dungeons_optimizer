@@ -108,19 +108,27 @@
     "artifact:void-quiver",
     "artifact:wind-horn",
     "artifact:wonderful-wheat",
+    "melee:chill-gale-knife",
     "melee:diamond-pickaxe",
     "melee:eternal-knife",
+    "melee:fortune-spear",
     "melee:frost-scythe",
+    "melee:heartstealer",
     "melee:jailors-scythe",
     "melee:moon-daggers",
+    "melee:nameless-blade",
+    "melee:resolute-tempest-knife",
     "melee:skull-scythe",
     "melee:soul-fists",
     "melee:soul-knife",
     "melee:soul-scythe",
+    "melee:tempest-knife",
+    "melee:the-beginning-and-the-end",
     "melee:the-last-laugh",
     "melee:truthseeker",
     "ranged:bow-of-lost-souls",
     "ranged:feral-soul-crossbow",
+    "ranged:hunter-s-promise",
     "ranged:nocturnal-bow",
     "ranged:shivering-bow",
     "ranged:soul-bow",
@@ -136,7 +144,9 @@
     "souls",
     "healing",
     "movement",
-    "artifact-use"
+    "artifact-use",
+    "arrows",
+    "consumables"
   ],
   "enchantments": [
     "lucky-explorer",
@@ -147,7 +157,15 @@
     "health-synergy",
     "anima-conduit",
     "swiftfooted",
-    "cool-down"
+    "cool-down",
+    "leeching",
+    "guarding-strike",
+    "refreshment",
+    "weakening",
+    "tempo-theft",
+    "rushdown",
+    "infinity",
+    "looting"
   ],
   "observedArmorHealth": [
     "armor:archer-s-armor",
@@ -403,6 +421,14 @@
     "enchant-artifact-cooldown",
     "potion-resets-artifacts",
     "ranged-soul-siphon-spawn",
-    "ranged-soul-pickup-healing"
+    "ranged-soul-pickup-healing",
+    "leeching-max-health-fraction",
+    "guarding-strike-shield-seconds",
+    "refreshment-potion-seconds",
+    "weakening-enemy-attack",
+    "tempo-theft-stolen-speed",
+    "rushdown-speed-burst-seconds",
+    "infinity-arrow-save-chance",
+    "looting-consumable-drop-bonus"
   ]
 }

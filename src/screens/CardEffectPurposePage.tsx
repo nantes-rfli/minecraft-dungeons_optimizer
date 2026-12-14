@@ -5,7 +5,7 @@ import { cardEnchantForEquipment, compareCardEffectPair, evaluateCardEffect, typ
 import type { EnchantmentTier } from '../core/types'
 import { EQUIPMENT_CATALOG, type EquipmentCatalogEntry } from '../data/equipmentCatalog'
 import { resolveEnchantment } from '../data/enchantmentCatalog'
-import { CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, canCompareRepeatedCardEnchant, cardEquipmentIsObtainable, type CardEffectFact, type CardEffectId, type CardEffectPurpose, type WeaponCardDamage, weaponCardProfile } from '../domain/equipmentCardEffects'
+import { CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, canCompareRepeatedCardEnchant, cardEquipmentIsObtainable, isWeaponUtilityCardEffect, type CardEffectFact, type CardEffectId, type CardEffectPurpose, type WeaponCardDamage, weaponCardProfile } from '../domain/equipmentCardEffects'
 import { inventoryGridItems, type InventoryGridItem } from '../inventory/gridPresentation'
 import { loadInventoryState } from '../inventory/storage'
 import styles from './purposeEvaluation.module.css'
@@ -15,7 +15,7 @@ const equipment = EQUIPMENT_CATALOG.filter(({ category, id }) => cardEquipmentIs
 const equipmentKey = ({ category, id }: EquipmentCatalogEntry) => `${category}:${id}`
 const purposeLabels: Record<CardEffectPurpose, string> = {
   emeralds: 'エメラルド獲得', souls: 'Soul獲得', defense: '防御',
-  healing: '回復', movement: '移動・探索', 'artifact-use': 'Artifact利用', 'artifact-timing': 'Artifactの名目時間', 'weapon-damage': '武器カードの表示ダメージ',
+  healing: '回復', arrows: '通常矢の予算', consumables: '消耗品の獲得', movement: '移動・探索', 'artifact-use': 'Artifact利用', 'artifact-timing': 'Artifactの名目時間', 'weapon-damage': '武器カードの表示ダメージ',
 }
 const enchantLabel = (id: string, fallback: string) => resolveEnchantment(id)?.name.ja ?? fallback
 const effectLabels: Record<CardEffectId, string> = {
@@ -46,6 +46,29 @@ const effectLabels: Record<CardEffectId, string> = {
   'armor-artifact-cooldown': '防具固有のArtifactクールダウン短縮',
   'enchant-artifact-cooldown': 'クールダウンEnchantの表示短縮率',
   'potion-resets-artifacts': 'ポーション使用時のArtifactクールダウンリセット',
+  'leeching-max-health-fraction': `${enchantLabel('leeching', 'Leeching')}の敵最大HPに対する回復率`,
+  'guarding-strike-shield-seconds': `${enchantLabel('guarding-strike', 'Guarding Strike')}の撃破後の盾の時間`,
+  'refreshment-potion-seconds': `${enchantLabel('refreshment', 'Refreshment')}の撃破時ポーション短縮`,
+  'weakening-enemy-attack': `${enchantLabel('weakening', 'Weakening')}の敵の攻撃力低下`,
+  'tempo-theft-stolen-speed': `${enchantLabel('tempo-theft', 'Tempo Theft')}の敵から奪う移動速度の割合`,
+  'rushdown-speed-burst-seconds': 'Rushdownの撃破後の移動加速時間',
+  'infinity-arrow-save-chance': `${enchantLabel('infinity', 'Infinity')}の射撃時に通常矢を節約する確率`,
+  'looting-consumable-drop-bonus': `${enchantLabel('looting', 'Looting')}の消耗品ドロップ確率への補正`,
+}
+const weaponComparisonPresets = [
+  { title: '近接の撃破回復と防護', effects: ['leeching-max-health-fraction', 'guarding-strike-shield-seconds'] },
+  { title: '遠距離の矢節約と移動', effects: ['infinity-arrow-save-chance', 'tempo-theft-stolen-speed'] },
+] as const
+
+const weaponUtilityTerms: Partial<Record<CardEffectId, string>> = {
+  'guarding-strike-shield-seconds': 'ガードストライクは対象を倒したときに、表示された秒数だけ軽減率50%の盾を付与する効果です。実効軽減と持続の重なりは未評価です。',
+  'leeching-max-health-fraction': '吸血は対象の撃破時に、敵の最大HPを基準とする回復率を比べます。実回復量は未評価です。',
+  'refreshment-potion-seconds': '適格な撃破1回あたりのポーション短縮を比べます。実際の再使用時刻は未評価です。',
+  'weakening-enemy-attack': '弱体化が適用された敵の攻撃に対する表示補正を比べます。プレイヤーが実際に受けるダメージは未評価です。',
+  'tempo-theft-stolen-speed': '対象への命中時に奪う速さの表示割合を比べます。プレイヤーの実際の移動速度は未評価です。',
+  'rushdown-speed-burst-seconds': '対象を倒したときの固定効果です。表示上の移動速度ボーナス100%の継続秒数を比べます。',
+  'infinity-arrow-save-chance': '通常矢を消費する対象射撃の表示確率を比べます。斉射や特殊な矢の消費数は未評価です。',
+  'looting-consumable-drop-bonus': '敵の消耗品ドロップへの相対補正を比べます。矢束の内訳や実際のドロップ数は未評価です。',
 }
 const sourceLabels: Record<CardEffectFact['source'], string> = {
   intrinsic: '固有効果', 'built-in': '固有Enchant', selected: '保存済みの選択Enchant',
@@ -74,6 +97,15 @@ function readTier(value: string): EnchantmentTier | undefined {
 
 const observedEffects: readonly CardEffectId[] = [MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH]
 const extraEffectOptions = CARD_COMPARISON_EFFECTS.filter((id) => !observedEffects.includes(id) && id !== PUBLISHED_ARTIFACT_COOLDOWN)
+
+function supportsPrimaryCategory(effectId: CardEffectId | undefined, category: EquipmentCatalogEntry['category']): boolean {
+  if (effectId === MELEE_CARD_DAMAGE) return category === 'melee'
+  if (effectId === RANGED_CARD_DAMAGE) return category === 'ranged'
+  if (effectId === OBSERVED_ARMOR_CARD_HEALTH) return category === 'armor'
+  if (effectId === PUBLISHED_ARTIFACT_COOLDOWN) return category === 'artifact'
+  if (effectId && isWeaponUtilityCardEffect(effectId)) return CARD_EFFECTS[effectId].enchantment.categories.includes(category)
+  return category !== 'artifact'
+}
 
 function canChooseAdditionalEffect(effectId: CardEffectId, category: EquipmentCatalogEntry['category']): boolean {
   const effect = CARD_EFFECTS[effectId]
@@ -141,8 +173,7 @@ export function CardEffectPurposePage() {
   const usesHealth = effectId === OBSERVED_ARMOR_CARD_HEALTH
   const cooldown = effectId === PUBLISHED_ARTIFACT_COOLDOWN
   const items = useMemo(() => inventoryGridItems(snapshot.inventory), [snapshot.inventory])
-  const applicableCategory = (category: EquipmentCatalogEntry['category']) =>
-    weaponCategory ? category === weaponCategory : usesHealth ? category === 'armor' : (category === 'artifact') === cooldown
+  const applicableCategory = (category: EquipmentCatalogEntry['category']) => supportsPrimaryCategory(effectId, category)
   const owned = items.filter(({ category }) => applicableCategory(category))
   const options = equipment.filter(({ category }) => applicableCategory(category))
 
@@ -196,6 +227,8 @@ export function CardEffectPurposePage() {
   })
   const selectedCategories = [trialItem?.category, ...ownedChoices.map(({ category }) => category)].filter(Boolean)
   const comparisonCategory = weaponCategory ?? (usesHealth ? 'armor' : selectedCategories[0])
+  const availablePresets = weaponComparisonPresets.filter(({ effects }) =>
+    effects.every((axis) => CARD_COMPARISON_EFFECTS.includes(axis)))
   const observationKey = (item: InventoryGridItem) => JSON.stringify([item.instanceId, item.powerLevel])
   const candidates = ownedChoices.map((item) => {
     const { instanceId, powerLevel } = item
@@ -260,6 +293,26 @@ export function CardEffectPurposePage() {
   const ownedOptions = owned.map((item) => <option key={item.instanceId} value={item.instanceId}>
     {item.catalog.name.ja ?? item.catalog.name.en} · Power {item.powerLevel} · {item.instanceId}
   </option>)
+  const selectPrimary = (id: CardEffectId) => {
+    if (id !== effectId) {
+      const firstItem = items.find(({ instanceId }) => instanceId === first)
+      const secondItem = items.find(({ instanceId }) => instanceId === second)
+      if (firstItem && !supportsPrimaryCategory(id, firstItem.category)) setFirst('')
+      if (secondItem && !supportsPrimaryCategory(id, secondItem.category)) setSecond('')
+      if (trialItem && !supportsPrimaryCategory(id, trialItem.category)) setTrial('')
+    }
+    setEffectId(id)
+    setThreshold('')
+    setSecondEffect(undefined)
+    setThirdEffect(undefined)
+    setExtraThresholds({})
+    setTrialTiers({})
+    setTrialGildedId('')
+    setTrialGildedTier(undefined)
+    setOwnedObservations({})
+    setTrialObservation('')
+    setTier(undefined)
+  }
   return <main id="main-content" tabIndex={-1} className="page-main">
     <header className="page-intro">
       <h1>装備カードの用途比較</h1>
@@ -269,29 +322,18 @@ export function CardEffectPurposePage() {
       <h2 id="card-effects-compare">比較する効果と装備</h2>
       {snapshot.error && <p role="alert">{snapshot.error}</p>}
       {!CARD_EFFECT_GRANTS.length && <p>この用途の採用記録を確認できません。</p>}
+      {availablePresets.length > 0 && <fieldset className={styles.assumptions}>
+        <legend>武器で比べたい用途</legend>
+        {availablePresets.map(({ title, effects: [primary, secondary] }) => <button type="button" key={primary} onClick={() => {
+          selectPrimary(primary)
+          setCompareEffects(true)
+          setSecondEffect(secondary)
+        }}>{title}</button>)}
+      </fieldset>}
       <div className={`method-grid ${styles.fields}`}>
         <label>比較する効果<select value={effectId ?? ''} onChange={(event) => {
           const id = CARD_EFFECT_GRANTS.find((entry) => entry === event.target.value)
-          if (id) {
-            const effect = CARD_EFFECTS[id]
-            const nextWeapon = 'weaponCategory' in effect ? effect.weaponCategory : undefined
-            if ((id === PUBLISHED_ARTIFACT_COOLDOWN) !== cooldown || (weaponCategory && weaponCategory !== nextWeapon)) {
-              setFirst('')
-              setSecond('')
-              setTrial('')
-            }
-            setEffectId(id)
-          }
-          setThreshold('')
-          setSecondEffect(undefined)
-          setThirdEffect(undefined)
-          setExtraThresholds({})
-          setTrialTiers({})
-          setTrialGildedId('')
-          setTrialGildedTier(undefined)
-          setOwnedObservations({})
-          setTrialObservation('')
-          setTier(undefined)
+          if (id) selectPrimary(id)
         }}>
           {Object.entries(purposeLabels).map(([purpose, label]) => <optgroup key={purpose} label={label}>
             {CARD_EFFECT_GRANTS.filter((id) => CARD_EFFECTS[id].purpose === purpose).map((id) =>
@@ -429,6 +471,7 @@ export function CardEffectPurposePage() {
       {invalidThreshold && <p role="alert">{cooldown ? '上限' : '下限'}には0以上の有限な値を入力してください。</p>}
       {cooldown ? <p>1.17.0.0の資料にある基準秒数を比べます。入力は装備名と任意の上限です。今回の比較では、短縮効果、開始時点、効果の継続、Soulの残量、実際の再使用時刻は未評価です。</p>
         : !weaponCategory && <p>同じ効果について、確認できた1つ分ずつを比べます。複数の効果の合計や、発動頻度、実際の獲得量、ダメージ、移動時間は未評価です。</p>}
+      {criterionIds.map((id) => weaponUtilityTerms[id] && <p key={id}>{weaponUtilityTerms[id]}</p>)}
       {criterionIds.includes('ranged-soul-siphon-spawn') && <p>遠距離Soul Siphonは発動1回に生成されるSoulの公表値です。実際の回収個数やSoulゲージの増加量は未評価です。</p>}
       {compareActive && <p>固有・選択・金色の同じ枠を比べます。効果を1つだけ選んだ場合は、双方で枠が2つ以上あるときに比較します。指定した値がすべて同等以上で、一つでも上回る場合は優越を表示します。枠や表示形式がそろわない場合、両端が一致せず範囲が重なる場合、遠距離の資料上の発射方式が異なる場合は保留します。</p>}
       {publishedMatches && <details>

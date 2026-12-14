@@ -2,7 +2,7 @@ import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS } from './cardEffectSupport
 import {
   ARMOR_CARD_HEALTH_EVIDENCE, CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, canCompareRepeatedCardEnchant, cardEquipmentIsObtainable, enchantmentCardEffect,
   fixedEquipmentCardEffects, hasPublishedCooldownConflict, isArmorCardHealthCandidate, isPublishedCooldownCandidate,
-  isWeaponCardDamageReading, weaponCardProfile, type WeaponCardDamage,
+  isWeaponCardDamageReading, isWeaponUtilityCardEffect, weaponCardProfile, type WeaponCardDamage,
   type CardEffectFact, type CardEffectId,
 } from '../../domain/equipmentCardEffects.ts'
 import { getEquipmentCatalogEntry, type EquipmentCatalogEntry } from '../../data/equipmentCatalog'
@@ -52,8 +52,8 @@ export type CardEffectResult =
 
 export function cardEnchantForEquipment(effectId: CardEffectId, equipment: EquipmentCatalogEntry, compareSlots = false): string | undefined {
   const effect = CARD_EFFECTS[effectId]
-  if (!('enchantment' in effect) || !effect.enchantment.categories.includes(equipment.category)) return
-  const excludesFixed = compareSlots || (equipment.category === 'melee' && effectId === 'emerald-drop-bonus')
+  if (!('enchantment' in effect) || 'fixedOnly' in effect || !effect.enchantment.categories.includes(equipment.category)) return
+  const excludesFixed = compareSlots || isWeaponUtilityCardEffect(effectId) || (equipment.category === 'melee' && effectId === 'emerald-drop-bonus')
   if (excludesFixed && fixedEquipmentCardEffects(effectId, equipment.category, equipment.id).some(({ source }) => source === 'built-in')) return
   if ((effect.enchantment.id === 'anima-conduit' || effect.enchantment.id === 'soul-siphon') && !equipment.soulGear) return
   return effect.enchantment.id
@@ -124,7 +124,7 @@ export function evaluateCardEffect(
   }
   if (cooldown && hasPublishedCooldownConflict(equipmentId)) return { state: 'unknown', reason: 'conflicting-source' }
   const facts = fixedEquipmentCardEffects(effectId, candidate.category, candidate.equipmentId)
-  const strictSlots = request.compareSlots || effectId === 'ranged-soul-siphon-spawn' || effectId === 'ranged-soul-pickup-healing'
+  const strictSlots = request.compareSlots || isWeaponUtilityCardEffect(effectId) || effectId === 'ranged-soul-siphon-spawn' || effectId === 'ranged-soul-pickup-healing'
   if (strictSlots && hasUnconfirmedEnchantSlots(candidate, effectId, facts)) {
     return { state: 'unknown', reason: 'enchant-slots-unconfirmed', confirmedFacts: facts }
   }

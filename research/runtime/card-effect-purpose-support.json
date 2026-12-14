@@ -28,7 +28,15 @@
     "enchant-artifact-cooldown",
     "potion-resets-artifacts",
     "ranged-soul-siphon-spawn",
-    "ranged-soul-pickup-healing"
+    "ranged-soul-pickup-healing",
+    "leeching-max-health-fraction",
+    "guarding-strike-shield-seconds",
+    "refreshment-potion-seconds",
+    "weakening-enemy-attack",
+    "tempo-theft-stolen-speed",
+    "rushdown-speed-burst-seconds",
+    "infinity-arrow-save-chance",
+    "looting-consumable-drop-bonus"
   ],
   "comparison": {
     "revision": "declared-card-effects-v1",
@@ -58,7 +66,15 @@
       "enchant-artifact-cooldown",
       "potion-resets-artifacts",
       "ranged-soul-siphon-spawn",
-      "ranged-soul-pickup-healing"
+      "ranged-soul-pickup-healing",
+      "leeching-max-health-fraction",
+      "guarding-strike-shield-seconds",
+      "refreshment-potion-seconds",
+      "weakening-enemy-attack",
+      "tempo-theft-stolen-speed",
+      "rushdown-speed-burst-seconds",
+      "infinity-arrow-save-chance",
+      "looting-consumable-drop-bonus"
     ]
   }
 }

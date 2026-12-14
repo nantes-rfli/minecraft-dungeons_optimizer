@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "publisherUpdateHistory": "https://steamcommunity.com/app/1672970/allnews/",
+  "effects": {
+    "leeching-max-health-fraction": {
+      "enchantment": "leeching",
+      "categories": [
+        "melee"
+      ],
+      "tiers": [
+        5,
+        7,
+        9
+      ],
+      "term": "Nominal percentage of eligible defeated mob max HP as healing",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Leeching",
+        "https://www.dungeons.tools/enchantments/leeching"
+      ]
+    },
+    "guarding-strike-shield-seconds": {
+      "enchantment": "guarding-strike",
+      "categories": [
+        "melee"
+      ],
+      "tiers": [
+        2,
+        3,
+        4
+      ],
+      "term": "Nominal shield duration per eligible weapon defeat, shield description specifies 50% reduction",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Guarding_Strike",
+        "https://www.dungeons.tools/enchantments/guarding-strike"
+      ]
+    },
+    "refreshment-potion-seconds": {
+      "enchantment": "refreshment",
+      "categories": [
+        "melee",
+        "ranged"
+      ],
+      "tiers": [
+        1,
+        2,
+        3
+      ],
+      "term": "Nominal subtraction from health-potion cooldown per eligible weapon defeat",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Refreshment",
+        "https://www.dungeons.tools/enchantments/refreshment"
+      ]
+    },
+    "weakening-enemy-attack": {
+      "enchantment": "weakening",
+      "categories": [
+        "melee",
+        "ranged"
+      ],
+      "tiers": [
+        20,
+        30,
+        40
+      ],
+      "term": "Nominal outgoing damage decrease for an eligible affected mob, no applied hero damage. Original primary index does not list ranged; the published expansion to ranged and the current shared tier table scope this property.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Weakening",
+        "https://minecraft.wiki/w/Dungeons:1.10.2.0",
+        "https://www.windowscentral.com/minecraft-dungeons-echoing-void-dlc-changelog"
+      ]
+    },
+    "tempo-theft-stolen-speed": {
+      "enchantment": "tempo-theft",
+      "categories": [
+        "ranged"
+      ],
+      "tiers": [
+        17,
+        33,
+        50
+      ],
+      "term": "Displayed stolen movement-speed proportion, not an effective speed or distance. Applies when an eligible hit steals speed.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Tempo_Theft",
+        "https://www.dungeons.tools/enchantments/tempo-theft"
+      ]
+    },
+    "rushdown-speed-burst-seconds": {
+      "enchantment": "rushdown",
+      "categories": [
+        "melee"
+      ],
+      "tiers": [
+        1,
+        2,
+        3
+      ],
+      "fixedOnly": true,
+      "term": "Duration Tier I of the fixed +100% speed burst per eligible defeat. No selectable or gilded grant.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Rushdown",
+        "https://minecraft.wiki/w/Dungeons:Tempest_Knife",
+        "https://minecraft.wiki/w/Dungeons:Chill_Gale_Knife",
+        "https://minecraft.wiki/w/Dungeons:Resolute_Tempest_Knife"
+      ]
+    },
+    "infinity-arrow-save-chance": {
+      "enchantment": "infinity",
+      "categories": [
+        "ranged"
+      ],
+      "tiers": [
+        16,
+        32,
+        48
+      ],
+      "term": "Published chance to save an ordinary arrow in an eligible ranged shot. The generic primary index omits the fixed owner. The weapon ownership row and wiki item page identify Hunter's Promise, and the wiki names the fixed Tier I. No effective count for volleys or special ammunition.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Infinity",
+        "https://www.dungeons.tools/enchantments/infinity"
+      ]
+    },
+    "looting-consumable-drop-bonus": {
+      "enchantment": "looting",
+      "categories": [
+        "melee",
+        "ranged"
+      ],
+      "tiers": [
+        100,
+        200,
+        300
+      ],
+      "term": "Relative consumable drop chance bonus; the published expansion to ranged and the current shared tier table scope it. No drop base probability, production, event frequency, or combination formula.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Looting",
+        "https://minecraft.wiki/w/Dungeons:1.10.2.0",
+        "https://www.windowscentral.com/minecraft-dungeons-echoing-void-dlc-changelog"
+      ]
+    }
+  },
+  "fixed": [
+    {
+      "effectId": "leeching-max-health-fraction",
+      "category": "melee",
+      "id": "heartstealer",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Heartstealer",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1320"
+    },
+    {
+      "effectId": "leeching-max-health-fraction",
+      "category": "melee",
+      "id": "the-beginning-and-the-end",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Leeching",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1502"
+    },
+    {
+      "effectId": "weakening-enemy-attack",
+      "category": "melee",
+      "id": "nameless-blade",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Nameless_Blade",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1372"
+    },
+    {
+      "effectId": "tempo-theft-stolen-speed",
+      "category": "ranged",
+      "id": "nocturnal-bow",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Tempo_Theft",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2014"
+    },
+    {
+      "effectId": "tempo-theft-stolen-speed",
+      "category": "ranged",
+      "id": "shivering-bow",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Tempo_Theft",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2075"
+    },
+    {
+      "effectId": "rushdown-speed-burst-seconds",
+      "category": "melee",
+      "id": "tempest-knife",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Rushdown",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1496"
+    },
+    {
+      "effectId": "rushdown-speed-burst-seconds",
+      "category": "melee",
+      "id": "chill-gale-knife",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Rushdown",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1146"
+    },
+    {
+      "effectId": "rushdown-speed-burst-seconds",
+      "category": "melee",
+      "id": "resolute-tempest-knife",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Resolute_Tempest_Knife",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1401"
+    },
+    {
+      "effectId": "infinity-arrow-save-chance",
+      "category": "ranged",
+      "id": "hunter-s-promise",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Hunter%27s_Promise",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1959"
+    },
+    {
+      "effectId": "looting-consumable-drop-bonus",
+      "category": "melee",
+      "id": "fortune-spear",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Looting",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1248"
+    }
+  ],
+  "repeatable": [
+    "leeching",
+    "looting"
+  ]
+}

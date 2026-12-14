@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { compareCardEffectPair, evaluateCardEffect, type CardEffectCandidate } from '../src/core/purpose/cardEffects'
 import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS } from '../src/core/purpose/cardEffectSupport'
-import { CARD_EFFECT_GAME_VERSION, MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
+import { CARD_EFFECT_GAME_VERSION, MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, enchantmentCardEffect, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
 
 const gameVersion = CARD_EFFECT_GAME_VERSION
 
@@ -127,8 +127,8 @@ describe('equipment card purpose', () => {
   it('recomputes fixed coverage from the granted effects and deduplicates equipment', () => {
     const coverage = equipmentCardCoverage(CARD_EFFECT_GRANTS)
     expect(new Set(coverage.fixed).size).toBe(coverage.fixed.length)
-    expect(coverage.fixed.filter((id) => id.startsWith('melee:'))).toHaveLength(11)
-    expect(coverage.fixed.filter((id) => id.startsWith('ranged:'))).toHaveLength(8)
+    expect(coverage.fixed.filter((id) => id.startsWith('melee:'))).toHaveLength(18)
+    expect(coverage.fixed.filter((id) => id.startsWith('ranged:'))).toHaveLength(9)
     expect(coverage.fixed).toContain('melee:eternal-knife')
     expect(coverage.fixed).not.toContain('armor:vanguard-armor')
     expect(equipmentCardCoverage(['exploration-emeralds']).fixed).toEqual([
@@ -209,5 +209,67 @@ describe('comparison of declared card effects', () => {
     expect(evaluateCardEffect({ kind: 'trial', category: 'artifact', equipmentId: 'boots-of-swiftness' },
       { effectId: PUBLISHED_ARTIFACT_COOLDOWN, gameVersion, compareSlots: true })).toEqual({ state: 'unknown', reason: 'grant' })
     expect(evaluateCardEffect(normalAndGilded(3, 2), emeralds)).toEqual({ state: 'unknown', reason: 'no-confirmed-property' })
+  })
+})
+
+describe('nominal weapon defense, healing, movement, arrows and consumables', () => {
+  const effects = [
+    ['guarding-strike-shield-seconds', 'guarding-strike', 'melee', 'pickaxe', [2, 3, 4]],
+    ['leeching-max-health-fraction', 'leeching', 'melee', 'pickaxe', [5, 7, 9]],
+    ['refreshment-potion-seconds', 'refreshment', 'melee', 'pickaxe', [1, 2, 3]],
+    ['refreshment-potion-seconds', 'refreshment', 'ranged', 'shortbow', [1, 2, 3]],
+    ['weakening-enemy-attack', 'weakening', 'melee', 'pickaxe', [20, 30, 40]],
+    ['weakening-enemy-attack', 'weakening', 'ranged', 'shortbow', [20, 30, 40]],
+    ['tempo-theft-stolen-speed', 'tempo-theft', 'ranged', 'shortbow', [17, 33, 50]],
+    ['infinity-arrow-save-chance', 'infinity', 'ranged', 'shortbow', [16, 32, 48]],
+    ['looting-consumable-drop-bonus', 'looting', 'melee', 'pickaxe', [100, 200, 300]],
+    ['looting-consumable-drop-bonus', 'looting', 'ranged', 'shortbow', [100, 200, 300]],
+  ] as const
+  it.each(effects)('confirms explicit normal and gilded tiers for %s on %s', (effectId, enchantmentId, category, equipmentId, values) => {
+    for (const tier of [1, 2, 3] as const) {
+      const candidate = { kind: 'trial', category, equipmentId } as const
+      const request = { effectId, gameVersion, minimum: values[tier - 1] }
+      expect(evaluateCardEffect(candidate, request)).toMatchObject({ state: 'unknown' })
+      expect(evaluateCardEffect({ ...candidate, enchantment: { enchantmentId, tier } }, request)).toMatchObject({
+        state: 'known', value: values[tier - 1], meetsRequirement: true, facts: [{ source: 'trial', tier }],
+      })
+      expect(evaluateCardEffect({ ...candidate, gilded: { enchantmentId, tier } }, { ...request, compareSlots: true })).toMatchObject({
+        state: 'known', value: values[tier - 1], facts: [{ source: 'gilded', tier }],
+      })
+    }
+  })
+
+  it('adopts the exact fixed owners and holds any evidence outside fixed Rushdown Tier I', () => {
+    const fixed = [
+      ['heartstealer', 'leeching-max-health-fraction', 5], ['the-beginning-and-the-end', 'leeching-max-health-fraction', 5],
+      ['nameless-blade', 'weakening-enemy-attack', 20], ['tempest-knife', 'rushdown-speed-burst-seconds', 1],
+      ['chill-gale-knife', 'rushdown-speed-burst-seconds', 1], ['resolute-tempest-knife', 'rushdown-speed-burst-seconds', 1],
+      ['fortune-spear', 'looting-consumable-drop-bonus', 100],
+    ] as const
+    for (const [equipmentId, effectId, value] of fixed) {
+      expect(evaluateCardEffect({ kind: 'trial', category: 'melee', equipmentId }, { gameVersion, effectId }))
+        .toMatchObject({ state: 'known', value, facts: [{ source: 'built-in', tier: 1 }] })
+    }
+    const rushdown = 'rushdown-speed-burst-seconds' as const
+    expect(enchantmentCardEffect(rushdown, 'melee', 'rushdown', 2, 'built-in')).toBeUndefined()
+    expect(enchantmentCardEffect(rushdown, 'melee', 'rushdown', 1, 'trial')).toBeUndefined()
+    expect(evaluateCardEffect({ kind: 'trial', category: 'melee', equipmentId: 'pickaxe',
+      enchantment: { enchantmentId: 'rushdown', tier: 3 } }, { gameVersion, effectId: rushdown })).toMatchObject({ state: 'unknown' })
+    expect(evaluateCardEffect({ kind: 'trial', category: 'ranged', equipmentId: 'hunter-s-promise' },
+      { gameVersion, effectId: 'infinity-arrow-save-chance' })).toMatchObject({ value: 16, facts: [{ source: 'built-in', tier: 1 }] })
+  })
+
+  it('requires matching effect roles for new weapon purposes and keeps illegal duplicate nominal seats unknown', () => {
+    const guarding = { gameVersion, effectId: 'guarding-strike-shield-seconds' } as const
+    const leeching = { gameVersion, effectId: 'leeching-max-health-fraction' } as const
+    const melee = { kind: 'trial', category: 'melee', equipmentId: 'heartstealer' } as const
+    const guard = (tier: 1 | 2 | 3) => ({ enchantmentId: 'guarding-strike', tier })
+    const left = { ...melee, enchantments: [guard(3)] }
+    expect(compareCardEffectPair(left, { ...melee, enchantment: guard(1) }, [guarding, leeching])).toBe('left')
+    expect(compareCardEffectPair(left, { ...melee, gilded: guard(1) }, [guarding, leeching])).toBe('unresolved')
+    expect(evaluateCardEffect({ ...melee, enchantment: guard(1), gilded: guard(3) }, { ...guarding, compareSlots: true }))
+      .toMatchObject({ state: 'unknown', reason: 'enchant-slots-unconfirmed' })
+    expect(evaluateCardEffect({ ...melee, enchantment: { enchantmentId: 'leeching', tier: 3 } }, leeching))
+      .toMatchObject({ state: 'unknown', confirmedFacts: [{ source: 'built-in', value: 5 }] })
   })
 })

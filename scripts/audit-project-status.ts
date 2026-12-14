@@ -73,8 +73,8 @@ const cardSupportPath = 'research/runtime/card-effect-purpose-support.json'
 const nativeAdoptionPath = 'research/runtime/deterministic-native-adoption.json'
 const nativePurposeBundlesPath = 'research/runtime/purpose-evaluation-bundles.json'
 const nativePurposeCoveragePaths = [
-  { category: 'armor', purpose: '通常矢の予算', path: 'research/runtime/arrow-budget-purpose-coverage.json' },
-  { category: 'armor', purpose: '通常矢の予算', path: 'research/runtime/arrow-inventory-purpose-coverage.json' },
+  { category: 'armor', purpose: 'arrows', path: 'research/runtime/arrow-budget-purpose-coverage.json' },
+  { category: 'armor', purpose: 'arrows', path: 'research/runtime/arrow-inventory-purpose-coverage.json' },
   { category: 'artifact', purpose: 'artifact-timing', path: 'research/runtime/boots-purpose-coverage.json' },
   { category: 'artifact', purpose: 'artifact-timing', path: 'research/runtime/artifact-purpose-timing-coverage.json' },
 ]
