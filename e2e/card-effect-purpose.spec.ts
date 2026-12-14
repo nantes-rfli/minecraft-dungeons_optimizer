@@ -1,8 +1,11 @@
 import { readFile } from 'node:fs/promises'
 import { expect, test, type Page } from '@playwright/test'
+import type { Inventory } from '../src/core/types'
 
 const inventoryKey = 'minecraft-dungeons-optimizer.inventory.v1'
 const observedArmorHealth = 'observed-armor-card-health'
+const meleeCardDamage = 'melee-card-damage'
+const rangedCardDamage = 'ranged-card-damage'
 const publishedCooldown = 'published-artifact-cooldown'
 const publishedLink = '装備名からArtifactの公表基準クールダウンを比較'
 const inventory = {
@@ -31,9 +34,25 @@ const inventory = {
     { instanceId: 'card-boots-owned', category: 'artifact', catalogId: 'boots-of-swiftness', powerLevel: 214 },
     { instanceId: 'card-pumpkin-owned', category: 'artifact', catalogId: 'corrupted-pumpkin', powerLevel: 113 },
   ],
+} satisfies Inventory
+
+const meleeCardCopy = { instanceId: 'card-axe', weaponId: 'double-axe', powerLevel: 235, observedDamagePerHit: 144, enchantmentSlots: [] } satisfies Inventory['weapons'][number]
+const weaponInventory: Inventory = {
+  ...inventory,
+  weapons: [
+    meleeCardCopy,
+    { instanceId: 'card-katana', weaponId: 'katana', powerLevel: 240, observedComboDamage: { powerLevel: 240, total: 987 }, enchantmentSlots: [] },
+  ],
+  rangedWeapons: [
+    {
+      instanceId: 'card-bow-first', weaponId: 'bow', powerLevel: 235, enchantmentSlots: [],
+      observation: { gameVersion: '1.17.0.0', mode: 'charged', projectileDamage: 876, shotCycleSeconds: 1, availableAmmo: 32, sourceNote: 'Synthetic browser fixture' },
+    },
+    { instanceId: 'card-bow-second', weaponId: 'bow', powerLevel: 246, enchantmentSlots: [] },
+  ],
 }
 
-async function seed(page: Page, savedInventory = inventory) {
+async function seed(page: Page, savedInventory: Inventory = inventory) {
   await page.addInitScript(({ key, value }) => {
     if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(value, null, 2))
   }, { key: inventoryKey, value: { version: 6, inventory: savedInventory } })
@@ -46,6 +65,18 @@ function healthFields(page: Page) {
     owned: (instanceId: string, powerLevel: number) =>
       group.getByRole('textbox', { name: new RegExp(`Power ${powerLevel} · ${instanceId} の追加HP$`) }),
     trial: group.getByRole('textbox', { name: '入手候補の追加HP', exact: true }),
+  }
+}
+
+function damageFields(page: Page) {
+  const group = page.getByRole('group', { name: '現在の武器カードに表示されるダメージ', exact: true })
+  return {
+    group,
+    format: group.getByRole('combobox', { name: '比較する表示形式', exact: true }),
+    owned: (instanceId: string, powerLevel: number) =>
+      group.getByRole('textbox', { name: new RegExp(`Power ${powerLevel} · ${instanceId} の表示ダメージ$`) }),
+    trial: group.getByRole('textbox', { name: '入手候補の表示ダメージ', exact: true }),
+    saved: (value: number) => group.getByRole('button', { name: `現在のカードと一致を確認して保存値 ${value}を使う`, exact: true }),
   }
 }
 
@@ -354,7 +385,7 @@ test('a missing, invalid and explicit zero cooldown limit have distinct search s
 test('withdrawing the baseline cooldown leaves all prior card effect options and removes its entry links', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, publishedCooldown)
-  expect(retained).toHaveLength(22)
+  expect(retained).toHaveLength(24)
   await page.goto('/#/purpose')
   await expect(page.getByRole('link', { name: publishedLink, exact: true })).toHaveCount(0)
   await page.getByRole('link', { name: '装備カードの用途比較', exact: true }).click()
@@ -512,10 +543,10 @@ test('research-only and Mystery Armor trials use card HP independently of random
   expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
 })
 
-test('withdrawing only observed armor HP leaves all 22 peer grants and the selected owned route usable', async ({ page }) => {
+test('withdrawing only observed armor HP leaves all peer grants and the selected owned route usable', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, observedArmorHealth)
-  expect(retained).toHaveLength(22)
+  expect(retained).toHaveLength(24)
   await page.goto('/#/purpose/card?item=card-highland&effect=' + observedArmorHealth)
   const view = comparison(page)
   const stored = await page.evaluate(() => ({ ...localStorage }))
@@ -531,3 +562,193 @@ test('withdrawing only observed armor HP leaves all 22 peer grants and the selec
   await expect(view.card('card-highland')).not.toContainText('追加HP')
   expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
 })
+
+test('two owned bows and a trial compare only the lower card endpoints and retain firing context', async ({ page }) => {
+  await seed(page, weaponInventory)
+  await page.goto('/#/inventory')
+  const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
+  await grid.getByRole('option', { name: /、Bow$/ }).filter({ hasText: '235' }).click()
+  const detail = page.getByRole('complementary', { name: '選択した装備の詳細', exact: true })
+  await detail.getByRole('link', { name: 'カードの用途を見る', exact: true }).click()
+  await expect(page).toHaveURL(/#\/purpose\/card\?item=card-bow-first&effect=ranged-card-damage$/)
+  const view = comparison(page)
+  const fields = damageFields(page)
+  const first = view.card('card-bow-first')
+  const second = view.card('card-bow-second')
+  const firstInput = fields.owned('card-bow-first', 235)
+  const secondInput = fields.owned('card-bow-second', 246)
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+  const estimated = /ダメージ · \d|要件を充足|下限未満|この用途で残す理由|この用途で入手を検討する理由/
+
+  await expect(view.effect).toHaveValue(rangedCardDamage)
+  await expect(view.first).toHaveValue('card-bow-first')
+  await expect(view.first.locator('option[value="card-axe"]')).toHaveCount(0)
+  await expect(view.trial.locator('option[value="melee:double-axe"]')).toHaveCount(0)
+  await expect(first).toContainText('資料上の発射方式 · チャージ')
+  await expect(first).toContainText('未評価')
+  await expect(first).not.toContainText(/876|144/)
+  await expect(firstInput).toHaveValue('')
+  await expect(fields.group.getByRole('button')).toHaveCount(0)
+  await expect(fields.format).toHaveValue('single')
+
+  await firstInput.fill('175')
+  await expect(first).toContainText('175 ダメージ')
+  await fields.format.selectOption({ label: '範囲の両端' })
+  await expect(firstInput).toHaveValue('')
+  await expect(first).toContainText('未評価')
+  await expect(first).not.toContainText('175 ダメージ')
+  await view.second.selectOption('card-bow-second')
+  await view.trial.selectOption('ranged:rapid-crossbow')
+  await expect(view.trialCard).toContainText('資料上の発射方式 · 連射')
+  await expect(view.tier).toHaveCount(0)
+  await view.minimum.fill('0')
+  await expect(view.cards).toHaveCount(3)
+  for (const card of [first, second, view.trialCard]) {
+    await expect(card).toContainText('未評価')
+    await expect(card).not.toContainText(estimated)
+  }
+  await expect(view.hold).toBeVisible()
+
+  await view.minimum.fill('1200')
+  await firstInput.fill('１,２００〜２,２５０')
+  await expect(first).toContainText('確認したカードの表示ダメージ · 1200〜2250 ダメージ')
+  await expect(first).toContainText('要件を充足')
+  await expect(first).toContainText('この用途で残す理由')
+  await expect(first).not.toContainText('追加HP')
+  await expect(secondInput).toHaveValue('')
+  await expect(second).toContainText('未評価')
+  await secondInput.fill('1199–2500')
+  await expect(second).toContainText('1199〜2500 ダメージ')
+  await expect(second).toContainText('下限未満')
+  await expect(second).not.toContainText('この用途で残す理由')
+
+  for (const value of ['1200', '1300〜1200', '1200〜', '1200.5〜1500', '1200.00000000000000001〜1500', '9007199254740992〜9007199254740993']) {
+    await fields.trial.fill(value)
+    await expect(view.trialCard).toContainText('対応範囲外')
+    await expect(view.trialCard).not.toContainText(estimated)
+    await expect(view.hold).toBeVisible()
+  }
+  await fields.trial.fill('1200〜1900')
+  await expect(view.trialCard).toContainText('1200〜1900 ダメージ')
+  await expect(view.trialCard).toContainText('要件を充足')
+  await expect(view.trialCard).toContainText('この用途で入手を検討する理由')
+  await expect(view.hold).toHaveCount(0)
+
+  await view.trial.selectOption('ranged:crossbow')
+  await expect(fields.trial).toHaveValue('')
+  await expect(view.trialCard).toContainText('資料上の発射方式 · 単発')
+  await expect(view.trialCard).toContainText('未評価')
+  await expect(view.trialCard).not.toContainText('1200〜1900 ダメージ')
+  await fields.trial.fill('1300〜1900')
+  await fields.format.selectOption({ label: '単一の数値' })
+  for (const input of [firstInput, secondInput, fields.trial]) await expect(input).toHaveValue('')
+  for (const card of [first, second, view.trialCard]) {
+    await expect(card).toContainText('未評価')
+    await expect(card).not.toContainText(estimated)
+  }
+  await fields.trial.fill('1300〜1900')
+  await expect(view.trialCard).toContainText('対応範囲外')
+  await expect(view.trialCard).not.toContainText(estimated)
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('only a confirmed current single melee card can reuse a saved reading, and combo data stays unscored', async ({ page, context }) => {
+  await seed(page, weaponInventory)
+  await page.goto('/#/inventory')
+  const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
+  await grid.getByRole('option', { name: /、Double Axe$/ }).click()
+  const detail = page.getByRole('complementary', { name: '選択した装備の詳細', exact: true })
+  await detail.getByRole('link', { name: 'カードの用途を見る', exact: true }).click()
+  await expect(page).toHaveURL(/#\/purpose\/card\?item=card-axe&effect=melee-card-damage$/)
+  const view = comparison(page)
+  const fields = damageFields(page)
+  const axe = view.card('card-axe')
+  const katana = view.card('card-katana')
+  const input = fields.owned('card-axe', 235)
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await expect(view.effect).toHaveValue(meleeCardDamage)
+  await expect(input).toHaveValue('')
+  await expect(axe).toContainText('未評価')
+  await expect(axe).not.toContainText('144 ダメージ')
+  await view.second.selectOption('card-katana')
+  await view.minimum.fill('144')
+  await expect(katana).toContainText('未評価')
+  await expect(katana).not.toContainText(/987|要件を充足|この用途で残す理由/)
+  await expect(fields.owned('card-katana', 240)).toHaveValue('')
+  await expect(fields.group.getByRole('button')).toHaveCount(1)
+
+  await fields.saved(144).click()
+  await expect(input).toHaveValue('144')
+  await expect(axe).toContainText('144 ダメージ')
+  await expect(axe).toContainText('要件を充足')
+  await expect(axe).toContainText('この用途で残す理由')
+  await fields.format.selectOption('range')
+  await expect(input).toHaveValue('')
+  await expect(fields.group.getByRole('button')).toHaveCount(0)
+  await expect(axe).toContainText('未評価')
+  await expect(axe).not.toContainText(/144 ダメージ|要件を充足|この用途で残す理由/)
+  await fields.format.selectOption('single')
+  await expect(input).toHaveValue('')
+  await fields.saved(144).click()
+  await expect(axe).toContainText('要件を充足')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+
+  const editor = await context.newPage()
+  await editor.goto('/#/storage')
+  const backup = editor.getByRole('textbox', { name: 'Inventory JSON', exact: true })
+  const updated = {
+    ...weaponInventory,
+    weapons: weaponInventory.weapons.map((weapon) => weapon.instanceId === meleeCardCopy.instanceId
+      ? { ...weapon, powerLevel: 249, observedDamagePerHit: 188 } : weapon),
+  }
+  await backup.fill(JSON.stringify({ version: 6, inventory: updated }))
+  await editor.getByRole('button', { name: 'JSONを読み込む', exact: true }).click()
+  await expect(axe).toContainText('Power 249')
+  await expect(fields.owned('card-axe', 249)).toHaveValue('')
+  await expect(fields.saved(144)).toHaveCount(0)
+  await expect(fields.saved(188)).toBeVisible()
+  await expect(axe).toContainText('未評価')
+  await expect(axe).not.toContainText(/144 ダメージ|188 ダメージ|要件を充足|この用途で残す理由/)
+  const imported = await editor.evaluate(() => ({ ...localStorage }))
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(imported)
+})
+
+for (const { withdrawn, ownedId, ownedName, ownedPower, peer, peerTrial } of [
+  { withdrawn: meleeCardDamage, ownedId: 'card-axe', ownedName: /、Double Axe$/, ownedPower: '235', peer: rangedCardDamage, peerTrial: 'ranged:rapid-crossbow' },
+  { withdrawn: rangedCardDamage, ownedId: 'card-bow-first', ownedName: /、Bow$/, ownedPower: '235', peer: meleeCardDamage, peerTrial: 'melee:double-axe' },
+]) {
+  test('withdrawing ' + withdrawn + ' leaves the peer and the prior card effects usable', async ({ page }) => {
+    await seed(page, weaponInventory)
+    const retained = await withdrawCardEffect(page, withdrawn)
+    expect(retained).toHaveLength(24)
+    await page.goto('/#/inventory')
+    const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
+    await grid.getByRole('option', { name: ownedName }).filter({ hasText: ownedPower }).click()
+    const detail = page.getByRole('complementary', { name: '選択した装備の詳細', exact: true })
+    await expect(detail.getByRole('link', { name: 'カードの用途を見る', exact: true }))
+      .toHaveAttribute('href', '#/purpose/card?item=' + ownedId)
+
+    await page.goto('/#/purpose/card?item=card-highland&effect=' + withdrawn)
+    const view = comparison(page)
+    const fields = damageFields(page)
+    const options = view.effect.getByRole('option')
+    await expect(options).toHaveCount(retained.length)
+    expect((await options.evaluateAll((entries) => entries.map((entry) => (entry as HTMLOptionElement).value))).sort())
+      .toEqual([...retained].sort())
+    await expect(fields.group).toHaveCount(0)
+    await expect(view.first).toHaveValue('card-highland')
+
+    await view.effect.selectOption('armor-damage-reduction')
+    await expect(view.card('card-highland')).toContainText('固有効果 · 35%')
+    const stored = await page.evaluate(() => ({ ...localStorage }))
+    await view.effect.selectOption(peer)
+    await view.trial.selectOption(peerTrial)
+    await expect(view.trialCard).toContainText('未評価')
+    await fields.trial.fill('150')
+    await view.minimum.fill('150')
+    await expect(view.trialCard).toContainText('150 ダメージ')
+    await expect(view.trialCard).toContainText('要件を充足')
+    expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+  })
+}
