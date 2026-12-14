@@ -3,8 +3,8 @@ import support from '../research/runtime/card-effect-purpose-support.json' with 
 import coverage from '../research/runtime/card-effect-purpose-coverage.json' with { type: 'json' }
 import adoption from '../research/runtime/card-effect-purpose-review.json' with { type: 'json' }
 import product from '../research/runtime/card-effect-purpose-bundle.json' with { type: 'json' }
-import { CARD_EFFECT_GRANTS, CARD_EFFECT_REVISION, CARD_EFFECT_SURFACE } from '../src/core/purpose/cardEffectSupport.ts'
-import { CARD_EFFECT_GAME_VERSION, CARD_EFFECT_SOURCE_PATHS, equipmentCardCoverage } from '../src/domain/equipmentCardEffects.ts'
+import { CARD_COMPARISON_EFFECTS, CARD_COMPARISON_REVISION, CARD_EFFECT_GRANTS, CARD_EFFECT_REVISION, CARD_EFFECT_SURFACE } from '../src/core/purpose/cardEffectSupport.ts'
+import { CARD_EFFECT_GAME_VERSION, CARD_EFFECT_SOURCE_PATHS, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects.ts'
 import { PROMOTION_ARTIFACT_KINDS, type PromotionArtifact } from '../src/research/runtimePromotion.ts'
 import { readPromotionPin } from './runtime-native-promotion.ts'
 
@@ -25,6 +25,10 @@ const productPaths = [
   'src/inventory/storage.ts', 'src/data/equipmentCatalog.ts', 'src/data/enchantmentCatalog.ts',
 ]
 
+interface ComparisonScope {
+  readonly comparison?: { readonly revision: string; readonly effectIds: readonly string[] } | null
+}
+
 const sorted = (values: readonly string[]) => [...values].sort()
 
 function verifyPins(pins: readonly PromotionArtifact[], expected: readonly string[]) {
@@ -35,12 +39,20 @@ function verifyPins(pins: readonly PromotionArtifact[], expected: readonly strin
 export function requireCardEffectPurposePromotion() {
   const effectIds = CARD_EFFECT_GRANTS
   const canonicalCoverage = equipmentCardCoverage(effectIds)
+  const recordedComparison = (support as ComparisonScope).comparison
+  const comparison = recordedComparison ? {
+    revision: CARD_COMPARISON_REVISION, effectIds: CARD_COMPARISON_EFFECTS,
+  } : null
+  assert.deepEqual(recordedComparison ?? null, comparison, 'Invalid or duplicate card effect comparison grants')
+  assert.ok(!comparison || (comparison.effectIds.length > 1 && !comparison.effectIds.includes(PUBLISHED_ARTIFACT_COOLDOWN)),
+    'Card effect comparison needs multiple eligible grants')
+  assert.deepEqual((adoption as ComparisonScope).comparison ?? null, comparison, 'Card effect comparison R3 decision drift')
   assert.equal(support.schemaVersion, 1, 'Unknown card effect support schema')
   assert.equal(support.revision, CARD_EFFECT_REVISION, 'Card effect support revision drift')
   assert.deepEqual(sorted(support.effectIds), sorted(effectIds), 'Invalid or duplicate card effect grants')
   assert.deepEqual(coverage, {
     schemaVersion: 1, revision: CARD_EFFECT_REVISION, surface: CARD_EFFECT_SURFACE,
-    ...canonicalCoverage,
+    ...canonicalCoverage, comparisonEffectIds: CARD_COMPARISON_EFFECTS,
   }, 'Card effect purpose coverage drift')
   assert.ok(adoption.schemaVersion === 1 && adoption.revision === CARD_EFFECT_REVISION
     && adoption.gameVersion === CARD_EFFECT_GAME_VERSION && adoption.surface === CARD_EFFECT_SURFACE
@@ -57,6 +69,7 @@ export function requireCardEffectPurposePromotion() {
   assert.ok(product.schemaVersion === 1 && bundle && bundle.revision === CARD_EFFECT_REVISION
     && bundle.surface === CARD_EFFECT_SURFACE && bundle.rollback.strategy === 'revert-commit'
     && bundle.rollback.note.trim(), 'Card effect grants require an atomic bundle')
+  assert.deepEqual((bundle as ComparisonScope).comparison ?? null, comparison, 'Card effect comparison P3B scope drift')
   assert.deepEqual(sorted(bundle.effectIds), sorted(effectIds), 'Card effect bundle does not match grants')
   assert.equal(bundle.independentReview.path, adoptionPath, 'Card effect bundle review path drift')
   readPromotionPin(bundle.independentReview)

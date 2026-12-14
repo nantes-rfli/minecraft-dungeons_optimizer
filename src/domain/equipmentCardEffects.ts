@@ -1,3 +1,4 @@
+import weaponEffectEvidence from '../../research/sources/purpose-weapon-effect-observations.json' with { type: 'json' }
 import artifactAudit from '../../research/artifact-audit.json' with { type: 'json' }
 import armorAudit from '../../research/armor-audit.json' with { type: 'json' }
 import armorEnchantAudit from '../../research/armor-enchantment-audit.json' with { type: 'json' }
@@ -15,6 +16,8 @@ export const PUBLISHED_ARTIFACT_COOLDOWN = 'published-artifact-cooldown'
 export const MELEE_CARD_DAMAGE = 'melee-card-damage'
 export const RANGED_CARD_DAMAGE = 'ranged-card-damage'
 
+const weaponOwnershipSource = 'research/source-harvest/snapshots/dungeons-tools-2026-09-06.json'
+const weaponEffectSource = 'research/sources/purpose-weapon-effect-observations.json'
 const meleeWeaponSource = 'research/melee-attack-profile-audit.json'
 const rangedWeaponSource = 'research/ranged-weapon-audit.json'
 const artifactSource = 'research/artifact-audit.json'
@@ -57,6 +60,8 @@ export const CARD_EFFECTS = {
   'armor-artifact-cooldown': { purpose: 'artifact-use', unit: '%', armor: armorRule('artifact-cooldown', ['-40% artifact cooldown'], 40) },
   'enchant-artifact-cooldown': { purpose: 'artifact-use', unit: '%', enchantment: enchantRule('cool-down', ['armor'], [18, 29, undefined]) },
   'potion-resets-artifacts': { purpose: 'artifact-use', unit: 'property', armor: armorRule('artifact-reset-on-potion', ['reset artifact cooldown on potion use'], 1) },
+  'ranged-soul-siphon-spawn': { purpose: 'souls', unit: 'souls-spawn', enchantment: enchantRule('soul-siphon', ['ranged'], [1, 3, 5]) },
+  'ranged-soul-pickup-healing': { purpose: 'healing', unit: '%', enchantment: enchantRule('anima-conduit', ['ranged'], [4, 6, 8]) },
 } as const
 
 export type CardEffectId = keyof typeof CARD_EFFECTS
@@ -81,7 +86,7 @@ const enchantAudits = {
 const meleeWeaponRows = new Map(meleeWeaponAudit.weapons.map((entry, index) => [entry.weaponId, { entry, index }]))
 const rangedWeaponRows = new Map(rangedWeaponAudit.entries.map((entry, index) => [entry.id, { entry, index }]))
 
-export const CARD_EFFECT_SOURCE_PATHS = [meleeWeaponSource, rangedWeaponSource, artifactSource, armorSource, ARMOR_CARD_HEALTH_EVIDENCE, armorEnchantSource, meleeEnchantSource, rangedEnchantSource, eternalKnifeSource]
+export const CARD_EFFECT_SOURCE_PATHS = [weaponEffectSource, weaponOwnershipSource, meleeWeaponSource, rangedWeaponSource, artifactSource, armorSource, ARMOR_CARD_HEALTH_EVIDENCE, armorEnchantSource, meleeEnchantSource, rangedEnchantSource, eternalKnifeSource]
 
 function armorCardEffects(effectId: CardEffectId, armorId: string): CardEffectFact[] {
   const row = armorRows.get(armorId)
@@ -115,7 +120,11 @@ export function enchantmentCardEffect(
   if (index < 0) return
   const value = rule.tiers[tier - 1]
   if (value === undefined) return
-  return { value, tier, source, evidence: [`${path}#/entries/${index}`] }
+  const rangedSoul = effectId === 'ranged-soul-siphon-spawn' ? 'siphon' : effectId === 'ranged-soul-pickup-healing' ? 'anima' : undefined
+  if (rangedSoul && (weaponEffectEvidence.gameVersion !== CARD_EFFECT_GAME_VERSION
+    || weaponEffectEvidence.rangedSoulTierEvidence[rangedSoul].tiers[tier - 1] !== value)) return
+  return { value, tier, source, evidence: [`${path}#/entries/${index}`,
+    ...(rangedSoul ? [`${weaponEffectSource}#/rangedSoulTierEvidence/${rangedSoul}`] : [])] }
 }
 
 export function fixedEquipmentCardEffects(effectId: CardEffectId, category: EquipmentCategory, equipmentId: string): CardEffectFact[] {
@@ -128,6 +137,20 @@ export function fixedEquipmentCardEffects(effectId: CardEffectId, category: Equi
     return [{ value: cooldown.seconds, source: 'published', evidence: [`${artifactSource}#/entries/${row.index}/cooldown`] }]
   }
   if (category === 'armor') return armorCardEffects(effectId, equipmentId)
+  if (weaponEffectEvidence.gameVersion === CARD_EFFECT_GAME_VERSION && weaponCardProfile(category, equipmentId)) {
+    if (effectId === 'flat-soul-gathering') {
+      const index = weaponEffectEvidence.soulGathering.findIndex(({ category: weaponCategory, id }) => weaponCategory === category && id === equipmentId)
+      const row = weaponEffectEvidence.soulGathering[index]
+      if (row && row.id !== 'eternal-knife') return [{ value: row.value, source: 'intrinsic',
+        evidence: [`${weaponEffectSource}#/soulGathering/${index}`, row.ownership] }]
+    }
+    if (category === 'melee' && effectId === 'emerald-drop-bonus') {
+      const index = weaponEffectEvidence.fixedProspector.findIndex(({ id }) => id === equipmentId)
+      const row = weaponEffectEvidence.fixedProspector[index]
+      const fact = row && enchantmentCardEffect(effectId, category, 'prospector', row.tier, 'built-in')
+      if (fact) return [{ ...fact, evidence: [`${weaponEffectSource}#/fixedProspector/${index}`, row.ownershipEvidence, ...fact.evidence] }]
+    }
+  }
   if (category !== 'melee' || eternalKnifeAudit.gameVersion !== CARD_EFFECT_GAME_VERSION) return []
   const index = eternalKnifeAudit.rows.findIndex(({ id }) => id === equipmentId)
   const row = eternalKnifeAudit.rows[index]
@@ -139,6 +162,12 @@ export function fixedEquipmentCardEffects(effectId: CardEffectId, category: Equi
   const fact = enchantmentCardEffect(effectId, category, row.fixed.enchantmentId, row.fixed.tier, 'built-in')
   return fact && fact.value === row.fixed.extraPickupCount
     ? [{ ...fact, evidence: [`${location}/fixed`, ...fact.evidence] }] : []
+}
+
+export function canCompareRepeatedCardEnchant(enchantmentId: string): boolean {
+  return (weaponEffectEvidence.gameVersion === CARD_EFFECT_GAME_VERSION && enchantmentId === 'prospector')
+    || (armorEnchantAudit.gameVersion === CARD_EFFECT_GAME_VERSION
+      && enchantmentId === 'cool-down' && armorEnchantAudit.entries.some(({ id, stackable }) => id === enchantmentId && stackable === true))
 }
 
 export function cardEquipmentIsObtainable(category: EquipmentCategory, id: string) {
@@ -163,7 +192,8 @@ export function hasPublishedCooldownConflict(id: string) {
 const FIXED_CARD_CANDIDATES = [
   ...artifactAudit.entries.map(({ id }) => ({ category: 'artifact' as const, id })),
   ...armorAudit.entries.map(({ id }) => ({ category: 'armor' as const, id })),
-  ...eternalKnifeAudit.rows.map(({ id }) => ({ category: 'melee' as const, id })),
+  ...meleeWeaponAudit.weapons.map(({ weaponId }) => ({ category: 'melee' as const, id: weaponId })),
+  ...rangedWeaponAudit.entries.map(({ id }) => ({ category: 'ranged' as const, id })),
 ]
 
 export function isArmorCardHealthCandidate(id: string): boolean {

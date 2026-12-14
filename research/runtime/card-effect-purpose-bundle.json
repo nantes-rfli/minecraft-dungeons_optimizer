@@ -28,76 +28,78 @@
       "positive-status-duration",
       "armor-artifact-cooldown",
       "enchant-artifact-cooldown",
-      "potion-resets-artifacts"
+      "potion-resets-artifacts",
+      "ranged-soul-siphon-spawn",
+      "ranged-soul-pickup-healing"
     ],
     "artifacts": {
       "runtime": {
         "path": "src/core/purpose/cardEffects.ts",
-        "sha256": "f5a7a9a4b76ce9eb43c186415d5ea0d5de23f418ce2c560337ca0f3c045be443"
+        "sha256": "0502713a5451a47087c76a5c3bfbf8064b664c005d2d49f5c2c88414995af204"
       },
       "support-manifest": {
         "path": "research/runtime/card-effect-purpose-support.json",
-        "sha256": "8cb9243e99182e05888baf9f1cab28205b75f988bb0683232f9e93a9a532b412"
+        "sha256": "06adcc66cbdc02fb7f05b49f0bd863a1281b79c7706c76c1476769096d524af6"
       },
       "explanation": {
         "path": "docs/card-effect-purpose.md",
-        "sha256": "d6cd69ccfe02a374f023f5df6ab7093a2f06fa7d469a54a062e30de69857d55b"
+        "sha256": "a9a7c6cc82a0e4e394fbd2c86cceccf3b206be0a706c7f69e356bbac6a901da4"
       },
       "coverage": {
         "path": "research/runtime/card-effect-purpose-coverage.json",
-        "sha256": "0e1044e3029c40ab7400cc1ce366789f9b28e96efcbf789c22719f6909d27672"
+        "sha256": "4fb5f518a838da19621746a22c503125d7486d915134555cb518858126c9c49c"
       },
       "regression": {
         "path": "e2e/card-effect-purpose.spec.ts",
-        "sha256": "5d6a719a1782a4d8567be4f46625a1fb07da34403c3a54f4f15976c4124edb3b"
+        "sha256": "0af99f2c529b4eea425a012025f42924f3ffc593a25c45ec4a797c119a790d61"
       }
     },
     "independentReview": {
       "path": "research/runtime/card-effect-purpose-review.json",
-      "sha256": "4a572c9286383068b18f9319c8836c1754c3fb53c14e47304af3551864b1e4e2"
+      "sha256": "3d69a9abc4c755b088c12ae3599c4f5960d8b156c118aac1f76cbc1ca4363f46"
     },
     "rollback": {
       "strategy": "revert-commit",
-      "note": "Withdraw the relevant effect grant and reconcile the reviewed scope, coverage and regression pins atomically. For total rollback, revert the work unit."
+      "note": "Withdraw the relevant comparison grant independently, or withdraw a single card effect with its dependent comparison grant. Reconcile review, coverage and regression pins atomically. For total rollback, revert the work unit."
     },
     "regression": {
       "harness": "playwright-chromium",
       "author": "Codex weapon_product_regression",
       "runner": "Codex weapon_product_regression",
-      "passedAt": "2026-12-13T14:43:05Z",
-      "testsPassed": 18,
+      "passedAt": "2026-12-14T00:28:04Z",
+      "testsPassed": 22,
       "testedArtifacts": [
         {
           "path": "src/core/purpose/cardEffects.ts",
-          "sha256": "f5a7a9a4b76ce9eb43c186415d5ea0d5de23f418ce2c560337ca0f3c045be443"
+          "sha256": "0502713a5451a47087c76a5c3bfbf8064b664c005d2d49f5c2c88414995af204"
         },
         {
           "path": "research/runtime/card-effect-purpose-support.json",
-          "sha256": "8cb9243e99182e05888baf9f1cab28205b75f988bb0683232f9e93a9a532b412"
+          "sha256": "06adcc66cbdc02fb7f05b49f0bd863a1281b79c7706c76c1476769096d524af6"
         },
         {
           "path": "docs/card-effect-purpose.md",
-          "sha256": "d6cd69ccfe02a374f023f5df6ab7093a2f06fa7d469a54a062e30de69857d55b"
+          "sha256": "a9a7c6cc82a0e4e394fbd2c86cceccf3b206be0a706c7f69e356bbac6a901da4"
         },
         {
           "path": "research/runtime/card-effect-purpose-coverage.json",
-          "sha256": "0e1044e3029c40ab7400cc1ce366789f9b28e96efcbf789c22719f6909d27672"
+          "sha256": "4fb5f518a838da19621746a22c503125d7486d915134555cb518858126c9c49c"
         },
         {
           "path": "e2e/card-effect-purpose.spec.ts",
-          "sha256": "5d6a719a1782a4d8567be4f46625a1fb07da34403c3a54f4f15976c4124edb3b"
+          "sha256": "0af99f2c529b4eea425a012025f42924f3ffc593a25c45ec4a797c119a790d61"
         },
         {
           "path": "src/domain/equipmentCardEffects.ts",
-          "sha256": "a57443cb670f689dac709f733fb16471cf5ba1af5e92f616b3ea86279723f6c6"
+          "sha256": "d6384ef737cd4eaef94936b905facbe35bf88ec787a618207b50bafeb7f67ec0"
         },
         {
           "path": "src/core/purpose/cardEffectSupport.ts",
-          "sha256": "8e194e1767c0813918ae1c62496c6339b831d8b993300efe80132fcb48c5bbd8"
+          "sha256": "58dff0ccb9ed4b33619e8527ddcfa57fdf515b31acc255b7cfcb3cae6f9189fe"
         },
         {
           "path": "src/screens/CardEffectPurposePage.tsx",
-          "sha256": "54086760d4925e003639df868f58fd754bb85f5241fed05b0adcef9066d91e65"
+          "sha256": "20e468f3a527f20c00c6af47142aa859a23bf9ff13c6ca85af2b7548204236c6"
         },
         {
           "path": "src/app/routes.ts",
@@ -135,6 +137,37 @@
           "path": "src/data/enchantmentCatalog.ts",
           "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
         }
+      ]
+    },
+    "comparison": {
+      "revision": "declared-card-effects-v1",
+      "effectIds": [
+        "melee-card-damage",
+        "ranged-card-damage",
+        "observed-armor-card-health",
+        "exploration-emeralds",
+        "emerald-drop-bonus",
+        "soul-gathering-bonus",
+        "flat-soul-gathering",
+        "soul-siphon-pickups",
+        "negate-hit-chance",
+        "armor-damage-reduction",
+        "protection-reduction",
+        "potion-barrier-seconds",
+        "life-steal-aura",
+        "potion-heals-allies",
+        "artifact-activation-healing",
+        "soul-pickup-healing",
+        "movement-speed-aura",
+        "roll-speed",
+        "roll-teleport",
+        "post-roll-speed",
+        "positive-status-duration",
+        "armor-artifact-cooldown",
+        "enchant-artifact-cooldown",
+        "potion-resets-artifacts",
+        "ranged-soul-siphon-spawn",
+        "ranged-soul-pickup-healing"
       ]
     }
   }

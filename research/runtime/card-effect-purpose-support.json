@@ -26,6 +26,39 @@
     "positive-status-duration",
     "armor-artifact-cooldown",
     "enchant-artifact-cooldown",
-    "potion-resets-artifacts"
-  ]
+    "potion-resets-artifacts",
+    "ranged-soul-siphon-spawn",
+    "ranged-soul-pickup-healing"
+  ],
+  "comparison": {
+    "revision": "declared-card-effects-v1",
+    "effectIds": [
+      "melee-card-damage",
+      "ranged-card-damage",
+      "observed-armor-card-health",
+      "exploration-emeralds",
+      "emerald-drop-bonus",
+      "soul-gathering-bonus",
+      "flat-soul-gathering",
+      "soul-siphon-pickups",
+      "negate-hit-chance",
+      "armor-damage-reduction",
+      "protection-reduction",
+      "potion-barrier-seconds",
+      "life-steal-aura",
+      "potion-heals-allies",
+      "artifact-activation-healing",
+      "soul-pickup-healing",
+      "movement-speed-aura",
+      "roll-speed",
+      "roll-teleport",
+      "post-roll-speed",
+      "positive-status-duration",
+      "armor-artifact-cooldown",
+      "enchant-artifact-cooldown",
+      "potion-resets-artifacts",
+      "ranged-soul-siphon-spawn",
+      "ranged-soul-pickup-healing"
+    ]
+  }
 }
