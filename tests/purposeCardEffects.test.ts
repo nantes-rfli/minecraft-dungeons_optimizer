@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { compareCardEffectPair, evaluateCardEffect, type CardEffectCandidate } from '../src/core/purpose/cardEffects'
-import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS } from '../src/core/purpose/cardEffectSupport'
+import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS, CARD_SINGLE_SEAT_EFFECTS } from '../src/core/purpose/cardEffectSupport'
 import { CARD_EFFECT_GAME_VERSION, MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, enchantmentCardEffect, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
 
 const gameVersion = CARD_EFFECT_GAME_VERSION
@@ -127,8 +127,8 @@ describe('equipment card purpose', () => {
   it('recomputes fixed coverage from the granted effects and deduplicates equipment', () => {
     const coverage = equipmentCardCoverage(CARD_EFFECT_GRANTS)
     expect(new Set(coverage.fixed).size).toBe(coverage.fixed.length)
-    expect(coverage.fixed.filter((id) => id.startsWith('melee:'))).toHaveLength(18)
-    expect(coverage.fixed.filter((id) => id.startsWith('ranged:'))).toHaveLength(9)
+    expect(coverage.fixed.filter((id) => id.startsWith('melee:'))).toHaveLength(24)
+    expect(coverage.fixed.filter((id) => id.startsWith('ranged:'))).toHaveLength(13)
     expect(coverage.fixed).toContain('melee:eternal-knife')
     expect(coverage.fixed).not.toContain('armor:vanguard-armor')
     expect(equipmentCardCoverage(['exploration-emeralds']).fixed).toEqual([
@@ -271,5 +271,56 @@ describe('nominal weapon defense, healing, movement, arrows and consumables', ()
       .toMatchObject({ state: 'unknown', reason: 'enchant-slots-unconfirmed' })
     expect(evaluateCardEffect({ ...melee, enchantment: { enchantmentId: 'leeching', tier: 3 } }, leeching))
       .toMatchObject({ state: 'unknown', confirmedFacts: [{ source: 'built-in', value: 5 }] })
+  })
+})
+
+describe('eligible single enchantment seats and nominal attack effects', () => {
+  const prospector = { gameVersion, effectId: 'emerald-drop-bonus' } as const
+  const diamond = { kind: 'trial', category: 'melee', equipmentId: 'diamond-pickaxe' } as const
+  const pickaxe = { kind: 'trial', category: 'melee', equipmentId: 'pickaxe' } as const
+  const coin = (tier: 1 | 2 | 3) => ({ enchantmentId: 'prospector', tier })
+
+  it('bridges the same confirmed Enchantment term across single fixed, selected and gilded seats', () => {
+    expect(CARD_SINGLE_SEAT_EFFECTS).toHaveLength(14)
+    expect(compareCardEffectPair(diamond, { ...pickaxe, enchantment: coin(3) }, [prospector])).toBe('right')
+    expect(compareCardEffectPair(diamond, { ...pickaxe, gilded: coin(1) }, [prospector])).toBe('equal')
+    expect(compareCardEffectPair({ ...pickaxe, gilded: coin(3) }, diamond, [prospector])).toBe('left')
+    expect(compareCardEffectPair(diamond, pickaxe, [prospector])).toBe('unresolved')
+    expect(compareCardEffectPair(diamond, { ...pickaxe, enchantment: coin(1), gilded: coin(3) }, [prospector])).toBe('unresolved')
+    expect(compareCardEffectPair({ ...diamond, gilded: coin(3) }, diamond, [prospector])).toBe('unresolved')
+    expect(compareCardEffectPair(diamond, { ...pickaxe, category: 'ranged', equipmentId: 'bow', gilded: coin(3) }, [prospector]))
+      .toBe('unresolved')
+  })
+
+  it('keeps same-shape weapon readings and the Enchantment value separate when a better card has a weaker bonus', () => {
+    const damage = { gameVersion, effectId: MELEE_CARD_DAMAGE, damageFormat: 'single' } as const
+    const sharpness = { gameVersion, effectId: 'sharpness-melee-damage-bonus' } as const
+    const candidate = (equipmentId: string, lower: number) => ({
+      kind: 'trial', category: 'melee', equipmentId,
+      weaponDamageObservation: { equipmentId, reading: { format: 'single', lower } },
+    } as const)
+    const fixed = candidate('diamond-sword', 500)
+    const chosen = { ...candidate('sword', 400), enchantment: { enchantmentId: 'sharpness', tier: 3 } } as const
+    expect(evaluateCardEffect(fixed, sharpness)).toMatchObject({ value: 10, facts: [{ source: 'built-in', tier: 1 }] })
+    expect(evaluateCardEffect(chosen, damage)).toMatchObject({ value: 400, displayedDamage: { lower: 400 } })
+    expect(compareCardEffectPair(fixed, chosen, [damage, sharpness])).toBe('tradeoff')
+    expect(compareCardEffectPair(fixed, chosen, [sharpness])).toBe('right')
+  })
+
+  it('bounds ranged attack effects by the tier and named equipment and holds invalid duplicated Power', () => {
+    const shooter = { kind: 'trial', category: 'ranged', equipmentId: 'bow' } as const
+    const power = { gameVersion, effectId: 'power-arrow-damage-bonus' } as const
+    const critical = { gameVersion, effectId: 'critical-hit-trigger-chance' } as const
+    const unchanting = { gameVersion, effectId: 'unchanting-eligible-damage-bonus' } as const
+    expect(evaluateCardEffect({ ...shooter, equipmentId: 'phantom-bow' }, power))
+      .toMatchObject({ value: 10, facts: [{ source: 'built-in', tier: 1 }] })
+    expect(evaluateCardEffect({ ...shooter, enchantment: { enchantmentId: 'power', tier: 2 },
+      gilded: { enchantmentId: 'power', tier: 3 } }, { ...power, compareSlots: true })).toMatchObject({ state: 'unknown' })
+    expect(evaluateCardEffect({ ...shooter, enchantment: { enchantmentId: 'critical-hit', tier: 3 } }, critical))
+      .toMatchObject({ value: 20 })
+    expect(evaluateCardEffect({ ...shooter, equipmentId: 'spellbound-crossbows' }, unchanting))
+      .toMatchObject({ value: 50, facts: [{ source: 'built-in', tier: 1 }] })
+    expect(compareCardEffectPair({ ...shooter, equipmentId: 'spellbound-crossbows' },
+      { ...shooter, enchantment: { enchantmentId: 'unchanting', tier: 3 } }, [unchanting])).toBe('unresolved')
   })
 })

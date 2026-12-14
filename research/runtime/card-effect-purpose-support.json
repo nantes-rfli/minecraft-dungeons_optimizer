@@ -36,7 +36,11 @@
     "tempo-theft-stolen-speed",
     "rushdown-speed-burst-seconds",
     "infinity-arrow-save-chance",
-    "looting-consumable-drop-bonus"
+    "looting-consumable-drop-bonus",
+    "sharpness-melee-damage-bonus",
+    "power-arrow-damage-bonus",
+    "critical-hit-trigger-chance",
+    "unchanting-eligible-damage-bonus"
   ],
   "comparison": {
     "revision": "declared-card-effects-v1",
@@ -74,7 +78,30 @@
       "tempo-theft-stolen-speed",
       "rushdown-speed-burst-seconds",
       "infinity-arrow-save-chance",
-      "looting-consumable-drop-bonus"
+      "looting-consumable-drop-bonus",
+      "sharpness-melee-damage-bonus",
+      "power-arrow-damage-bonus",
+      "critical-hit-trigger-chance",
+      "unchanting-eligible-damage-bonus"
+    ]
+  },
+  "singleSeatComparison": {
+    "revision": "same-enchantment-tier-v1",
+    "effectIds": [
+      "exploration-emeralds",
+      "emerald-drop-bonus",
+      "soul-siphon-pickups",
+      "potion-barrier-seconds",
+      "post-roll-speed",
+      "leeching-max-health-fraction",
+      "weakening-enemy-attack",
+      "tempo-theft-stolen-speed",
+      "infinity-arrow-save-chance",
+      "looting-consumable-drop-bonus",
+      "sharpness-melee-damage-bonus",
+      "power-arrow-damage-bonus",
+      "critical-hit-trigger-chance",
+      "unchanting-eligible-damage-bonus"
     ]
   }
 }

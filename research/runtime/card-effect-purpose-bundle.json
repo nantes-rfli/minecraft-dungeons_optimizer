@@ -38,76 +38,80 @@
       "tempo-theft-stolen-speed",
       "rushdown-speed-burst-seconds",
       "infinity-arrow-save-chance",
-      "looting-consumable-drop-bonus"
+      "looting-consumable-drop-bonus",
+      "sharpness-melee-damage-bonus",
+      "power-arrow-damage-bonus",
+      "critical-hit-trigger-chance",
+      "unchanting-eligible-damage-bonus"
     ],
     "artifacts": {
       "runtime": {
         "path": "src/core/purpose/cardEffects.ts",
-        "sha256": "392d667da5824a8575913f9ad72bce2f6b8531edcf153eddd794b53034d329d2"
+        "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
       },
       "support-manifest": {
         "path": "research/runtime/card-effect-purpose-support.json",
-        "sha256": "89af2b02a65671663c82a8a889b2c8dc87efbe4dce90878d8f969b315ec55358"
+        "sha256": "66fd2e19c66ce9d9e64affd5aaa32255d18b663935650ca9c746f324aadd8785"
       },
       "explanation": {
         "path": "docs/card-effect-purpose.md",
-        "sha256": "e367c21126af861f4c51ffffd076b10eef7a80c29bfad21ba9aadbe3f14fea92"
+        "sha256": "d0388c98618c9f3663a68785053c9b61b9869ea9e4b438e3081e2376955367f9"
       },
       "coverage": {
         "path": "research/runtime/card-effect-purpose-coverage.json",
-        "sha256": "6a088ec05c0bc600d43b878fb8aa47b1af9ba1742767f241d2ac7bd1e03d3a9b"
+        "sha256": "e29579e0908a64017561f041b33f288394cf6ccf42b974eba80648e5ec57b371"
       },
       "regression": {
         "path": "e2e/card-effect-purpose.spec.ts",
-        "sha256": "91cc2ac8a6a10debf28137e7a7e8809c2ea7d403632b41658e9a53e07a018994"
+        "sha256": "6ba98ac7820105971a42563d1d4b5d8d61cef0ddcb671b9a0262f7d26f51e44f"
       }
     },
     "independentReview": {
       "path": "research/runtime/card-effect-purpose-review.json",
-      "sha256": "163236e921e3d4428b701ae7d1a2f921d3a2472df01ca7cb72aebe4f532d27d8"
+      "sha256": "24fa2e602f69e804b9f4264591ab86fb3300aa5bbb2ab4fbf156c3c47dd1ae80"
     },
     "rollback": {
       "strategy": "revert-commit",
-      "note": "Withdraw the relevant comparison grant independently, or withdraw a single card effect with its dependent comparison grant. Reconcile review, coverage and regression pins atomically. For total rollback, revert the work unit."
+      "note": "Withdraw the single-seat comparison grant independently, or withdraw a comparison or card effect with its dependent grants. Reconcile review, coverage and regression pins atomically. For total rollback, revert the work unit."
     },
     "regression": {
       "harness": "playwright-chromium",
       "author": "Codex weapon_product_regression",
       "runner": "Codex weapon_product_regression",
-      "passedAt": "2026-12-14T10:34:12Z",
-      "testsPassed": 26,
+      "passedAt": "2026-12-14T10:55:55Z",
+      "testsPassed": 30,
       "testedArtifacts": [
         {
           "path": "src/core/purpose/cardEffects.ts",
-          "sha256": "392d667da5824a8575913f9ad72bce2f6b8531edcf153eddd794b53034d329d2"
+          "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
         },
         {
           "path": "research/runtime/card-effect-purpose-support.json",
-          "sha256": "89af2b02a65671663c82a8a889b2c8dc87efbe4dce90878d8f969b315ec55358"
+          "sha256": "66fd2e19c66ce9d9e64affd5aaa32255d18b663935650ca9c746f324aadd8785"
         },
         {
           "path": "docs/card-effect-purpose.md",
-          "sha256": "e367c21126af861f4c51ffffd076b10eef7a80c29bfad21ba9aadbe3f14fea92"
+          "sha256": "d0388c98618c9f3663a68785053c9b61b9869ea9e4b438e3081e2376955367f9"
         },
         {
           "path": "research/runtime/card-effect-purpose-coverage.json",
-          "sha256": "6a088ec05c0bc600d43b878fb8aa47b1af9ba1742767f241d2ac7bd1e03d3a9b"
+          "sha256": "e29579e0908a64017561f041b33f288394cf6ccf42b974eba80648e5ec57b371"
         },
         {
           "path": "e2e/card-effect-purpose.spec.ts",
-          "sha256": "91cc2ac8a6a10debf28137e7a7e8809c2ea7d403632b41658e9a53e07a018994"
+          "sha256": "6ba98ac7820105971a42563d1d4b5d8d61cef0ddcb671b9a0262f7d26f51e44f"
         },
         {
           "path": "src/domain/equipmentCardEffects.ts",
-          "sha256": "96993bd7987cdb77ce77346b43265cab3395c7b7033702ee4aadd86cd15c1de2"
+          "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
         },
         {
           "path": "src/core/purpose/cardEffectSupport.ts",
-          "sha256": "58dff0ccb9ed4b33619e8527ddcfa57fdf515b31acc255b7cfcb3cae6f9189fe"
+          "sha256": "f1a0122475ad0491a300e13d2f1ef284d2113bee9e6ba03f700acd711602a3f2"
         },
         {
           "path": "src/screens/CardEffectPurposePage.tsx",
-          "sha256": "e070713a9dd1bfc27ce3b7ec9b44cfb15c6892b69d84b88a0223b97295bea6d0"
+          "sha256": "f4b657a987cc1edf44fd2553b05d11bfaba1714a8be9b06c97b9a49d06cf1e08"
         },
         {
           "path": "src/app/routes.ts",
@@ -183,7 +187,30 @@
         "tempo-theft-stolen-speed",
         "rushdown-speed-burst-seconds",
         "infinity-arrow-save-chance",
-        "looting-consumable-drop-bonus"
+        "looting-consumable-drop-bonus",
+        "sharpness-melee-damage-bonus",
+        "power-arrow-damage-bonus",
+        "critical-hit-trigger-chance",
+        "unchanting-eligible-damage-bonus"
+      ]
+    },
+    "singleSeatComparison": {
+      "revision": "same-enchantment-tier-v1",
+      "effectIds": [
+        "exploration-emeralds",
+        "emerald-drop-bonus",
+        "soul-siphon-pickups",
+        "potion-barrier-seconds",
+        "post-roll-speed",
+        "leeching-max-health-fraction",
+        "weakening-enemy-attack",
+        "tempo-theft-stolen-speed",
+        "infinity-arrow-save-chance",
+        "looting-consumable-drop-bonus",
+        "sharpness-melee-damage-bonus",
+        "power-arrow-damage-bonus",
+        "critical-hit-trigger-chance",
+        "unchanting-eligible-damage-bonus"
       ]
     }
   }

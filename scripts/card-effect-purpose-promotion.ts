@@ -3,7 +3,7 @@ import support from '../research/runtime/card-effect-purpose-support.json' with 
 import coverage from '../research/runtime/card-effect-purpose-coverage.json' with { type: 'json' }
 import adoption from '../research/runtime/card-effect-purpose-review.json' with { type: 'json' }
 import product from '../research/runtime/card-effect-purpose-bundle.json' with { type: 'json' }
-import { CARD_COMPARISON_EFFECTS, CARD_COMPARISON_REVISION, CARD_EFFECT_GRANTS, CARD_EFFECT_REVISION, CARD_EFFECT_SURFACE } from '../src/core/purpose/cardEffectSupport.ts'
+import { CARD_COMPARISON_EFFECTS, CARD_COMPARISON_REVISION, CARD_EFFECT_GRANTS, CARD_EFFECT_REVISION, CARD_EFFECT_SURFACE, CARD_SINGLE_SEAT_COMPARISON_REVISION, CARD_SINGLE_SEAT_EFFECTS } from '../src/core/purpose/cardEffectSupport.ts'
 import { CARD_EFFECT_GAME_VERSION, CARD_EFFECT_SOURCE_PATHS, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects.ts'
 import { PROMOTION_ARTIFACT_KINDS, type PromotionArtifact } from '../src/research/runtimePromotion.ts'
 import { readPromotionPin } from './runtime-native-promotion.ts'
@@ -25,8 +25,14 @@ const productPaths = [
   'src/inventory/storage.ts', 'src/data/equipmentCatalog.ts', 'src/data/enchantmentCatalog.ts',
 ]
 
+interface ComparisonGrant {
+  readonly revision: string
+  readonly effectIds: readonly string[]
+}
+
 interface ComparisonScope {
-  readonly comparison?: { readonly revision: string; readonly effectIds: readonly string[] } | null
+  readonly comparison?: ComparisonGrant | null
+  readonly singleSeatComparison?: ComparisonGrant | null
 }
 
 const sorted = (values: readonly string[]) => [...values].sort()
@@ -47,12 +53,19 @@ export function requireCardEffectPurposePromotion() {
   assert.ok(!comparison || (comparison.effectIds.length > 1 && !comparison.effectIds.includes(PUBLISHED_ARTIFACT_COOLDOWN)),
     'Card effect comparison needs multiple eligible grants')
   assert.deepEqual((adoption as ComparisonScope).comparison ?? null, comparison, 'Card effect comparison R3 decision drift')
+  const recordedSingleSeat = (support as ComparisonScope).singleSeatComparison
+  const singleSeatComparison = recordedSingleSeat ? {
+    revision: CARD_SINGLE_SEAT_COMPARISON_REVISION, effectIds: CARD_SINGLE_SEAT_EFFECTS,
+  } : null
+  assert.deepEqual(recordedSingleSeat ?? null, singleSeatComparison, 'Invalid or duplicate single enchantment seat grants')
+  assert.ok(!singleSeatComparison || singleSeatComparison.effectIds.length > 0, 'Remove empty single enchantment seat scope')
+  assert.deepEqual((adoption as ComparisonScope).singleSeatComparison ?? null, singleSeatComparison, 'Single seat R3 decision drift')
   assert.equal(support.schemaVersion, 1, 'Unknown card effect support schema')
   assert.equal(support.revision, CARD_EFFECT_REVISION, 'Card effect support revision drift')
   assert.deepEqual(sorted(support.effectIds), sorted(effectIds), 'Invalid or duplicate card effect grants')
   assert.deepEqual(coverage, {
     schemaVersion: 1, revision: CARD_EFFECT_REVISION, surface: CARD_EFFECT_SURFACE,
-    ...canonicalCoverage, comparisonEffectIds: CARD_COMPARISON_EFFECTS,
+    ...canonicalCoverage, comparisonEffectIds: CARD_COMPARISON_EFFECTS, singleSeatEffectIds: CARD_SINGLE_SEAT_EFFECTS,
   }, 'Card effect purpose coverage drift')
   assert.ok(adoption.schemaVersion === 1 && adoption.revision === CARD_EFFECT_REVISION
     && adoption.gameVersion === CARD_EFFECT_GAME_VERSION && adoption.surface === CARD_EFFECT_SURFACE
@@ -71,6 +84,7 @@ export function requireCardEffectPurposePromotion() {
     && bundle.rollback.note.trim(), 'Card effect grants require an atomic bundle')
   assert.deepEqual((bundle as ComparisonScope).comparison ?? null, comparison, 'Card effect comparison P3B scope drift')
   assert.deepEqual(sorted(bundle.effectIds), sorted(effectIds), 'Card effect bundle does not match grants')
+  assert.deepEqual((bundle as ComparisonScope).singleSeatComparison ?? null, singleSeatComparison, 'Single seat P3B scope drift')
   assert.equal(bundle.independentReview.path, adoptionPath, 'Card effect bundle review path drift')
   readPromotionPin(bundle.independentReview)
   for (const kind of PROMOTION_ARTIFACT_KINDS) {

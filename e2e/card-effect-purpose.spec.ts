@@ -401,7 +401,7 @@ test('a missing, invalid and explicit zero cooldown limit have distinct search s
 test('withdrawing the baseline cooldown leaves all prior card effect options and removes its entry links', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, publishedCooldown)
-  expect(retained).toHaveLength(34)
+  expect(retained).toHaveLength(38)
   await page.goto('/#/purpose')
   await expect(page.getByRole('link', { name: publishedLink, exact: true })).toHaveCount(0)
   await page.getByRole('link', { name: '装備カードの用途比較', exact: true }).click()
@@ -562,7 +562,7 @@ test('research-only and Mystery Armor trials use card HP independently of random
 test('withdrawing only observed armor HP leaves all peer grants and the selected owned route usable', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, observedArmorHealth)
-  expect(retained).toHaveLength(34)
+  expect(retained).toHaveLength(38)
   await page.goto('/#/purpose/card?item=card-highland&effect=' + observedArmorHealth)
   const view = comparison(page)
   const stored = await page.evaluate(() => ({ ...localStorage }))
@@ -737,7 +737,7 @@ for (const { withdrawn, ownedId, ownedName, ownedPower, peer, peerTrial } of [
   test('withdrawing ' + withdrawn + ' leaves the peer and the prior card effects usable', async ({ page }) => {
     await seed(page, weaponInventory)
     const retained = await withdrawCardEffect(page, withdrawn)
-    expect(retained).toHaveLength(34)
+    expect(retained).toHaveLength(38)
     await page.goto('/#/inventory')
     const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
     await grid.getByRole('option', { name: ownedName }).filter({ hasText: ownedPower }).click()
@@ -1213,7 +1213,7 @@ test('the ranged utility preset keeps fixed and ordinary rolls distinct and hold
   await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 48%')
   await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 50%')
   await expect(fields.gilded.locator('option[value="tempo-theft"]:enabled')).toHaveCount(0)
-  await expect(view.pairs).toContainText('比較保留')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
   await view.first.selectOption('utility-bow')
   await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
 
@@ -1232,7 +1232,7 @@ test('the ranged utility preset keeps fixed and ordinary rolls distinct and hold
   await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 17%')
   await fields.selected('無限').selectOption('2')
   await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 32%')
-  await expect(view.pairs).toContainText('比較保留')
+  await expect(view.pairs).toContainText('utility-bow）が指定した効果で優越')
   await view.effect.selectOption(tempoTheft)
   await expect(view.first).toHaveValue('utility-bow')
   await expect(view.trial).toHaveValue('ranged:nocturnal-bow')
@@ -1254,7 +1254,7 @@ test('Looting preserves independent fixed and ordinary slots while Rushdown rema
   await view.trial.selectOption('melee:fortune-spear')
   await expect(fields.group).toHaveCount(0)
   await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 100%')
-  await expect(view.pairs).toContainText('比較保留')
+  await expect(view.pairs).toContainText('指定した効果は同等')
 
   await view.first.selectOption('utility-spear-duplicate')
   const duplicate = view.card('utility-spear-duplicate')
@@ -1315,4 +1315,224 @@ test('a withdrawn weapon comparison effect hides its preset and leaves the other
   await expect(view.effect).toHaveValue(infinity)
   await expect(view.axis(2)).toHaveValue(tempoTheft)
   await expect(view.first).toHaveValue('')
+})
+
+const emeraldDropBonus = 'emerald-drop-bonus'
+const sharpnessBonus = 'sharpness-melee-damage-bonus'
+const powerBonus = 'power-arrow-damage-bonus'
+const criticalChance = 'critical-hit-trigger-chance'
+const unchantingBonus = 'unchanting-eligible-damage-bonus'
+
+const singleSeatInventory: Inventory = {
+  ...combinationInventory,
+  weapons: [
+    ...combinationInventory.weapons,
+    {
+      instanceId: 'seat-diamond-sword', weaponId: 'diamond-sword', powerLevel: 237,
+      enchantmentSlots: [selectedRoll('critical-hit', 2)],
+      gilded: { enchantmentId: 'unchanting', tier: 1 },
+    },
+  ],
+  rangedWeapons: [
+    ...(combinationInventory.rangedWeapons ?? []),
+    {
+      instanceId: 'seat-elite-bow', weaponId: 'elite-power-bow', powerLevel: 244,
+      enchantmentSlots: [selectedRoll('critical-hit', 2), selectedRoll('unchanting', 1)],
+    },
+  ],
+  catalogItems: [
+    ...(combinationInventory.catalogItems ?? []),
+    { instanceId: 'seat-diamond-pickaxe', category: 'melee', catalogId: 'diamond-pickaxe', powerLevel: 231 },
+  ],
+}
+
+test('confirmed single Prospector rolls compare across fixed, ordinary and gilded slots', async ({ page }) => {
+  await seed(page, singleSeatInventory)
+  await page.goto('/#/inventory')
+  await expect(page.getByRole('listbox', { name: '所持装備', exact: true })).toBeVisible()
+  await page.goto('/#/purpose/card?item=seat-diamond-pickaxe&effect=' + emeraldDropBonus)
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+  const owned = view.card('seat-diamond-pickaxe')
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await view.trial.selectOption('melee:pickaxe')
+  await expect(view.pairs).toHaveCount(0)
+  await view.combinations.check()
+  await expect(view.region.getByText(/同じEnchantが双方に1枠ずつ/)).toBeVisible()
+  await expect(owned).toContainText('固有Enchant Tier 1 · 100%')
+  await view.minimum.fill('0')
+  await expect(view.trialCard).toContainText('未評価')
+  await expect(view.trialCard).not.toContainText('表示値の要件を充足')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await fields.selected('採掘者').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 300%')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+  await fields.selected('採掘者').selectOption('')
+  await fields.gilded.selectOption(prospector)
+  await expect(view.trialCard).toContainText('未評価')
+  await expect(view.pairs).toContainText('比較保留')
+  await fields.gildedTier.selectOption('1')
+  await expect(view.trialCard).toContainText('金色Enchant Tier 1 · 100%')
+  await expect(view.pairs).toContainText('指定した効果は同等')
+  await fields.gildedTier.selectOption('2')
+  await expect(view.trialCard).toContainText('金色Enchant Tier 2 · 200%')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+
+  await fields.selected('採掘者').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 300%')
+  await expect(view.trialCard).toContainText('金色Enchant Tier 2 · 200%')
+  await expect(view.trialCard).not.toContainText('500%')
+  await expect(view.pairs).toContainText('比較保留')
+  await fields.selected('採掘者').selectOption('')
+
+  await view.first.selectOption('combo-pickaxe-duplicate')
+  const duplicate = view.card('combo-pickaxe-duplicate')
+  await expect(duplicate).toContainText('固有Enchant Tier 1 · 100%')
+  await expect(duplicate).toContainText('未評価')
+  await expect(duplicate).not.toContainText('保存済みの選択Enchant Tier 3 · 300%')
+  await expect(view.pairs).toContainText('比較保留')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+
+  await page.reload()
+  await expect(view.combinations).not.toBeChecked()
+  await expect(view.first).toHaveValue('seat-diamond-pickaxe')
+  await expect(view.trial).toHaveValue('')
+  await expect(view.minimum).toHaveValue('')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('ranged damage observations, Power, and conditional enchants remain independent comparison axes', async ({ page }) => {
+  await seed(page, singleSeatInventory)
+  await page.goto('/#/inventory')
+  await expect(page.getByRole('listbox', { name: '所持装備', exact: true })).toBeVisible()
+  await page.goto('/#/purpose/card?item=seat-elite-bow&effect=' + rangedCardDamage)
+  const view = comparison(page)
+  const damage = damageFields(page)
+  const fields = prospectiveEnchantFields(page)
+  const owned = view.card('seat-elite-bow')
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await view.combinations.check()
+  await view.axis(2).selectOption(powerBonus)
+  await expect(view.axis(2).locator('option[value="' + sharpnessBonus + '"]')).toHaveCount(0)
+  await view.trial.selectOption('ranged:bow')
+  await damage.owned('seat-elite-bow', 244).fill('320')
+  await damage.trial.fill('320')
+  await expect(owned).toContainText('確認したカードの表示ダメージ · 320 ダメージ')
+  await expect(owned).toContainText('固有Enchant Tier 1 · 10%')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await fields.selected('パワー').selectOption('3')
+  await expect(view.trialCard).toContainText('確認したカードの表示ダメージ · 320 ダメージ')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 33%')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+  await expect(view.region.getByText(/発射方式ごとの実ダメージは未評価/)).toBeVisible()
+  await expect(owned).not.toContainText('352 ダメージ')
+  await expect(view.trialCard).not.toContainText('425.6 ダメージ')
+
+  await view.axis(3).selectOption(criticalChance)
+  await expect(view.pairs).toContainText('比較保留')
+  await fields.selected('クリティカルヒット').selectOption('1')
+  await expect(owned).toContainText('保存済みの選択Enchant Tier 2 · 15%')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 1 · 10%')
+  await expect(view.pairs).toContainText('効果または枠によって有利な装備が異なる')
+  await expect(view.region.getByText(/攻撃周期や平均ダメージは未評価/)).toBeVisible()
+  await fields.selected('クリティカルヒット').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 20%')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+
+  await view.axis(3).selectOption(unchantingBonus)
+  await fields.selected('エンチャント解除').selectOption('2')
+  await expect(owned).toContainText('保存済みの選択Enchant Tier 1 · 50%')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 75%')
+  await expect(view.trialCard).not.toContainText('候補カードの選択Enchant Tier 3 · 20%')
+  await damage.trial.fill('319')
+  await expect(view.trialCard).toContainText('確認したカードの表示ダメージ · 319 ダメージ')
+  await expect(view.pairs).toContainText('効果または枠によって有利な装備が異なる')
+
+  await view.trial.selectOption('ranged:crossbow')
+  await damage.trial.fill('401')
+  await fields.selected('パワー').selectOption('3')
+  await fields.selected('エンチャント解除').selectOption('3')
+  await expect(owned).toContainText('資料上の発射方式 · チャージ')
+  await expect(view.trialCard).toContainText('資料上の発射方式 · 単発')
+  await expect(view.trialCard).toContainText('確認したカードの表示ダメージ · 401 ダメージ')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 100%')
+  await expect(view.pairs).toContainText('比較保留')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('fixed melee Sharpness and Critical Hit retain their source while named tiers compare independently', async ({ page }) => {
+  await seed(page, singleSeatInventory)
+  await page.goto('/#/inventory')
+  await expect(page.getByRole('listbox', { name: '所持装備', exact: true })).toBeVisible()
+  await page.goto('/#/purpose/card?item=seat-diamond-sword&effect=' + sharpnessBonus)
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+  const owned = view.card('seat-diamond-sword')
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await expect(owned).toContainText('固有Enchant Tier 1 · 10%')
+  await expect(view.trial.locator('option[value="ranged:elite-power-bow"]')).toHaveCount(0)
+  await view.trial.selectOption('melee:double-axe')
+  await view.tier.selectOption('2')
+  await expect(view.trialCard).toContainText('候補カードのEnchant Tier 2 · 21%')
+  await view.combinations.check()
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+  await view.axis(2).selectOption(criticalChance)
+  await view.axis(3).selectOption(unchantingBonus)
+  await fields.selected('クリティカルヒット').selectOption('2')
+  await expect(view.pairs).toContainText('比較保留')
+  await fields.gilded.selectOption('unchanting')
+  await fields.gildedTier.selectOption('3')
+  await expect(owned).toContainText('保存済みの選択Enchant Tier 2 · 15%')
+  await expect(owned).toContainText('金色Enchant Tier 1 · 50%')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 21%')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 15%')
+  await expect(view.trialCard).toContainText('金色Enchant Tier 3 · 100%')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+  await expect(view.trialCard).toContainText('指定した複数の効果で入手を検討する理由')
+
+  await view.effect.selectOption(criticalChance)
+  await expect(view.first).toHaveValue('seat-diamond-sword')
+  await view.trial.selectOption('melee:hawkbrand')
+  await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 10%')
+  await expect(fields.selected('クリティカルヒット')).toHaveCount(0)
+  await expect(view.pairs).toContainText('seat-diamond-sword）が指定した効果で優越')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('withdrawing only the one-slot grant preserves scalar facts and earlier matched-slot comparisons', async ({ page }) => {
+  await seed(page, singleSeatInventory)
+  const manifest = JSON.parse(await readFile(new URL('../research/runtime/card-effect-purpose-support.json', import.meta.url), 'utf8'))
+  const { singleSeatComparison, ...retained } = manifest
+  expect(retained.effectIds).toHaveLength(39)
+  expect(retained.comparison.effectIds).toHaveLength(38)
+  expect(singleSeatComparison.effectIds).toHaveLength(14)
+  await page.route(/\/card-effect-purpose-support\.json(?:\?.*)?$/, (route) => route.fulfill({
+    contentType: 'application/javascript',
+    body: 'export default ' + JSON.stringify(retained),
+  }))
+  await page.goto('/#/purpose/card?item=seat-diamond-pickaxe&effect=' + emeraldDropBonus)
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+
+  await view.trial.selectOption('melee:pickaxe')
+  await expect(view.card('seat-diamond-pickaxe')).toContainText('固有Enchant Tier 1 · 100%')
+  await view.tier.selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードのEnchant Tier 3 · 300%')
+  await view.combinations.check()
+  await expect(fields.selected('採掘者')).toHaveValue('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 300%')
+  await expect(view.region.getByText(/同じEnchantが双方に1枠ずつ/)).toHaveCount(0)
+  await expect(view.pairs).toContainText('比較保留')
+
+  await view.trial.selectOption('')
+  await view.first.selectOption('combo-axe-selected')
+  await view.second.selectOption('combo-axe-gilded')
+  await expect(view.pairs).toContainText('効果または枠によって有利な装備が異なる')
+  await expect(view.card('combo-axe-selected')).toContainText('金色Enchant Tier 1 · 100%')
+  await expect(view.card('combo-axe-gilded')).toContainText('金色Enchant Tier 2 · 200%')
 })

@@ -1,4 +1,4 @@
-import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS } from './cardEffectSupport'
+import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS, CARD_SINGLE_SEAT_EFFECTS } from './cardEffectSupport'
 import {
   ARMOR_CARD_HEALTH_EVIDENCE, CARD_EFFECTS, CARD_EFFECT_GAME_VERSION, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, canCompareRepeatedCardEnchant, cardEquipmentIsObtainable, enchantmentCardEffect,
   fixedEquipmentCardEffects, hasPublishedCooldownConflict, isArmorCardHealthCandidate, isPublishedCooldownCandidate,
@@ -206,8 +206,14 @@ export function compareCardEffectPair(
   for (const request of requests) {
     const a = evaluateCardEffect(left, { ...request, compareSlots: true })
     const b = evaluateCardEffect(right, { ...request, compareSlots: true })
-    if (a.state !== 'known' || b.state !== 'known'
-      || (requests.length === 1 && (a.facts.length < 2 || b.facts.length < 2))) return 'unresolved'
+    if (a.state !== 'known' || b.state !== 'known') return 'unresolved'
+    const oneEnchantmentEach = CARD_SINGLE_SEAT_EFFECTS.includes(request.effectId)
+      && a.facts.length === 1 && a.facts[0]?.tier !== undefined && b.facts.length === 1 && b.facts[0]?.tier !== undefined
+    if (oneEnchantmentEach) {
+      signs.push(Math.sign(a.value - b.value))
+      continue
+    }
+    if (requests.length === 1 && (a.facts.length < 2 || b.facts.length < 2)) return 'unresolved'
     const comparison = a.displayedDamage?.format === 'range' && b.displayedDamage?.format === 'range'
       ? compareObservedRanges(a.displayedDamage, b.displayedDamage)
       : compareDeclaredFacts(a, b)
