@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "scope": "Published weapon card properties and scoped Enchantment tier terms. No combat frequency, stacking, actual resource increase or effective healing.",
+  "soulGathering": [
+    {
+      "category": "melee",
+      "id": "eternal-knife",
+      "value": 2,
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1218"
+    },
+    {
+      "category": "melee",
+      "id": "soul-knife",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/soul-knife",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1437"
+    },
+    {
+      "category": "melee",
+      "id": "truthseeker",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/truthseeker",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1520"
+    },
+    {
+      "category": "melee",
+      "id": "soul-scythe",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/soul-scythe",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1443"
+    },
+    {
+      "category": "melee",
+      "id": "frost-scythe",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/frost-scythe",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1260"
+    },
+    {
+      "category": "melee",
+      "id": "skull-scythe",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/skull-scythe",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1425"
+    },
+    {
+      "category": "melee",
+      "id": "jailors-scythe",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/jailor-s-scythe",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1332"
+    },
+    {
+      "category": "melee",
+      "id": "moon-daggers",
+      "value": 2,
+      "url": "https://www.dungeons.tools/weapons/moon-daggers",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1366"
+    },
+    {
+      "category": "melee",
+      "id": "soul-fists",
+      "value": 2,
+      "url": "https://www.dungeons.tools/weapons/soul-fists",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1431"
+    },
+    {
+      "category": "ranged",
+      "id": "soul-bow",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/soul-bow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2104"
+    },
+    {
+      "category": "ranged",
+      "id": "soul-crossbow",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/soul-crossbow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2110"
+    },
+    {
+      "category": "ranged",
+      "id": "bow-of-lost-souls",
+      "value": 1,
+      "url": "https://minecraft.wiki/w/Dungeons:Bow_of_Lost_Souls",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1811"
+    },
+    {
+      "category": "ranged",
+      "id": "nocturnal-bow",
+      "value": 1,
+      "url": "https://minecraft.wiki/w/Dungeons:Nocturnal_Bow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2014"
+    },
+    {
+      "category": "ranged",
+      "id": "shivering-bow",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/shivering-bow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2075"
+    },
+    {
+      "category": "ranged",
+      "id": "voidcaller",
+      "value": 1,
+      "url": "https://www.dungeons.tools/weapons/voidcaller",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2182"
+    },
+    {
+      "category": "ranged",
+      "id": "feral-soul-crossbow",
+      "value": 2,
+      "url": "https://www.dungeons.tools/weapons/feral-soul-crossbow",
+      "corroboration": "https://minecraft.wiki/w/Dungeons:Feral_Soul_Crossbow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1909"
+    },
+    {
+      "category": "ranged",
+      "id": "soul-hunter-crossbow",
+      "value": 2,
+      "url": "https://www.dungeons.tools/weapons/soul-hunter-crossbow",
+      "corroboration": "https://minecraft.wiki/w/Dungeons:Soul_Hunter_Crossbow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2116"
+    }
+  ],
+  "fixedProspector": [
+    {
+      "id": "diamond-pickaxe",
+      "tier": 1,
+      "ownership": "https://www.dungeons.tools/weapons/diamond-pickaxe",
+      "tierEvidence": "https://minecraft.wiki/w/Dungeons:Diamond_Pickaxe",
+      "ownershipEvidence": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1194"
+    },
+    {
+      "id": "the-last-laugh",
+      "tier": 1,
+      "ownership": "https://www.dungeons.tools/weapons/the-last-laugh",
+      "tierEvidence": "https://minecraft.wiki/w/Dungeons:The_Last_Laugh",
+      "ownershipEvidence": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1508"
+    }
+  ],
+  "rangedSoulTierEvidence": {
+    "publishedUpdate": "https://steamcommunity.com/games/1672970/announcements/detail/3293844715153760116",
+    "publishedUpdateFallback": "https://steamcommunity.com/app/1672970/allnews/",
+    "targetPatch": "https://minecraft.wiki/w/Dungeons:1.17.0.0",
+    "anima": {
+      "tiers": [
+        4,
+        6,
+        8
+      ],
+      "meaning": "Published ranged health percentage per visual Soul collected. The dated publisher range-specific base change and the current weapon-specific tier table take precedence for 1.17.0.0 over the shared table and the unchanged older ranged table.",
+      "rangedTiers": "https://minecraft.wiki/w/Dungeons:Anima_Conduit",
+      "sharedTable": "https://www.dungeons.tools/enchantments/anima-conduit",
+      "conflictingRangedTable": "https://www.dungeoncollector.co.uk/dungeons/?item=72"
+    },
+    "siphon": {
+      "tiers": [
+        1,
+        3,
+        5
+      ],
+      "meaning": "Published Soul spawn count for an eligible activation. The count is not interpreted as resulting pickups or units added to the resource meter.",
+      "scopeAndTiers": "https://www.dungeons.tools/enchantments/soul-siphon",
+      "corroboration": "https://minecraft.wiki/w/Dungeons:Soul_Siphon",
+      "rangedTiers": "https://www.dungeoncollector.co.uk/dungeons/?item=491"
+    }
+  },
+  "enchantSlotEvidence": {
+    "builtInExclusion": "https://minecraft.wiki/w/Dungeons:Enchantment",
+    "repeatableProspector": "https://minecraft.wiki/w/Dungeons:Prospector",
+    "nonrepeatableAnima": "https://minecraft.wiki/w/Dungeons:Anima_Conduit",
+    "nonrepeatableSiphon": "https://www.dungeons.tools/enchantments/soul-siphon"
+  }
+}

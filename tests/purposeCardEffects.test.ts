@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { evaluateCardEffect } from '../src/core/purpose/cardEffects'
-import { CARD_EFFECT_GRANTS } from '../src/core/purpose/cardEffectSupport'
+import { compareCardEffectPair, evaluateCardEffect, type CardEffectCandidate } from '../src/core/purpose/cardEffects'
+import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS } from '../src/core/purpose/cardEffectSupport'
 import { CARD_EFFECT_GAME_VERSION, MELEE_CARD_DAMAGE, RANGED_CARD_DAMAGE, OBSERVED_ARMOR_CARD_HEALTH, PUBLISHED_ARTIFACT_COOLDOWN, equipmentCardCoverage } from '../src/domain/equipmentCardEffects'
 
 const gameVersion = CARD_EFFECT_GAME_VERSION
@@ -127,6 +127,8 @@ describe('equipment card purpose', () => {
   it('recomputes fixed coverage from the granted effects and deduplicates equipment', () => {
     const coverage = equipmentCardCoverage(CARD_EFFECT_GRANTS)
     expect(new Set(coverage.fixed).size).toBe(coverage.fixed.length)
+    expect(coverage.fixed.filter((id) => id.startsWith('melee:'))).toHaveLength(11)
+    expect(coverage.fixed.filter((id) => id.startsWith('ranged:'))).toHaveLength(8)
     expect(coverage.fixed).toContain('melee:eternal-knife')
     expect(coverage.fixed).not.toContain('armor:vanguard-armor')
     expect(equipmentCardCoverage(['exploration-emeralds']).fixed).toEqual([
@@ -138,5 +140,74 @@ describe('equipment card purpose', () => {
     expect(coverage.observedArmorHealth).toContain('armor:mystery-armor')
     expect(coverage.observedArmorHealth).not.toContain('armor:vanguard-armor')
     expect(equipmentCardCoverage([])).toEqual({ fixed: [], observedWeaponDamage: [], observedArmorHealth: [], purposes: [], enchantments: [] })
+  })
+})
+
+describe('comparison of declared card effects', () => {
+  const emeralds = { gameVersion, effectId: 'emerald-drop-bonus' } as const
+  const stone = { kind: 'trial', category: 'melee', equipmentId: 'pickaxe' } as const
+  const prospector = (tier: 1 | 2 | 3) => ({ enchantmentId: 'prospector', tier })
+  const normalAndGilded = (regular: 1 | 2 | 3, gilded: 1 | 2 | 3) => ({
+    ...stone, enchantments: [prospector(regular)], gilded: prospector(gilded),
+  })
+  const gathering = { gameVersion, effectId: 'flat-soul-gathering' } as const
+  const siphon = { gameVersion, effectId: 'ranged-soul-siphon-spawn' } as const
+  const anima = { gameVersion, effectId: 'ranged-soul-pickup-healing' } as const
+  const soulBow = { kind: 'trial', category: 'ranged', equipmentId: 'soul-bow' } as const
+  const bowWithSoul = (tier: 1 | 2 | 3) => ({
+    ...soulBow, enchantments: [{ enchantmentId: 'soul-siphon', tier }],
+    gilded: { enchantmentId: 'anima-conduit', tier },
+  })
+
+  it('holds duplicate fixed effects and preserves the known Tier I card fact', () => {
+    for (const equipmentId of ['diamond-pickaxe', 'the-last-laugh']) {
+      const fixed = { ...stone, equipmentId }
+      expect(evaluateCardEffect(fixed, emeralds)).toMatchObject({
+        state: 'known', facts: [{ source: 'built-in', tier: 1, value: 100 }],
+      })
+      expect(evaluateCardEffect({ ...fixed, enchantments: [prospector(3)] }, { ...emeralds, compareSlots: true })).toMatchObject({
+        state: 'unknown', reason: 'enchant-slots-unconfirmed', confirmedFacts: [{ source: 'built-in', tier: 1, value: 100 }],
+      })
+    }
+  })
+
+  it('compares identical roles with no summed total, including tradeoffs at the same aggregate', () => {
+    expect(compareCardEffectPair(normalAndGilded(3, 1), normalAndGilded(2, 2), [emeralds])).toBe('tradeoff')
+    expect(compareCardEffectPair(normalAndGilded(3, 2), normalAndGilded(2, 2), [emeralds])).toBe('left')
+    expect(compareCardEffectPair(normalAndGilded(1, 2), normalAndGilded(2, 2), [emeralds])).toBe('right')
+    expect(compareCardEffectPair(normalAndGilded(3, 2), { ...stone, enchantments: [prospector(3), prospector(3)] }, [emeralds]))
+      .toBe('unresolved')
+    expect(compareCardEffectPair(normalAndGilded(3, 2), normalAndGilded(2, 2), [emeralds, emeralds])).toBe('unresolved')
+  })
+
+  it('uses the published ranged endpoints on confirmed Soul gear and preserves an invalid duplicate as unknown', () => {
+    expect(evaluateCardEffect({ ...soulBow, enchantment: { enchantmentId: 'soul-siphon', tier: 3 } }, siphon))
+      .toMatchObject({ value: 5, facts: [{ source: 'trial' }] })
+    expect(evaluateCardEffect({ ...soulBow, enchantment: { enchantmentId: 'anima-conduit', tier: 2 } }, anima))
+      .toMatchObject({ value: 6, facts: [{ source: 'trial' }] })
+    expect(evaluateCardEffect({
+      kind: 'owned', category: 'ranged', equipmentId: 'soul-bow', instanceId: 'duplicate',
+      enchantmentSlots: [{ candidates: ['anima-conduit'], selected: { enchantmentId: 'anima-conduit', tier: 1 } }],
+      gilded: { enchantmentId: 'anima-conduit', tier: 3 },
+    }, anima)).toMatchObject({ state: 'unknown', reason: 'enchant-slots-unconfirmed' })
+    expect(evaluateCardEffect({ ...soulBow, equipmentId: 'bow', enchantment: { enchantmentId: 'anima-conduit', tier: 3 } }, anima))
+      .toMatchObject({ state: 'unknown' })
+    expect(compareCardEffectPair(bowWithSoul(3), bowWithSoul(1), [gathering, siphon, anima])).toBe('left')
+    expect(compareCardEffectPair({ ...bowWithSoul(3), equipmentId: 'feral-soul-crossbow' }, bowWithSoul(1), [gathering, siphon])).toBe('unresolved')
+  })
+
+  it('preserves ranges and requires the separate comparison grant before consuming staged slots', () => {
+    const reading = (lower: number, upper: number): CardEffectCandidate => ({
+      ...normalAndGilded(3, 1), weaponDamageObservation: { equipmentId: 'pickaxe', reading: { format: 'range', lower, upper } },
+    })
+    const damage = { gameVersion, effectId: MELEE_CARD_DAMAGE, damageFormat: 'range' } as const
+    expect(compareCardEffectPair(reading(200, 300), reading(100, 199), [damage, emeralds])).toBe('left')
+    expect(compareCardEffectPair(reading(199, 300), reading(100, 199), [damage, emeralds])).toBe('unresolved')
+    expect(compareCardEffectPair(reading(100, 199), reading(100, 199), [damage, emeralds])).toBe('equal')
+    expect(compareCardEffectPair(reading(200, 300), normalAndGilded(2, 1), [damage, emeralds])).toBe('unresolved')
+    expect(CARD_COMPARISON_EFFECTS).not.toContain(PUBLISHED_ARTIFACT_COOLDOWN)
+    expect(evaluateCardEffect({ kind: 'trial', category: 'artifact', equipmentId: 'boots-of-swiftness' },
+      { effectId: PUBLISHED_ARTIFACT_COOLDOWN, gameVersion, compareSlots: true })).toEqual({ state: 'unknown', reason: 'grant' })
+    expect(evaluateCardEffect(normalAndGilded(3, 2), emeralds)).toEqual({ state: 'unknown', reason: 'no-confirmed-property' })
   })
 })

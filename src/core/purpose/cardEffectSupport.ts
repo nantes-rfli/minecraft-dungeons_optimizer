@@ -7,3 +7,8 @@ export const CARD_EFFECT_GRANTS = support.schemaVersion === 1 && support.revisio
   ? CARD_EFFECT_IDS.filter((effectId) => (support.effectIds as readonly string[]).includes(effectId)) : []
 
 export const HAS_PUBLISHED_ARTIFACT_COOLDOWN = CARD_EFFECT_GRANTS.includes(PUBLISHED_ARTIFACT_COOLDOWN)
+
+export const CARD_COMPARISON_REVISION = 'declared-card-effects-v1'
+const comparison = (support as { comparison?: { revision: string; effectIds: readonly string[] } }).comparison
+export const CARD_COMPARISON_EFFECTS = comparison?.revision === CARD_COMPARISON_REVISION && Array.isArray(comparison.effectIds)
+  ? CARD_EFFECT_GRANTS.filter((effectId) => comparison.effectIds.includes(effectId)) : []

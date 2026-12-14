@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import { expect, test, type Page } from '@playwright/test'
-import type { Inventory } from '../src/core/types'
+import type { EnchantmentTier, Inventory } from '../src/core/types'
 
 const inventoryKey = 'minecraft-dungeons-optimizer.inventory.v1'
 const observedArmorHealth = 'observed-armor-card-health'
@@ -80,6 +80,18 @@ function damageFields(page: Page) {
   }
 }
 
+function prospectiveEnchantFields(page: Page) {
+  const group = page.getByRole('group', { name: '入手候補のカードで確認したEnchant', exact: true })
+  return {
+    group,
+    selected: (name: string, position = 1) => group.getByRole('combobox', {
+      name: name + 'の選択Enchant Tier' + (position > 1 ? '（' + position + '枠目）' : ''), exact: true,
+    }),
+    gilded: group.getByRole('combobox', { name: '候補カードの金色Enchant', exact: true }),
+    gildedTier: group.getByRole('combobox', { name: '候補カードの金色Enchant Tier', exact: true }),
+  }
+}
+
 function comparison(page: Page) {
   const region = page.getByRole('region', { name: '比較する効果と装備', exact: true })
   const status = region.getByRole('status')
@@ -97,6 +109,10 @@ function comparison(page: Page) {
     card: (instanceId: string) => cards.filter({ hasText: instanceId }),
     trialCard: cards.filter({ has: page.getByText('入手候補', { exact: true }) }),
     cards,
+    combinations: region.getByRole('checkbox', { name: '固有効果とEnchantを組み合わせて比較', exact: true }),
+    axis: (position: 2 | 3) => region.getByRole('combobox', { name: '比較する効果 ' + position, exact: true }),
+    axisMinimum: (position: 2 | 3) => region.getByRole('spinbutton', { name: new RegExp('^効果 ' + position + ' の下限') }),
+    pairs: status.getByRole('list', { name: '組み合わせの比較結果', exact: true }),
     hold: status.getByText('表示値を確認できない装備との比較は保留します。', { exact: true }),
   }
 }
@@ -385,7 +401,7 @@ test('a missing, invalid and explicit zero cooldown limit have distinct search s
 test('withdrawing the baseline cooldown leaves all prior card effect options and removes its entry links', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, publishedCooldown)
-  expect(retained).toHaveLength(24)
+  expect(retained).toHaveLength(26)
   await page.goto('/#/purpose')
   await expect(page.getByRole('link', { name: publishedLink, exact: true })).toHaveCount(0)
   await page.getByRole('link', { name: '装備カードの用途比較', exact: true }).click()
@@ -546,7 +562,7 @@ test('research-only and Mystery Armor trials use card HP independently of random
 test('withdrawing only observed armor HP leaves all peer grants and the selected owned route usable', async ({ page }) => {
   await seed(page)
   const retained = await withdrawCardEffect(page, observedArmorHealth)
-  expect(retained).toHaveLength(24)
+  expect(retained).toHaveLength(26)
   await page.goto('/#/purpose/card?item=card-highland&effect=' + observedArmorHealth)
   const view = comparison(page)
   const stored = await page.evaluate(() => ({ ...localStorage }))
@@ -721,7 +737,7 @@ for (const { withdrawn, ownedId, ownedName, ownedPower, peer, peerTrial } of [
   test('withdrawing ' + withdrawn + ' leaves the peer and the prior card effects usable', async ({ page }) => {
     await seed(page, weaponInventory)
     const retained = await withdrawCardEffect(page, withdrawn)
-    expect(retained).toHaveLength(24)
+    expect(retained).toHaveLength(26)
     await page.goto('/#/inventory')
     const grid = page.getByRole('listbox', { name: '所持装備', exact: true })
     await grid.getByRole('option', { name: ownedName }).filter({ hasText: ownedPower }).click()
@@ -752,3 +768,298 @@ for (const { withdrawn, ownedId, ownedName, ownedPower, peer, peerTrial } of [
     expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
   })
 }
+
+const prospector = 'prospector'
+const siphon = 'soul-siphon'
+const anima = 'anima-conduit'
+const selectedRoll = (enchantmentId: string, tier: EnchantmentTier) =>
+  ({ candidates: [enchantmentId], selected: { enchantmentId, tier } })
+
+const combinationInventory: Inventory = {
+  ...inventory,
+  weapons: [
+    {
+      instanceId: 'combo-axe-selected', weaponId: 'double-axe', powerLevel: 232,
+      enchantmentSlots: [selectedRoll(prospector, 3)], gilded: { enchantmentId: prospector, tier: 1 },
+    },
+    {
+      instanceId: 'combo-axe-gilded', weaponId: 'double-axe', powerLevel: 235,
+      enchantmentSlots: [selectedRoll(prospector, 2)], gilded: { enchantmentId: prospector, tier: 2 },
+    },
+    {
+      instanceId: 'combo-axe-three-slots', weaponId: 'double-axe', powerLevel: 238,
+      enchantmentSlots: [selectedRoll(prospector, 2), selectedRoll(prospector, 3), selectedRoll(prospector, 1)],
+      gilded: { enchantmentId: prospector, tier: 1 },
+    },
+  ],
+  rangedWeapons: [
+    {
+      instanceId: 'combo-crossbow-soul', weaponId: 'soul-crossbow', powerLevel: 248,
+      enchantmentSlots: [selectedRoll(siphon, 2), selectedRoll(anima, 3)],
+    },
+    {
+      instanceId: 'combo-crossbow-duplicate', weaponId: 'soul-crossbow', powerLevel: 249,
+      enchantmentSlots: [selectedRoll(siphon, 2), selectedRoll(anima, 3)],
+      gilded: { enchantmentId: siphon, tier: 1 },
+    },
+    {
+      instanceId: 'combo-bow-first', weaponId: 'bow', powerLevel: 236,
+      enchantmentSlots: [selectedRoll(prospector, 2)],
+    },
+    {
+      instanceId: 'combo-bow-second', weaponId: 'bow', powerLevel: 242,
+      enchantmentSlots: [selectedRoll(prospector, 1)],
+    },
+  ],
+  catalogItems: [
+    ...inventory.catalogItems,
+    {
+      instanceId: 'combo-pickaxe-duplicate', category: 'melee', catalogId: 'diamond-pickaxe', powerLevel: 240,
+      enchantmentSlots: [selectedRoll(prospector, 3)], gilded: { enchantmentId: prospector, tier: 2 },
+    },
+  ],
+}
+
+test('combination mode distinguishes Prospector seats, blocks fixed conflicts, and compares an observed trial', async ({ page }) => {
+  await seed(page, combinationInventory)
+  await page.goto('/#/inventory')
+  await expect(page.getByRole('listbox', { name: '所持装備', exact: true })).toBeVisible()
+  await page.goto('/#/purpose/card?item=combo-axe-selected&effect=emerald-drop-bonus')
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+  const first = view.card('combo-axe-selected')
+  const second = view.card('combo-axe-gilded')
+  const ownedPair = view.pairs.getByRole('listitem').filter({ hasText: 'combo-axe-selected' }).filter({ hasText: 'combo-axe-gilded' })
+  const trialPair = view.pairs.getByRole('listitem').filter({ hasText: 'combo-axe-selected' }).filter({ hasText: '入手候補' })
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await view.second.selectOption('combo-axe-gilded')
+  await expect(view.pairs).toHaveCount(0)
+  await view.combinations.check()
+  await expect(view.axis(2)).toHaveValue('')
+  await expect(view.axis(3)).toHaveCount(0)
+  await expect(first).toContainText('保存済みの選択Enchant Tier 3 · 300%')
+  await expect(first).toContainText('金色Enchant Tier 1 · 100%')
+  await expect(second).toContainText('保存済みの選択Enchant Tier 2 · 200%')
+  await expect(second).toContainText('金色Enchant Tier 2 · 200%')
+  await expect(first).not.toContainText('400%')
+  await expect(ownedPair).toContainText('効果または枠によって有利な装備が異なる')
+
+  await view.trial.selectOption('melee:double-axe')
+  await expect(fields.selected('採掘者')).toHaveValue('')
+  await expect(fields.gilded).toHaveValue('')
+  await expect(view.trialCard).toContainText('未評価')
+  await fields.selected('採掘者').selectOption('3')
+  await expect(trialPair).toContainText('比較保留')
+  await fields.gilded.selectOption(prospector)
+  await fields.gildedTier.selectOption('1')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 300%')
+  await expect(view.trialCard).toContainText('金色Enchant Tier 1 · 100%')
+  await expect(trialPair).toContainText('指定した効果は同等')
+  await fields.gildedTier.selectOption('2')
+  await expect(trialPair).toContainText('入手候補）が指定した効果で優越')
+
+  await fields.selected('採掘者', 2).selectOption('1')
+  await expect(trialPair).toContainText('比較保留')
+  await fields.selected('採掘者', 3).selectOption('2')
+  await expect(fields.selected('採掘者', 4)).toHaveCount(0)
+  await fields.gildedTier.selectOption('1')
+  await expect(view.trialCard.getByText(/^候補カードの選択Enchant Tier/)).toHaveCount(3)
+  await view.first.selectOption('combo-axe-three-slots')
+  const threeSlotPair = view.pairs.getByRole('listitem').filter({ hasText: 'combo-axe-three-slots' }).filter({ hasText: '入手候補' })
+  await expect(threeSlotPair).toContainText('指定した効果は同等')
+  await fields.selected('採掘者', 3).selectOption('')
+  await fields.selected('採掘者', 2).selectOption('')
+
+  await view.first.selectOption('card-hunter-selected')
+  await expect(view.card('card-hunter-selected')).toContainText('保存済みの選択Enchant Tier 2 · 200%')
+  await expect(view.pairs.getByRole('listitem').filter({ hasText: 'card-hunter-selected' }).filter({ hasText: '入手候補' }))
+    .toContainText('比較保留')
+
+  await view.first.selectOption('combo-pickaxe-duplicate')
+  const fixed = view.card('combo-pickaxe-duplicate')
+  await expect(fixed).toContainText('固有Enchant Tier 1 · 100%')
+  await expect(view.pairs.getByRole('listitem').filter({ hasText: 'combo-pickaxe-duplicate' }).filter({ hasText: '入手候補' }))
+    .toContainText('比較保留')
+  await view.second.selectOption('')
+  await view.trial.selectOption('melee:diamond-pickaxe')
+  await expect(view.trialCard).toContainText('固有Enchant Tier 1 · 100%')
+  await expect(fields.selected('採掘者').and(page.locator(':enabled'))).toHaveCount(0)
+  await expect(fields.gilded.locator('option[value="prospector"]:enabled')).toHaveCount(0)
+  await expect(view.pairs).toContainText('比較保留')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+
+  await page.reload()
+  await expect(view.combinations).not.toBeChecked()
+  await expect(view.first).toHaveValue('combo-axe-selected')
+  await expect(view.second).toHaveValue('')
+  await expect(view.trial).toHaveValue('')
+  await expect(view.pairs).toHaveCount(0)
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('ranged Soul Gathering, Siphon spawn and Anima healing remain three separately comparable axes', async ({ page }) => {
+  await seed(page, combinationInventory)
+  await page.goto('/#/inventory')
+  await expect(page.getByRole('listbox', { name: '所持装備', exact: true })).toBeVisible()
+  await page.goto('/#/purpose/card?item=combo-crossbow-soul&effect=flat-soul-gathering')
+  const view = comparison(page)
+  const fields = prospectiveEnchantFields(page)
+  const owned = view.card('combo-crossbow-soul')
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await view.combinations.check()
+  await view.axis(2).selectOption('ranged-soul-siphon-spawn')
+  await view.axis(3).selectOption('ranged-soul-pickup-healing')
+  await view.trial.selectOption('ranged:soul-crossbow')
+  await expect(owned).toContainText('固有効果 · 1 Soul Gathering')
+  await expect(owned).toContainText('保存済みの選択Enchant Tier 2 · 3体')
+  await expect(owned).toContainText('保存済みの選択Enchant Tier 3 · 8%')
+  await expect(view.trialCard).toContainText('固有効果 · 1 Soul Gathering')
+  await expect(view.trialCard).toContainText('未評価')
+  await expect(view.pairs).toContainText('比較保留')
+  await expect(view.trialCard).not.toContainText('指定した複数の効果で入手を検討する理由')
+
+  await view.minimum.fill('1')
+  await view.axisMinimum(2).fill('3')
+  await view.axisMinimum(3).fill('6')
+  await fields.selected('ソウルサイフォン').selectOption('1')
+  await fields.selected('流れ込む魂').selectOption('1')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 1 · 1体')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 1 · 4%')
+  await expect(view.trialCard.getByText('確認できた表示値は下限未満', { exact: true })).toHaveCount(2)
+  await expect(view.trialCard).not.toContainText('指定した複数の効果で入手を検討する理由')
+  await expect(owned).toContainText('指定した複数の効果で残す理由')
+  await expect(view.pairs).toContainText('combo-crossbow-soul）が指定した効果で優越')
+
+  await fields.selected('ソウルサイフォン').selectOption('2')
+  await fields.selected('流れ込む魂').selectOption('2')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 3体')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 2 · 6%')
+  await expect(view.trialCard.getByText('表示値の要件を充足', { exact: true })).toHaveCount(3)
+  await expect(view.trialCard).toContainText('指定した複数の効果で入手を検討する理由')
+  await expect(fields.gilded.locator('option[value="soul-siphon"]:enabled')).toHaveCount(0)
+  await expect(fields.gilded.locator('option[value="anima-conduit"]:enabled')).toHaveCount(0)
+
+  await fields.selected('ソウルサイフォン').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 5体')
+  await expect(view.pairs).toContainText('効果または枠によって有利な装備が異なる')
+  await fields.selected('流れ込む魂').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 8%')
+  await expect(view.pairs).toContainText('入手候補）が指定した効果で優越')
+
+  await view.second.selectOption('combo-crossbow-duplicate')
+  const duplicatePair = view.pairs.getByRole('listitem').filter({ hasText: 'combo-crossbow-duplicate' }).filter({ hasText: '入手候補' })
+  await expect(duplicatePair).toContainText('比較保留')
+  await view.second.selectOption('')
+
+  await view.trial.selectOption('ranged:soul-bow')
+  await expect(fields.selected('ソウルサイフォン')).toHaveValue('')
+  await expect(fields.selected('流れ込む魂')).toHaveValue('')
+  await fields.selected('ソウルサイフォン').selectOption('3')
+  await fields.selected('流れ込む魂').selectOption('3')
+  await expect(view.trialCard).toContainText('固有効果 · 1 Soul Gathering')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 5体')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 8%')
+  await expect(view.pairs).toContainText('比較保留')
+
+  await expect(view.axis(2).locator('option[value="soul-siphon-pickups"]')).toHaveCount(0)
+  await expect(view.axis(3).locator('option[value="soul-pickup-healing"]')).toHaveCount(0)
+  await view.trial.selectOption('melee:soul-knife')
+  await view.axis(2).selectOption('soul-siphon-pickups')
+  await view.axis(3).selectOption('soul-pickup-healing')
+  await expect(view.axis(2).locator('option[value="ranged-soul-siphon-spawn"]')).toHaveCount(0)
+  await expect(view.axis(3).locator('option[value="ranged-soul-pickup-healing"]')).toHaveCount(0)
+  await expect(view.axisMinimum(2)).toHaveValue('')
+  await expect(view.axisMinimum(3)).toHaveValue('')
+  await fields.selected('ソウルサイフォン').selectOption('3')
+  await fields.selected('流れ込む魂').selectOption('3')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 5個')
+  await expect(view.trialCard).toContainText('候補カードの選択Enchant Tier 3 · 6%')
+  await expect(view.trialCard).not.toContainText(/5体|8%/)
+  await expect(view.pairs).toContainText('比較保留')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('ranged combination ordering requires compatible observations and never ranks overlapping ranges', async ({ page }) => {
+  await seed(page, combinationInventory)
+  await page.goto('/#/inventory')
+  await expect(page.getByRole('listbox', { name: '所持装備', exact: true })).toBeVisible()
+  await page.goto('/#/purpose/card?item=combo-bow-first&effect=' + rangedCardDamage)
+  const view = comparison(page)
+  const damage = damageFields(page)
+  const enchant = prospectiveEnchantFields(page)
+  const firstInput = damage.owned('combo-bow-first', 236)
+  const secondInput = damage.owned('combo-bow-second', 242)
+  const ownedPair = view.pairs.getByRole('listitem').filter({ hasText: 'combo-bow-first' }).filter({ hasText: 'combo-bow-second' })
+  const trialPair = view.pairs.getByRole('listitem').filter({ hasText: 'combo-bow-first' }).filter({ hasText: '入手候補' })
+  const stored = await page.evaluate(() => ({ ...localStorage }))
+
+  await view.combinations.check()
+  await view.axis(2).selectOption('emerald-drop-bonus')
+  await view.second.selectOption('combo-bow-second')
+  await damage.format.selectOption('range')
+  await firstInput.fill('410〜680')
+  await expect(ownedPair).toContainText('比較保留')
+  await secondInput.fill('500〜790')
+  await expect(view.card('combo-bow-first')).toContainText('410〜680 ダメージ')
+  await expect(view.card('combo-bow-second')).toContainText('500〜790 ダメージ')
+  await expect(ownedPair).toContainText('比較保留')
+  await secondInput.fill('680〜790')
+  await expect(ownedPair).toContainText('比較保留')
+  await secondInput.fill('800〜850')
+  await expect(ownedPair).toContainText('効果または枠によって有利な装備が異なる')
+  await secondInput.fill('210〜390')
+  await expect(ownedPair).toContainText('combo-bow-first）が指定した効果で優越')
+
+  await view.trial.selectOption('ranged:crossbow')
+  await damage.trial.fill('100〜200')
+  await enchant.selected('採掘者').selectOption('2')
+  await expect(view.trialCard).toContainText('資料上の発射方式 · 単発')
+  await expect(view.card('combo-bow-first')).toContainText('資料上の発射方式 · チャージ')
+  await expect(trialPair).toContainText('比較保留')
+  await view.trial.selectOption('ranged:shortbow')
+  await expect(damage.trial).toHaveValue('')
+  await expect(enchant.selected('採掘者')).toHaveValue('')
+  await damage.trial.fill('410〜680')
+  await enchant.selected('採掘者').selectOption('2')
+  await expect(trialPair).toContainText('指定した効果は同等')
+
+  await damage.format.selectOption('single')
+  for (const input of [firstInput, secondInput, damage.trial]) await expect(input).toHaveValue('')
+  await expect(trialPair).toContainText('比較保留')
+  await firstInput.fill('410〜680')
+  await expect(view.card('combo-bow-first')).toContainText('対応範囲外')
+  await expect(trialPair).toContainText('比較保留')
+  await firstInput.fill('410')
+  await damage.trial.fill('400')
+  await expect(trialPair).toContainText('combo-bow-first）が指定した効果で優越')
+  expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(stored)
+})
+
+test('withdrawing a comparison grant leaves the original single-effect result and other combination grants usable', async ({ page }) => {
+  await seed(page, combinationInventory)
+  const manifest = JSON.parse(await readFile(new URL('../research/runtime/card-effect-purpose-support.json', import.meta.url), 'utf8'))
+  expect(manifest.comparison.effectIds).toContain('emerald-drop-bonus')
+  await page.route(/\/card-effect-purpose-support\.json(?:\?.*)?$/, (route) => route.fulfill({
+    contentType: 'application/javascript',
+    body: 'export default ' + JSON.stringify({
+      ...manifest,
+      comparison: {
+        ...manifest.comparison,
+        effectIds: (manifest.comparison.effectIds as string[]).filter((id) => id !== 'emerald-drop-bonus'),
+      },
+    }),
+  }))
+  await page.goto('/#/purpose/card?item=combo-axe-selected&effect=emerald-drop-bonus')
+  const view = comparison(page)
+  await expect(view.effect).toHaveValue('emerald-drop-bonus')
+  await expect(view.card('combo-axe-selected')).toContainText('保存済みの選択Enchant Tier 3 · 300%')
+  await expect(view.combinations).toHaveCount(0)
+  await expect(view.pairs).toHaveCount(0)
+  await view.effect.selectOption(rangedCardDamage)
+  await view.combinations.check()
+  await expect(view.axis(2).locator('option[value="emerald-drop-bonus"]')).toHaveCount(0)
+  await view.axis(2).selectOption('flat-soul-gathering')
+  await expect(view.axis(2)).toHaveValue('flat-soul-gathering')
+})

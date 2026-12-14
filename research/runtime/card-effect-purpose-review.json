@@ -5,7 +5,7 @@
   "gameVersion": "1.17.0.0",
   "reviewer": "Codex weapon_r3_review",
   "implementer": "Codex campaign implementer",
-  "reviewedAt": "2026-12-13T14:38:35Z",
+  "reviewedAt": "2026-12-14T00:25:33Z",
   "acceptedEffectIds": [
     "melee-card-damage",
     "ranged-card-damage",
@@ -31,13 +31,13 @@
     "positive-status-duration",
     "armor-artifact-cooldown",
     "enchant-artifact-cooldown",
-    "potion-resets-artifacts"
+    "potion-resets-artifacts",
+    "ranged-soul-siphon-spawn",
+    "ranged-soul-pickup-healing"
   ],
-  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive. Observed armor card HP supports the 71 obtainable version 1.17.0.0 armor IDs. The reviewer independently checked 1,850 observation cases and 17,886 previous card cases. Owned data is bound to an exact equipment ID, instance ID and positive integer visible Power, and prospective observations are one-off. The optional nonnegative minimum is inclusive. Version 1.17.0.0 melee/ranged displayed damage is scoped to player-transcribed integers and common category and display shape. Both endpoints of printed ranges are retained; the optional threshold tests the printed lower endpoint. Owned bindings require exact item identity and integer Power. An existing melee scalar is eligible only after explicit confirmation against the current card. Audit metadata describes the roster and ranged firing mode. Independent review included 3,706 new cases and 165,669 existing-grant equivalence cases.",
+  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive. Observed armor card HP supports the 71 obtainable version 1.17.0.0 armor IDs. The reviewer independently checked 1,850 observation cases and 17,886 previous card cases. Owned data is bound to an exact equipment ID, instance ID and positive integer visible Power, and prospective observations are one-off. The optional nonnegative minimum is inclusive. Version 1.17.0.0 melee/ranged displayed damage is scoped to player-transcribed integers and common category and display shape. Both endpoints of printed ranges are retained; the optional threshold tests the printed lower endpoint. Owned bindings require exact item identity and integer Power. An existing melee scalar is eligible only after explicit confirmation against the current card. Audit metadata describes the roster and ranged firing mode. Independent review included 3,706 new cases and 165,669 existing-grant equivalence cases. This extension accepts 17 published fixed Soul Gathering entries (including unchanged Eternal Knife), Prospector I for both exact fixed owners, and two nominal ranged Soul Enchantment terms. The dated publisher 1.16.2.0 ranged Anima change plus the current weapon-specific tier table takes precedence over undated conflicting tables. Ranged Soul Siphon is spawned Soul count per activation, 1/3/5, and ranged Anima is 4/6/8% of maximum health per collected visual Soul. The independent comparison grant covers 26 declared effects, same category and ranged firing mode, matching effect and seat profiles, and source-ordered values. Equal ranges retain equality while other overlap or touching endpoints remain unresolved. Prospector and Cool Down support separately grounded repeated seats. Invalid or exceptional seats cannot drive a comparison, and a separately confirmed fixed fact remains visible. Independent verification pinned 19 ownership rows, preserved 195,369 baseline cases, checked 162 fixed-property expansion cases, 4,878 ranged scope and endpoint cases, 75 pair-order cases, 16 stricter seat and independent fixed-fact cases, and 3 withdrawal overlays.",
   "held": [
     "Cool Down III has conflicting published 37% and 38% values.",
-    "Ranged Soul Siphon and Anima Conduit are held for terminal and value conflicts.",
-    "Fixed Prospector tier for Diamond Pickaxe and The Last Laugh lacks an eligible ownership bridge.",
     "Distinct damage-negation wording is kept outside the hit-negation scope.",
     "Mystery Armor random intrinsic effects and unobtainable armor are out of scope.",
     "Event frequency, composition, actual resource yield, and effective combat outcome are outside the card terminal.",
@@ -45,7 +45,10 @@
     "Corrupted Seeds has no comparable value from the same index.",
     "Published baseline cooldown does not establish effective cooldown, start, duration, Soul expenditure, usage rate, or a Native terminal.",
     "No Power-based Health fallback, inferred or final hero health, damage mitigation, or combined recovery calculation is granted.",
-    "No adaptation to a native strike, damage event, neutral projectile, combo total, attack cadence, projectile multiplier, or DPS is granted from card damage."
+    "No adaptation to a native strike, damage event, neutral projectile, combo total, attack cadence, projectile multiplier, or DPS is granted from card damage.",
+    "Ranged Soul Siphon spawning is separate from pickup count and resource units. Ranged Anima above is nominal, not effective healing or the resulting health.",
+    "Fixed Soul Gathering is the published card property, not a computed per-copy total or a component for Soul enchantment arithmetic.",
+    "Tower exception profiles, unknown seat or tier, mismatched comparison profiles, and differing ranged firing modes remain outside the comparison grant."
   ],
   "sources": [
     {
@@ -83,20 +86,59 @@
     {
       "path": "research/ranged-weapon-audit.json",
       "sha256": "c441e974cda0f12bbcf3b011e365c77a25f73d55211d28878ddd8bec745bf792"
+    },
+    {
+      "path": "research/sources/purpose-weapon-effect-observations.json",
+      "sha256": "2a227dae2a2d9548aeb58246f7932f233cae22c84174dfcaa67ccbcf5fc6254b"
+    },
+    {
+      "path": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json",
+      "sha256": "6b85070dc5863dff75a5759c4fb665305e3b89cc5607d5b956a919204fdd9148"
     }
   ],
   "reviewedArtifacts": [
     {
       "path": "src/domain/equipmentCardEffects.ts",
-      "sha256": "a57443cb670f689dac709f733fb16471cf5ba1af5e92f616b3ea86279723f6c6"
+      "sha256": "d6384ef737cd4eaef94936b905facbe35bf88ec787a618207b50bafeb7f67ec0"
     },
     {
       "path": "src/core/purpose/cardEffects.ts",
-      "sha256": "f5a7a9a4b76ce9eb43c186415d5ea0d5de23f418ce2c560337ca0f3c045be443"
+      "sha256": "0502713a5451a47087c76a5c3bfbf8064b664c005d2d49f5c2c88414995af204"
     },
     {
       "path": "docs/card-effect-purpose.md",
-      "sha256": "d6cd69ccfe02a374f023f5df6ab7093a2f06fa7d469a54a062e30de69857d55b"
+      "sha256": "a9a7c6cc82a0e4e394fbd2c86cceccf3b206be0a706c7f69e356bbac6a901da4"
     }
-  ]
+  ],
+  "comparison": {
+    "revision": "declared-card-effects-v1",
+    "effectIds": [
+      "melee-card-damage",
+      "ranged-card-damage",
+      "observed-armor-card-health",
+      "exploration-emeralds",
+      "emerald-drop-bonus",
+      "soul-gathering-bonus",
+      "flat-soul-gathering",
+      "soul-siphon-pickups",
+      "negate-hit-chance",
+      "armor-damage-reduction",
+      "protection-reduction",
+      "potion-barrier-seconds",
+      "life-steal-aura",
+      "potion-heals-allies",
+      "artifact-activation-healing",
+      "soul-pickup-healing",
+      "movement-speed-aura",
+      "roll-speed",
+      "roll-teleport",
+      "post-roll-speed",
+      "positive-status-duration",
+      "armor-artifact-cooldown",
+      "enchant-artifact-cooldown",
+      "potion-resets-artifacts",
+      "ranged-soul-siphon-spawn",
+      "ranged-soul-pickup-healing"
+    ]
+  }
 }
