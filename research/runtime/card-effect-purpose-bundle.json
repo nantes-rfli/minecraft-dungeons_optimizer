@@ -30,33 +30,41 @@
       "enchant-artifact-cooldown",
       "potion-resets-artifacts",
       "ranged-soul-siphon-spawn",
-      "ranged-soul-pickup-healing"
+      "ranged-soul-pickup-healing",
+      "leeching-max-health-fraction",
+      "guarding-strike-shield-seconds",
+      "refreshment-potion-seconds",
+      "weakening-enemy-attack",
+      "tempo-theft-stolen-speed",
+      "rushdown-speed-burst-seconds",
+      "infinity-arrow-save-chance",
+      "looting-consumable-drop-bonus"
     ],
     "artifacts": {
       "runtime": {
         "path": "src/core/purpose/cardEffects.ts",
-        "sha256": "0502713a5451a47087c76a5c3bfbf8064b664c005d2d49f5c2c88414995af204"
+        "sha256": "392d667da5824a8575913f9ad72bce2f6b8531edcf153eddd794b53034d329d2"
       },
       "support-manifest": {
         "path": "research/runtime/card-effect-purpose-support.json",
-        "sha256": "06adcc66cbdc02fb7f05b49f0bd863a1281b79c7706c76c1476769096d524af6"
+        "sha256": "89af2b02a65671663c82a8a889b2c8dc87efbe4dce90878d8f969b315ec55358"
       },
       "explanation": {
         "path": "docs/card-effect-purpose.md",
-        "sha256": "a9a7c6cc82a0e4e394fbd2c86cceccf3b206be0a706c7f69e356bbac6a901da4"
+        "sha256": "e367c21126af861f4c51ffffd076b10eef7a80c29bfad21ba9aadbe3f14fea92"
       },
       "coverage": {
         "path": "research/runtime/card-effect-purpose-coverage.json",
-        "sha256": "4fb5f518a838da19621746a22c503125d7486d915134555cb518858126c9c49c"
+        "sha256": "6a088ec05c0bc600d43b878fb8aa47b1af9ba1742767f241d2ac7bd1e03d3a9b"
       },
       "regression": {
         "path": "e2e/card-effect-purpose.spec.ts",
-        "sha256": "0af99f2c529b4eea425a012025f42924f3ffc593a25c45ec4a797c119a790d61"
+        "sha256": "91cc2ac8a6a10debf28137e7a7e8809c2ea7d403632b41658e9a53e07a018994"
       }
     },
     "independentReview": {
       "path": "research/runtime/card-effect-purpose-review.json",
-      "sha256": "3d69a9abc4c755b088c12ae3599c4f5960d8b156c118aac1f76cbc1ca4363f46"
+      "sha256": "163236e921e3d4428b701ae7d1a2f921d3a2472df01ca7cb72aebe4f532d27d8"
     },
     "rollback": {
       "strategy": "revert-commit",
@@ -66,32 +74,32 @@
       "harness": "playwright-chromium",
       "author": "Codex weapon_product_regression",
       "runner": "Codex weapon_product_regression",
-      "passedAt": "2026-12-14T00:28:04Z",
-      "testsPassed": 22,
+      "passedAt": "2026-12-14T10:34:12Z",
+      "testsPassed": 26,
       "testedArtifacts": [
         {
           "path": "src/core/purpose/cardEffects.ts",
-          "sha256": "0502713a5451a47087c76a5c3bfbf8064b664c005d2d49f5c2c88414995af204"
+          "sha256": "392d667da5824a8575913f9ad72bce2f6b8531edcf153eddd794b53034d329d2"
         },
         {
           "path": "research/runtime/card-effect-purpose-support.json",
-          "sha256": "06adcc66cbdc02fb7f05b49f0bd863a1281b79c7706c76c1476769096d524af6"
+          "sha256": "89af2b02a65671663c82a8a889b2c8dc87efbe4dce90878d8f969b315ec55358"
         },
         {
           "path": "docs/card-effect-purpose.md",
-          "sha256": "a9a7c6cc82a0e4e394fbd2c86cceccf3b206be0a706c7f69e356bbac6a901da4"
+          "sha256": "e367c21126af861f4c51ffffd076b10eef7a80c29bfad21ba9aadbe3f14fea92"
         },
         {
           "path": "research/runtime/card-effect-purpose-coverage.json",
-          "sha256": "4fb5f518a838da19621746a22c503125d7486d915134555cb518858126c9c49c"
+          "sha256": "6a088ec05c0bc600d43b878fb8aa47b1af9ba1742767f241d2ac7bd1e03d3a9b"
         },
         {
           "path": "e2e/card-effect-purpose.spec.ts",
-          "sha256": "0af99f2c529b4eea425a012025f42924f3ffc593a25c45ec4a797c119a790d61"
+          "sha256": "91cc2ac8a6a10debf28137e7a7e8809c2ea7d403632b41658e9a53e07a018994"
         },
         {
           "path": "src/domain/equipmentCardEffects.ts",
-          "sha256": "d6384ef737cd4eaef94936b905facbe35bf88ec787a618207b50bafeb7f67ec0"
+          "sha256": "96993bd7987cdb77ce77346b43265cab3395c7b7033702ee4aadd86cd15c1de2"
         },
         {
           "path": "src/core/purpose/cardEffectSupport.ts",
@@ -99,7 +107,7 @@
         },
         {
           "path": "src/screens/CardEffectPurposePage.tsx",
-          "sha256": "20e468f3a527f20c00c6af47142aa859a23bf9ff13c6ca85af2b7548204236c6"
+          "sha256": "e070713a9dd1bfc27ce3b7ec9b44cfb15c6892b69d84b88a0223b97295bea6d0"
         },
         {
           "path": "src/app/routes.ts",
@@ -167,7 +175,15 @@
         "enchant-artifact-cooldown",
         "potion-resets-artifacts",
         "ranged-soul-siphon-spawn",
-        "ranged-soul-pickup-healing"
+        "ranged-soul-pickup-healing",
+        "leeching-max-health-fraction",
+        "guarding-strike-shield-seconds",
+        "refreshment-potion-seconds",
+        "weakening-enemy-attack",
+        "tempo-theft-stolen-speed",
+        "rushdown-speed-burst-seconds",
+        "infinity-arrow-save-chance",
+        "looting-consumable-drop-bonus"
       ]
     }
   }

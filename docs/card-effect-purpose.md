@@ -23,6 +23,23 @@
 
 通常装備で重複できるProspectorやCool Downは枠ごとに表示する。同じ固有Enchantを持つ通常の装備での追加枠と、Anima ConduitやSoul Siphonの同名重複は比較の対象外。タワーで固有化した例外など、通常ルールで解釈できない構成は比較保留にする。固定Soul Gatheringは公開された装備ごとのカード値で、Eternal Knifeの+2のような固有Enchantの寄与を含む場合がある。転記していない個体のカード合計やSoulゲージ増加量は求めない。 [武器の効果・版の根拠](../research/sources/purpose-weapon-effect-observations.json)
 
+## 武器での防御・回復・移動と資源
+
+所持個体を選んだあとでも、対応する用途へ切り替えて同じ個体を使える。近接の撃破回復と防護、遠距離の矢節約と移動は、よく一緒に確認する効果から比較を始められる。固有効果は装備名から、通常枠と金色は確認したTierから求める。
+
+| 確認する効果 | 対象と値 | 固有効果 |
+| --- | --- | --- |
+| Leeching | 近接。適格な撃破時、敵最大HPに対する回復率5・7・9% | Heartstealer、The Beginning and The EndはI |
+| Guarding Strike | 近接。適格な撃破後に軽減率50%の盾を付ける公表秒数2・3・4 | 選択済み・金色の各Tier |
+| Refreshment | 近接・遠距離。適格な武器撃破でのポーション短縮1・2・3秒 | 選択済み・金色の各Tier |
+| Weakening | 近接・遠距離。対象に付与した敵の攻撃への補正20・30・40% | Nameless BladeはI |
+| Tempo Theft | 遠距離。命中時に敵から奪う移動速度の割合17・33・50% | Nocturnal Bow、Shivering BowはI |
+| Rushdown | 近接。撃破後の移動加速の固定1秒。表示上の移動速度ボーナス100% | Tempest Knife、Chill Gale Knife、Resolute Tempest KnifeのI |
+| Infinity | 遠距離。適格な射撃で通常矢を節約する公表確率16・32・48% | Hunter's PromiseはI |
+| Looting | 近接・遠距離。敵の消耗品ドロップ確率への相対補正+100・200・300% | Fortune SpearはI |
+
+各行のI・II・IIIは名目上の個別の値。複数のLeechingやLootingは、確認した枠を個別に扱う。Infinityの一射に関する値と、既存の矢束拾得や矢の在庫は別の指標。撃破や命中の回数、実際に受けるダメージ、複合軽減、回復到達量、ポーションの再使用時刻、実際の移動速度、消耗品や矢の残量は未評価。 [武器のTier・対象・固有所有の根拠](../research/sources/purpose-weapon-utility-observations.json)
+
 ## 武器カードの表示ダメージ
 
 1.17.0.0の近接82種・遠距離71種について、同じカテゴリ・同じ表示形式を選び、カードのダメージ欄の整数を所持個体と入手候補で照合する。単一表示は1値、範囲表示は両端を保持する。例えば100〜250は、表示下端100を任意の共通下限に照合する。範囲は攻撃がこの内側に収まるという意味を持たず、チャージの発射モードを代入しない。所持個体では装備ID、個体ID、現在の整数Powerに紐付ける。
@@ -51,6 +68,6 @@ Artifact名を選ぶと、1.17.0.0の公表資料にある基準秒数を、所�
 | --- | --- |
 | Cool Down IIIの効果 | 1.17.0.0のTier IIIについて、同一表示の37%と38%を区別できる現行カード画像かTierテーブル。実効時間に使う場合は、同じArtifactで素の再使用時刻とTier III単独の再使用時刻も記録する。 [監査](../research/armor-enchantment-audit.json) · [公表Tier](https://minecraft.wiki/w/Dungeons:Cool_Down) |
 | Harvester・Lightning Rodの基準時間 | 1.17.0.0で短縮なし、Soul残量を満たした条件で、カードの基準秒数と起動・効果発生・再使用可能の画面フレームを区別する。資料間の4/8秒と2/4秒をどの終端の差か特定する。 [Artifact監査](../research/artifact-audit.json) |
-| Corrupted Seedsの基準時間 | 同版で補正のない現在カードの基準値、または同じ定義で独立に照合できる出典を1件。20秒の公開記載はある。実効時間には起動から再使用可能までの観測が別途必要。 [Corrupted Seeds](https://minecraft.wiki/w/Dungeons:Corrupted_Seeds) |
+| Corrupted Seedsの基準時間 | 同版で補正のない現在カードの基準値、または同じ定義で独立に照合できる出典を1件。公開資料の同じ項目にカード欄20秒と使用欄10秒が併記される。実効時間には起動から再使用可能までの観測が別途必要。 [Corrupted Seeds](https://minecraft.wiki/w/Dungeons:Corrupted_Seeds) |
 | 資源獲得量と複数効果の合成 | 同一装備個体・難度・対象で、基準・各枠単独・組み合わせの順に、発動対象イベント、回収の直前直後、実際のメーターまたはドロップを対にした観測。Prospectorの撃破とLucky Explorerの探索は個別イベントとして残す。Soulは生成・回収・メーター加算を区別する。 |
 | カード表示を実効ダメージ・DPSにつなぐ | 同一個体、現在カードの表示、実行した攻撃モード、対象と補正条件、命中前後の値、完全な一周期の観測。単発表示やモード不明の既存記録は、分母となる周期の根拠に使用しない。 |
