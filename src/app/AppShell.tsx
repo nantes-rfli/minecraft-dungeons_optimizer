@@ -3,6 +3,7 @@
 import { useRef, useState, type ReactNode } from 'react'
 import { ArrowBudgetInventoryPage } from '../screens/ArrowBudgetInventoryPage'
 import { CardEffectPurposePage } from '../screens/CardEffectPurposePage'
+import { InventoryPurposePage } from '../screens/InventoryPurposePage'
 import { PurposeEvaluationPage } from '../screens/PurposeEvaluationPage'
 import { hrefFor, routeTitle, type AppRoute } from './routes'
 
@@ -34,7 +35,7 @@ export function AppShell({ route, children }: { route: AppRoute; children: React
     if (menuOpen) return closeMenu(true)
     setMenuOpen(true)
   }
-  const isCurrent = (item: AppRoute) => item === '/data' ? route.startsWith('/data') : item === '/model' ? route.startsWith('/model') : route === item
+  const isCurrent = (item: AppRoute) => item === '/data' ? route.startsWith('/data') : item === '/model' ? route.startsWith('/model') : route === item || (item === '/purpose' && route === '/purpose/inventory')
   return <div className="app-shell" onKeyDown={(event) => { if (event.key === 'Escape' && menuOpen) closeMenu(true) }}>
     <a className="skip-link" href={hrefFor(route)} onClick={(event) => { event.preventDefault(); document.querySelector<HTMLElement>('#main-content')?.focus() }}>本文へ移動</a>
     <header className="mobile-topbar">
@@ -53,6 +54,7 @@ export function AppShell({ route, children }: { route: AppRoute; children: React
       <header className="topbar"><p>{routeTitle(route)}</p><span>Minecraft Dungeons · 1.17.0.0</span></header>
       {children}
       {route === '/purpose' && <PurposeEvaluationPage />}
+      {route === '/purpose/inventory' && <InventoryPurposePage />}
       {route === '/purpose/card' && <CardEffectPurposePage />}
       {route === '/purpose/armor' && <ArrowBudgetInventoryPage />}
     </div>

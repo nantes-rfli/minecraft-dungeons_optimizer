@@ -7,6 +7,7 @@ import {
   type ArrowBudgetEvaluation,
 } from '../core/purpose/arrowBudget'
 import { HAS_PUBLISHED_ARTIFACT_COOLDOWN } from '../core/purpose/cardEffectSupport'
+import { INVENTORY_PURPOSE_EFFECTS } from '../core/purpose/inventoryPurposeSupport'
 import { getEquipmentCatalogEntry } from '../data/equipmentCatalog'
 
 const number = new Intl.NumberFormat('ja-JP')
@@ -57,6 +58,7 @@ export function PurposeEvaluationPage() {
     <header className="page-intro">
       <h1>用途別評価</h1>
       <p>必要な矢数や名目時間を指定して、装備が用途の条件を満たすか確認します。入力はこの画面での試算に使います。</p>
+      {INVENTORY_PURPOSE_EFFECTS.length > 0 && <p><a href="#/purpose/inventory">所持装備を用途別に自動評価</a></p>}
       <p><a href="#/purpose/card">装備カードの用途比較</a></p>
       <a href="#/purpose/armor">所持防具と入手候補を射数の範囲で比較</a>
     </header>

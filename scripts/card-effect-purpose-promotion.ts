@@ -19,7 +19,7 @@ const domainPath = 'src/domain/equipmentCardEffects.ts'
 const supportAdapterPath = 'src/core/purpose/cardEffectSupport.ts'
 const adoptionPath = 'research/runtime/card-effect-purpose-review.json'
 const productPaths = [
-  ...Object.values(paths), domainPath, supportAdapterPath, 'src/screens/CardEffectPurposePage.tsx',
+  ...Object.values(paths), domainPath, supportAdapterPath, 'src/screens/CardEffectPurposePage.tsx', 'src/screens/cardPurposePresentation.ts',
   'src/app/routes.ts', 'src/app/AppShell.tsx', 'src/screens/PurposeEvaluationPage.tsx',
   'src/screens/purposeEvaluation.module.css', 'src/components/InventoryGameGrid.tsx', 'src/inventory/gridPresentation.ts',
   'src/inventory/storage.ts', 'src/data/equipmentCatalog.ts', 'src/data/enchantmentCatalog.ts',
