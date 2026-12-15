@@ -5,7 +5,7 @@
   "gameVersion": "1.17.0.0",
   "reviewer": "Codex weapon_r3_review",
   "implementer": "Codex campaign implementer",
-  "reviewedAt": "2026-12-14T10:29:58Z",
+  "reviewedAt": "2026-12-14T10:52:47Z",
   "acceptedEffectIds": [
     "melee-card-damage",
     "ranged-card-damage",
@@ -41,9 +41,13 @@
     "tempo-theft-stolen-speed",
     "rushdown-speed-burst-seconds",
     "infinity-arrow-save-chance",
-    "looting-consumable-drop-bonus"
+    "looting-consumable-drop-bonus",
+    "sharpness-melee-damage-bonus",
+    "power-arrow-damage-bonus",
+    "critical-hit-trigger-chance",
+    "unchanting-eligible-damage-bonus"
   ],
-  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive. Observed armor card HP supports the 71 obtainable version 1.17.0.0 armor IDs. The reviewer independently checked 1,850 observation cases and 17,886 previous card cases. Owned data is bound to an exact equipment ID, instance ID and positive integer visible Power, and prospective observations are one-off. The optional nonnegative minimum is inclusive. Version 1.17.0.0 melee/ranged displayed damage is scoped to player-transcribed integers and common category and display shape. Both endpoints of printed ranges are retained; the optional threshold tests the printed lower endpoint. Owned bindings require exact item identity and integer Power. An existing melee scalar is eligible only after explicit confirmation against the current card. Audit metadata describes the roster and ranged firing mode. Independent review included 3,706 new cases and 165,669 existing-grant equivalence cases. This extension accepts 17 published fixed Soul Gathering entries (including unchanged Eternal Knife), Prospector I for both exact fixed owners, and two nominal ranged Soul Enchantment terms. The dated publisher 1.16.2.0 ranged Anima change plus the current weapon-specific tier table takes precedence over undated conflicting tables. Ranged Soul Siphon is spawned Soul count per activation, 1/3/5, and ranged Anima is 4/6/8% of maximum health per collected visual Soul. The independent comparison grant covers 26 declared effects, same category and ranged firing mode, matching effect and seat profiles, and source-ordered values. Equal ranges retain equality while other overlap or touching endpoints remain unresolved. Prospector and Cool Down support separately grounded repeated seats. Invalid or exceptional seats cannot drive a comparison, and a separately confirmed fixed fact remains visible. Independent verification pinned 19 ownership rows, preserved 195,369 baseline cases, checked 162 fixed-property expansion cases, 4,878 ranged scope and endpoint cases, 75 pair-order cases, 16 stricter seat and independent fixed-fact cases, and 3 withdrawal overlays. The weapon utility extension accepts eight source-scoped card effects for recovery, defense, movement, ordinary-arrow saving and consumable drops, with ten fixed-owner rows. Rushdown is limited to the three fixed Tier I entries. The current shared tier table and published 1.10.2.0 category expansion establish the ranged Weakening and Looting card terms. Hunter\u2019s Promise fixed Infinity I is grounded in its actual weapon property and tier evidence despite the generic enchantment index omission. Updated same-lane comparison uses separately observed Leeching and Looting seats, without an interaction formula. Independent review found 444,444 baseline equivalence cases, 39,024 new scope and endpoint cases, ten ownership locators, 12 direct Rushdown cases, 94 pair/seat cases, and three withdrawal overlays.",
+  "reviewedScope": "Comparison of one declared card property for the same metric, with explicit saved or prospective tier; includes 32 category-tier checks and 95 fixed effect rows on 64 equipment identities. The published Artifact baseline cooldown grant uses version 1.17.0.0. Independently matched 44 indexed seconds and Soul requirements, checked 41 currently obtainable artifacts and 1 eligible legacy artifact, and preserved 2,658 old fixed and tier cases. The optional common upper bound is inclusive. Observed armor card HP supports the 71 obtainable version 1.17.0.0 armor IDs. The reviewer independently checked 1,850 observation cases and 17,886 previous card cases. Owned data is bound to an exact equipment ID, instance ID and positive integer visible Power, and prospective observations are one-off. The optional nonnegative minimum is inclusive. Version 1.17.0.0 melee/ranged displayed damage is scoped to player-transcribed integers and common category and display shape. Both endpoints of printed ranges are retained; the optional threshold tests the printed lower endpoint. Owned bindings require exact item identity and integer Power. An existing melee scalar is eligible only after explicit confirmation against the current card. Audit metadata describes the roster and ranged firing mode. Independent review included 3,706 new cases and 165,669 existing-grant equivalence cases. This extension accepts 17 published fixed Soul Gathering entries (including unchanged Eternal Knife), Prospector I for both exact fixed owners, and two nominal ranged Soul Enchantment terms. The dated publisher 1.16.2.0 ranged Anima change plus the current weapon-specific tier table takes precedence over undated conflicting tables. Ranged Soul Siphon is spawned Soul count per activation, 1/3/5, and ranged Anima is 4/6/8% of maximum health per collected visual Soul. The independent comparison grant covers 26 declared effects, same category and ranged firing mode, matching effect and seat profiles, and source-ordered values. Equal ranges retain equality while other overlap or touching endpoints remain unresolved. Prospector and Cool Down support separately grounded repeated seats. Invalid or exceptional seats cannot drive a comparison, and a separately confirmed fixed fact remains visible. Independent verification pinned 19 ownership rows, preserved 195,369 baseline cases, checked 162 fixed-property expansion cases, 4,878 ranged scope and endpoint cases, 75 pair-order cases, 16 stricter seat and independent fixed-fact cases, and 3 withdrawal overlays. The weapon utility extension accepts eight source-scoped card effects for recovery, defense, movement, ordinary-arrow saving and consumable drops, with ten fixed-owner rows. Rushdown is limited to the three fixed Tier I entries. The current shared tier table and published 1.10.2.0 category expansion establish the ranged Weakening and Looting card terms. Hunter\u2019s Promise fixed Infinity I is grounded in its actual weapon property and tier evidence despite the generic enchantment index omission. Updated same-lane comparison uses separately observed Leeching and Looting seats, without an interaction formula. Independent review found 444,444 baseline equivalence cases, 39,024 new scope and endpoint cases, ten ownership locators, 12 direct Rushdown cases, 94 pair/seat cases, and three withdrawal overlays. The single-seat extension independently accepts 14 effect-specific bridges between exact fixed, selected and gilded tiers. Both cards require exactly one valid tiered Enchantment fact with the same effect endpoint. Comparison rules for unmatched multiple seats, invalid seats, different firing modes and missing evidence remain fail-closed. This extension also accepts the nominal Sharpness, Power, Critical Hit and Unchanting terms and ten fixed weapon owners. The printed damage result is independent of every Enchantment term. Exact artifact review independently preserved 662,844 older cases, exercised 19,512 new attack cases, verified ten fixed owners, checked 2,814 same-effect single-seat comparisons and 196 value and provenance cases, 41 negative/boundary cases and six independent withdrawal/invalid grant patterns.",
   "held": [
     "Cool Down III has conflicting published 37% and 38% values.",
     "Distinct damage-negation wording is kept outside the hit-negation scope.",
@@ -57,7 +61,8 @@
     "Ranged Soul Siphon spawning is separate from pickup count and resource units. Ranged Anima above is nominal, not effective healing or the resulting health.",
     "Fixed Soul Gathering is the published card property, not a computed per-copy total or a component for Soul enchantment arithmetic.",
     "Tower exception profiles, unknown seat or tier, mismatched comparison profiles, and differing ranged firing modes remain outside the comparison grant.",
-    "Poison seed cooldown sources contain both 20 seconds and 10 seconds. Weapon terms here do not establish event frequency, hit/kill attribution across all damage sources, damage reduction composition, effective healing, movement distance, potion reuse, or the resulting ammunition or consumable inventory."
+    "Poison seed cooldown sources contain both 20 seconds and 10 seconds. Weapon terms here do not establish event frequency, hit/kill attribution across all damage sources, damage reduction composition, effective healing, movement distance, potion reuse, or the resulting ammunition or consumable inventory.",
+    "Supercharge fixed Guardian Bow labels and the applicable effect-tier in the chosen firing mode require additional evidence. No card damage is multiplied by the newly accepted nominal attack modifiers."
   ],
   "sources": [
     {
@@ -106,21 +111,21 @@
     },
     {
       "path": "research/sources/purpose-weapon-utility-observations.json",
-      "sha256": "b501806b696026f28d5f29a37b9742dcd43282516330b3c2ee8a9908901c30d2"
+      "sha256": "d1eda10e46b1af6ebed18796f86c3d31ce00c9a162af7da03cb2471876d6d2b7"
     }
   ],
   "reviewedArtifacts": [
     {
       "path": "src/domain/equipmentCardEffects.ts",
-      "sha256": "96993bd7987cdb77ce77346b43265cab3395c7b7033702ee4aadd86cd15c1de2"
+      "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
     },
     {
       "path": "src/core/purpose/cardEffects.ts",
-      "sha256": "392d667da5824a8575913f9ad72bce2f6b8531edcf153eddd794b53034d329d2"
+      "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
     },
     {
       "path": "docs/card-effect-purpose.md",
-      "sha256": "e367c21126af861f4c51ffffd076b10eef7a80c29bfad21ba9aadbe3f14fea92"
+      "sha256": "d0388c98618c9f3663a68785053c9b61b9869ea9e4b438e3081e2376955367f9"
     }
   ],
   "comparison": {
@@ -159,7 +164,30 @@
       "tempo-theft-stolen-speed",
       "rushdown-speed-burst-seconds",
       "infinity-arrow-save-chance",
-      "looting-consumable-drop-bonus"
+      "looting-consumable-drop-bonus",
+      "sharpness-melee-damage-bonus",
+      "power-arrow-damage-bonus",
+      "critical-hit-trigger-chance",
+      "unchanting-eligible-damage-bonus"
+    ]
+  },
+  "singleSeatComparison": {
+    "revision": "same-enchantment-tier-v1",
+    "effectIds": [
+      "exploration-emeralds",
+      "emerald-drop-bonus",
+      "soul-siphon-pickups",
+      "potion-barrier-seconds",
+      "post-roll-speed",
+      "leeching-max-health-fraction",
+      "weakening-enemy-attack",
+      "tempo-theft-stolen-speed",
+      "infinity-arrow-save-chance",
+      "looting-consumable-drop-bonus",
+      "sharpness-melee-damage-bonus",
+      "power-arrow-damage-bonus",
+      "critical-hit-trigger-chance",
+      "unchanting-eligible-damage-bonus"
     ]
   }
 }

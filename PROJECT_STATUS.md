@@ -52,7 +52,7 @@ Formal breadthだけを独立目的にせず、既存DomainのApplication利用�
 | Formal Relation | 147 source domains / 228 records | serialized relationを追跡できる範囲。relation存在だけではruntime effectを証明しない |
 | Ranged runtime | Bow / Shortbow / Purple Storm / Longbow / Power Bow / Elite Power Bow / Phantom Bow / Heavy Crossbow / Rapid Crossbow / Crossbow / Azure Seeker: Limited observed-input / Enchant Power / Critical Hit / Unchanting: Limited | 利用者観測に依存し、Power fallbackなし。特殊projectile・固有効果・未検証interactionはResearch-only |
 | Runtime promotion | 45 candidate / 43 eligible / 43 promoted | Domain/Evidenceからruntimeへ進める対象はgateを通過したものだけ |
-| 用途別評価 | 266装備 / 10用途 / カード比較 17種のEnchant / 組み合わせ比較 34効果 | 近接 82 / 遠距離 71 / 防具 71 / Artifact 42。固定効果の対象 133装備、カード追加HPで評価できる 71防具、カード表示ダメージで評価できる 153武器を重複排除。 |
+| 用途別評価 | 266装備 / 10用途 / カード比較 21種のEnchant / 組み合わせ比較 38効果 / 固有・選択・金色の1枠比較 14効果 | 近接 82 / 遠距離 71 / 防具 71 / Artifact 42。固定効果の対象 143装備、カード追加HPで評価できる 71防具、カード表示ダメージで評価できる 153武器を重複排除。 |
 | Native Evidence | 43採用 / 44候補 / 用途に接続 11 claim（14件のgrant） | 1件のNative claimを複数の用途条件で再利用する場合は、接続claimを重複排除します。 |
 
 ## Current Blockers

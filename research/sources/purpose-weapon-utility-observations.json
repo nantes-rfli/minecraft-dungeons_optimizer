@@ -138,6 +138,76 @@
         "https://minecraft.wiki/w/Dungeons:1.10.2.0",
         "https://www.windowscentral.com/minecraft-dungeons-echoing-void-dlc-changelog"
       ]
+    },
+    "sharpness-melee-damage-bonus": {
+      "enchantment": "sharpness",
+      "categories": [
+        "melee"
+      ],
+      "tiers": [
+        10,
+        21,
+        33
+      ],
+      "term": "Published eligible direct melee damage bonus. Does not establish the value applied to an observed damage card.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Sharpness",
+        "https://www.dungeons.tools/enchantments/sharpness"
+      ]
+    },
+    "power-arrow-damage-bonus": {
+      "enchantment": "power",
+      "categories": [
+        "ranged"
+      ],
+      "tiers": [
+        10,
+        21,
+        33
+      ],
+      "term": "Published ranged arrow damage bonus. Only one copy is used for a compared card. Does not determine charged or actual damage. The generic ownership index omits Phantom Bow. The audited weapon property and its individual Tier I page support the exact owner.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Power",
+        "https://www.dungeons.tools/enchantments/power"
+      ]
+    },
+    "critical-hit-trigger-chance": {
+      "enchantment": "critical-hit",
+      "categories": [
+        "melee",
+        "ranged"
+      ],
+      "tiers": [
+        10,
+        15,
+        20
+      ],
+      "term": "Published chance for Critical Hit on an eligible weapon hit. The described critical hit triples damage. This does not estimate frequency over complete attack cycles, average damage or Enigma Resonator.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Critical_Hit",
+        "https://www.dungeons.tools/enchantments/critical-hit",
+        "https://minecraft.wiki/w/Dungeons:1.10.2.0",
+        "https://www.windowscentral.com/minecraft-dungeons-echoing-void-dlc-changelog"
+      ]
+    },
+    "unchanting-eligible-damage-bonus": {
+      "enchantment": "unchanting",
+      "categories": [
+        "melee",
+        "ranged"
+      ],
+      "tiers": [
+        50,
+        75,
+        100
+      ],
+      "term": "Published eligible weapon damage bonus against an enchanted enemy. Does not cover all attack types or an unenchanted target.",
+      "sources": [
+        "https://minecraft.wiki/w/Dungeons:Unchanting",
+        "https://www.dungeons.tools/enchantments/unchanting",
+        "https://minecraft.wiki/w/Dungeons:1.10.2.0",
+        "https://www.windowscentral.com/minecraft-dungeons-echoing-void-dlc-changelog"
+      ]
     }
   },
   "fixed": [
@@ -220,10 +290,95 @@
       "tier": 1,
       "source": "https://minecraft.wiki/w/Dungeons:Looting",
       "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1248"
+    },
+    {
+      "effectId": "sharpness-melee-damage-bonus",
+      "category": "melee",
+      "id": "broadsword",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Sharpness",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1128"
+    },
+    {
+      "effectId": "sharpness-melee-damage-bonus",
+      "category": "melee",
+      "id": "diamond-sword",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Sharpness",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1200"
+    },
+    {
+      "effectId": "sharpness-melee-damage-bonus",
+      "category": "melee",
+      "id": "frost-slayer",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Sharpness",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1266"
+    },
+    {
+      "effectId": "power-arrow-damage-bonus",
+      "category": "ranged",
+      "id": "elite-power-bow",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Elite_Power_Bow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1897"
+    },
+    {
+      "effectId": "power-arrow-damage-bonus",
+      "category": "ranged",
+      "id": "master-s-bow",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Master%27s_Bow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1996"
+    },
+    {
+      "effectId": "power-arrow-damage-bonus",
+      "category": "ranged",
+      "id": "phantom-bow",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Phantom_Bow",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2020"
+    },
+    {
+      "effectId": "critical-hit-trigger-chance",
+      "category": "melee",
+      "id": "hawkbrand",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Hawkbrand",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1314"
+    },
+    {
+      "effectId": "critical-hit-trigger-chance",
+      "category": "melee",
+      "id": "masters-katana",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Master%27s_Katana",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1348"
+    },
+    {
+      "effectId": "critical-hit-trigger-chance",
+      "category": "melee",
+      "id": "sinister-sword",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Sinister_Sword",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/1419"
+    },
+    {
+      "effectId": "unchanting-eligible-damage-bonus",
+      "category": "ranged",
+      "id": "spellbound-crossbows",
+      "tier": 1,
+      "source": "https://minecraft.wiki/w/Dungeons:Unchanting",
+      "ownership": "research/source-harvest/snapshots/dungeons-tools-2026-09-06.json#/claims/2122"
     }
   ],
   "repeatable": [
     "leeching",
-    "looting"
-  ]
+    "looting",
+    "sharpness"
+  ],
+  "singleSeatEvidence": {
+    "source": "https://minecraft.wiki/w/Dungeons:Enchantments",
+    "scope": "When both candidates have exactly one confirmed copy of the same adopted enchantment effect, compare the nominal per-tier value regardless of whether the one copy occupies a fixed, selected, or gilded seat. The effect records and fixed ownership evidence establish tier and endpoint. The grant covers no multiple-seat arithmetic or effective combat outcome."
+  }
 }

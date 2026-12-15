@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { readRouteEffect, readRouteItem } from '../app/routes'
-import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS } from '../core/purpose/cardEffectSupport'
+import { CARD_COMPARISON_EFFECTS, CARD_EFFECT_GRANTS, CARD_SINGLE_SEAT_EFFECTS } from '../core/purpose/cardEffectSupport'
 import { cardEnchantForEquipment, compareCardEffectPair, evaluateCardEffect, type CardEffectCandidate, type CardEffectRequest } from '../core/purpose/cardEffects'
 import type { EnchantmentTier } from '../core/types'
 import { EQUIPMENT_CATALOG, type EquipmentCatalogEntry } from '../data/equipmentCatalog'
@@ -15,7 +15,7 @@ const equipment = EQUIPMENT_CATALOG.filter(({ category, id }) => cardEquipmentIs
 const equipmentKey = ({ category, id }: EquipmentCatalogEntry) => `${category}:${id}`
 const purposeLabels: Record<CardEffectPurpose, string> = {
   emeralds: 'エメラルド獲得', souls: 'Soul獲得', defense: '防御',
-  healing: '回復', arrows: '通常矢の予算', consumables: '消耗品の獲得', movement: '移動・探索', 'artifact-use': 'Artifact利用', 'artifact-timing': 'Artifactの名目時間', 'weapon-damage': '武器カードの表示ダメージ',
+  healing: '回復', arrows: '通常矢の予算', consumables: '消耗品の獲得', movement: '移動・探索', 'artifact-use': 'Artifact利用', 'artifact-timing': 'Artifactの名目時間', 'weapon-damage': '武器の表示ダメージ・攻撃Enchant',
 }
 const enchantLabel = (id: string, fallback: string) => resolveEnchantment(id)?.name.ja ?? fallback
 const effectLabels: Record<CardEffectId, string> = {
@@ -54,6 +54,10 @@ const effectLabels: Record<CardEffectId, string> = {
   'rushdown-speed-burst-seconds': 'Rushdownの撃破後の移動加速時間',
   'infinity-arrow-save-chance': `${enchantLabel('infinity', 'Infinity')}の射撃時に通常矢を節約する確率`,
   'looting-consumable-drop-bonus': `${enchantLabel('looting', 'Looting')}の消耗品ドロップ確率への補正`,
+  'sharpness-melee-damage-bonus': `${enchantLabel('sharpness', 'Sharpness')}の近接ダメージ補正`,
+  'power-arrow-damage-bonus': `${enchantLabel('power', 'Power')}の矢ダメージ補正`,
+  'critical-hit-trigger-chance': `${enchantLabel('critical-hit', 'Critical Hit')}の発動確率`,
+  'unchanting-eligible-damage-bonus': `${enchantLabel('unchanting', 'Unchanting')}のエンチャントされた敵へのダメージ補正`,
 }
 const weaponComparisonPresets = [
   { title: '近接の撃破回復と防護', effects: ['leeching-max-health-fraction', 'guarding-strike-shield-seconds'] },
@@ -69,6 +73,10 @@ const weaponUtilityTerms: Partial<Record<CardEffectId, string>> = {
   'rushdown-speed-burst-seconds': '対象を倒したときの固定効果です。表示上の移動速度ボーナス100%の継続秒数を比べます。',
   'infinity-arrow-save-chance': '通常矢を消費する対象射撃の表示確率を比べます。斉射や特殊な矢の消費数は未評価です。',
   'looting-consumable-drop-bonus': '敵の消耗品ドロップへの相対補正を比べます。矢束の内訳や実際のドロップ数は未評価です。',
+  'sharpness-melee-damage-bonus': '対象の近接攻撃に対する公表補正です。武器カードの表示値は転記したまま使います。',
+  'power-arrow-damage-bonus': '対象の矢ダメージに対する公表補正です。チャージや発射方式ごとの実ダメージは未評価です。',
+  'critical-hit-trigger-chance': '対象の命中で3倍ダメージのクリティカルが発動する公表確率です。攻撃周期や平均ダメージは未評価です。',
+  'unchanting-eligible-damage-bonus': 'エンチャントされた敵への対象攻撃に適用される公表補正です。実際の命中ダメージは未評価です。',
 }
 const sourceLabels: Record<CardEffectFact['source'], string> = {
   intrinsic: '固有効果', 'built-in': '固有Enchant', selected: '保存済みの選択Enchant',
@@ -215,6 +223,7 @@ export function CardEffectPurposePage() {
   const compareActive = canCompareEffects && compareEffects
   const extras = compareActive ? [secondEffect, thirdEffect].filter((id): id is CardEffectId => id !== undefined) : []
   const criterionIds: CardEffectId[] = effectId ? [effectId, ...extras] : []
+  const singleSeatComparable = criterionIds.some((id) => CARD_SINGLE_SEAT_EFFECTS.includes(id))
   const trialEnchantOptions = trialItem ? [...new Set(criterionIds.flatMap((id) => cardEnchantForEquipment(id, trialItem, compareActive) ?? []))]
     .flatMap((id) => resolveEnchantment(id) ?? []) : []
   const gildedOptions = trialEnchantOptions.filter(({ id }) => !trialTiers[id]?.some(Boolean) || canCompareRepeatedCardEnchant(id))
@@ -473,7 +482,10 @@ export function CardEffectPurposePage() {
         : !weaponCategory && <p>同じ効果について、確認できた1つ分ずつを比べます。複数の効果の合計や、発動頻度、実際の獲得量、ダメージ、移動時間は未評価です。</p>}
       {criterionIds.map((id) => weaponUtilityTerms[id] && <p key={id}>{weaponUtilityTerms[id]}</p>)}
       {criterionIds.includes('ranged-soul-siphon-spawn') && <p>遠距離Soul Siphonは発動1回に生成されるSoulの公表値です。実際の回収個数やSoulゲージの増加量は未評価です。</p>}
-      {compareActive && <p>固有・選択・金色の同じ枠を比べます。効果を1つだけ選んだ場合は、双方で枠が2つ以上あるときに比較します。指定した値がすべて同等以上で、一つでも上回る場合は優越を表示します。枠や表示形式がそろわない場合、両端が一致せず範囲が重なる場合、遠距離の資料上の発射方式が異なる場合は保留します。</p>}
+      {compareActive && <>
+        {singleSeatComparable && <p>同じEnchantが双方に1枠ずつあり、Tierが確かめられた効果は、固有・選択・金色の違いを越えて比べられます。</p>}
+        <p>複数の枠がある効果は、固有・選択・金色の枠ごとに比べます。指定した値がすべて同等以上で、一つでも上回る場合は優越を表示します。確認できない枠や表示値、両端の値が異なる範囲の重なり、遠距離の資料上の発射方式の違いがある場合は比較を保留します。</p>
+      </>}
       {publishedMatches && <details>
         <summary>公表基準値が上限以内の入手候補（{publishedMatches.length}件）</summary>
         <ul>{publishedMatches.map(({ entry, seconds }) => <li key={entry.id}>

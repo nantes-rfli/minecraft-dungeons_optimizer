@@ -72,6 +72,10 @@ export const CARD_EFFECTS = {
   'rushdown-speed-burst-seconds': { purpose: 'movement', unit: 'seconds', fixedOnly: true, enchantment: enchantRule('rushdown', ['melee'], [1, 2, 3]) },
   'infinity-arrow-save-chance': { purpose: 'arrows', unit: '%', enchantment: enchantRule('infinity', ['ranged'], [16, 32, 48]) },
   'looting-consumable-drop-bonus': { purpose: 'consumables', unit: '%', enchantment: enchantRule('looting', ['melee', 'ranged'], [100, 200, 300]) },
+  'sharpness-melee-damage-bonus': { purpose: 'weapon-damage', unit: '%', enchantment: enchantRule('sharpness', ['melee'], [10, 21, 33]) },
+  'power-arrow-damage-bonus': { purpose: 'weapon-damage', unit: '%', enchantment: enchantRule('power', ['ranged'], [10, 21, 33]) },
+  'critical-hit-trigger-chance': { purpose: 'weapon-damage', unit: '%', enchantment: enchantRule('critical-hit', ['melee', 'ranged'], [10, 15, 20]) },
+  'unchanting-eligible-damage-bonus': { purpose: 'weapon-damage', unit: '%', enchantment: enchantRule('unchanting', ['melee', 'ranged'], [50, 75, 100]) },
 } as const
 
 export type CardEffectId = keyof typeof CARD_EFFECTS
