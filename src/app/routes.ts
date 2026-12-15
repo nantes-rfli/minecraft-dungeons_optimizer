@@ -8,6 +8,7 @@ export type AppRoute =
   | '/purpose'
   | '/purpose/armor'
   | '/purpose/card'
+  | '/purpose/inventory'
   | '/data'
   | '/data/melee'
   | '/data/armor'
@@ -26,7 +27,7 @@ export type AppRoute =
   | '/changes'
 
 const ROUTES = new Set<AppRoute>([
-  '/inventory', '/optimize', '/purpose', '/purpose/armor', '/purpose/card', '/data', '/data/melee', '/data/armor', '/data/ranged',
+  '/inventory', '/optimize', '/purpose', '/purpose/armor', '/purpose/card', '/purpose/inventory', '/data', '/data/melee', '/data/armor', '/data/ranged',
   '/data/artifacts', '/data/enchantments', '/model', '/model/damage', '/model/healing',
   '/model/defense', '/model/control', '/model/evidence', '/model/evidence/details', '/storage', '/research', '/changes',
 ])
@@ -75,6 +76,7 @@ export function useAppRoute() {
 export function routeTitle(route: AppRoute): string {
   if (route === '/inventory') return '装備'
   if (route === '/optimize') return '最適化'
+  if (route === '/purpose/inventory') return '所持装備の用途別推薦'
   if (route === '/purpose/card') return '装備カードの用途比較'
   if (route === '/purpose/armor') return '所持防具の矢予算を比較'
   if (route === '/purpose') return '用途別評価'

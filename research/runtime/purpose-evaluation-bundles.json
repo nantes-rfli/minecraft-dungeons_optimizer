@@ -39,7 +39,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-13T01:48:03.443Z",
+        "passedAt": "2026-12-15T14:56:11.947Z",
         "testsPassed": 5,
         "testedArtifacts": [
           {
@@ -72,7 +72,7 @@
           },
           {
             "path": "src/screens/PurposeEvaluationPage.tsx",
-            "sha256": "b28e8e68be5cc20b793c7818e8ff1baa49821b70e3323b8bac6c2e840fe35224"
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
@@ -80,14 +80,14 @@
           },
           {
             "path": "src/app/AppShell.tsx",
-            "sha256": "df4355f48d55a79f212878fb456437e8a6d9d3244880f5857c090ee527ba119c"
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
           },
           {
             "path": "src/app/routes.ts",
-            "sha256": "b8ed165b65fd6e3377e6060990f963dd4f51971658c08713379e676b2c7e414f"
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
           }
         ],
-        "runner": "Codex card_effect_product_regression"
+        "runner": "Codex inventory_product_regression"
       }
     },
     {
@@ -127,7 +127,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-13T01:48:03.443Z",
+        "passedAt": "2026-12-15T14:56:11.947Z",
         "testsPassed": 6,
         "testedArtifacts": [
           {
@@ -172,7 +172,7 @@
           },
           {
             "path": "src/screens/PurposeEvaluationPage.tsx",
-            "sha256": "b28e8e68be5cc20b793c7818e8ff1baa49821b70e3323b8bac6c2e840fe35224"
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
@@ -184,14 +184,14 @@
           },
           {
             "path": "src/app/AppShell.tsx",
-            "sha256": "df4355f48d55a79f212878fb456437e8a6d9d3244880f5857c090ee527ba119c"
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
           },
           {
             "path": "src/app/routes.ts",
-            "sha256": "b8ed165b65fd6e3377e6060990f963dd4f51971658c08713379e676b2c7e414f"
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
           }
         ],
-        "runner": "Codex card_effect_product_regression"
+        "runner": "Codex inventory_product_regression"
       }
     },
     {
@@ -232,7 +232,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-13T01:48:03.443Z",
+        "passedAt": "2026-12-15T14:56:11.947Z",
         "testsPassed": 6,
         "testedArtifacts": [
           {
@@ -273,7 +273,7 @@
           },
           {
             "path": "src/screens/PurposeEvaluationPage.tsx",
-            "sha256": "b28e8e68be5cc20b793c7818e8ff1baa49821b70e3323b8bac6c2e840fe35224"
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
@@ -281,11 +281,11 @@
           },
           {
             "path": "src/app/AppShell.tsx",
-            "sha256": "df4355f48d55a79f212878fb456437e8a6d9d3244880f5857c090ee527ba119c"
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
           },
           {
             "path": "src/app/routes.ts",
-            "sha256": "b8ed165b65fd6e3377e6060990f963dd4f51971658c08713379e676b2c7e414f"
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
           },
           {
             "path": "src/components/InventoryReadinessPanel.tsx",
@@ -304,7 +304,7 @@
             "sha256": "c9a7bd69eabf4f5211dea79566d2d044e36eaefc624c430e60e823c61549cf01"
           }
         ],
-        "runner": "Codex card_effect_product_regression"
+        "runner": "Codex inventory_product_regression"
       }
     },
     {
@@ -348,7 +348,7 @@
       "regression": {
         "author": "Codex artifact_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-13T01:48:03.443Z",
+        "passedAt": "2026-12-15T14:56:11.947Z",
         "testsPassed": 5,
         "testedArtifacts": [
           {
@@ -393,7 +393,7 @@
           },
           {
             "path": "src/screens/PurposeEvaluationPage.tsx",
-            "sha256": "b28e8e68be5cc20b793c7818e8ff1baa49821b70e3323b8bac6c2e840fe35224"
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
@@ -405,14 +405,14 @@
           },
           {
             "path": "src/app/AppShell.tsx",
-            "sha256": "df4355f48d55a79f212878fb456437e8a6d9d3244880f5857c090ee527ba119c"
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
           },
           {
             "path": "src/app/routes.ts",
-            "sha256": "b8ed165b65fd6e3377e6060990f963dd4f51971658c08713379e676b2c7e414f"
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
           }
         ],
-        "runner": "Codex card_effect_product_regression"
+        "runner": "Codex inventory_product_regression"
       }
     }
   ]

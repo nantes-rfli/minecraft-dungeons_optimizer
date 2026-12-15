@@ -77,8 +77,8 @@
     "regression": {
       "harness": "playwright-chromium",
       "author": "Codex weapon_product_regression",
-      "runner": "Codex weapon_product_regression",
-      "passedAt": "2026-12-14T10:55:55Z",
+      "runner": "Codex inventory_product_regression",
+      "passedAt": "2026-12-15T14:56:11.947Z",
       "testsPassed": 30,
       "testedArtifacts": [
         {
@@ -111,19 +111,19 @@
         },
         {
           "path": "src/screens/CardEffectPurposePage.tsx",
-          "sha256": "f4b657a987cc1edf44fd2553b05d11bfaba1714a8be9b06c97b9a49d06cf1e08"
+          "sha256": "d85265570483140e87057fefbae133d19aeff09b9219bb7a08d158b997ef462a"
         },
         {
           "path": "src/app/routes.ts",
-          "sha256": "b8ed165b65fd6e3377e6060990f963dd4f51971658c08713379e676b2c7e414f"
+          "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
         },
         {
           "path": "src/app/AppShell.tsx",
-          "sha256": "df4355f48d55a79f212878fb456437e8a6d9d3244880f5857c090ee527ba119c"
+          "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
         },
         {
           "path": "src/screens/PurposeEvaluationPage.tsx",
-          "sha256": "b28e8e68be5cc20b793c7818e8ff1baa49821b70e3323b8bac6c2e840fe35224"
+          "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
         },
         {
           "path": "src/screens/purposeEvaluation.module.css",
@@ -148,6 +148,10 @@
         {
           "path": "src/data/enchantmentCatalog.ts",
           "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+        },
+        {
+          "path": "src/screens/cardPurposePresentation.ts",
+          "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
         }
       ]
     },
