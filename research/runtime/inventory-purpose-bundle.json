@@ -110,8 +110,8 @@
     "regression": {
       "harness": "playwright-chromium",
       "author": "Codex inventory_product_regression",
-      "runner": "Codex inventory_product_regression",
-      "passedAt": "2026-12-15T14:57:44Z",
+      "runner": "Codex loadout_product_regression",
+      "passedAt": "2026-12-16T00:40:14Z",
       "testsPassed": 6,
       "testedArtifacts": [
         {
@@ -164,7 +164,7 @@
         },
         {
           "path": "src/screens/InventoryPurposePage.tsx",
-          "sha256": "fdd1a729ef3f8cdb6d632b1918ce0b72a171589b71bfce4140880ca9cfc3ea12"
+          "sha256": "8fd56a252357a91b1aab984c1a291fb6e9fb1b36c8cdd9ddd25b24356188a598"
         },
         {
           "path": "src/screens/cardPurposePresentation.ts",

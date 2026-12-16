@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "bundle": {
+    "revision": "owned-card-loadouts-v1",
+    "surface": "/purpose/inventory",
+    "effectIds": [
+      "melee-card-damage",
+      "ranged-card-damage",
+      "observed-armor-card-health",
+      "published-artifact-cooldown",
+      "exploration-emeralds",
+      "emerald-drop-bonus",
+      "soul-gathering-bonus",
+      "flat-soul-gathering",
+      "soul-siphon-pickups",
+      "negate-hit-chance",
+      "armor-damage-reduction",
+      "protection-reduction",
+      "potion-barrier-seconds",
+      "life-steal-aura",
+      "potion-heals-allies",
+      "artifact-activation-healing",
+      "soul-pickup-healing",
+      "movement-speed-aura",
+      "roll-speed",
+      "roll-teleport",
+      "post-roll-speed",
+      "positive-status-duration",
+      "armor-artifact-cooldown",
+      "enchant-artifact-cooldown",
+      "potion-resets-artifacts",
+      "ranged-soul-siphon-spawn",
+      "ranged-soul-pickup-healing",
+      "leeching-max-health-fraction",
+      "guarding-strike-shield-seconds",
+      "refreshment-potion-seconds",
+      "weakening-enemy-attack",
+      "tempo-theft-stolen-speed",
+      "rushdown-speed-burst-seconds",
+      "infinity-arrow-save-chance",
+      "looting-consumable-drop-bonus",
+      "sharpness-melee-damage-bonus",
+      "power-arrow-damage-bonus",
+      "critical-hit-trigger-chance",
+      "unchanting-eligible-damage-bonus"
+    ],
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/purposeLoadouts.ts",
+        "sha256": "0731e552b77a3087bd1d4512ba659ab538dfdf7a95ccaf904df745261e86e9fe"
+      },
+      "support-manifest": {
+        "path": "research/runtime/loadout-purpose-support.json",
+        "sha256": "c9f2ca494e28adbcb39faa1d30bc2729be33877b520c6fe5c5ffbdfedb0c66f1"
+      },
+      "explanation": {
+        "path": "docs/loadout-purpose.md",
+        "sha256": "4f8695593bfe0e349e9c7de8c6862aa72832f3c76d6c2e6056fc1bc21212150d"
+      },
+      "coverage": {
+        "path": "research/runtime/loadout-purpose-coverage.json",
+        "sha256": "702b4e18f0c7b1981434342f0c4318a4378405d7acd932616fdcb2aeeb47af86"
+      },
+      "regression": {
+        "path": "e2e/purpose-loadouts.spec.ts",
+        "sha256": "0463ff3774dbaaf0a6a27ba12f9b3cb946533c47c4b503c4833f179c95a04e27"
+      }
+    },
+    "review": {
+      "gameVersion": "1.17.0.0",
+      "decision": "accepted",
+      "reviewer": "Codex loadout_r3_review",
+      "implementer": "Codex loadout_implementer",
+      "reviewedAt": "2026-12-16T00:38:08Z",
+      "evidence": [
+        {
+          "path": "src/core/purpose/purposeLoadouts.ts",
+          "sha256": "0731e552b77a3087bd1d4512ba659ab538dfdf7a95ccaf904df745261e86e9fe"
+        },
+        {
+          "path": "docs/loadout-purpose.md",
+          "sha256": "4f8695593bfe0e349e9c7de8c6862aa72832f3c76d6c2e6056fc1bc21212150d"
+        },
+        {
+          "path": "src/core/purpose/inventoryPurpose.ts",
+          "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+        },
+        {
+          "path": "src/core/purpose/inventoryPurposeSupport.ts",
+          "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+        },
+        {
+          "path": "src/core/purpose/cardEffects.ts",
+          "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
+        },
+        {
+          "path": "src/core/purpose/cardEffectSupport.ts",
+          "sha256": "f1a0122475ad0491a300e13d2f1ef284d2113bee9e6ba03f700acd711602a3f2"
+        },
+        {
+          "path": "src/domain/equipmentCardEffects.ts",
+          "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
+        },
+        {
+          "path": "src/data/equipmentCatalog.ts",
+          "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+        },
+        {
+          "path": "src/data/enchantmentCatalog.ts",
+          "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+        },
+        {
+          "path": "research/runtime/inventory-purpose-support.json",
+          "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+        },
+        {
+          "path": "research/runtime/inventory-purpose-bundle.json",
+          "sha256": "52ec652cf4a3a8da0c78ded85f66ee06813613f44205351445b8d03df0aafeb0"
+        }
+      ]
+    },
+    "regression": {
+      "author": "Codex loadout_product_regression",
+      "runner": "Codex loadout_product_regression",
+      "harness": "playwright-chromium",
+      "passedAt": "2026-12-16T00:40:14Z",
+      "testsPassed": 9,
+      "testedArtifacts": [
+        {
+          "path": "src/core/purpose/purposeLoadouts.ts",
+          "sha256": "0731e552b77a3087bd1d4512ba659ab538dfdf7a95ccaf904df745261e86e9fe"
+        },
+        {
+          "path": "research/runtime/loadout-purpose-support.json",
+          "sha256": "c9f2ca494e28adbcb39faa1d30bc2729be33877b520c6fe5c5ffbdfedb0c66f1"
+        },
+        {
+          "path": "docs/loadout-purpose.md",
+          "sha256": "4f8695593bfe0e349e9c7de8c6862aa72832f3c76d6c2e6056fc1bc21212150d"
+        },
+        {
+          "path": "research/runtime/loadout-purpose-coverage.json",
+          "sha256": "702b4e18f0c7b1981434342f0c4318a4378405d7acd932616fdcb2aeeb47af86"
+        },
+        {
+          "path": "e2e/purpose-loadouts.spec.ts",
+          "sha256": "0463ff3774dbaaf0a6a27ba12f9b3cb946533c47c4b503c4833f179c95a04e27"
+        },
+        {
+          "path": "src/core/purpose/inventoryPurpose.ts",
+          "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+        },
+        {
+          "path": "src/core/purpose/inventoryPurposeSupport.ts",
+          "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+        },
+        {
+          "path": "src/core/purpose/cardEffects.ts",
+          "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
+        },
+        {
+          "path": "src/core/purpose/cardEffectSupport.ts",
+          "sha256": "f1a0122475ad0491a300e13d2f1ef284d2113bee9e6ba03f700acd711602a3f2"
+        },
+        {
+          "path": "src/domain/equipmentCardEffects.ts",
+          "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
+        },
+        {
+          "path": "src/data/equipmentCatalog.ts",
+          "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+        },
+        {
+          "path": "src/data/enchantmentCatalog.ts",
+          "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+        },
+        {
+          "path": "research/runtime/inventory-purpose-support.json",
+          "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+        },
+        {
+          "path": "src/core/purpose/loadoutPurposeSupport.ts",
+          "sha256": "6e67d530317ff7a25ae1e734420a4e0acad160be148bf259835fcddc1d34f0f6"
+        },
+        {
+          "path": "src/screens/InventoryLoadoutPanel.tsx",
+          "sha256": "c9f9a7616c0baee52ef61506d02b72583a07d2510ef7db95c413ab85a1251846"
+        },
+        {
+          "path": "src/screens/InventoryPurposePage.tsx",
+          "sha256": "8fd56a252357a91b1aab984c1a291fb6e9fb1b36c8cdd9ddd25b24356188a598"
+        },
+        {
+          "path": "src/screens/cardPurposePresentation.ts",
+          "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+        },
+        {
+          "path": "src/inventory/storage.ts",
+          "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+        },
+        {
+          "path": "src/inventory/gridPresentation.ts",
+          "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+        }
+      ]
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw loadout grants, coverage and Product bundle atomically. Keep independent inventory card grants or reconcile them separately."
+    }
+  }
+}
