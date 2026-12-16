@@ -179,10 +179,6 @@
           "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
         },
         {
-          "path": "research/runtime/inventory-purpose-bundle.json",
-          "sha256": "52ec652cf4a3a8da0c78ded85f66ee06813613f44205351445b8d03df0aafeb0"
-        },
-        {
           "path": "src/core/purpose/loadoutPurposeSupport.ts",
           "sha256": "6e67d530317ff7a25ae1e734420a4e0acad160be148bf259835fcddc1d34f0f6"
         },

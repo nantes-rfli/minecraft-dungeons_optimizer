@@ -24,8 +24,8 @@ const dependencies = [
   'src/data/equipmentCatalog.ts',
   'src/data/enchantmentCatalog.ts',
   'research/runtime/inventory-purpose-support.json',
-  'research/runtime/inventory-purpose-bundle.json',
 ]
+const parentAttestation = 'research/runtime/inventory-purpose-bundle.json'
 const productPaths = [...Object.values(paths), ...dependencies, 'src/core/purpose/loadoutPurposeSupport.ts',
   'src/screens/InventoryLoadoutPanel.tsx', 'src/screens/InventoryPurposePage.tsx',
   'src/screens/cardPurposePresentation.ts', 'src/inventory/storage.ts', 'src/inventory/gridPresentation.ts',
@@ -86,7 +86,7 @@ export function requireLoadoutPurposePromotion() {
   assert.ok(review.decision === 'accepted' && review.gameVersion === CARD_EFFECT_GAME_VERSION && review.reviewer.trim()
     && review.implementer.trim() && review.reviewer !== review.implementer && Number.isFinite(Date.parse(review.reviewedAt)),
   'Independent loadout purpose R3 required')
-  validatePins(review.evidence, [paths.runtime, paths.explanation, ...dependencies])
+  validatePins(review.evidence, [paths.runtime, paths.explanation, ...dependencies, parentAttestation])
   for (const kind of PROMOTION_ARTIFACT_KINDS) {
     const pin: PromotionArtifact = bundle.artifacts[kind]
     assert.equal(pin.path, paths[kind], 'Loadout purpose artifact path drift')
