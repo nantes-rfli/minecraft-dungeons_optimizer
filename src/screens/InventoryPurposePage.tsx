@@ -4,6 +4,9 @@ import { cardEnchantForEquipment, type CardEffectCandidate, type CardEffectResul
 import {
   evaluateInventoryPurpose, knownPurposeFacts, observedPurposeEffect, type InventoryCardCandidate, type InventoryPurposeItem,
 } from '../core/purpose/inventoryPurpose'
+import { LOADOUT_PURPOSE_EFFECTS } from '../core/purpose/loadoutPurposeSupport'
+import { findPurposeLoadouts, type ArtifactCount } from '../core/purpose/purposeLoadouts'
+import { InventoryLoadoutPanel, PurposeLoadoutExample } from './InventoryLoadoutPanel'
 import { INVENTORY_PURPOSE_EFFECTS } from '../core/purpose/inventoryPurposeSupport'
 import { ENCHANTMENT_CATALOG } from '../data/enchantmentCatalog'
 import { EQUIPMENT_CATALOG, type EquipmentCatalogEntry } from '../data/equipmentCatalog'
@@ -168,6 +171,9 @@ export function InventoryPurposePage() {
   const [observations, setObservations] = useState<Record<string, ReadingInput>>({})
   const [trialKey, setTrialKey] = useState('')
   const [trial, setTrial] = useState<TrialCard>()
+  const [artifactCount, setArtifactCount] = useState<ArtifactCount>(0)
+  const [searchLoadouts, setSearchLoadouts] = useState(false)
+  const loadoutsEnabled = LOADOUT_PURPOSE_EFFECTS.some((effectId) => CARD_EFFECTS[effectId].purpose === purpose)
   const items = useMemo(() => inventoryGridItems(snapshot.inventory), [snapshot.inventory])
   const metadata = useMemo(() => new Map(items.map((item) => [item.instanceId, item])), [items])
   const candidates = useMemo(() => items.map((item) => addCardReading({
@@ -211,6 +217,10 @@ export function InventoryPurposePage() {
     })
     return { byItem, trialReadings }
   }, [candidates, trial])
+  const loadouts = useMemo(() => loadoutsEnabled && searchLoadouts
+    ? findPurposeLoadouts(candidates, purpose, LOADOUT_PURPOSE_EFFECTS, artifactCount, trial) : undefined,
+  [artifactCount, candidates, loadoutsEnabled, purpose, searchLoadouts, trial])
+  const renderFacts = (row: InventoryPurposeItem) => <CardsFacts readings={row.readings} />
   const candidateCatalog = TRIAL_OPTIONS.find(({ category, id }) => equipmentKey(category, id) === trialKey)
   const incomplete = evaluated.checkedPairs < evaluated.totalPairs
   const withKnown = evaluated.items.filter((entry) => entry.known.length > 0).length
@@ -260,6 +270,7 @@ export function InventoryPurposePage() {
             ? snapshot.inventory.armors?.find(({ instanceId }) => instanceId === item.instanceId)?.observedHealthBonus
             : snapshot.inventory.weapons.find(({ instanceId }) => instanceId === item.instanceId)?.observedDamagePerHit
           const retained = retention.byItem.get(item.instanceId) ?? []
+          const member = loadouts?.memberships.get(item.instanceId)
           const draftReading = draftObservations[item.instanceId] ?? observations[item.instanceId] ?? blankReading
           const applyReading = (input: ReadingInput) => {
             setDraftObservations((previous) => ({ ...previous, [item.instanceId]: input }))
@@ -278,6 +289,8 @@ export function InventoryPurposePage() {
                 <strong>{purposeLabels[goal]}</strong><CardsFacts readings={readings.filter(({ effectId }) => effectId !== PUBLISHED_ARTIFACT_COOLDOWN)} />
               </div>) : <p>確認できた保持理由はまだありません。保持判断は保留です。</p>}
             </details>
+            {member && <PurposeLoadoutExample equipment={member.equipment} facts={renderFacts}
+              title={purposeLabels[purpose] + 'でこの個体を使う構成例'} />}
             {observation && INVENTORY_PURPOSE_EFFECTS.includes(observation) && <details>
               <summary>現在の装備カードから値を入力</summary>
               <CardReadingFields effectId={observation} input={draftReading} savedValue={savedValue}
@@ -291,6 +304,8 @@ export function InventoryPurposePage() {
           さらに表示（残り {filtered.length - visibleLimit}）
         </button>}
       </section>
+      {loadoutsEnabled && <InventoryLoadoutPanel report={loadouts} artifactCount={artifactCount} setArtifactCount={setArtifactCount}
+        onSearch={() => setSearchLoadouts(true)} facts={renderFacts} itemName={itemName} />}
       <section className="panel method-card" aria-labelledby="trial-purpose-title">
         <h2 id="trial-purpose-title">入手候補を試す</h2>
         <p>入力したカードを所持装備と比較します。Inventoryには追加されません。</p>
