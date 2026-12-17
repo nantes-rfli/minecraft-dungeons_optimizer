@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "baseline": "4171dd3de4b65386053f35eb11686c522147c02a",
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "origin": "Sol High independent Native case design; synthetic cases fixed before running the oracle against them",
+  "criteria": {
+    "selection": "CanEnchantIndex bool, EnchantIndex branch, next tier and investment, unchanged bytes of all other positions",
+    "enumeration": "Full ordered sequence with source and investment. For gold=false the complete supplied gold record is ignored.",
+    "dispatch": "Branch and resulting ordered object list with identity (instance index), level and source; verify every release/reattach call argument and order.",
+    "rejection": "Inputs outside these bounded contracts must be declined before starting Native execution. An absent required field must be routed to unknown."
+  },
+  "selectionFormat": ["case", "targetPosition", "basePointBalance", "alreadySpent", "gildingFlag", "hasOwner", "positions: id/level/invested", "expectedCanEnchant", "expectedRow"],
+  "selection": [
+    ["one-short-powerful-gilded-tier-3", 6, 19, 15, 1, true, [[4,0,0],[8,1,3],[3,0,0],[1,0,0],[4,0,0],[3,1,2],[8,2,7],[3,0,0],[1,0,0]], false, [8,2,7]],
+    ["equal-powerful-gilded-tier-3", 6, 19, 14, 1, true, [[4,0,0],[8,1,3],[3,0,0],[1,0,0],[4,0,0],[3,1,2],[8,2,7],[3,0,0],[1,0,0]], true, [8,3,12]],
+    ["powerful-tier-2-reconstruct-investment", 7, 10, 7, 0, true, [[3,0,0],[4,0,0],[1,3,6],[4,0,0],[4,0,0],[1,0,0],[3,0,0],[8,1,0],[4,0,0]], true, [8,2,5]],
+    ["common-gilded-tier-2", 4, 40, 37, 1, true, [[1,0,0],[8,0,0],[3,0,0],[4,0,0],[3,1,2],[8,0,0],[3,0,0],[1,0,0],[8,2,7]], true, [3,2,5]],
+    ["last-position-is-blocked-by-first-of-same-group", 8, 61, 11, 0, true, [[8,1,2],[4,0,0],[3,0,0],[1,0,0],[3,0,0],[8,0,0],[4,2,3],[3,0,0],[1,0,0]], false, [1,0,0]],
+    ["last-position-empty-with-another-group-selected", 8, 61, 60, 0, true, [[8,1,2],[4,0,0],[3,0,0],[1,0,0],[3,0,0],[8,0,0],[4,0,0],[3,0,0],[1,0,0]], true, [1,1,1]],
+    ["tier-cap-mid-group", 3, 70, 0, 1, true, [[8,0,0],[3,0,0],[1,0,0],[8,3,12],[3,0,0],[4,0,0],[1,0,0],[4,1,2],[3,0,0]], false, [8,3,12]],
+    ["owner-unavailable-with-funds", 5, 8, 0, 0, false, [[1,0,0],[4,0,0],[3,0,0],[8,0,0],[3,0,0],[8,2,5],[4,0,0],[3,0,0],[8,0,0]], false, [8,2,5]],
+    ["past-nine-positions", 10, 50, 10, 1, true, [[1,0,0],[4,0,0],[3,0,0],[8,0,0],[3,0,0],[8,2,7],[4,0,0],[3,0,0],[8,0,0]], false, null]
+  ],
+  "enumerationFormat": ["case", "generated", "permanent", "isGilded", "gildedInput", "expectedRows (id/level/source/invested)"],
+  "enumeration": [
+    ["preserves-order-and-records", [[3,0,1,0],[94,3,3,9],[1,2,0,3]], [[66,1,3,0,2],[4,1,2,0,1]], true, [8,2,3,0], [[3,0,2,0],[94,3,2,9],[1,2,2,3],[66,1,1,0],[4,1,1,0],[8,2,3,0]]],
+    ["gold-flag-off-even-with-record", [[22,1,1,2]], [[12,1,3,0,2]], false, [4,3,3,0], [[22,1,2,2],[12,1,1,0]]],
+    ["gold-only", [], [], true, [1,2,3,0], [[1,2,3,0]]],
+    ["empty", [], [], false, [4,2,3,0], []]
+  ],
+  "dispatchFormat": ["case", "incoming: id/level/source", "instance", "existing: id/level/source/instance/special", "expectedOperations: ignore/blocked/new or release+reattach", "expectedOrderedObjects"],
+  "dispatch": [
+    ["prospector-levels-1-3-2", [[4,1,2],[4,3,1],[4,2,3]], 7, [], ["new","release+reattach","release+reattach"], [[4,6,2,7,false]]],
+    ["loot-first-matching-instance-after-two-decoys", [[3,2,1]], 4, [[3,3,2,9,false],[1,1,2,4,false],[3,1,3,4,false]], ["release+reattach"], [[3,3,2,9,false],[1,1,2,4,false],[3,3,3,4,false]]],
+    ["cooldown-second-instance", [[94,2,2]], 8, [[94,3,2,7,false]], ["new"], [[94,3,2,7,false],[94,2,2,8,false]]],
+    ["same-owner-special-wins-over-local-stack", [[4,3,3]], 4, [[4,2,2,4,false],[4,1,1,9,true]], ["blocked"], [[4,2,2,4,false],[4,1,1,9,true]]],
+    ["tier-zero-precedes-special", [[4,0,3]], 4, [[4,2,3,4,true]], ["ignore"], [[4,2,3,4,true]]],
+    ["sharpness-and-leeching-distinct-ids", [[1,3,2],[12,3,2],[1,1,3],[12,2,1]], 7, [], ["new","new","release+reattach","release+reattach"], [[1,4,2,7,false],[12,5,2,7,false]]],
+    ["soul-and-anima-do-not-take-stack-branch", [[22,3,2],[16,3,2],[61,2,2],[22,1,3],[16,1,3],[61,3,3]], 1, [], ["new","new","new","new","new","new"], [[22,3,2,1,false],[16,3,2,1,false],[61,2,2,1,false],[22,1,3,1,false],[16,1,3,1,false],[61,3,3,1,false]]],
+    ["lucky-and-power-do-not-take-stack-branch", [[135,2,2],[51,2,2],[135,3,3],[51,3,3]], 5, [], ["new","new","new","new"], [[135,2,2,5,false],[51,2,2,5,false],[135,3,3,5,false],[51,3,3,5,false]]],
+    ["supercharge-critical-infinity-guarding-do-not-stack", [[66,3,2],[8,2,2],[53,2,2],[37,3,2],[66,1,1],[8,3,3],[53,3,3],[37,1,3]], 2, [], ["new","new","new","new","new","new","new","new"], [[66,3,2,2,false],[8,2,2,2,false],[53,2,2,2,false],[37,3,2,2,false],[66,1,1,2,false],[8,3,3,2,false],[53,3,3,2,false],[37,1,3,2,false]]]
+  ],
+  "rejectionFormat": ["family", "fixtureIndex", "fieldIndex", "replacement", "expected"],
+  "rejection": [
+    ["selection", 0, 1, null, "unknown"],
+    ["selection", 0, 1, -1, "unsupported"],
+    ["selection", 0, 6, [[4,0,0]], "unsupported"],
+    ["selection", 0, 6, [], "unsupported"],
+    ["selection", 0, 6, [[4,0,0],[8,null,3],[3,0,0],[1,0,0],[4,0,0],[3,1,2],[8,2,7],[3,0,0],[1,0,0]], "unknown"],
+    ["selection", 0, 4, null, "unknown"],
+    ["selection", 0, 4, true, "unsupported"],
+    ["enumeration", 0, 3, null, "unknown"],
+    ["enumeration", 0, 4, [8,4,3,0], "unsupported"],
+    ["enumeration", 1, 4, null, "supported"],
+    ["dispatch", 0, 2, null, "unknown"],
+    ["dispatch", 0, 2, 0, "unsupported"],
+    ["dispatch", 0, 1, [[254,1,2]], "unsupported"]
+  ]
+}

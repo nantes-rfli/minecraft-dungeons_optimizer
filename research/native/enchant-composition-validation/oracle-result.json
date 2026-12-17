@@ -1,0 +1,1098 @@
+{
+  "holdoutSha256": "5048fe2dead2be0ed91a889e33334217e6161c83d52cc6a90da64bf2b6e7c380",
+  "authSha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93",
+  "executableSha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+  "imageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "receiptSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "registryTags": {
+    "1": 0,
+    "3": 0,
+    "4": 0,
+    "8": null,
+    "12": 0,
+    "16": 2,
+    "22": 2,
+    "37": null,
+    "51": null,
+    "53": null,
+    "61": 2,
+    "66": 3,
+    "94": 0,
+    "135": null
+  },
+  "inputBoundary": [
+    {
+      "family": "selection",
+      "index": 0,
+      "field": 1,
+      "classification": "unknown"
+    },
+    {
+      "family": "selection",
+      "index": 0,
+      "field": 1,
+      "classification": "unsupported"
+    },
+    {
+      "family": "selection",
+      "index": 0,
+      "field": 6,
+      "classification": "unsupported"
+    },
+    {
+      "family": "selection",
+      "index": 0,
+      "field": 6,
+      "classification": "unsupported"
+    },
+    {
+      "family": "selection",
+      "index": 0,
+      "field": 6,
+      "classification": "unknown"
+    },
+    {
+      "family": "selection",
+      "index": 0,
+      "field": 4,
+      "classification": "unknown"
+    },
+    {
+      "family": "selection",
+      "index": 0,
+      "field": 4,
+      "classification": "unsupported"
+    },
+    {
+      "family": "enumeration",
+      "index": 0,
+      "field": 3,
+      "classification": "unknown"
+    },
+    {
+      "family": "enumeration",
+      "index": 0,
+      "field": 4,
+      "classification": "unsupported"
+    },
+    {
+      "family": "enumeration",
+      "index": 1,
+      "field": 4,
+      "classification": "supported"
+    },
+    {
+      "family": "dispatch",
+      "index": 0,
+      "field": 2,
+      "classification": "unknown"
+    },
+    {
+      "family": "dispatch",
+      "index": 0,
+      "field": 2,
+      "classification": "unsupported"
+    },
+    {
+      "family": "dispatch",
+      "index": 0,
+      "field": 1,
+      "classification": "unsupported"
+    }
+  ],
+  "selection": [
+    {
+      "case": "one-short-powerful-gilded-tier-3",
+      "canEnchant": false,
+      "terminalRva": "0xaf0b66",
+      "rows": [
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          2
+        ],
+        [
+          8,
+          2,
+          2,
+          7
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "equal-powerful-gilded-tier-3",
+      "canEnchant": true,
+      "terminalRva": "0xaf0a7c",
+      "rows": [
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          2
+        ],
+        [
+          8,
+          3,
+          2,
+          12
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "powerful-tier-2-reconstruct-investment",
+      "canEnchant": true,
+      "terminalRva": "0xaf0a7c",
+      "rows": [
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          6
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          2,
+          2,
+          5
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "common-gilded-tier-2",
+      "canEnchant": true,
+      "terminalRva": "0xaf0a7c",
+      "rows": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          2,
+          5
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          2,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "case": "last-position-is-blocked-by-first-of-same-group",
+      "canEnchant": false,
+      "terminalRva": "0xaf0b66",
+      "rows": [
+        [
+          8,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "last-position-empty-with-another-group-selected",
+      "canEnchant": true,
+      "terminalRva": "0xaf0a7c",
+      "rows": [
+        [
+          8,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "tier-cap-mid-group",
+      "canEnchant": false,
+      "terminalRva": "0xaf0b66",
+      "rows": [
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          3,
+          2,
+          12
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "owner-unavailable-with-funds",
+      "canEnchant": false,
+      "terminalRva": "0xaf0b66",
+      "rows": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          2,
+          2,
+          5
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "past-nine-positions",
+      "canEnchant": false,
+      "terminalRva": "0xaf0b66",
+      "rows": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          2,
+          2,
+          7
+        ],
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          8,
+          0,
+          2,
+          0
+        ]
+      ]
+    }
+  ],
+  "enumeration": [
+    {
+      "case": "preserves-order-and-records",
+      "rows": [
+        [
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          94,
+          3,
+          2,
+          9
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          66,
+          1,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          1,
+          0
+        ],
+        [
+          8,
+          2,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "gold-flag-off-even-with-record",
+      "rows": [
+        [
+          22,
+          1,
+          2,
+          2
+        ],
+        [
+          12,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "gold-only",
+      "rows": [
+        [
+          1,
+          2,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "empty",
+      "rows": []
+    }
+  ],
+  "dispatch": [
+    {
+      "case": "prospector-levels-1-3-2",
+      "operations": [
+        "new",
+        "release+reattach",
+        "release+reattach"
+      ],
+      "objects": [
+        [
+          4,
+          6,
+          2,
+          7,
+          false
+        ]
+      ],
+      "callbacks": [
+        [
+          "release",
+          7,
+          4,
+          1
+        ],
+        [
+          "reattach",
+          7,
+          4,
+          4
+        ],
+        [
+          "release",
+          7,
+          4,
+          4
+        ],
+        [
+          "reattach",
+          7,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "case": "loot-first-matching-instance-after-two-decoys",
+      "operations": [
+        "release+reattach"
+      ],
+      "objects": [
+        [
+          3,
+          3,
+          2,
+          9,
+          false
+        ],
+        [
+          1,
+          1,
+          2,
+          4,
+          false
+        ],
+        [
+          3,
+          3,
+          3,
+          4,
+          false
+        ]
+      ],
+      "callbacks": [
+        [
+          "release",
+          4,
+          3,
+          1
+        ],
+        [
+          "reattach",
+          4,
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "cooldown-second-instance",
+      "operations": [
+        "new"
+      ],
+      "objects": [
+        [
+          94,
+          3,
+          2,
+          7,
+          false
+        ],
+        [
+          94,
+          2,
+          2,
+          8,
+          false
+        ]
+      ],
+      "callbacks": []
+    },
+    {
+      "case": "same-owner-special-wins-over-local-stack",
+      "operations": [
+        "blocked"
+      ],
+      "objects": [
+        [
+          4,
+          2,
+          2,
+          4,
+          false
+        ],
+        [
+          4,
+          1,
+          1,
+          9,
+          true
+        ]
+      ],
+      "callbacks": []
+    },
+    {
+      "case": "tier-zero-precedes-special",
+      "operations": [
+        "ignore"
+      ],
+      "objects": [
+        [
+          4,
+          2,
+          3,
+          4,
+          true
+        ]
+      ],
+      "callbacks": []
+    },
+    {
+      "case": "sharpness-and-leeching-distinct-ids",
+      "operations": [
+        "new",
+        "new",
+        "release+reattach",
+        "release+reattach"
+      ],
+      "objects": [
+        [
+          1,
+          4,
+          2,
+          7,
+          false
+        ],
+        [
+          12,
+          5,
+          2,
+          7,
+          false
+        ]
+      ],
+      "callbacks": [
+        [
+          "release",
+          7,
+          1,
+          3
+        ],
+        [
+          "reattach",
+          7,
+          1,
+          4
+        ],
+        [
+          "release",
+          7,
+          12,
+          3
+        ],
+        [
+          "reattach",
+          7,
+          12,
+          5
+        ]
+      ]
+    },
+    {
+      "case": "soul-and-anima-do-not-take-stack-branch",
+      "operations": [
+        "new",
+        "new",
+        "new",
+        "new",
+        "new",
+        "new"
+      ],
+      "objects": [
+        [
+          22,
+          3,
+          2,
+          1,
+          false
+        ],
+        [
+          16,
+          3,
+          2,
+          1,
+          false
+        ],
+        [
+          61,
+          2,
+          2,
+          1,
+          false
+        ],
+        [
+          22,
+          1,
+          3,
+          1,
+          false
+        ],
+        [
+          16,
+          1,
+          3,
+          1,
+          false
+        ],
+        [
+          61,
+          3,
+          3,
+          1,
+          false
+        ]
+      ],
+      "callbacks": []
+    },
+    {
+      "case": "lucky-and-power-do-not-take-stack-branch",
+      "operations": [
+        "new",
+        "new",
+        "new",
+        "new"
+      ],
+      "objects": [
+        [
+          135,
+          2,
+          2,
+          5,
+          false
+        ],
+        [
+          51,
+          2,
+          2,
+          5,
+          false
+        ],
+        [
+          135,
+          3,
+          3,
+          5,
+          false
+        ],
+        [
+          51,
+          3,
+          3,
+          5,
+          false
+        ]
+      ],
+      "callbacks": []
+    },
+    {
+      "case": "supercharge-critical-infinity-guarding-do-not-stack",
+      "operations": [
+        "new",
+        "new",
+        "new",
+        "new",
+        "new",
+        "new",
+        "new",
+        "new"
+      ],
+      "objects": [
+        [
+          66,
+          3,
+          2,
+          2,
+          false
+        ],
+        [
+          8,
+          2,
+          2,
+          2,
+          false
+        ],
+        [
+          53,
+          2,
+          2,
+          2,
+          false
+        ],
+        [
+          37,
+          3,
+          2,
+          2,
+          false
+        ],
+        [
+          66,
+          1,
+          1,
+          2,
+          false
+        ],
+        [
+          8,
+          3,
+          3,
+          2,
+          false
+        ],
+        [
+          53,
+          3,
+          3,
+          2,
+          false
+        ],
+        [
+          37,
+          1,
+          3,
+          2,
+          false
+        ]
+      ],
+      "callbacks": []
+    }
+  ]
+}
