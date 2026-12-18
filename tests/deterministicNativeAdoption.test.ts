@@ -38,6 +38,13 @@ describe('deterministic Native Evidence gates', () => {
     })).toThrow('missing derivation provenance')
   })
 
+  it('keeps ordered enchant record digests out of existing scalar contracts', () => {
+    expect(() => requireNativeContract({
+      ...claim,
+      contract: { ...claim.contract, output: { ...claim.contract.output, format: 'enchant-records-sha256' } },
+    }, dossier)).toThrow('enchant record checksums require an explicit enchant scope')
+  })
+
   it('requires held status for a conflict and preserves the reason', () => {
     const conflicted = { ...claim, decision: { ...claim.decision, conflict: 'open' as const } }
     expect(() => requireNativeContract(conflicted, dossier)).toThrow('accepted with conflict')
