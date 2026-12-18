@@ -3,6 +3,7 @@ import type { Inventory, Scenario } from '../core/types'
 import type { ReadinessStatus } from '../core/readiness'
 import { inventoryGridItems } from '../inventory/gridPresentation'
 import { useOptimizer } from '../optimizer/useOptimizer'
+import { InventoryEnchantComposition } from '../screens/InventoryEnchantComposition'
 
 const READINESS_LABELS: Record<ReadinessStatus, string> = {
   evaluated: '評価可能', 'input-required': '入力不足', unsupported: '未対応', constrained: '条件・組み合わせ制約', failed: '評価処理失敗',
@@ -22,7 +23,7 @@ export function InventoryReadinessPanel({ inventory, scenario, onEdit, onOpenSce
     return () => clearTimeout(timer)
   }, [status, start])
   const items = useMemo(() => new Map(inventoryGridItems(inventory).map((item) => [item.instanceId, item])), [inventory])
-  return <section className="inventory-readiness" aria-labelledby="inventory-readiness-title">
+  return <><section className="inventory-readiness" aria-labelledby="inventory-readiness-title">
     <h2 id="inventory-readiness-title">所持装備の評価可能性</h2>
     <p>現在の最適化条件「{scenario.name}」と所持装備全体で確認します。評価可能は、この個体を含む構成の数値評価が成功したことを示します。未評価は0点ではありません。</p>
     <p role="status">{status === 'idle' || status === 'working' ? '評価可能性を確認しています…' : status === 'complete' ? '評価可能性を確認しました。入力・条件を変えると再確認します。' : status === 'cancelled' ? '確認を中止しました。' : '評価可能性の確認処理が失敗しました。'}</p>
@@ -51,4 +52,6 @@ export function InventoryReadinessPanel({ inventory, scenario, onEdit, onOpenSce
     <p><a href="#/purpose/armor">所持防具の矢予算を比較</a></p>
     <a href="#/optimize">最適化・装備比較へ進む</a>
   </section>
+    <InventoryEnchantComposition inventory={inventory} />
+  </>
 }

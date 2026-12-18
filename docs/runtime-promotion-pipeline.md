@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 45 · Eligible 43 · Promoted 43。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 48 · Eligible 46 · Promoted 46。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -53,6 +53,9 @@ Candidate 45 · Eligible 43 · Promoted 43。各対象のcoverageはatomic bundl
 | artifact.shadow-shifter.manual-cancel-cooldown-provider-argument | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/41/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/42) |
 | artifact.gong-of-weakening.target-search-radius-argument | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/42/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/43) |
 | artifact.enchanters-tome.tracked-target-distance-release-request | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/43/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/44) |
+| enchant.equipment.enumerated-records | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/44/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/45) |
+| enchant.equipment.normal-context-aggregation | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/45/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/46) |
+| enchant.selection.next-normal-tier | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/46/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/47) |
 
 ## Independent gates
 

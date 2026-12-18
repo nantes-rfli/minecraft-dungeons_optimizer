@@ -9,7 +9,7 @@ import { evaluateInventoryPurpose, type InventoryCardCandidate, type InventoryPu
 type TrialCard = Extract<CardEffectCandidate, { kind: 'trial' }>
 type Gear = InventoryPurposeItem
 export type ArtifactCount = 0 | 1 | 2 | 3
-const REQUIRED_SLOTS = ['melee', 'ranged', 'armor'] as const
+export const REQUIRED_SLOTS = ['melee', 'ranged', 'armor'] as const
 type Slot = typeof REQUIRED_SLOTS[number]
 
 export interface LoadoutExample { readonly equipment: readonly Gear[] }
@@ -28,7 +28,7 @@ export interface PurposeLoadouts {
     | { readonly state: 'held'; readonly reason: 'identity' | 'seats' | 'comparison' | 'companions' }
 }
 
-function equipmentIssue(item: InventoryCardCandidate | TrialCard): 'identity' | 'seats' | undefined {
+export function loadoutEquipmentIssue(item: InventoryCardCandidate | TrialCard): 'identity' | 'seats' | undefined {
   const entry = getEquipmentCatalogEntry(item.category, item.equipmentId)
   const legacyOwned = item.kind === 'owned' && item.category === 'artifact' && isPublishedCooldownCandidate(item.equipmentId)
   if (!entry || (!legacyOwned && !cardEquipmentIsObtainable(item.category, item.equipmentId))) return 'identity'
@@ -61,7 +61,7 @@ function canonicalSeat<T extends { readonly enchantmentId: string }>(seat: T): T
   return { ...seat, enchantmentId: canonicalEnchantmentId(seat.enchantmentId) }
 }
 
-function canonicalSeats<T extends InventoryCardCandidate | TrialCard>(item: T): T {
+export function canonicalLoadoutSeats<T extends InventoryCardCandidate | TrialCard>(item: T): T {
   const gilded = item.gilded && canonicalSeat(item.gilded)
   if (item.kind === 'trial') {
     return { ...item, gilded, enchantment: item.enchantment && canonicalSeat(item.enchantment),
@@ -125,25 +125,30 @@ function exampleIncluding(
   return equipment.some(hasIndicator) ? { equipment } : undefined
 }
 
-export function findPurposeLoadouts(
-  inventory: readonly InventoryCardCandidate[], purpose: CardEffectPurpose, effects: readonly CardEffectId[],
-  artifactCount: ArtifactCount, trial?: TrialCard,
-): PurposeLoadouts {
-  const excluded: { id: string; reason: 'identity' | 'seats' }[] = []
+export function duplicateLoadoutIds(inventory: readonly { readonly instanceId: string }[]) {
   const seen = new Set<string>()
   const duplicateIds = new Set<string>()
   for (const { instanceId } of inventory) {
     if (seen.has(instanceId)) duplicateIds.add(instanceId)
     seen.add(instanceId)
   }
+  return duplicateIds
+}
+
+export function findPurposeLoadouts(
+  inventory: readonly InventoryCardCandidate[], purpose: CardEffectPurpose, effects: readonly CardEffectId[],
+  artifactCount: ArtifactCount, trial?: TrialCard,
+): PurposeLoadouts {
+  const excluded: { id: string; reason: 'identity' | 'seats' }[] = []
+  const duplicateIds = duplicateLoadoutIds(inventory)
   const eligible = inventory.filter((item) => {
-    const issue = duplicateIds.has(item.instanceId) ? 'identity' : equipmentIssue(item)
+    const issue = duplicateIds.has(item.instanceId) ? 'identity' : loadoutEquipmentIssue(item)
     if (issue) excluded.push({ id: item.instanceId, reason: issue })
     return !issue
   })
 
-  const trialIssue = trial && equipmentIssue(trial)
-  const evaluated = evaluateInventoryPurpose(eligible.map(canonicalSeats), purpose, effects, trial && !trialIssue ? canonicalSeats(trial) : undefined)
+  const trialIssue = trial && loadoutEquipmentIssue(trial)
+  const evaluated = evaluateInventoryPurpose(eligible.map(canonicalLoadoutSeats), purpose, effects, trial && !trialIssue ? canonicalLoadoutSeats(trial) : undefined)
   const all = byCategory(evaluated.items)
   const candidates = evaluated.items.filter((row) => !row.comparison.dominatedBy)
   const groups = byCategory(indicatorFirst(candidates))

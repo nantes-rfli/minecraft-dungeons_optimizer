@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex /root/independent_merge_reviewer",
+  "reviewedAt": "2026-12-17T12:22:47.196Z",
+  "resultSha256": "ffb7262e98c3aa8b4f0c90bf131979d27c2fc2cff5d012f6232532267fa9aeb1",
+  "claims": [
+    {
+      "id": "enchant.equipment.enumerated-records",
+      "contractSha256": "e3dbbe3c7437c6b3378771da4eef0c8d30ddc1d0cd72619dc7dd9b6265be0998"
+    },
+    {
+      "id": "enchant.equipment.normal-context-aggregation",
+      "contractSha256": "7801b3b3ef1829426955173c29688cf704427b8b5503b195bade8f2c8d4e80ce"
+    },
+    {
+      "id": "enchant.selection.next-normal-tier",
+      "contractSha256": "93043df48a61bde199b0c489eb49306753e1f231005d944bddbad0479d5ca8da"
+    }
+  ]
+}

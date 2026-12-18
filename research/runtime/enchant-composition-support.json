@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "revision": "enchant-composition-v1",
+  "claims": {
+    "enumeration": "enchant.equipment.enumerated-records",
+    "aggregation": "enchant.equipment.normal-context-aggregation",
+    "selection": "enchant.selection.next-normal-tier"
+  }
+}

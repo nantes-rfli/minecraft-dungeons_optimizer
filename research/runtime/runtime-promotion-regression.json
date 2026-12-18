@@ -3374,6 +3374,231 @@
           }
         ]
       }
+    },
+    {
+      "targetId": "enchant.equipment.enumerated-records",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/enchant-composition.spec.ts",
+      "native": {
+        "claimContractSha256": "e3dbbe3c7437c6b3378771da4eef0c8d30ddc1d0cd72619dc7dd9b6265be0998",
+        "author": "/root/enchant_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-18T01:18:14.408Z",
+        "testsPassed": 5,
+        "spec": {
+          "path": "e2e/enchant-composition.spec.ts",
+          "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/purpose/enchantCompositionSupport.ts",
+            "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+          },
+          {
+            "path": "src/core/purpose/purposeLoadouts.ts",
+            "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+          },
+          {
+            "path": "src/components/InventoryReadinessPanel.tsx",
+            "sha256": "19179acb6ba8f0f75bbcfe8b86cfadb790ea0f84b97018d029116a1866609142"
+          },
+          {
+            "path": "src/screens/InventoryEnchantComposition.tsx",
+            "sha256": "1fedc66b1141d10b506556162e9ba867aaa81fb462b2daaed008aec526b74ad3"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "src/data/enchantmentCatalog.ts",
+            "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+          },
+          {
+            "path": "src/data/equipmentCatalog.ts",
+            "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+          },
+          {
+            "path": "src/core/purpose/enchantComposition.ts",
+            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+          },
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          },
+          {
+            "path": "research/runtime/enchant-composition-support.json",
+            "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+          },
+          {
+            "path": "research/runtime/enchant-composition-coverage.json",
+            "sha256": "41984c9ea691cadf6d401d46ddf2d203286b729107eee2f27492d6fc0bd75618"
+          },
+          {
+            "path": "docs/enchant-composition.md",
+            "sha256": "214de18537f0b49ba63bc8a54044d1550cab02a656982f55e24cd44d4f033999"
+          },
+          {
+            "path": "e2e/enchant-composition.spec.ts",
+            "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "enchant.equipment.normal-context-aggregation",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/enchant-composition.spec.ts",
+      "native": {
+        "claimContractSha256": "7801b3b3ef1829426955173c29688cf704427b8b5503b195bade8f2c8d4e80ce",
+        "author": "/root/enchant_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-18T01:18:14.408Z",
+        "testsPassed": 5,
+        "spec": {
+          "path": "e2e/enchant-composition.spec.ts",
+          "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/purpose/enchantCompositionSupport.ts",
+            "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+          },
+          {
+            "path": "src/core/purpose/purposeLoadouts.ts",
+            "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+          },
+          {
+            "path": "src/components/InventoryReadinessPanel.tsx",
+            "sha256": "19179acb6ba8f0f75bbcfe8b86cfadb790ea0f84b97018d029116a1866609142"
+          },
+          {
+            "path": "src/screens/InventoryEnchantComposition.tsx",
+            "sha256": "1fedc66b1141d10b506556162e9ba867aaa81fb462b2daaed008aec526b74ad3"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "src/data/enchantmentCatalog.ts",
+            "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+          },
+          {
+            "path": "src/data/equipmentCatalog.ts",
+            "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+          },
+          {
+            "path": "src/core/purpose/enchantComposition.ts",
+            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+          },
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          },
+          {
+            "path": "research/runtime/enchant-composition-support.json",
+            "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+          },
+          {
+            "path": "research/runtime/enchant-composition-coverage.json",
+            "sha256": "41984c9ea691cadf6d401d46ddf2d203286b729107eee2f27492d6fc0bd75618"
+          },
+          {
+            "path": "docs/enchant-composition.md",
+            "sha256": "214de18537f0b49ba63bc8a54044d1550cab02a656982f55e24cd44d4f033999"
+          },
+          {
+            "path": "e2e/enchant-composition.spec.ts",
+            "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "enchant.selection.next-normal-tier",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/enchant-composition.spec.ts",
+      "native": {
+        "claimContractSha256": "93043df48a61bde199b0c489eb49306753e1f231005d944bddbad0479d5ca8da",
+        "author": "/root/enchant_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-18T01:18:14.408Z",
+        "testsPassed": 5,
+        "spec": {
+          "path": "e2e/enchant-composition.spec.ts",
+          "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+        },
+        "testedArtifacts": [
+          {
+            "path": "src/core/purpose/enchantCompositionSupport.ts",
+            "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+          },
+          {
+            "path": "src/core/purpose/purposeLoadouts.ts",
+            "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+          },
+          {
+            "path": "src/components/InventoryReadinessPanel.tsx",
+            "sha256": "19179acb6ba8f0f75bbcfe8b86cfadb790ea0f84b97018d029116a1866609142"
+          },
+          {
+            "path": "src/screens/InventoryEnchantComposition.tsx",
+            "sha256": "1fedc66b1141d10b506556162e9ba867aaa81fb462b2daaed008aec526b74ad3"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "src/data/enchantmentCatalog.ts",
+            "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+          },
+          {
+            "path": "src/data/equipmentCatalog.ts",
+            "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+          },
+          {
+            "path": "src/core/purpose/enchantComposition.ts",
+            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+          },
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          },
+          {
+            "path": "research/runtime/enchant-composition-support.json",
+            "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+          },
+          {
+            "path": "research/runtime/enchant-composition-coverage.json",
+            "sha256": "41984c9ea691cadf6d401d46ddf2d203286b729107eee2f27492d6fc0bd75618"
+          },
+          {
+            "path": "docs/enchant-composition.md",
+            "sha256": "214de18537f0b49ba63bc8a54044d1550cab02a656982f55e24cd44d4f033999"
+          },
+          {
+            "path": "e2e/enchant-composition.spec.ts",
+            "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+          }
+        ]
+      }
     }
   ]
 }

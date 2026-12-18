@@ -1331,5 +1331,98 @@
       "strategy": "revert-commit",
       "note": "Revert the Tome distance-release grant and its bundle together. Maintenance timing, scoring and inventory observations have separate contracts."
     }
+  },
+  {
+    "targetId": "enchant.equipment.enumerated-records",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/44/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/enchantComposition.ts",
+        "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+      },
+      "support-manifest": {
+        "path": "research/runtime/enchant-composition-support.json",
+        "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+      },
+      "explanation": {
+        "path": "docs/enchant-composition.md",
+        "sha256": "214de18537f0b49ba63bc8a54044d1550cab02a656982f55e24cd44d4f033999"
+      },
+      "coverage": {
+        "path": "research/runtime/enchant-composition-coverage.json",
+        "sha256": "41984c9ea691cadf6d401d46ddf2d203286b729107eee2f27492d6fc0bd75618"
+      },
+      "regression": {
+        "path": "e2e/enchant-composition.spec.ts",
+        "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw the three dependent enchant composition grants, coverage and their bundles together. The owned inventory and card comparison have separate contracts."
+    }
+  },
+  {
+    "targetId": "enchant.equipment.normal-context-aggregation",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/45/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/enchantComposition.ts",
+        "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+      },
+      "support-manifest": {
+        "path": "research/runtime/enchant-composition-support.json",
+        "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+      },
+      "explanation": {
+        "path": "docs/enchant-composition.md",
+        "sha256": "214de18537f0b49ba63bc8a54044d1550cab02a656982f55e24cd44d4f033999"
+      },
+      "coverage": {
+        "path": "research/runtime/enchant-composition-coverage.json",
+        "sha256": "41984c9ea691cadf6d401d46ddf2d203286b729107eee2f27492d6fc0bd75618"
+      },
+      "regression": {
+        "path": "e2e/enchant-composition.spec.ts",
+        "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw the three dependent enchant composition grants, coverage and their bundles together. The owned inventory and card comparison have separate contracts."
+    }
+  },
+  {
+    "targetId": "enchant.selection.next-normal-tier",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/46/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/enchantComposition.ts",
+        "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+      },
+      "support-manifest": {
+        "path": "research/runtime/enchant-composition-support.json",
+        "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+      },
+      "explanation": {
+        "path": "docs/enchant-composition.md",
+        "sha256": "214de18537f0b49ba63bc8a54044d1550cab02a656982f55e24cd44d4f033999"
+      },
+      "coverage": {
+        "path": "research/runtime/enchant-composition-coverage.json",
+        "sha256": "41984c9ea691cadf6d401d46ddf2d203286b729107eee2f27492d6fc0bd75618"
+      },
+      "regression": {
+        "path": "e2e/enchant-composition.spec.ts",
+        "sha256": "4eaa8d57def81d7b5b19668020f5a35449f46260fcbb1bcf01266abb5cb0e85d"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw the three dependent enchant composition grants, coverage and their bundles together. The owned inventory and card comparison have separate contracts."
+    }
   }
 ]

@@ -47,7 +47,7 @@
     "artifacts": {
       "runtime": {
         "path": "src/core/purpose/purposeLoadouts.ts",
-        "sha256": "0731e552b77a3087bd1d4512ba659ab538dfdf7a95ccaf904df745261e86e9fe"
+        "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
       },
       "support-manifest": {
         "path": "research/runtime/loadout-purpose-support.json",
@@ -69,13 +69,13 @@
     "review": {
       "gameVersion": "1.17.0.0",
       "decision": "accepted",
-      "reviewer": "Codex loadout_r3_review",
+      "reviewer": "Codex /root/independent_merge_reviewer",
       "implementer": "Codex loadout_implementer",
-      "reviewedAt": "2026-12-16T00:38:08Z",
+      "reviewedAt": "2026-12-18T01:13:58Z",
       "evidence": [
         {
           "path": "src/core/purpose/purposeLoadouts.ts",
-          "sha256": "0731e552b77a3087bd1d4512ba659ab538dfdf7a95ccaf904df745261e86e9fe"
+          "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
         },
         {
           "path": "docs/loadout-purpose.md",
@@ -121,14 +121,14 @@
     },
     "regression": {
       "author": "Codex loadout_product_regression",
-      "runner": "Codex loadout_product_regression",
+      "runner": "/root/enchant_product_regression",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-16T00:40:14Z",
+      "passedAt": "2026-12-18T01:18:14.408Z",
       "testsPassed": 9,
       "testedArtifacts": [
         {
           "path": "src/core/purpose/purposeLoadouts.ts",
-          "sha256": "0731e552b77a3087bd1d4512ba659ab538dfdf7a95ccaf904df745261e86e9fe"
+          "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
         },
         {
           "path": "research/runtime/loadout-purpose-support.json",

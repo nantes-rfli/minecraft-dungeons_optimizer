@@ -6111,6 +6111,351 @@
           "sha256": "3b3863bce60a89c19193a1eb5bd502b073e058a90f73538de8a1688da7a2659b"
         }
       }
+    },
+    {
+      "id": "enchant.equipment.enumerated-records",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-native-enchant-composition",
+          "enchantMechanicId": "enumeration"
+        },
+        "inputs": [
+          {
+            "name": "generated",
+            "format": "ordered list of 16-byte record fields",
+            "unit": "ID/Level/source/investment",
+            "range": "0–9 known generated records in original order. IDs exactly 1,3,4,8,12,16,22,37,51,53,61,66,94,135. Level 0–3, source 0–3, investment 0–100."
+          },
+          {
+            "name": "permanent",
+            "format": "ordered list of 20-byte record fields",
+            "unit": "ID/Level/source/investment/rarity",
+            "range": "0–4 known catalog records in original order. Same ranges as generated records plus rarity 0–3."
+          },
+          {
+            "name": "gilded",
+            "format": "boolean",
+            "unit": "gilded data presence",
+            "range": "Explicit flag at ItemData +0x60."
+          },
+          {
+            "name": "gold",
+            "format": "16-byte record fields",
+            "unit": "ID/Level/source/investment",
+            "range": "Required in the same record range only when gilded flag is true."
+          }
+        ],
+        "terminal": "enchant-item-data-enumeration-return",
+        "output": {
+          "format": "enchant-records-sha256",
+          "unit": "ordered-native-records"
+        },
+        "path": [
+          "In b45dc0 the generated records are copied in the stored order and their source byte is set to 2.",
+          "The normal resolved catalog lookup prepares an independent permanent array. It copies the first 16 bytes of each 20-byte record, changes the source byte to 1 and appends them in stored order.",
+          "The gilded flag is tested at b45f72; if set, its complete record is appended last. The output array is returned by b45fcd."
+        ],
+        "branches": [
+          "Any empty input list must be explicitly known. An empty generated list stays empty until another input appends.",
+          "The false flag ignores the gold record. The true flag preserves that record's original source."
+        ],
+        "externalDependencies": [
+          "Resolved matching catalog entry and game-build ItemData. Unreal object lookup and allocation, copy and free are fixed services.",
+          "Decoded records, original sequence and presence are explicit; legal rolls, provenance and gameplay activation require separate evidence.",
+          "The audit representation is SHA-256 over UTF-8 JSON.stringify([rows]), with output rows in Native array order; each row is [ID,Level,source,investment]."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/enchantComposition.ts",
+          "exportName": "enumerateNativeEnchantments",
+          "resultKey": "enumeration",
+          "surface": "/inventory"
+        },
+        "unknown": [
+          "Missing generated or permanent collection, gilding flag, any required record field, or a missing gold record when its flag is true."
+        ],
+        "unsupported": [
+          "Different build, identity outside the listed records, malformed record or out-of-scope field or list size."
+        ]
+      },
+      "holdoutGroup": "enchant.equipment.enumerated-records",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original record terminal; pre-frozen independent replay and separately reviewed exact contract match the evaluator and boundary cases."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root/enchant_product_implementer",
+        "verifier": "Codex Sol High (Native executor)",
+        "frozenAt": "2026-12-17T06:03:06Z",
+        "evaluator": [
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/enchant-composition-validation/holdout.json",
+          "sha256": "5048fe2dead2be0ed91a889e33334217e6161c83d52cc6a90da64bf2b6e7c380"
+        },
+        "oracle": {
+          "path": "research/native/enchant-composition-validation/oracle.py",
+          "sha256": "99ee2fa9224d7aa0945db11abd2f129ed7f210ebb410b34080f0e9dddf5a6124"
+        },
+        "result": {
+          "path": "research/native/enchant-composition-validation/r3-replay-attestation.json",
+          "sha256": "ffb7262e98c3aa8b4f0c90bf131979d27c2fc2cff5d012f6232532267fa9aeb1"
+        },
+        "contractReview": {
+          "path": "research/native/enchant-composition-validation/r3-contract-review.json",
+          "sha256": "b50b0f14a49f69aa7a437c7500988087a334b65477d6d6a3c333be65355ed322"
+        }
+      }
+    },
+    {
+      "id": "enchant.equipment.normal-context-aggregation",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-native-enchant-composition",
+          "enchantMechanicId": "aggregation"
+        },
+        "inputs": [
+          {
+            "name": "incoming",
+            "format": "ordered list of record fields",
+            "unit": "ID/Level/source",
+            "range": "Reviewed enumeration IDs only; Level 0–3 and source 0–3. Input and existing objects total at most 16."
+          },
+          {
+            "name": "instance",
+            "format": "integer",
+            "unit": "equip instance token",
+            "range": "Resolved current equip instance on the same owner; tokens 1–9 used only for identity."
+          },
+          {
+            "name": "existing",
+            "format": "ordered object record list",
+            "unit": "ID/Level/source/instance/special",
+            "range": "Same owner, prior Level 1–12, source 1–3, instance token 1–9 and explicit special boolean."
+          }
+        ],
+        "terminal": "enchant-normal-context-object-records",
+        "output": {
+          "format": "enchant-records-sha256",
+          "unit": "ordered-native-records"
+        },
+        "path": [
+          "In 9b4100 with normal context, zero Level returns without a modification. An existing same-ID object with the special flag blocks the input.",
+          "The scan of the existing list matches the ID and identical equipment instance. a7c640 and a7cc20 check its observed registration, including Stacking tag 0.",
+          "9b42c9 calls release on the selected object, 9b42d4 adds the incoming Level without changing source, and 9b42e0 requests reattachment on that object.",
+          "The original 9b4306 branch for a new object resumes at 9b438a with a resolved object and continues through the instance, Level, and source writes up to 9b440a."
+        ],
+        "branches": [
+          "IDs 1,3,4,12,94 use the stack path only with an existing same-ID same-instance object. The first match in order is selected.",
+          "IDs 8,16,22,37,51,53,61,66,135 do not take the Stacking path. The new branch gives no authority about legal roll duplicates.",
+          "Zero and a matching special flag are verified exits. Different equipment instances stay separate in the normal context."
+        ],
+        "externalDependencies": [
+          "The interval from 9b4306 to the return at 9b438a is the explicit class/allocation boundary. Its 9bdce0 and other preliminary services must leave the existing array and observed fields unchanged. The resolved object is supplied at 9b438a. Release and reattachment are observed no-side-effect callbacks; the old Level and source are stable at the time of add.",
+          "The matched equipment and current same-owner objects are provided. Validity of an actual rollback, lifecycle, stacking of applied modifiers, and final effects are outside the contract.",
+          "The audit representation is SHA-256 over UTF-8 JSON.stringify([objects,operations,callbacks]). Objects retain array order as [ID,Level,source,instance,special]. Operation names follow incoming order. Callbacks retain observed order as [phase,instance,ID,Level]."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/enchantComposition.ts",
+          "exportName": "aggregateNativeEnchantments",
+          "resultKey": "aggregation",
+          "surface": "/inventory"
+        },
+        "unknown": [
+          "Missing list values, instance, object identity, confirmed source or status."
+        ],
+        "unsupported": [
+          "Special input context, unsupported tag ID, malformed or out-of-range records, or unsupported lifecycle."
+        ]
+      },
+      "holdoutGroup": "enchant.equipment.normal-context-aggregation",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original record terminal; pre-frozen independent replay and separately reviewed exact contract match the evaluator and boundary cases."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root/enchant_product_implementer",
+        "verifier": "Codex Sol High (Native executor)",
+        "frozenAt": "2026-12-17T06:03:06Z",
+        "evaluator": [
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/enchant-composition-validation/holdout.json",
+          "sha256": "5048fe2dead2be0ed91a889e33334217e6161c83d52cc6a90da64bf2b6e7c380"
+        },
+        "oracle": {
+          "path": "research/native/enchant-composition-validation/oracle.py",
+          "sha256": "99ee2fa9224d7aa0945db11abd2f129ed7f210ebb410b34080f0e9dddf5a6124"
+        },
+        "result": {
+          "path": "research/native/enchant-composition-validation/r3-replay-attestation.json",
+          "sha256": "ffb7262e98c3aa8b4f0c90bf131979d27c2fc2cff5d012f6232532267fa9aeb1"
+        },
+        "contractReview": {
+          "path": "research/native/enchant-composition-validation/r3-contract-review.json",
+          "sha256": "b50b0f14a49f69aa7a437c7500988087a334b65477d6d6a3c333be65355ed322"
+        }
+      }
+    },
+    {
+      "id": "enchant.selection.next-normal-tier",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-native-enchant-composition",
+          "enchantMechanicId": "selection"
+        },
+        "inputs": [
+          {
+            "name": "position",
+            "format": "nonnegative integer",
+            "unit": "zero-based row",
+            "range": "0–100; nine actual positions, beyond end returns false. Negative index is excluded."
+          },
+          {
+            "name": "balance",
+            "format": "integer",
+            "unit": "enchantment points",
+            "range": "0–1,000 explicit total; remaining is balance minus spent."
+          },
+          {
+            "name": "spent",
+            "format": "integer",
+            "unit": "enchantment points",
+            "range": "0–balance total existing spend across the profile."
+          },
+          {
+            "name": "gilded",
+            "format": "0 or 1",
+            "unit": "gilding cost flag",
+            "range": "+0x88 byte; explicit, never inferred from equipment rarity."
+          },
+          {
+            "name": "owner",
+            "format": "boolean",
+            "unit": "owner presence",
+            "range": "Resolved screen owner existence; false is a confirmed refusal."
+          },
+          {
+            "name": "positions",
+            "format": "nine ordered records",
+            "unit": "ID/Level/investment",
+            "range": "IDs 1,3,4 carry Common metadata; ID 8 carries Powerful metadata. Level 0–3, position investment 0–100."
+          }
+        ],
+        "terminal": "enchant-next-normal-tier-records",
+        "output": {
+          "format": "enchant-records-sha256",
+          "unit": "ordered-native-records"
+        },
+        "path": [
+          "aece90 is the normal point-enabled CanEnchantIndex. It rejects absent owner or out-of-array index; a64b30 reads the registered cost byte and next Level, and 9d1f90 returns balance minus spent.",
+          "aece90 and af0910 check the three-position group and reject an active sibling or a current Level of at least III.",
+          "af0910 writes the selected Level and its investment at af09f9, af0a59 or af0a77; this contract stops at af0a7c or the refusal at af0b66 before callbacks."
+        ],
+        "branches": [
+          "The cost of the next step is current Level plus 1, plus one for Powerful metadata, plus gilding flag. Equality with available points is sufficient.",
+          "On success only the targeted row changes. Investment is the sum up through new Level when old investment is zero; otherwise only the new step cost is added to old investment.",
+          "A refusal leaves all rows unchanged."
+        ],
+        "externalDependencies": [
+          "The normal game switch disabling point checks is explicitly zero. Tier describes current known Level, not availability beyond the supplied candidate group.",
+          "Point balance and candidate rows are explicit. Allocation callbacks, selection persistence, cloud sync, refunds and the actual credit ledger are beyond the row writes.",
+          "The audit representation is SHA-256 over UTF-8 JSON.stringify([canEnchant,rows]). The nine rows are in original positional order as [ID,Level,source,investment] with generated source 2 in this contract."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/enchantComposition.ts",
+          "exportName": "advanceNativeEnchant",
+          "resultKey": "selection",
+          "surface": "/inventory"
+        },
+        "unknown": [
+          "Any missing required field, including target position, screen owner presence, either point value, gilded flag, any position, Tier or prior investment."
+        ],
+        "unsupported": [
+          "Negative index, constraints other than the three-by-three screen in this build, malformed points/gilding, or unreviewed cost metadata."
+        ]
+      },
+      "holdoutGroup": "enchant.selection.next-normal-tier",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original record terminal; pre-frozen independent replay and separately reviewed exact contract match the evaluator and boundary cases."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root/enchant_product_implementer",
+        "verifier": "Codex Sol High (Native executor)",
+        "frozenAt": "2026-12-17T06:03:06Z",
+        "evaluator": [
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/enchant-composition-validation/holdout.json",
+          "sha256": "5048fe2dead2be0ed91a889e33334217e6161c83d52cc6a90da64bf2b6e7c380"
+        },
+        "oracle": {
+          "path": "research/native/enchant-composition-validation/oracle.py",
+          "sha256": "99ee2fa9224d7aa0945db11abd2f129ed7f210ebb410b34080f0e9dddf5a6124"
+        },
+        "result": {
+          "path": "research/native/enchant-composition-validation/r3-replay-attestation.json",
+          "sha256": "ffb7262e98c3aa8b4f0c90bf131979d27c2fc2cff5d012f6232532267fa9aeb1"
+        },
+        "contractReview": {
+          "path": "research/native/enchant-composition-validation/r3-contract-review.json",
+          "sha256": "b50b0f14a49f69aa7a437c7500988087a334b65477d6d6a3c333be65355ed322"
+        }
+      }
     }
   ]
 }

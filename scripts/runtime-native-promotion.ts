@@ -51,6 +51,10 @@ import {
 } from '../src/research/deterministicNativeAdoption.ts'
 import type { PromotionArtifact, PromotionBundle, PromotionRegressionResult } from '../src/research/runtimePromotion.ts'
 
+import {
+  enchantCompositionGrants, enchantCompositionModule, evaluateEnchantComposition, normalizeEnchantEvidence, requireEnchantCompositionGrant,
+} from './enchant-composition-promotion.ts'
+
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)))
 export const nativeRegistryPath = 'research/runtime/deterministic-native-adoption.json'
 const bootsModule = 'src/core/bootsNativeTiming.ts'
@@ -77,6 +81,12 @@ const gongSearchRadiusSupportPath = 'research/runtime/gong-search-radius-support
 const shadowManualCancelSupportPath = 'research/runtime/shadow-manual-cancel-support.json'
 const tomeDistanceReleaseSupportPath = 'research/runtime/tome-distance-release-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
+const enchantInventoryDependencies = [
+  'src/core/purpose/enchantCompositionSupport.ts', 'src/core/purpose/purposeLoadouts.ts',
+  'src/components/InventoryReadinessPanel.tsx', 'src/screens/InventoryEnchantComposition.tsx',
+  'src/inventory/storage.ts', 'src/inventory/gridPresentation.ts',
+  'src/data/enchantmentCatalog.ts', 'src/data/equipmentCatalog.ts',
+]
 
 interface NativeAdoptionRegistry {
   readonly schemaVersion: 1
@@ -521,6 +531,11 @@ function requireTomeDistanceReleaseGrant(claim: NativeClaim, bundle: PromotionBu
 }
 
 const adapters = new Map([
+  [enchantCompositionModule, {
+    evaluate: evaluateEnchantComposition,
+    evaluatorFiles: ['src/domain/enchantComposition.ts'],
+    requireGrant: (claim: NativeClaim, bundle: PromotionBundle) => requireEnchantCompositionGrant(claim, bundle, requireConditionalCoverage),
+  }],
   [bootsModule, { evaluate: evaluateBoots, evaluatorFiles: ['src/domain/bootsNativeTiming.ts', ...referenceFiles], requireGrant: requireBootsGrant }],
   [additionalModule, {
     evaluate: evaluateAdditionalArtifact,
@@ -650,7 +665,7 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
   }] : []
   const grants = [
     ...activeBootsGrants, ...additionalGrants, ...armorGrants, ...dodgeGrants, ...maxHealthGrants,
-    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants, ...tomeGrants,
+    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants, ...tomeGrants, ...enchantCompositionGrants(),
   ]
   for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
@@ -678,8 +693,11 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       assert.deepEqual(claim.evidence.evaluator.map((pin) => pin.path), adapter.evaluatorFiles, `${claim.id}: input evaluator binding mismatch`)
       for (const pin of claim.evidence.evaluator) readPromotionPin(pin)
       readPromotionPin(claim.evidence.oracle)
-      const holdout = JSON.parse(readPromotionPin(claim.evidence.holdout).toString()) as NativeHoldout
-      const result = JSON.parse(readPromotionPin(claim.evidence.result).toString()) as NativeResult
+      const holdoutBytes = readPromotionPin(claim.evidence.holdout)
+      const resultBytes = readPromotionPin(claim.evidence.result)
+      const { holdout, result } = adapter.evaluate === evaluateEnchantComposition
+        ? normalizeEnchantEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
+        : { holdout: JSON.parse(holdoutBytes.toString()) as NativeHoldout, result: JSON.parse(resultBytes.toString()) as NativeResult }
       if (adapter.evaluate === evaluateAdditionalArtifact || adapter.evaluate === evaluateShadowManualCancel
         || adapter.evaluate === evaluateGongSearchRadius || adapter.evaluate === evaluateTomeDistanceRelease) {
         assert(result.artifactId === scope.artifactId, `${claim.id}: missing or mismatched artifact in Native result`)
@@ -697,6 +715,10 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     if (bundle) {
       assert(adapter, `${claim.id}: missing Product adapter`)
       adapter.requireGrant(claim, bundle)
+      if (adapter.evaluate === evaluateEnchantComposition) {
+        assert(enchantInventoryDependencies.every((path) => regression.native?.testedArtifacts.some((pin) => pin.path === path)),
+          `${claim.id}: missing Inventory dependencies in the independent Product regression`)
+      }
     }
     return {
       targetId: claim.id,

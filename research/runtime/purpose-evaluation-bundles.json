@@ -232,7 +232,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-15T14:56:11.947Z",
+        "passedAt": "2026-12-18T01:18:14.408Z",
         "testsPassed": 6,
         "testedArtifacts": [
           {
@@ -289,7 +289,7 @@
           },
           {
             "path": "src/components/InventoryReadinessPanel.tsx",
-            "sha256": "149b09eefeb590371673839214310e17985d7f9e81918d58f87e3bec3d9297f5"
+            "sha256": "19179acb6ba8f0f75bbcfe8b86cfadb790ea0f84b97018d029116a1866609142"
           },
           {
             "path": "src/inventory/storage.ts",
@@ -304,7 +304,7 @@
             "sha256": "c9a7bd69eabf4f5211dea79566d2d044e36eaefc624c430e60e823c61549cf01"
           }
         ],
-        "runner": "Codex inventory_product_regression"
+        "runner": "/root/enchant_product_regression"
       }
     },
     {

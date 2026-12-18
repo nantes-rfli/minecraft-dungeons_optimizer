@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "surface": "/inventory",
+  "claims": [
+    "enchant.equipment.enumerated-records",
+    "enchant.equipment.normal-context-aggregation",
+    "enchant.selection.next-normal-tier"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}
