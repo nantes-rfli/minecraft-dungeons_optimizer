@@ -56,6 +56,10 @@
     {
       "path": "research/native/tome-distance-release-adoption/authenticated-build.json",
       "sha256": "5f998b1a19f924a709a15948c2ebd524fbe19d12192bc42bd5947e46e3dcb3fc"
+    },
+    {
+      "path": "research/native/emerald-composition-adoption/authenticated-build.json",
+      "sha256": "c89acfd7f0902636b20137d62eee0712eec162201ac9296a2d4332845aeb3f33"
     }
   ],
   "claims": [
@@ -6454,6 +6458,339 @@
         "contractReview": {
           "path": "research/native/enchant-composition-validation/r3-contract-review.json",
           "sha256": "b50b0f14a49f69aa7a437c7500988087a334b65477d6d6a3c333be65355ed322"
+        }
+      }
+    },
+    {
+      "id": "emerald.drop.selection",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/emerald-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-emerald-composition-ordinary",
+          "emeraldMechanicId": "selection"
+        },
+        "inputs": [
+          {
+            "name": "prospector",
+            "format": "ordered integer list",
+            "unit": "aggregate Level per eligible object",
+            "range": "0–3 objects with known aggregate Levels 1–9. Order is callback order; [] is confirmed absence."
+          },
+          {
+            "name": "looting",
+            "format": "ordered integer list",
+            "unit": "aggregate Level per eligible object",
+            "range": "0–1 known Looting object with Level 1–9; [] is confirmed absence."
+          },
+          {
+            "name": "history",
+            "format": "absent|max|typed history record",
+            "unit": "pre-event history",
+            "range": "Confirmed absent or maximal history, or finite food factor 0–1 and integer lastConsumable/lastArrow/now in 0–2000; last timestamps do not exceed now."
+          },
+          {
+            "name": "draws",
+            "format": "ordered integer list",
+            "unit": "external random integers",
+            "range": "0–8 supplied integers in 0–32767. Needed-but-unsupplied draws are unknown; excess trailing values are unused."
+          }
+        ],
+        "terminal": "emerald-ordered-drop-record-selection",
+        "output": {
+          "format": "emerald-records-sha256",
+          "unit": "ordered-records-and-binary32-thresholds"
+        },
+        "path": [
+          "Authentic ItemDropChanceActor_2.Drops records in Ingame: Food 0 (0.02–0.12), Consumable 1 (0.02–0.08), Arrow 4 (0.02–0.06), Emerald 5 (0.04). Exclusive precedes non-exclusive Emerald. Reflection identifies order and fields.",
+          "858170 admits the ordinary role-3 enabled path with no exclusion; 8394f0 interpolates the clamped presence/time history. 858014–85805b makes the strict base comparison in original row order.",
+          "9a4e10 iterates the supplied eligible normal object list. Native 0xa68350 uses authenticated BP override 1.0 for Prospector ID4 category5 / Looting ID3 category1, native tier method a7acd0 and a683e7–a68415.",
+          "857f50 selects ordered records; 858249 and af5eb0/af26b0 marshal the selected kind 0/1/3/4 records. Return from the ordinary call and consumed integer prefix were observed."
+        ],
+        "branches": [
+          "Each random integer r is converted as F(r × floatBits(38000100)). A base or additional success is threshold > converted draw; equality fails.",
+          "Additional threshold is F(1−F(F(1−clamp(F(p×(1+Level)),0,1))/F(1−p))). Same-source aggregate supplied as one object and separate supplied objects draw individually. Multiple successes in one row still select one record; remaining eligible callbacks consume their draws.",
+          "Earlier Exclusive success suppresses subsequent Exclusive rows and the extra Emerald path. Base Emerald remains eligible. Prior history absent, maximal and valid intermediate are supported.",
+          "Positive ordered result is audited by JSON.stringify([records,drawsUsed,thresholds]); thresholds are ordered [binary32 threshold word,binary32 converted draw word] pairs in eight hexadecimal digits. SHA-256 is the audit encoding only. Binary32 thresholds are an auxiliary audit trace of the underlying evaluator; the Product selection wrapper returns records and drawsUsed, and the conditional expectation uses the same threshold helpers."
+        ],
+        "externalDependencies": [
+          "Affirmed original context, same resolved owner and all relevant eligible effect objects, no special flags, busy re-entry, other category/role/disabled/excluded conditions. Source identity and aggregate Level are supplied. The Enchant aggregation grant is separately required by Product.",
+          "World, class/owner resolution, equip enumeration, vector allocation, output record service and successful notification return boundary are fixed; Native comparisons, iterations, exclusive branches and record writes are executed.",
+          "History and external integer random values supplied. Actual seed distribution, kill attribution, later delivery, amount and collection are distinct boundaries. Strict binary32 with MXCSR 0x1f80."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/GameModes/Ingame/Ingame.uexp",
+          "Dungeons/Content/GameModes/Ingame/Ingame.umap",
+          "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uasset",
+          "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uexp",
+          "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uasset",
+          "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/emeraldComposition.ts",
+          "exportName": "selectEmeraldDropNative",
+          "resultKey": "selection",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing any required value, per-item Level, history record field or needed integer draw. Unknown actual eligible events and effect activation."
+        ],
+        "unsupported": [
+          "Contract-external role, flag, source, actual ownership, record species, version, malformed history, foreign fields or out-of-domain arrays or scalars."
+        ]
+      },
+      "holdoutGroup": "emerald.drop.selection",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and independently decoded Cooked overrides; pre-frozen Native cases and exact scoped evaluator results agree with an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Emerald Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Emerald Native verifier)",
+        "frozenAt": "2026-12-18T05:15:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/emeraldComposition.ts",
+            "sha256": "0f9657d44ca76a8ff24fd65e30b6e57f0a2cb37cab356544de3fadbc11b1a614"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/emerald-composition-adoption/holdout.json",
+          "sha256": "5ce9173e95c499bb4eb55dadc31fc9b804a3e39863968e5d2b13a7df1e25e384"
+        },
+        "oracle": {
+          "path": "research/native/emerald-composition-adoption/oracle.py",
+          "sha256": "7a226d54eac9ad6580b7ccc8db22da3a6db015281b8b989e6b10a5bf7aa15e1a"
+        },
+        "result": {
+          "path": "research/native/emerald-composition-adoption/r3-replay-attestation.json",
+          "sha256": "eae89bec4c0002288d28d06366ea6f4f0bd303e2959460107bea0ba3c0e06918"
+        },
+        "contractReview": {
+          "path": "research/native/emerald-composition-adoption/r3-contract-review.json",
+          "sha256": "49508810c0c182565cb98f03e673f5af73c977e2b95084e57f9f16c8d7081bc3"
+        }
+      }
+    },
+    {
+      "id": "emerald.drop.quantity",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/emerald-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-emerald-composition-ordinary",
+          "emeraldMechanicId": "quantity"
+        },
+        "inputs": [
+          {
+            "name": "draw",
+            "format": "integer",
+            "unit": "external random integer",
+            "range": "0–32767, supplied to the ordinary quantity getter."
+          },
+          {
+            "name": "profile",
+            "format": "ordered two integer fields",
+            "unit": "native configuration bytes a,b",
+            "range": "Known a in 1–3 and b in 1–7. No difficulty mapping."
+          }
+        ],
+        "terminal": "emerald-record-quantity",
+        "output": {
+          "format": "int32",
+          "unit": "emerald-units"
+        },
+        "path": [
+          "Selected kind4 record from the ordinary Emerald path af5eb0/af26b0 carries min 1 and max 5. Supply the record and resolved world configuration as explicit boundary inputs.",
+          "af5df0 computes K using the external integer and native conversion af5e29–af5e57; af5e69 calls the supplied world service and a1db20 applies the two state bytes; actual final integer return of af5df0 is observed."
+        ],
+        "branches": [
+          "With F binary32 and d=F(r × floatBits(38000100)), base K=1+min(4,trunc(F(d×5))).",
+          "Compute quantity trunc(F(K×F(1+F((6a+b−7)×F(1/18))))). Each profile and base quantity band has a fixed separate integer holdout. Base profile whole-domain getter histogram is also compared."
+        ],
+        "externalDependencies": [
+          "Resolved world profile service and explicit type4 record min1/max5. No other record modifier; unrelated difficulty labels and generation success are external.",
+          "The direct getter consumes one externally provided integer; actual integer distribution and the delivery/pickup following the return are unverified."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/GameModes/Ingame/Ingame.uexp",
+          "Dungeons/Content/GameModes/Ingame/Ingame.umap"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/emeraldComposition.ts",
+          "exportName": "emeraldQuantityNative",
+          "resultKey": "quantity",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Any missing input or profile field, and unconfirmed actual profile and random provider."
+        ],
+        "unsupported": [
+          "Out-of-domain profile, integer, missing record kind/range context, other fields, game builds or routes outside the verified ordinary getter."
+        ]
+      },
+      "holdoutGroup": "emerald.drop.quantity",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and independently decoded Cooked overrides; pre-frozen Native cases and exact scoped evaluator results agree with an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Emerald Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Emerald Native verifier)",
+        "frozenAt": "2026-12-18T05:15:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/emeraldComposition.ts",
+            "sha256": "0f9657d44ca76a8ff24fd65e30b6e57f0a2cb37cab356544de3fadbc11b1a614"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/emerald-composition-adoption/holdout.json",
+          "sha256": "5ce9173e95c499bb4eb55dadc31fc9b804a3e39863968e5d2b13a7df1e25e384"
+        },
+        "oracle": {
+          "path": "research/native/emerald-composition-adoption/oracle.py",
+          "sha256": "7a226d54eac9ad6580b7ccc8db22da3a6db015281b8b989e6b10a5bf7aa15e1a"
+        },
+        "result": {
+          "path": "research/native/emerald-composition-adoption/r3-replay-attestation.json",
+          "sha256": "eae89bec4c0002288d28d06366ea6f4f0bd303e2959460107bea0ba3c0e06918"
+        },
+        "contractReview": {
+          "path": "research/native/emerald-composition-adoption/r3-contract-review.json",
+          "sha256": "49508810c0c182565cb98f03e673f5af73c977e2b95084e57f9f16c8d7081bc3"
+        }
+      }
+    },
+    {
+      "id": "emerald.lucky.generation",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/emerald-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-emerald-composition-ordinary",
+          "emeraldMechanicId": "lucky"
+        },
+        "inputs": [
+          {
+            "name": "tier",
+            "format": "integer",
+            "unit": "confirmed Tier",
+            "range": "1, 2 or 3 for one active normal-context Lucky Explorer object on the same owner."
+          },
+          {
+            "name": "notifications",
+            "format": "ordered integer list",
+            "unit": "positive exploration notification increments",
+            "range": "0–64 notifications, each 1–1000. Initial carry zero."
+          },
+          {
+            "name": "draws",
+            "format": "ordered integer list",
+            "unit": "external random integers",
+            "range": "One draw 0–32767 per positive notification. Missing suffix unknown; excess draws unsupported."
+          }
+        ],
+        "terminal": "emerald-lucky-generation-requests",
+        "output": {
+          "format": "emerald-records-sha256",
+          "unit": "ordered-notification-unit-requests"
+        },
+        "path": [
+          "Authenticated BP_EmeraldDivination overrides PercentageToSpawn to 0.05f, retaining native constructor a4cc15 field Level base/step and threshold.",
+          "a6c290 updates carry +218 with a supplied positive owner notification and subtracts threshold 1 once. a79210 compares native integer-converted random value using strict 0.05f.",
+          "Level dispatch 32917a0+10 → a7a740 yields requested 2×Tier−1 units. For each unit a79427/a7946b uses the same explicit owner/world and unit1; request count and successful returns are captured."
+        ],
+        "branches": [
+          "Positive notifications each consume exactly one decision draw; grouped deltas preserve carry and never imply extra draws in the same notification. Zero list means no supplied callbacks.",
+          "Success emits the requested unit1 requests; supplied successful returns yield the same count. Actual world actor creation, next notification timing and pickup are outside this boundary.",
+          "Structured output is UTF-8 JSON.stringify of ordered [carry,attempted,successful] integer rows, SHA-256 for audit only."
+        ],
+        "externalDependencies": [
+          "One resolved owner, initialized carry zero, authentic BP values, normal notifications and all positive generation service returns. Spatial random values fixed at original inputs to the placement service, and unrelated visual services omitted; Native count/draw/carry/loops are executed.",
+          "No extra relevant effects, interruption or re-entry. Actual movement→notification conversion, draw distribution, world creation and currency receipt are outside the boundary."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uasset",
+          "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/emeraldComposition.ts",
+          "exportName": "luckyExplorerNative",
+          "resultKey": "lucky",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Any missing field, insufficient draws, unconfirmed effective Tier or actual received notifications."
+        ],
+        "unsupported": [
+          "Nonpositive notification, Tier outside I–III, excess draws, unsupported context or field, out-of-range integers or other build."
+        ]
+      },
+      "holdoutGroup": "emerald.lucky.generation",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and independently decoded Cooked overrides; pre-frozen Native cases and exact scoped evaluator results agree with an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Emerald Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Emerald Native verifier)",
+        "frozenAt": "2026-12-18T05:15:12Z",
+        "evaluator": [
+          {
+            "path": "src/domain/emeraldComposition.ts",
+            "sha256": "0f9657d44ca76a8ff24fd65e30b6e57f0a2cb37cab356544de3fadbc11b1a614"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/emerald-composition-adoption/holdout.json",
+          "sha256": "5ce9173e95c499bb4eb55dadc31fc9b804a3e39863968e5d2b13a7df1e25e384"
+        },
+        "oracle": {
+          "path": "research/native/emerald-composition-adoption/oracle.py",
+          "sha256": "7a226d54eac9ad6580b7ccc8db22da3a6db015281b8b989e6b10a5bf7aa15e1a"
+        },
+        "result": {
+          "path": "research/native/emerald-composition-adoption/r3-replay-attestation.json",
+          "sha256": "eae89bec4c0002288d28d06366ea6f4f0bd303e2959460107bea0ba3c0e06918"
+        },
+        "contractReview": {
+          "path": "research/native/emerald-composition-adoption/r3-contract-review.json",
+          "sha256": "49508810c0c182565cb98f03e673f5af73c977e2b95084e57f9f16c8d7081bc3"
         }
       }
     }

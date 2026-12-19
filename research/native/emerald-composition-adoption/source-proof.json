@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "authenticatedBuildPath": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+  "authenticatedBuildSha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93",
+  "releaseIndexSha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+  "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+  "originalExecutable": {
+    "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+    "sha1": "ea0a48f392a871f3d891122dba66a908ae9846ae",
+    "size": 37613072
+  },
+  "mappedImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "reconstructionReceiptSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "pakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "originalPaks": {
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+      "sha1": "9bf0e2f29719af1ef88e2bcfdbe9800266baf70c",
+      "size": 1191551442
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+      "sha1": "7256c770f701da59fce3a70dc3220a4b96e8282a",
+      "size": 23461827
+    }
+  },
+  "readerSha256": {
+    "Probe.dll": "8bf9a1137079397b126eef26c6118933feb1b24ca7cc3f0dd7dad812ecb43df2",
+    "UAssetAPI.dll": "4048337707660c7c3d810b37747049c85c228d0ed602112685098047bd59dbab"
+  },
+  "members": {
+    "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 12060672,
+      "payloadOffset": 12060722,
+      "size": 1091,
+      "sha1": "4816da49da7cef743133177b03a3cf0a9aa1bebf",
+      "sha256": "bc1315dcb70df2ad9de430738a5ee9313f679b790cd6756cc5637ecc9aef9e69"
+    },
+    "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 12061813,
+      "payloadOffset": 12061863,
+      "size": 117,
+      "sha1": "4fe578c4a566adbb27cec99016631dac1d7a9018",
+      "sha256": "e2a7c7434273ccdbcfa4492bd3a11ab2882d587ca36efb5cd4afeabf06b9ac0b"
+    },
+    "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 13721600,
+      "payloadOffset": 13721650,
+      "size": 1109,
+      "sha1": "ca71dd89769c490a12235bc11e382637f4418b2d",
+      "sha256": "8c1bd8375e71c07f487322012cf45c9ddc98f6965d2f59c5725551d65e8e32b4"
+    },
+    "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 13722759,
+      "payloadOffset": 13722809,
+      "size": 117,
+      "sha1": "7488d8f7a2e490736401acde40c690a26fa56882",
+      "sha256": "2718033e222229a0c1d8bf1a30721746d8a99b644f945f9fbf5941c09a0fdfb4"
+    },
+    "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 121004032,
+      "payloadOffset": 121004082,
+      "size": 1157,
+      "sha1": "7621f34ca6f7cf04c180a1237fd7b07f88b491b0",
+      "sha256": "9fa5751750e9a82a4719c0fe5e66950165d086583dc8dd95f729829b799393bf"
+    },
+    "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 121005239,
+      "payloadOffset": 121005289,
+      "size": 117,
+      "sha1": "68a82ab2e5fc8c9dcaa0e02e949503c7268378d9",
+      "sha256": "e2e9397a3df66b03b51f98f8c40e3fa92d2af426e464b7db4d8d0814f0209c45"
+    },
+    "Dungeons/Content/GameModes/Ingame/Ingame.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 853288960,
+      "payloadOffset": 853289010,
+      "size": 42171,
+      "sha1": "c5b51e0e9c3bff09e96bc8b5e04af8f74d3096ee",
+      "sha256": "f35e628c6ea29631724b0ac08e6b8ac8d65797482f74789b240a5e5c4d0e4f5c"
+    },
+    "Dungeons/Content/GameModes/Ingame/Ingame.umap": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 853331968,
+      "payloadOffset": 853332018,
+      "size": 60400,
+      "sha1": "ff8af3a340a2a0018ebedc87d8c3feb0857acbd8",
+      "sha256": "7905d2e1c2740b55c3ccfdc597c99af38b76ba84052dde8980aa8756c8e26ed1"
+    }
+  },
+  "packages": {
+    "Ingame": {
+      "path": "Dungeons/Content/GameModes/Ingame/Ingame",
+      "export": "ItemDropChanceActor_2",
+      "class": "ItemDropChanceActor",
+      "field": "Drops",
+      "binaryEquality": true,
+      "rows": [
+        {
+          "Category": "EDropCategory::Food",
+          "MinProbability": 0.019999999552965164,
+          "MaxProbability": 0.11999999731779099,
+          "MinAmount": 1,
+          "MaxAmount": 1,
+          "TimeToMaxSeconds": 200.0,
+          "Exclusive": true
+        },
+        {
+          "Category": "EDropCategory::Consumable",
+          "MinProbability": 0.019999999552965164,
+          "MaxProbability": 0.07999999821186066,
+          "MinAmount": 1,
+          "MaxAmount": 1,
+          "TimeToMaxSeconds": 200.0,
+          "Exclusive": true
+        },
+        {
+          "Category": "EDropCategory::Arrow",
+          "MinProbability": 0.019999999552965164,
+          "MaxProbability": 0.05999999865889549,
+          "MinAmount": 1,
+          "MaxAmount": 1,
+          "TimeToMaxSeconds": 200.0,
+          "Exclusive": true
+        },
+        {
+          "Category": "EDropCategory::Emerald",
+          "MinProbability": 0.03999999910593033,
+          "MaxProbability": 0.03999999910593033,
+          "MinAmount": 1,
+          "MaxAmount": 5,
+          "TimeToMaxSeconds": "+0",
+          "Exclusive": false
+        }
+      ]
+    },
+    "Looting": {
+      "path": "Dungeons/Content/Components/Enchantments/Looting/BP_Looting",
+      "export": "Default__BP_Looting_C",
+      "nativeParent": "Looting",
+      "binaryEquality": true,
+      "fields": {
+        "DropRateIncreasePerLevel": 1.0
+      }
+    },
+    "Prospector": {
+      "path": "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector",
+      "export": "Default__BP_Prospector_C",
+      "nativeParent": "Prospector",
+      "binaryEquality": true,
+      "fields": {
+        "DropRateIncreasePerLevel": 1.0
+      }
+    },
+    "EmeraldDivination": {
+      "path": "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination",
+      "export": "Default__BP_EmeraldDivination_C",
+      "nativeParent": "EmeraldDivination",
+      "binaryEquality": true,
+      "fields": {
+        "PercentageToSpawn": 0.05000000074505806
+      }
+    }
+  },
+  "nativeBinding": {
+    "reflection": {
+      "0x422c908": [
+        "Drops",
+        824
+      ],
+      "0x4201b28": [
+        "DropRateIncreasePerLevel",
+        516
+      ],
+      "0x4213958": [
+        "EmeraldToSpawnPerLevel",
+        516
+      ],
+      "0x4213980": [
+        "EmeraldToSpawnBase",
+        512
+      ],
+      "0x42139a8": [
+        "PercentageToSpawn",
+        508
+      ],
+      "0x42139d0": [
+        "BlockThreshold",
+        504
+      ],
+      "0x422cf60": [
+        "MinProbability",
+        4
+      ],
+      "0x422cf38": [
+        "MaxProbability",
+        8
+      ],
+      "0x422cf10": [
+        "MinAmount",
+        12
+      ],
+      "0x422cee8": [
+        "MaxAmount",
+        16
+      ],
+      "0x422cec0": [
+        "TimeToMaxSeconds",
+        20
+      ]
+    },
+    "categoryEnumeration": {
+      "0": "EDropCategory::Food",
+      "1": "EDropCategory::Consumable",
+      "4": "EDropCategory::Arrow",
+      "5": "EDropCategory::Emerald"
+    },
+    "vtable": {
+      "0x32818d0": "0xa68350",
+      "0x328ea38": "0xa68350",
+      "0x32916c0": "0xa7acd0",
+      "0x32917b0": "0xa7a740"
+    },
+    "dropConstructor": {
+      "baseFactorBits": [
+        "3f800000",
+        "3d4ccccd"
+      ],
+      "baseCategory": 9,
+      "Prospector": [
+        4,
+        5
+      ],
+      "Looting": [
+        3,
+        1
+      ],
+      "cookedFactor": 1
+    },
+    "luckyConstructor": {
+      "fields": [
+        1,
+        "3ca3d70a",
+        "3f800000",
+        "40000000"
+      ],
+      "id": 135,
+      "cookedProbabilityBits": "3d4ccccd"
+    },
+    "codeWindows": [
+      {
+        "beginRva": "0x858014",
+        "endRva": "0x85805b",
+        "sha256": "2d7c59b7c3b09958ab092de1389fd522f75a92e736d50b2bb13abab713e06401"
+      },
+      {
+        "beginRva": "0xa68397",
+        "endRva": "0xa68445",
+        "sha256": "1943ef0952d68c7d5f4bfc338b32fd044cd6da800d0a5d330099b895780d0e24"
+      },
+      {
+        "beginRva": "0xaf5df0",
+        "endRva": "0xaf5ea7",
+        "sha256": "01479038ebbabd185bf2af5e645dea9c13673cd2677c6976341cc584ad2661fa"
+      },
+      {
+        "beginRva": "0xa6c290",
+        "endRva": "0xa6c2b4",
+        "sha256": "1abb24d9b211ab47b4d1eff425aee3bb7e5d6b77cfd6e904a509af4653451289"
+      },
+      {
+        "beginRva": "0xa7925b",
+        "endRva": "0xa79297",
+        "sha256": "02ed96ea447270480d5ad5661c25faf34e82cd05460447f2e3b05fd906c523ff"
+      },
+      {
+        "beginRva": "0xa79427",
+        "endRva": "0xa79510",
+        "sha256": "85dd9a45b9097c4f18102032e08837a78bbddc8630d0cab6f5599098e0f3fcca"
+      },
+      {
+        "beginRva": "0xa1db20",
+        "endRva": "0xa1db68",
+        "sha256": "7be748d3839eea9a7ff7902eca149a80268bc00b9deeae110864cc6aed2ec66f"
+      }
+    ],
+    "integerDrawProvider": {
+      "iatRva": "0x3096298",
+      "callSites": [
+        "0x858014",
+        "0xa68397",
+        "0xaf5e23",
+        "0xa7925b"
+      ],
+      "float32ScaleRva": "0x30ca83c",
+      "float32ScaleBits": "38000100"
+    },
+    "unicorn": "2.1.4",
+    "mxcsr": "1f80"
+  }
+}

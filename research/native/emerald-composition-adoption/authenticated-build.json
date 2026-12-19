@@ -1,0 +1,116 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Pinned official HTTPS release index."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Release index pins this build's manifest size and SHA-1."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Retained Native reconstruction receipt pins both original and mapped image."
+    },
+    "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 12060672",
+      "sha256": "bc1315dcb70df2ad9de430738a5ee9313f679b790cd6756cc5637ecc9aef9e69",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    },
+    "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/Looting/BP_Looting.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 12061813",
+      "sha256": "e2a7c7434273ccdbcfa4492bd3a11ab2882d587ca36efb5cd4afeabf06b9ac0b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    },
+    "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 13721600",
+      "sha256": "8c1bd8375e71c07f487322012cf45c9ddc98f6965d2f59c5725551d65e8e32b4",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    },
+    "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/Prospector/BP_Prospector.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 13722759",
+      "sha256": "2718033e222229a0c1d8bf1a30721746d8a99b644f945f9fbf5941c09a0fdfb4",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    },
+    "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uasset": {
+      "locator": "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uasset from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 121004032",
+      "sha256": "9fa5751750e9a82a4719c0fe5e66950165d086583dc8dd95f729829b799393bf",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    },
+    "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uexp": {
+      "locator": "Dungeons/Content/Content_DLC3/Components/Enchantments/EmeraldDivination/BP_EmeraldDivination.uexp from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 121005239",
+      "sha256": "e2e9397a3df66b03b51f98f8c40e3fa92d2af426e464b7db4d8d0814f0209c45",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    },
+    "Dungeons/Content/GameModes/Ingame/Ingame.uexp": {
+      "locator": "Dungeons/Content/GameModes/Ingame/Ingame.uexp from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 853288960",
+      "sha256": "f35e628c6ea29631724b0ac08e6b8ac8d65797482f74789b240a5e5c4d0e4f5c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    },
+    "Dungeons/Content/GameModes/Ingame/Ingame.umap": {
+      "locator": "Dungeons/Content/GameModes/Ingame/Ingame.umap from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 853331968",
+      "sha256": "7905d2e1c2740b55c3ccfdc597c99af38b76ba84052dde8980aa8756c8e26ed1",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, stored member header, SHA-1, SHA-256 and pinned UAssetAPI binary equality independently verified by the Emerald verifier."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "sha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93"
+    },
+    {
+      "path": "research/native/emerald-composition-adoption/source-proof.json",
+      "sha256": "13b79413c0b08234472fdf74ebaa103996c8f1c057fce30d66c2c0537a29ecdb"
+    }
+  ]
+}

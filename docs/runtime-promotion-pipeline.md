@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 48 · Eligible 46 · Promoted 46。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 51 · Eligible 49 · Promoted 49。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -56,6 +56,9 @@ Candidate 48 · Eligible 46 · Promoted 46。各対象のcoverageはatomic bundl
 | enchant.equipment.enumerated-records | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/44/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/45) |
 | enchant.equipment.normal-context-aggregation | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/45/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/46) |
 | enchant.selection.next-normal-tier | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/46/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/47) |
+| emerald.drop.selection | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/47/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/48) |
+| emerald.drop.quantity | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/48/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/49) |
+| emerald.lucky.generation | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/49/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/50) |
 
 ## Independent gates
 

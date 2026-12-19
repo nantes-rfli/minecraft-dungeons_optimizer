@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "nativeExecutor": "Codex /root/enchant_product_implementer (Emerald Native verifier)",
+  "frozenCommit": "130b925e849eeead9037604e5187d13793344de9",
+  "holdoutFrozenAt": "2026-12-18T05:15:12Z",
+  "startedAt": "2026-12-18T05:21:09.737971Z",
+  "verifiedAt": "2026-12-18T05:21:17.285180Z",
+  "holdoutSha256": "5ce9173e95c499bb4eb55dadc31fc9b804a3e39863968e5d2b13a7df1e25e384",
+  "oracleSha256": "7a226d54eac9ad6580b7ccc8db22da3a6db015281b8b989e6b10a5bf7aa15e1a",
+  "sourceProofSha256": "13b79413c0b08234472fdf74ebaa103996c8f1c057fce30d66c2c0537a29ecdb",
+  "oracleResultSha256": "a1a071252596033501040b5c2926d916ce066e1dd6760dbd40fc773a9472ec32",
+  "replay": {
+    "path": "research/native/emerald-composition-adoption/oracle-result.json",
+    "sha256": "a1a071252596033501040b5c2926d916ce066e1dd6760dbd40fc773a9472ec32"
+  }
+}

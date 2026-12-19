@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "surface": "/purpose/inventory",
+  "claims": [
+    "emerald.drop.selection",
+    "emerald.drop.quantity",
+    "emerald.lucky.generation"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

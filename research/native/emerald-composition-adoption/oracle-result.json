@@ -1,0 +1,3561 @@
+{
+  "schemaVersion": 1,
+  "holdoutSha256": "5ce9173e95c499bb4eb55dadc31fc9b804a3e39863968e5d2b13a7df1e25e384",
+  "contexts": {
+    "selection": "ordinary eligible role3 owner, enabled, Ingame four rows; already aggregated same-instance Levels with normal flags",
+    "quantity": "record kind 4, range 1..5, explicit valid profile service",
+    "lucky": "same resolved owner, zero initialized carry, each positive ordinary notification, all spawn returns succeed"
+  },
+  "cases": {
+    "selection": [
+      {
+        "id": "ordinary-baseline-edge",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              11111
+            ],
+            [
+              "0x858014",
+              22222
+            ],
+            [
+              "0x858014",
+              30000
+            ],
+            [
+              "0x858014",
+              1310
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3ead9d5b"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f2d9d5b"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f6a61d5"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d23c148"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": []
+        }
+      },
+      {
+        "id": "ordinary-baseline-first-miss",
+        "status": "known",
+        "value": {
+          "records": [],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              31111
+            ],
+            [
+              "0x858014",
+              29103
+            ],
+            [
+              "0x858014",
+              25102
+            ],
+            [
+              "0x858014",
+              1311
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f730fe6"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f635fc7"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f441d88"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d23e148"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [],
+          "objectBusyAfter": []
+        }
+      },
+      {
+        "id": "food-then-base",
+        "status": "known",
+        "value": {
+          "records": [
+            0,
+            4
+          ],
+          "drawsUsed": 2
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              333
+            ],
+            [
+              "0x858014",
+              777
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3c26814d"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3cc24184"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              0,
+              2,
+              1,
+              1,
+              1.0
+            ],
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0
+          ]
+        }
+      },
+      {
+        "id": "food-blocks-additional",
+        "status": "known",
+        "value": {
+          "records": [
+            0
+          ],
+          "drawsUsed": 2
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              220
+            ],
+            [
+              "0x858014",
+              30333
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3bdc01b8"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f6cfbda"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              0,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "consumable-base-blocks",
+        "status": "known",
+        "value": {
+          "records": [
+            1
+          ],
+          "drawsUsed": 3
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              28888
+            ],
+            [
+              "0x858014",
+              505
+            ],
+            [
+              "0x858014",
+              30888
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f61b1c3"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3c7c81f9"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f7151e3"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              1,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "arrow-blocks-additional",
+        "status": "known",
+        "value": {
+          "records": [
+            3
+          ],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              28000
+            ],
+            [
+              "0x858014",
+              28001
+            ],
+            [
+              "0x858014",
+              230
+            ],
+            [
+              "0x858014",
+              1401
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f5ac1b6"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f5ac3b6"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3be601cc"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d2f215e"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              3,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "looting-additional-blocks",
+        "status": "known",
+        "value": {
+          "records": [
+            1
+          ],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              25000
+            ],
+            [
+              "0x858014",
+              25000
+            ],
+            [
+              "0xa68397",
+              600
+            ],
+            [
+              "0x858014",
+              1510
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f435187"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f435187"
+            ],
+            [
+              "additional",
+              1,
+              "3d272f10",
+              "3c96012c"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d3cc17a"
+            ]
+          ],
+          "notifications": [
+            1
+          ],
+          "recordFields": [
+            [
+              1,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "looting-fails-prospector-wins",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 6
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              25000
+            ],
+            [
+              "0x858014",
+              25000
+            ],
+            [
+              "0xa68397",
+              30000
+            ],
+            [
+              "0x858014",
+              25000
+            ],
+            [
+              "0x858014",
+              25000
+            ],
+            [
+              "0xa68397",
+              2100
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f435187"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f435187"
+            ],
+            [
+              "additional",
+              1,
+              "3ca72f20",
+              "3f6a61d5"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f435187"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f435187"
+            ],
+            [
+              "additional",
+              0,
+              "3daaaaa8",
+              "3d834106"
+            ]
+          ],
+          "notifications": [
+            0
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "grouped-seven",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 5
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              29501
+            ],
+            [
+              "0x858014",
+              29502
+            ],
+            [
+              "0x858014",
+              29503
+            ],
+            [
+              "0x858014",
+              29504
+            ],
+            [
+              "0xa68397",
+              8400
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f667bcd"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f667dcd"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f667fcd"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f6681cd"
+            ],
+            [
+              "additional",
+              0,
+              "3e955554",
+              "3e834106"
+            ]
+          ],
+          "notifications": [
+            0
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0
+          ]
+        }
+      },
+      {
+        "id": "separate-four-three",
+        "status": "known",
+        "value": {
+          "records": [],
+          "drawsUsed": 6
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              29501
+            ],
+            [
+              "0x858014",
+              29502
+            ],
+            [
+              "0x858014",
+              29503
+            ],
+            [
+              "0x858014",
+              29504
+            ],
+            [
+              "0xa68397",
+              8400
+            ],
+            [
+              "0xa68397",
+              8400
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f667bcd"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f667dcd"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f667fcd"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f6681cd"
+            ],
+            [
+              "additional",
+              0,
+              "3e2aaaa8",
+              "3e834106"
+            ],
+            [
+              "additional",
+              1,
+              "3dfffff8",
+              "3e834106"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [],
+          "objectBusyAfter": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "three-objects-win-one-record",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 7
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              30000
+            ],
+            [
+              "0x858014",
+              30001
+            ],
+            [
+              "0x858014",
+              30002
+            ],
+            [
+              "0x858014",
+              30003
+            ],
+            [
+              "0xa68397",
+              400
+            ],
+            [
+              "0xa68397",
+              500
+            ],
+            [
+              "0xa68397",
+              600
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f6a61d5"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f6a63d5"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f6a65d5"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f6a67d5"
+            ],
+            [
+              "additional",
+              0,
+              "3daaaaa8",
+              "3c480190"
+            ],
+            [
+              "additional",
+              1,
+              "3e2aaaa8",
+              "3c7a01f4"
+            ],
+            [
+              "additional",
+              2,
+              "3ebffffe",
+              "3c96012c"
+            ]
+          ],
+          "notifications": [
+            0,
+            1,
+            2
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "first-and-third-win",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 7
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              29000
+            ],
+            [
+              "0x858014",
+              29001
+            ],
+            [
+              "0x858014",
+              29002
+            ],
+            [
+              "0x858014",
+              29003
+            ],
+            [
+              "0xa68397",
+              600
+            ],
+            [
+              "0xa68397",
+              32000
+            ],
+            [
+              "0xa68397",
+              550
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f6291c5"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f6293c5"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f6295c5"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f6297c5"
+            ],
+            [
+              "additional",
+              0,
+              "3dfffff8",
+              "3c96012c"
+            ],
+            [
+              "additional",
+              1,
+              "3d2aaaa0",
+              "3f7a01f4"
+            ],
+            [
+              "additional",
+              2,
+              "3e7ffffc",
+              "3c898113"
+            ]
+          ],
+          "notifications": [
+            0,
+            2
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "last-of-three-only",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 7
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              28000
+            ],
+            [
+              "0x858014",
+              28001
+            ],
+            [
+              "0x858014",
+              28002
+            ],
+            [
+              "0x858014",
+              28003
+            ],
+            [
+              "0xa68397",
+              32000
+            ],
+            [
+              "0xa68397",
+              30000
+            ],
+            [
+              "0xa68397",
+              10000
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f5ac1b6"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f5ac3b6"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f5ac5b6"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f5ac7b6"
+            ],
+            [
+              "additional",
+              0,
+              "3d2aaaa0",
+              "3f7a01f4"
+            ],
+            [
+              "additional",
+              1,
+              "3daaaaa8",
+              "3f6a61d5"
+            ],
+            [
+              "additional",
+              2,
+              "3ebffffe",
+              "3e9c4138"
+            ]
+          ],
+          "notifications": [
+            2
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "max-history-food",
+        "status": "known",
+        "value": {
+          "records": [
+            0
+          ],
+          "drawsUsed": 2
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              3900
+            ],
+            [
+              "0x858014",
+              30400
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3df5c28e",
+              "3df3c1e8"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f6d81db"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              0,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ],
+          "historyAfter": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "max-history-looting",
+        "status": "known",
+        "value": {
+          "records": [
+            1,
+            4
+          ],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              4000
+            ],
+            [
+              "0x858014",
+              2700
+            ],
+            [
+              "0xa68397",
+              9000
+            ],
+            [
+              "0x858014",
+              1301
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3df5c28e",
+              "3dfa01f4"
+            ],
+            [
+              "base",
+              1,
+              "3da3d70a",
+              "3da8c152"
+            ],
+            [
+              "additional",
+              1,
+              "3eb21642",
+              "3e8ca119"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d22a145"
+            ]
+          ],
+          "notifications": [
+            1
+          ],
+          "recordFields": [
+            [
+              1,
+              2,
+              1,
+              1,
+              1.0
+            ],
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ],
+          "historyAfter": [
+            200.0,
+            200.0
+          ]
+        }
+      },
+      {
+        "id": "max-history-clear",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 6
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              5000
+            ],
+            [
+              "0x858014",
+              5001
+            ],
+            [
+              "0xa68397",
+              20000
+            ],
+            [
+              "0x858014",
+              5002
+            ],
+            [
+              "0x858014",
+              1400
+            ],
+            [
+              "0xa68397",
+              8000
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3df5c28e",
+              "3e1c4138"
+            ],
+            [
+              "base",
+              1,
+              "3da3d70a",
+              "3e1c4939"
+            ],
+            [
+              "additional",
+              1,
+              "3ede9bd4",
+              "3f1c4138"
+            ],
+            [
+              "base",
+              4,
+              "3d75c28f",
+              "3e1c5139"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d2f015e"
+            ],
+            [
+              "additional",
+              0,
+              "3e7ffffc",
+              "3e7a01f4"
+            ]
+          ],
+          "notifications": [
+            0
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ],
+          "historyAfter": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "max-history-arrow",
+        "status": "known",
+        "value": {
+          "records": [
+            3
+          ],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              4000
+            ],
+            [
+              "0x858014",
+              4001
+            ],
+            [
+              "0x858014",
+              1950
+            ],
+            [
+              "0x858014",
+              1400
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3df5c28e",
+              "3dfa01f4"
+            ],
+            [
+              "base",
+              1,
+              "3da3d70a",
+              "3dfa11f4"
+            ],
+            [
+              "base",
+              4,
+              "3d75c28f",
+              "3d73c1e8"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d2f015e"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              3,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0
+          ],
+          "historyAfter": [
+            0.0,
+            200.0
+          ]
+        }
+      },
+      {
+        "id": "max-history-no-hit",
+        "status": "known",
+        "value": {
+          "records": [],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              32600
+            ],
+            [
+              "0x858014",
+              32601
+            ],
+            [
+              "0x858014",
+              32602
+            ],
+            [
+              "0x858014",
+              32603
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3df5c28e",
+              "3f7eb1fd"
+            ],
+            [
+              "base",
+              1,
+              "3da3d70a",
+              "3f7eb3fd"
+            ],
+            [
+              "base",
+              4,
+              "3d75c28f",
+              "3f7eb5fd"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f7eb7fd"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [],
+          "objectBusyAfter": [],
+          "historyAfter": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "max-stream-all-miss",
+        "status": "known",
+        "value": {
+          "records": [],
+          "drawsUsed": 8
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              32767
+            ],
+            [
+              "0x858014",
+              32767
+            ],
+            [
+              "0xa68397",
+              32767
+            ],
+            [
+              "0x858014",
+              32767
+            ],
+            [
+              "0x858014",
+              32767
+            ],
+            [
+              "0xa68397",
+              32767
+            ],
+            [
+              "0xa68397",
+              32767
+            ],
+            [
+              "0xa68397",
+              32767
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3df5c28e",
+              "3f800000"
+            ],
+            [
+              "base",
+              1,
+              "3da3d70a",
+              "3f800000"
+            ],
+            [
+              "additional",
+              3,
+              "3f48590a",
+              "3f800000"
+            ],
+            [
+              "base",
+              4,
+              "3d75c28f",
+              "3f800000"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f800000"
+            ],
+            [
+              "additional",
+              0,
+              "3daaaaa8",
+              "3f800000"
+            ],
+            [
+              "additional",
+              1,
+              "3e555554",
+              "3f800000"
+            ],
+            [
+              "additional",
+              2,
+              "3eaaaaaa",
+              "3f800000"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [],
+          "objectBusyAfter": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "historyAfter": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "largest-group-nonzero",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 5
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              19000
+            ],
+            [
+              "0x858014",
+              19001
+            ],
+            [
+              "0x858014",
+              19002
+            ],
+            [
+              "0x858014",
+              19003
+            ],
+            [
+              "0xa68397",
+              11999
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f147129"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f147329"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f147529"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f147729"
+            ],
+            [
+              "additional",
+              0,
+              "3ebffffe",
+              "3ebb7d77"
+            ]
+          ],
+          "notifications": [
+            0
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0
+          ]
+        }
+      },
+      {
+        "id": "double-category-one-object",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 6
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              20000
+            ],
+            [
+              "0x858014",
+              32000
+            ],
+            [
+              "0xa68397",
+              30000
+            ],
+            [
+              "0x858014",
+              20001
+            ],
+            [
+              "0x858014",
+              30001
+            ],
+            [
+              "0xa68397",
+              1600
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3df5c28e",
+              "3f1c4138"
+            ],
+            [
+              "base",
+              1,
+              "3da3d70a",
+              "3f7a01f4"
+            ],
+            [
+              "additional",
+              1,
+              "3eb21642",
+              "3f6a61d5"
+            ],
+            [
+              "base",
+              4,
+              "3d75c28f",
+              "3f1c4339"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f6a63d5"
+            ],
+            [
+              "additional",
+              0,
+              "3dfffff8",
+              "3d480190"
+            ]
+          ],
+          "notifications": [
+            0
+          ],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ],
+          "historyAfter": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "id": "no-draw-buffer",
+        "status": "unknown",
+        "reason": "native-required-draw-buffer-exhausted"
+      },
+      {
+        "id": "intermediate-three-times",
+        "status": "known",
+        "value": {
+          "records": [
+            3
+          ],
+          "drawsUsed": 5
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              2010
+            ],
+            [
+              "0x858014",
+              1000
+            ],
+            [
+              "0xa68397",
+              30000
+            ],
+            [
+              "0x858014",
+              995
+            ],
+            [
+              "0x858014",
+              20000
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3d75c28f",
+              "3d7b41f6"
+            ],
+            [
+              "base",
+              1,
+              "3cdc5d63",
+              "3cfa01f4"
+            ],
+            [
+              "additional",
+              1,
+              "3ce274e0",
+              "3f6a61d5"
+            ],
+            [
+              "base",
+              4,
+              "3d0b4395",
+              "3cf8c1f2"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f1c4138"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              3,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ],
+          "historyAfter": [
+            77.0,
+            100.0
+          ]
+        }
+      },
+      {
+        "id": "intermediate-food-success",
+        "status": "known",
+        "value": {
+          "records": [
+            0,
+            4
+          ],
+          "drawsUsed": 2
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              2510
+            ],
+            [
+              "0x858014",
+              1309
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3da5e354",
+              "3d9ce13a"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d23a147"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              0,
+              2,
+              1,
+              1,
+              1.0
+            ],
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ],
+          "historyAfter": [
+            105.0,
+            85.0
+          ]
+        }
+      },
+      {
+        "id": "intermediate-looting-success",
+        "status": "known",
+        "value": {
+          "records": [
+            1
+          ],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              25000
+            ],
+            [
+              "0x858014",
+              1500
+            ],
+            [
+              "0xa68397",
+              2000
+            ],
+            [
+              "0x858014",
+              26000
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3d27ef9d",
+              "3f435187"
+            ],
+            [
+              "base",
+              1,
+              "3d343958",
+              "3d3b8177"
+            ],
+            [
+              "additional",
+              1,
+              "3e0d639c",
+              "3d7a01f4"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3f4b2196"
+            ]
+          ],
+          "notifications": [
+            1
+          ],
+          "recordFields": [
+            [
+              1,
+              2,
+              1,
+              1,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [
+            0,
+            0
+          ],
+          "historyAfter": [
+            580.0,
+            580.0
+          ]
+        }
+      },
+      {
+        "id": "intermediate-clear-with-maximum-clamp",
+        "status": "known",
+        "value": {
+          "records": [],
+          "drawsUsed": 7
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              8000
+            ],
+            [
+              "0x858014",
+              8100
+            ],
+            [
+              "0xa68397",
+              30000
+            ],
+            [
+              "0x858014",
+              8200
+            ],
+            [
+              "0x858014",
+              1410
+            ],
+            [
+              "0xa68397",
+              7000
+            ],
+            [
+              "0xa68397",
+              29000
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3d072b02",
+              "3e7a01f4"
+            ],
+            [
+              "base",
+              1,
+              "3da3d70a",
+              "3e7d21fa"
+            ],
+            [
+              "additional",
+              2,
+              "3e8590b2",
+              "3f6a61d5"
+            ],
+            [
+              "base",
+              4,
+              "3d75c28f",
+              "3e802100"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d304160"
+            ],
+            [
+              "additional",
+              0,
+              "3e555554",
+              "3e5ac1b6"
+            ],
+            [
+              "additional",
+              1,
+              "3e955554",
+              "3f6291c5"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [],
+          "objectBusyAfter": [
+            0,
+            0,
+            0
+          ],
+          "historyAfter": [
+            600.0,
+            400.0
+          ]
+        }
+      },
+      {
+        "id": "valid-history-zero-elapsed",
+        "status": "known",
+        "value": {
+          "records": [
+            4
+          ],
+          "drawsUsed": 4
+        },
+        "trace": {
+          "drawSites": [
+            [
+              "0x858014",
+              31112
+            ],
+            [
+              "0x858014",
+              31212
+            ],
+            [
+              "0x858014",
+              30100
+            ],
+            [
+              "0x858014",
+              1301
+            ]
+          ],
+          "thresholds": [
+            [
+              "base",
+              0,
+              "3ca3d70a",
+              "3f7311e6"
+            ],
+            [
+              "base",
+              1,
+              "3ca3d70a",
+              "3f73d9e8"
+            ],
+            [
+              "base",
+              4,
+              "3ca3d70a",
+              "3f6b29d6"
+            ],
+            [
+              "base",
+              5,
+              "3d23d70a",
+              "3d22a145"
+            ]
+          ],
+          "notifications": [],
+          "recordFields": [
+            [
+              4,
+              0,
+              1,
+              5,
+              1.0
+            ]
+          ],
+          "objectBusyAfter": [],
+          "historyAfter": [
+            2000.0,
+            2000.0
+          ]
+        }
+      },
+      {
+        "id": "unconfirmed-history-component",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "future-history-timestamp",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "too-short-for-extra",
+        "status": "unknown",
+        "reason": "native-required-draw-buffer-exhausted"
+      },
+      {
+        "id": "missing-level-in-list",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "missing-history",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "too-many-objects",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "too-many-looting",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "level-outside-range",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "draw-outside-range",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "unsupported-history-policy",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "out-of-scope-request",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "quantity": [
+      {
+        "id": "profile-1-1-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-1-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-1-band-3",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-1-band-4",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-1-band-5",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-2-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-2-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-2-band-3",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-2-band-4",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-2-band-5",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-3-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-3-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-3-band-3",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-3-band-4",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-3-band-5",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-4-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-4-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-4-band-3",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-4-band-4",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-4-band-5",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-5-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-5-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-5-band-3",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-5-band-4",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-5-band-5",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-6-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-6-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-6-band-3",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-6-band-4",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-6-band-5",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-7-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-7-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-7-band-3",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-7-band-4",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-1-7-band-5",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-1-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-1-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-1-band-3",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-1-band-4",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-1-band-5",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-2-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-2-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-2-band-3",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-2-band-4",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-2-band-5",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-3-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-3-band-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-3-band-3",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-3-band-4",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-3-band-5",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-4-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-4-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-4-band-3",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-4-band-4",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-4-band-5",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-5-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-5-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-5-band-3",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-5-band-4",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-5-band-5",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-6-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-6-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-6-band-3",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-6-band-4",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-6-band-5",
+        "status": "known",
+        "value": 8,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-7-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-7-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-7-band-3",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-7-band-4",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-2-7-band-5",
+        "status": "known",
+        "value": 8,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-1-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-1-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-1-band-3",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-1-band-4",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-1-band-5",
+        "status": "known",
+        "value": 8,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-2-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-2-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-2-band-3",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-2-band-4",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-2-band-5",
+        "status": "known",
+        "value": 8,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-3-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-3-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-3-band-3",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-3-band-4",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-3-band-5",
+        "status": "known",
+        "value": 8,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-4-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-4-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-4-band-3",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-4-band-4",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-4-band-5",
+        "status": "known",
+        "value": 9,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-5-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-5-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-5-band-3",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-5-band-4",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-5-band-5",
+        "status": "known",
+        "value": 9,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-6-band-1",
+        "status": "known",
+        "value": 1,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-6-band-2",
+        "status": "known",
+        "value": 3,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-6-band-3",
+        "status": "known",
+        "value": 5,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-6-band-4",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-6-band-5",
+        "status": "known",
+        "value": 9,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-7-band-1",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-7-band-2",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-7-band-3",
+        "status": "known",
+        "value": 6,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-7-band-4",
+        "status": "known",
+        "value": 8,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "profile-3-7-band-5",
+        "status": "known",
+        "value": 10,
+        "trace": {
+          "terminalRva": "af5df0 return"
+        }
+      },
+      {
+        "id": "draw-null",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "profile-null-entry",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "draw-negative",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "profile-upper",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "profile-lower",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "quantity-other-record",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "lucky": [
+      {
+        "id": "tier-one-group-carry",
+        "status": "known",
+        "value": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            1
+          ]
+        ],
+        "trace": [
+          {
+            "delta": 3,
+            "draw": 1120,
+            "terminalRva": "0xa79510",
+            "carry": 2,
+            "requestedUnits": 1,
+            "successfulReturns": 1
+          },
+          {
+            "delta": 1,
+            "draw": 1639,
+            "terminalRva": "0xa79612",
+            "carry": 2,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 2,
+            "draw": 32767,
+            "terminalRva": "0xa79612",
+            "carry": 3,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 1,
+            "draw": 1638,
+            "terminalRva": "0xa79510",
+            "carry": 3,
+            "requestedUnits": 1,
+            "successfulReturns": 1
+          },
+          {
+            "delta": 4,
+            "draw": 432,
+            "terminalRva": "0xa79510",
+            "carry": 6,
+            "requestedUnits": 1,
+            "successfulReturns": 1
+          }
+        ]
+      },
+      {
+        "id": "tier-two-scattered",
+        "status": "known",
+        "value": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "trace": [
+          {
+            "delta": 1,
+            "draw": 32766,
+            "terminalRva": "0xa79612",
+            "carry": 0,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 1,
+            "draw": 1012,
+            "terminalRva": "0xa79510",
+            "carry": 0,
+            "requestedUnits": 3,
+            "successfulReturns": 3
+          },
+          {
+            "delta": 1,
+            "draw": 1739,
+            "terminalRva": "0xa79612",
+            "carry": 0,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 1,
+            "draw": 1222,
+            "terminalRva": "0xa79510",
+            "carry": 0,
+            "requestedUnits": 3,
+            "successfulReturns": 3
+          },
+          {
+            "delta": 1,
+            "draw": 0,
+            "terminalRva": "0xa79510",
+            "carry": 0,
+            "requestedUnits": 3,
+            "successfulReturns": 3
+          },
+          {
+            "delta": 1,
+            "draw": 3232,
+            "terminalRva": "0xa79612",
+            "carry": 0,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          }
+        ]
+      },
+      {
+        "id": "tier-three-carry",
+        "status": "known",
+        "value": [
+          [
+            6,
+            5,
+            5
+          ],
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            9,
+            5,
+            5
+          ],
+          [
+            9,
+            0,
+            0
+          ]
+        ],
+        "trace": [
+          {
+            "delta": 7,
+            "draw": 1610,
+            "terminalRva": "0xa79510",
+            "carry": 6,
+            "requestedUnits": 5,
+            "successfulReturns": 5
+          },
+          {
+            "delta": 2,
+            "draw": 2000,
+            "terminalRva": "0xa79612",
+            "carry": 7,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 3,
+            "draw": 800,
+            "terminalRva": "0xa79510",
+            "carry": 9,
+            "requestedUnits": 5,
+            "successfulReturns": 5
+          },
+          {
+            "delta": 1,
+            "draw": 1670,
+            "terminalRva": "0xa79612",
+            "carry": 9,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          }
+        ]
+      },
+      {
+        "id": "tier-three-max-delta",
+        "status": "known",
+        "value": [
+          [
+            999,
+            5,
+            5
+          ],
+          [
+            999,
+            5,
+            5
+          ],
+          [
+            1998,
+            0,
+            0
+          ]
+        ],
+        "trace": [
+          {
+            "delta": 1000,
+            "draw": 1511,
+            "terminalRva": "0xa79510",
+            "carry": 999,
+            "requestedUnits": 5,
+            "successfulReturns": 5
+          },
+          {
+            "delta": 1,
+            "draw": 1637,
+            "terminalRva": "0xa79510",
+            "carry": 999,
+            "requestedUnits": 5,
+            "successfulReturns": 5
+          },
+          {
+            "delta": 1000,
+            "draw": 1640,
+            "terminalRva": "0xa79612",
+            "carry": 1998,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          }
+        ]
+      },
+      {
+        "id": "only-failed-draws",
+        "status": "known",
+        "value": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            11,
+            0,
+            0
+          ]
+        ],
+        "trace": [
+          {
+            "delta": 9,
+            "draw": 1639,
+            "terminalRva": "0xa79612",
+            "carry": 8,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 1,
+            "draw": 31212,
+            "terminalRva": "0xa79612",
+            "carry": 8,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 1,
+            "draw": 1680,
+            "terminalRva": "0xa79612",
+            "carry": 8,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          },
+          {
+            "delta": 4,
+            "draw": 30120,
+            "terminalRva": "0xa79612",
+            "carry": 11,
+            "requestedUnits": 0,
+            "successfulReturns": 0
+          }
+        ]
+      },
+      {
+        "id": "empty-notifications",
+        "status": "known",
+        "value": [],
+        "trace": []
+      },
+      {
+        "id": "too-few-draws",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-notification",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-tier",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "zero-notification-outside-normal-path",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "tier-four",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "too-large-delta",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "invalid-lucky-roll",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "nonzero-carry-outside-fixed-initial-state",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ]
+  },
+  "nativeControls": {
+    "other-role": {
+      "value": {
+        "records": [],
+        "drawsUsed": 0
+      },
+      "trace": {
+        "drawSites": [],
+        "thresholds": [],
+        "notifications": [],
+        "recordFields": [],
+        "objectBusyAfter": [
+          0,
+          0
+        ],
+        "historyAfter": [
+          0.0,
+          0.0
+        ]
+      },
+      "promotion": "excluded-control"
+    },
+    "disabled-drop": {
+      "value": {
+        "records": [],
+        "drawsUsed": 0
+      },
+      "trace": {
+        "drawSites": [],
+        "thresholds": [],
+        "notifications": [],
+        "recordFields": [],
+        "objectBusyAfter": [
+          0
+        ]
+      },
+      "promotion": "excluded-control"
+    },
+    "no-emerald-flag": {
+      "value": {
+        "records": [],
+        "drawsUsed": 3
+      },
+      "trace": {
+        "drawSites": [
+          [
+            "0x858014",
+            20200
+          ],
+          [
+            "0x858014",
+            20201
+          ],
+          [
+            "0x858014",
+            20202
+          ]
+        ],
+        "thresholds": [
+          [
+            "base",
+            0,
+            "3ca3d70a",
+            "3f1dd13c"
+          ],
+          [
+            "base",
+            1,
+            "3ca3d70a",
+            "3f1dd33c"
+          ],
+          [
+            "base",
+            4,
+            "3ca3d70a",
+            "3f1dd53c"
+          ]
+        ],
+        "notifications": [],
+        "recordFields": [],
+        "objectBusyAfter": [
+          0
+        ]
+      },
+      "promotion": "excluded-control"
+    },
+    "no-extra-owner": {
+      "value": {
+        "records": [
+          4
+        ],
+        "drawsUsed": 4
+      },
+      "trace": {
+        "drawSites": [
+          [
+            "0x858014",
+            21000
+          ],
+          [
+            "0x858014",
+            21001
+          ],
+          [
+            "0x858014",
+            21002
+          ],
+          [
+            "0x858014",
+            999
+          ]
+        ],
+        "thresholds": [
+          [
+            "base",
+            0,
+            "3ca3d70a",
+            "3f241148"
+          ],
+          [
+            "base",
+            1,
+            "3ca3d70a",
+            "3f241348"
+          ],
+          [
+            "base",
+            4,
+            "3ca3d70a",
+            "3f241548"
+          ],
+          [
+            "base",
+            5,
+            "3d23d70a",
+            "3cf9c1f4"
+          ]
+        ],
+        "notifications": [],
+        "recordFields": [
+          [
+            4,
+            0,
+            1,
+            5,
+            1.0
+          ]
+        ],
+        "objectBusyAfter": [
+          0,
+          0
+        ]
+      },
+      "promotion": "excluded-control"
+    },
+    "lucky-terminal-spawn-failure": {
+      "value": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "trace": [
+        {
+          "delta": 2,
+          "draw": 1111,
+          "terminalRva": "0xa79612",
+          "carry": 1,
+          "requestedUnits": 4,
+          "successfulReturns": 3
+        },
+        {
+          "delta": 1,
+          "draw": 2222,
+          "terminalRva": "0xa79612",
+          "carry": 1,
+          "requestedUnits": 0,
+          "successfulReturns": 0
+        }
+      ],
+      "promotion": "excluded-control"
+    }
+  },
+  "exhaustiveQuantityBase": {
+    "profile": [
+      1,
+      1
+    ],
+    "draws": 32768,
+    "returnedCounts": {
+      "1": 6554,
+      "2": 6553,
+      "3": 6554,
+      "4": 6553,
+      "5": 6554
+    }
+  },
+  "sourceProofSha256": "13b79413c0b08234472fdf74ebaa103996c8f1c057fce30d66c2c0537a29ecdb"
+}
