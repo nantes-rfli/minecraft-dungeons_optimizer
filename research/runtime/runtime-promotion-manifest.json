@@ -908,6 +908,91 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "soul.composition.capture",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/50/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/51",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/soul-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "soul.composition.siphon",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/51/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/52",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/soul-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "soul.composition.gathering",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/52/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/53",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/soul-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "soul.composition.artifact-gate",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/53/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/54",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/soul-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "soul.composition.affector",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/54/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/55",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/soul-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -2429,11 +2514,166 @@
         "strategy": "revert-commit",
         "note": "Withdraw Emerald claims, combined purpose grants, coverage and all corresponding bundles together; preserve the independent Enchant projection and existing card purpose."
       }
+    },
+    {
+      "targetId": "soul.composition.capture",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/50/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/soulComposition.ts",
+          "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+        },
+        "support-manifest": {
+          "path": "research/runtime/soul-composition-support.json",
+          "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+        },
+        "explanation": {
+          "path": "docs/soul-composition.md",
+          "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+        },
+        "coverage": {
+          "path": "research/runtime/soul-composition-coverage.json",
+          "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+        },
+        "regression": {
+          "path": "e2e/soul-composition.spec.ts",
+          "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw Soul composition claims, grants, coverage and dependent bundles together; preserve existing Enchant and Emerald purpose comparisons."
+      }
+    },
+    {
+      "targetId": "soul.composition.siphon",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/51/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/soulComposition.ts",
+          "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+        },
+        "support-manifest": {
+          "path": "research/runtime/soul-composition-support.json",
+          "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+        },
+        "explanation": {
+          "path": "docs/soul-composition.md",
+          "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+        },
+        "coverage": {
+          "path": "research/runtime/soul-composition-coverage.json",
+          "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+        },
+        "regression": {
+          "path": "e2e/soul-composition.spec.ts",
+          "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw Soul composition claims, grants, coverage and dependent bundles together; preserve existing Enchant and Emerald purpose comparisons."
+      }
+    },
+    {
+      "targetId": "soul.composition.gathering",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/52/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/soulComposition.ts",
+          "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+        },
+        "support-manifest": {
+          "path": "research/runtime/soul-composition-support.json",
+          "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+        },
+        "explanation": {
+          "path": "docs/soul-composition.md",
+          "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+        },
+        "coverage": {
+          "path": "research/runtime/soul-composition-coverage.json",
+          "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+        },
+        "regression": {
+          "path": "e2e/soul-composition.spec.ts",
+          "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw Soul composition claims, grants, coverage and dependent bundles together; preserve existing Enchant and Emerald purpose comparisons."
+      }
+    },
+    {
+      "targetId": "soul.composition.artifact-gate",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/53/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/soulComposition.ts",
+          "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+        },
+        "support-manifest": {
+          "path": "research/runtime/soul-composition-support.json",
+          "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+        },
+        "explanation": {
+          "path": "docs/soul-composition.md",
+          "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+        },
+        "coverage": {
+          "path": "research/runtime/soul-composition-coverage.json",
+          "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+        },
+        "regression": {
+          "path": "e2e/soul-composition.spec.ts",
+          "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw Soul composition claims, grants, coverage and dependent bundles together; preserve existing Enchant and Emerald purpose comparisons."
+      }
+    },
+    {
+      "targetId": "soul.composition.affector",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/54/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/soulComposition.ts",
+          "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+        },
+        "support-manifest": {
+          "path": "research/runtime/soul-composition-support.json",
+          "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+        },
+        "explanation": {
+          "path": "docs/soul-composition.md",
+          "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+        },
+        "coverage": {
+          "path": "research/runtime/soul-composition-coverage.json",
+          "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+        },
+        "regression": {
+          "path": "e2e/soul-composition.spec.ts",
+          "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw Soul composition claims, grants, coverage and dependent bundles together; preserve existing Enchant and Emerald purpose comparisons."
+      }
     }
   ],
   "summary": {
-    "candidates": 51,
-    "eligible": 49,
-    "promoted": 49
+    "candidates": 56,
+    "eligible": 54,
+    "promoted": 54
   }
 }

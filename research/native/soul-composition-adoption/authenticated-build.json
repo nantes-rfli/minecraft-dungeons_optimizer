@@ -1,0 +1,593 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Pinned official HTTPS release index."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Release index pins this build's manifest size and SHA-1."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Retained Native reconstruction receipt pins both original and mapped image."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 57477120",
+      "sha256": "165a2f3d58199a908b7049b471187e07108e8f097bbb37b308930532ea8d5cdd",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 57482808",
+      "sha256": "b36fd22b795cb1cfab82d16a3c279d1892cdb0d423775d153789794bb2220a06",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 61415424",
+      "sha256": "08909f5c0aea072704ecf871b33001e219c28ac073dd909fe1328aaa9c8e7ea0",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 61422214",
+      "sha256": "1ebae2b661e6f729ec174a32c5aaf222a19011082d7c6b9890bd2378491506b7",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76146688",
+      "sha256": "f8d6db495023900f16e1689acaff5b97d8b96325690245919c07339e7d9f52e9",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76151826",
+      "sha256": "3a44b40fb8b07957465a567f7f8a2de29e9fa5f760e54ee606338bc8f5f52bc9",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76804096",
+      "sha256": "2d9b9e4995d88305ca6c9b60f314e93944fbe008fca0a2fce9200b438c08d19a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 76809121",
+      "sha256": "50dfaa4ca82e1454cdd9b69123bf8ffdf8a269ae7b01f25c854dd30528ea24cd",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77459456",
+      "sha256": "058acf94950679287ce15641d6edb56487dcf98dab8c0c3ea4077ad3e1863d35",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 77464501",
+      "sha256": "79a56e8933e1bd7b7a0f0488d306f2aa0118c6c3e8dfd62c493508dafc9cf6e0",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 78157824",
+      "sha256": "bf4d0ebf0269a073687d6254ba925971ca90bfe7f934944662fcf668aeda1d9c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 78163193",
+      "sha256": "84e76e437523ed678425ec36b424621b82dc1c753bd2303a1eeebfeaf3b2eb91",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uasset from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 89155584",
+      "sha256": "6a84b0d4026b031eeb3bd44ad79ce8cfe4da6fe3ecc13e818608b28d22bea668",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uexp from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 89160890",
+      "sha256": "cfe7d927f54d61b6011f44e19d29658659f280919c98ee9fe722aca5bc511b91",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 78841856",
+      "sha256": "1cfdf697357c19e8bcab631c4dd8cb167a6b9551a43ae3c6fed25d4f112eb2fd",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 78847114",
+      "sha256": "47723c6bd3faa20ad04c09b6ebf2a143d3d4056442e9dc97fea29e849e727073",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 79599616",
+      "sha256": "1610a010916ec1204b4b1fd6926d4bf92d2587c289aa25c828a2ab90a3a1073b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 79604914",
+      "sha256": "5145dfefca9c7f568ab9595c238b130272d6ce6d716af63030f87884f2414a64",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 82372608",
+      "sha256": "42c07b4bf1adfb159ea0a7765a37f7070b268262d55b9f4139370726728fee61",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 82380229",
+      "sha256": "bb15b17f8a5dc15f7155717860cdc46c990a47b1f194d0ea0607a67c06269e4a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86050816",
+      "sha256": "d76b0406234db03a8ba2759358329c656d97fe310657ebacb50a66ae4663712b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 86056758",
+      "sha256": "cdadefb52493639c71bf00591268897c85573df496449aa648d575b3c283fe7b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 115132416",
+      "sha256": "acc1c9f6fc26044c844720c0241228fffde5cf39913a33a172364fb87a006f4d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 115138891",
+      "sha256": "61ea09499de2c47a3834fdc3378e28e60253c6791c957ff04457a2c298dea3d6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 116049920",
+      "sha256": "1b7788bbb499278bcc053296b34b4bf536b07c3803d19718fabd94356ae589c9",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 116055453",
+      "sha256": "8e161b4e7516cd0ecfe607559252f847c222153760bd81f5bc34fceca24866af",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 116867072",
+      "sha256": "b37f6b821d6f02f0e405dcb1943189bad1975f3c6038cc5f050329ea9a85eec8",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 116872751",
+      "sha256": "f60493f6a4cb12c447d802e10b45310cbd354e55c8aad639895fd81553622063",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 117647360",
+      "sha256": "5462a24fde3be18e463906d242aefeaf40ef9d847fb76fabcd93f4543b00894d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 117652288",
+      "sha256": "e25787496ae3bbb4201b955277d7726d894281910240aeea59de017d3b08757c",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 118544384",
+      "sha256": "e026322c33b600d547df428686101fdd27903b7b8f9867a5021586c6f5467afa",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 118550343",
+      "sha256": "094cc96fddb77ffd4eebb7721a4e799130ffc433451b4bd0487265b921a9ce1a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 119566336",
+      "sha256": "254bc0fff38b3639fe914e95648098a79660f7edb745eb762fee17824bb871fc",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 119572261",
+      "sha256": "b7ff9cd0a5cd52cf92e16ff6817a0fe123ed8b0ff0c7cf7c43cbd1a30ba22bdb",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 128600064",
+      "sha256": "a34f454995582d414732120972b93e6107355201727df036629dd6820eece9d3",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 128603028",
+      "sha256": "ee6ed41ecebf51ea9f2bfff7d90e455a707ea350500b7e9a85566ce24fc13561",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 144263168",
+      "sha256": "ccf7fee76b6b5824659c137c296c18a932e62f4f5a238ccf2ee7c48bb4c62b46",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 144266527",
+      "sha256": "0dfc915604e6ab99bdb1024720b6f24529df619a8bdb25b5ec2ee1e5d3e19753",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 149415936",
+      "sha256": "dec57e28fd54747db8fa72d18725159ba62d072b5f1a9fc8f6190f4fda8ef30a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 149419616",
+      "sha256": "c7aae46dfad8815ccfa6e5df643fcfd9d490d830bef198cf57cff7f4cc1be531",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 168351744",
+      "sha256": "b6cbd1df70055229b452939865d0dbbefffa313b9692be7acb5be57a94ff6eab",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 168355434",
+      "sha256": "8bca3afa48d6db12f36e7980f336055eaa52d8511f46ae12a45eeb60a22aea2b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uasset from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 104435712",
+      "sha256": "d91ef54420d0bf9fe16467be83d68461a64c4dc67ddfe483da09d7d023f7d7a3",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uexp from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 104439988",
+      "sha256": "80fa2ae952377f59a147da167952a4aa495dcad14e24e5ae26f9bc48e3c7883a",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uasset from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 106960896",
+      "sha256": "8b9a75a2a13dc4f779053a250ea834f71584cce3f03c64a470794aa1e72223b1",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uexp from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 106964242",
+      "sha256": "889090e75f2c4300fee6c7d20878a6f311a88caf6b04dbbc4fc328b7e6818985",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uasset": {
+      "locator": "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 173006848",
+      "sha256": "f9a68e73d804225e1805aeb5438f060cfeb4ef6d197170f672b59360107a7c90",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uexp": {
+      "locator": "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 173009637",
+      "sha256": "f4cba306f9f6db27e4390f9d9272b9d0c53c3598045d416cc2ff3205482a499e",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uasset": {
+      "locator": "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 204800",
+      "sha256": "22ca34e3d52b83d2d20cb79515328f8231c0020375c6e7a53f9ce0d03847e9b0",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uexp": {
+      "locator": "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 206073",
+      "sha256": "67007a58ed068d084ec11749561c22d6110e42eef04d9d86dd8b78cf41788497",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1024000",
+      "sha256": "ab975fedbb612df2d8a3f6d3728de005628a32c1b08cc2f3a8d4146d1d5ea4a9",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1025146",
+      "sha256": "47856c1b97ae70f97839fe4045f076715b7dcb4b54544b01a1b93cc9ddc1b7a6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1333248",
+      "sha256": "c78b73d48ca499e25431ef7207a9595e3ec9eb74e1299040789a31fb296f0a82",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1334455",
+      "sha256": "cd93712bd957e230d0534a708c62062d3338a6f5ab53304c6aa23083e0430aca",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 18477056",
+      "sha256": "346d56ae011f4e2e493713ec20a836fd2fefcc5bc5c6aa286cefb9cb5fa0856f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 18478252",
+      "sha256": "29f74059a0cd09b165b4c0629c19b6d3ef66412bb028385d01a38b3c9967041b",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uasset": {
+      "locator": "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 595814400",
+      "sha256": "bab09e5e63493b5933a039a6314631a2b1f572b5bbb0a9c2c0b0ddbcbd2f2edf",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uexp": {
+      "locator": "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 595819940",
+      "sha256": "98c827ac9235807ed0877e3d93c2d27d50dc129380f83f36a3a33f09f1d15a39",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uasset": {
+      "locator": "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 601591808",
+      "sha256": "4fc75742992b4aeca2eeb574eec7e34f1f48ddadc1316b25655a96308f63f599",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uexp": {
+      "locator": "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 601595104",
+      "sha256": "b968c2103b775cde23899dcad633e0f03aa666641776030a578e33e171335824",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset": {
+      "locator": "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 186310656",
+      "sha256": "58663ce8fed1591c89bbec5969c4def5de59cc73c74fdc0a9793ba8bd1b7963d",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp": {
+      "locator": "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 186314506",
+      "sha256": "a05451709c39f921aecc28380c766fbbc13a5737e4d0c79a92a7d5e7e6598d5e",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "locator": "Dungeons/Content/Localization/Game/en/Game.locres from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 1042886656",
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    },
+    "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 924270592",
+      "sha256": "3c4b804f82aa06b4b550af4a6af1acc0fb2ad92d91f2229bb5e0d567c09475a4",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 924276737",
+      "sha256": "74d6eb931c7ce930f2028fbab8bd091adcb5e304d12ccf817609cc11be07b839",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uasset": {
+      "locator": "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 927561728",
+      "sha256": "40fbeab97f7ba3f1d3a202b12889b787a6668ff4cdc707f151e4eedbc1773a42",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    },
+    "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uexp": {
+      "locator": "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 927565040",
+      "sha256": "5a5a099a43ca08f1628bf00cd6c8e55574703fd33d151669dfbe467061a3c583",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Official manifest-pinned PAK, independent stored member header, SHA-1, SHA-256 and decoded binary identity verified."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "sha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93"
+    },
+    {
+      "path": "research/native/soul-composition-adoption/source-proof.json",
+      "sha256": "2973be4853328c4672059ba0f14da739a5641035be76563c58edfeaaf265783d"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "nativeExecutor": "Codex /root/enchant_product_implementer (Soul Native verifier)",
+  "frozenCommit": "3a7d99ffc702b78317a011442c0792a80e12a625",
+  "holdoutFrozenAt": "2026-12-20T04:54:39Z",
+  "startedAt": "2026-12-20T05:03:50.201396Z",
+  "verifiedAt": "2026-12-20T05:04:01.390886Z",
+  "holdoutSha256": "537ff26d5bbfc3ba0ce38ebbd31319fc2a9158aeefd6c0b8901ed8dbc59af058",
+  "oracleSha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41",
+  "sourceProofSha256": "2973be4853328c4672059ba0f14da739a5641035be76563c58edfeaaf265783d",
+  "oracleResultSha256": "8dd24a218bcb5ee31d1246907ace6a5ee8da7c896efc8854fd894b30361008c6",
+  "replay": {
+    "path": "research/native/soul-composition-adoption/oracle-result.json",
+    "sha256": "8dd24a218bcb5ee31d1246907ace6a5ee8da7c896efc8854fd894b30361008c6"
+  }
+}

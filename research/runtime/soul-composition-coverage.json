@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "surface": "/purpose/inventory",
+  "claims": [
+    "soul.composition.capture",
+    "soul.composition.siphon",
+    "soul.composition.gathering",
+    "soul.composition.artifact-gate",
+    "soul.composition.affector"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

@@ -59,6 +59,10 @@ import {
   emeraldCompositionGrants, emeraldCompositionModule, evaluateEmeraldComposition, normalizeEmeraldEvidence, requireEmeraldCompositionGrant,
 } from './emerald-composition-promotion.ts'
 
+import {
+  soulCompositionGrants, soulCompositionModule, evaluateSoulCompositionEvidence, normalizeSoulEvidence, requireSoulCompositionGrant,
+} from './soul-composition-promotion.ts'
+
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)))
 export const nativeRegistryPath = 'research/runtime/deterministic-native-adoption.json'
 const bootsModule = 'src/core/bootsNativeTiming.ts'
@@ -85,6 +89,15 @@ const gongSearchRadiusSupportPath = 'research/runtime/gong-search-radius-support
 const shadowManualCancelSupportPath = 'research/runtime/shadow-manual-cancel-support.json'
 const tomeDistanceReleaseSupportPath = 'research/runtime/tome-distance-release-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
+const soulInventoryDependencies = [
+  'src/core/purpose/soulCompositionSupport.ts', 'src/core/purpose/enchantComposition.ts',
+  'src/core/purpose/enchantCompositionSupport.ts', 'src/domain/enchantComposition.ts',
+  'research/runtime/enchant-composition-support.json', 'src/core/purpose/purposeLoadouts.ts',
+  'src/core/purpose/inventoryPurpose.ts', 'src/core/purpose/inventoryPurposeSupport.ts',
+  'src/screens/InventorySoulComposition.tsx', 'src/screens/InventoryPurposePage.tsx', 'src/screens/cardPurposePresentation.ts',
+  'src/data/enchantmentCatalog.ts', 'src/data/equipmentCatalog.ts', 'src/domain/equipmentCardEffects.ts',
+  'src/inventory/storage.ts', 'src/inventory/gridPresentation.ts',
+]
 const emeraldInventoryDependencies = [
   'src/core/purpose/emeraldCompositionSupport.ts', 'src/core/purpose/enchantComposition.ts',
   'src/core/purpose/enchantCompositionSupport.ts', 'src/domain/enchantComposition.ts',
@@ -544,6 +557,11 @@ function requireTomeDistanceReleaseGrant(claim: NativeClaim, bundle: PromotionBu
 }
 
 const adapters = new Map([
+  [soulCompositionModule, {
+    evaluate: evaluateSoulCompositionEvidence,
+    evaluatorFiles: ['src/domain/soulComposition.ts'],
+    requireGrant: (claim: NativeClaim, bundle: PromotionBundle) => requireSoulCompositionGrant(claim, bundle, requireConditionalCoverage),
+  }],
   [emeraldCompositionModule, {
     evaluate: evaluateEmeraldComposition,
     evaluatorFiles: ['src/domain/emeraldComposition.ts'],
@@ -683,7 +701,7 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
   }] : []
   const grants = [
     ...activeBootsGrants, ...additionalGrants, ...armorGrants, ...dodgeGrants, ...maxHealthGrants,
-    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants, ...tomeGrants, ...enchantCompositionGrants(), ...emeraldCompositionGrants(),
+    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants, ...tomeGrants, ...enchantCompositionGrants(), ...emeraldCompositionGrants(), ...soulCompositionGrants(),
   ]
   for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
@@ -716,7 +734,8 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
       const { holdout, result } = adapter.evaluate === evaluateEnchantComposition
         ? normalizeEnchantEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
         : adapter.evaluate === evaluateEmeraldComposition ? normalizeEmeraldEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
-          : { holdout: JSON.parse(holdoutBytes.toString()) as NativeHoldout, result: JSON.parse(resultBytes.toString()) as NativeResult }
+          : adapter.evaluate === evaluateSoulCompositionEvidence ? normalizeSoulEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
+            : { holdout: JSON.parse(holdoutBytes.toString()) as NativeHoldout, result: JSON.parse(resultBytes.toString()) as NativeResult }
       if (adapter.evaluate === evaluateAdditionalArtifact || adapter.evaluate === evaluateShadowManualCancel
         || adapter.evaluate === evaluateGongSearchRadius || adapter.evaluate === evaluateTomeDistanceRelease) {
         assert(result.artifactId === scope.artifactId, `${claim.id}: missing or mismatched artifact in Native result`)
@@ -734,6 +753,10 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     if (bundle) {
       assert(adapter, `${claim.id}: missing Product adapter`)
       adapter.requireGrant(claim, bundle)
+      if (adapter.evaluate === evaluateSoulCompositionEvidence) {
+        assert(soulInventoryDependencies.every((path) => regression.native?.testedArtifacts.some((pin) => pin.path === path)),
+          `${claim.id}: missing Soul Inventory dependencies in Product regression`)
+      }
       if (adapter.evaluate === evaluateEmeraldComposition) {
         assert(emeraldInventoryDependencies.every((path) => regression.native?.testedArtifacts.some((pin) => pin.path === path)),
           `${claim.id}: missing Emerald Inventory dependencies in Product regression`)

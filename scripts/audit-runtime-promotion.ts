@@ -7,6 +7,7 @@ import regressionArtifact from '../research/runtime/runtime-promotion-regression
 import bundleArtifact from '../research/runtime/runtime-promotion-bundles.json' with { type: 'json' }
 import { buildRuntimePromotionManifest, collectRuntimePromotionErrors, collectRuntimePromotionRegressionSourceErrors, PROMOTION_ARTIFACT_KINDS, type PromotionBundle, type PromotionRegressionResult, type RuntimePromotionRegressionArtifact } from '../src/research/runtimePromotion.ts'
 import { loadNativeAdoptions, readPromotionPin } from './runtime-native-promotion.ts'
+import { soulCompositionGrants } from './soul-composition-promotion.ts'
 import { emeraldCompositionGrants } from './emerald-composition-promotion.ts'
 import { enchantCompositionGrants } from './enchant-composition-promotion.ts'
 import { requireCardEffectPurposePromotion } from './card-effect-purpose-promotion.ts'
@@ -62,7 +63,7 @@ An already-Limited calculation may be reused for another source-backed equipment
 }
 
 const manifest = buildCurrentRuntimePromotionManifest()
-const purposeGrants = requirePurposeEvaluationPromotions() + enchantCompositionGrants().length + emeraldCompositionGrants().length
+const purposeGrants = requirePurposeEvaluationPromotions() + enchantCompositionGrants().length + emeraldCompositionGrants().length + soulCompositionGrants().length
 const cardEffectGrants = requireCardEffectPurposePromotion()
 const inventoryPurposeGrants = requireInventoryPurposePromotion()
 const loadoutPurposeGrants = requireLoadoutPurposePromotion()

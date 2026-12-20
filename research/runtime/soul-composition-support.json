@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "revision": "soul-composition-v1",
+  "claims": {
+    "capture": "soul.composition.capture",
+    "siphon": "soul.composition.siphon",
+    "gathering": "soul.composition.gathering",
+    "gate": "soul.composition.artifact-gate",
+    "affector": "soul.composition.affector"
+  }
+}

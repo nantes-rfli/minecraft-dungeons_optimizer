@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex /root/independent_merge_reviewer",
+  "reviewedAt": "2026-12-20T11:00:43.207Z",
+  "resultSha256": "5618a8803b7ca62ceb0a9b2764b4ddc6ef2b24883a1c4b11d7f6c507ecb47951",
+  "claims": [
+    {
+      "id": "soul.composition.capture",
+      "contractSha256": "e790890624b7937d218b587ccafbf108c89997d0c03f74d8ed69801979dc2e40"
+    },
+    {
+      "id": "soul.composition.siphon",
+      "contractSha256": "ef370318ae7e4b4cfe0f630d769a93449a7482056cd03ec863edc9a06d8394dc"
+    },
+    {
+      "id": "soul.composition.gathering",
+      "contractSha256": "6c8bb4902f3568ed65aa03cebd2fc3f655399a308889151481fffcf4c4bd9437"
+    },
+    {
+      "id": "soul.composition.artifact-gate",
+      "contractSha256": "578138b257fd979bcd5da23f88d9638f8804af32b2c21e27a0a11dec3146a922"
+    },
+    {
+      "id": "soul.composition.affector",
+      "contractSha256": "bfb7787ae0af71e171b298232a1d09081ae945414b5e1f057cfb143cd68bedf1"
+    }
+  ]
+}
