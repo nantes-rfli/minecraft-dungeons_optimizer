@@ -1,0 +1,3177 @@
+{
+  "schemaVersion": 1,
+  "holdoutSha256": "537ff26d5bbfc3ba0ce38ebbd31319fc2a9158aeefd6c0b8901ed8dbc59af058",
+  "cases": {
+    "capture": [
+      {
+        "id": "fractional-uncapped",
+        "status": "known",
+        "value": {
+          "perApplication": 3.09375,
+          "balances": [
+            20.34375,
+            23.4375,
+            26.53125,
+            29.625,
+            32.71875,
+            35.8125,
+            38.90625
+          ],
+          "integerCounts": [
+            20,
+            23,
+            26,
+            29,
+            32,
+            35,
+            38
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "40300000",
+            "3f900000",
+            "418a0000",
+            "43af0000"
+          ],
+          "perApplicationBits": "40460000",
+          "candidateBeforeClampBits": [
+            "41a2c000",
+            "41bb8000",
+            "41d44000",
+            "41ed0000",
+            "4202e000",
+            "420f4000",
+            "421ba000"
+          ],
+          "balanceBits": [
+            "41a2c000",
+            "41bb8000",
+            "41d44000",
+            "41ed0000",
+            "4202e000",
+            "420f4000",
+            "421ba000"
+          ],
+          "integerReadout": [
+            20,
+            23,
+            26,
+            29,
+            32,
+            35,
+            38
+          ]
+        }
+      },
+      {
+        "id": "half-repeated-integer-observation",
+        "status": "known",
+        "value": {
+          "perApplication": 4.5,
+          "balances": [
+            16.75,
+            21.25,
+            25.75,
+            30.25,
+            34.75,
+            39.25
+          ],
+          "integerCounts": [
+            16,
+            21,
+            25,
+            30,
+            34,
+            39
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "40400000",
+            "3fc00000",
+            "41440000",
+            "43960000"
+          ],
+          "perApplicationBits": "40900000",
+          "candidateBeforeClampBits": [
+            "41860000",
+            "41aa0000",
+            "41ce0000",
+            "41f20000",
+            "420b0000",
+            "421d0000"
+          ],
+          "balanceBits": [
+            "41860000",
+            "41aa0000",
+            "41ce0000",
+            "41f20000",
+            "420b0000",
+            "421d0000"
+          ],
+          "integerReadout": [
+            16,
+            21,
+            25,
+            30,
+            34,
+            39
+          ]
+        }
+      },
+      {
+        "id": "near-cap-second-application",
+        "status": "known",
+        "value": {
+          "perApplication": 7.5,
+          "balances": [
+            293.75,
+            300.0,
+            300.0,
+            300.0,
+            300.0
+          ],
+          "integerCounts": [
+            293,
+            300,
+            300,
+            300,
+            300
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "40a00000",
+            "3fc00000",
+            "438f2000",
+            "43960000"
+          ],
+          "perApplicationBits": "40f00000",
+          "candidateBeforeClampBits": [
+            "4392e000",
+            "4396a000",
+            "4399c000",
+            "4399c000",
+            "4399c000"
+          ],
+          "balanceBits": [
+            "4392e000",
+            "43960000",
+            "43960000",
+            "43960000",
+            "43960000"
+          ],
+          "integerReadout": [
+            293,
+            300,
+            300,
+            300,
+            300
+          ]
+        }
+      },
+      {
+        "id": "cap-one-application",
+        "status": "known",
+        "value": {
+          "perApplication": 4.375,
+          "balances": [
+            110.75,
+            110.75,
+            110.75
+          ],
+          "integerCounts": [
+            110,
+            110,
+            110
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "40600000",
+            "3fa00000",
+            "42d90000",
+            "42dd8000"
+          ],
+          "perApplicationBits": "408c0000",
+          "candidateBeforeClampBits": [
+            "42e1c000",
+            "42e64000",
+            "42e64000"
+          ],
+          "balanceBits": [
+            "42dd8000",
+            "42dd8000",
+            "42dd8000"
+          ],
+          "integerReadout": [
+            110,
+            110,
+            110
+          ]
+        }
+      },
+      {
+        "id": "custom-float-cap",
+        "status": "known",
+        "value": {
+          "perApplication": 3.617600202560425,
+          "balances": [
+            29.967599868774414,
+            31.170000076293945,
+            31.170000076293945,
+            31.170000076293945,
+            31.170000076293945,
+            31.170000076293945
+          ],
+          "integerCounts": [
+            29,
+            31,
+            31,
+            31,
+            31,
+            31
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "402e147b",
+            "3faa3d71",
+            "41d2cccd",
+            "41f95c29"
+          ],
+          "perApplicationBits": "406786c3",
+          "candidateBeforeClampBits": [
+            "41efbda5",
+            "4206573f",
+            "420b2681",
+            "420b2681",
+            "420b2681",
+            "420b2681"
+          ],
+          "balanceBits": [
+            "41efbda5",
+            "41f95c29",
+            "41f95c29",
+            "41f95c29",
+            "41f95c29",
+            "41f95c29"
+          ],
+          "integerReadout": [
+            29,
+            31,
+            31,
+            31,
+            31,
+            31
+          ]
+        }
+      },
+      {
+        "id": "rounding-at-each-addition",
+        "status": "known",
+        "value": {
+          "perApplication": 0.3051000237464905,
+          "balances": [
+            0.3151000142097473,
+            0.6202000379562378,
+            0.9253000617027283,
+            1.2304000854492188,
+            1.5355000495910645,
+            1.8406000137329102,
+            2.145699977874756,
+            2.4507999420166016,
+            2.7558999061584473,
+            3.060999870300293,
+            3.3660998344421387,
+            3.6711997985839844,
+            3.97629976272583,
+            4.281399726867676,
+            4.5864996910095215,
+            4.891599655151367,
+            5.196699619293213,
+            5.501799583435059,
+            5.806899547576904,
+            6.11199951171875,
+            6.417099475860596
+          ],
+          "integerCounts": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "3e8a3d71",
+            "3f90a3d7",
+            "3c23d70a",
+            "42480000"
+          ],
+          "perApplicationBits": "3e9c3612",
+          "candidateBeforeClampBits": [
+            "3ea154ca",
+            "3f1ec56e",
+            "3f6ce077",
+            "3f9d7dc0",
+            "3fc48b44",
+            "3feb98c8",
+            "40095326",
+            "401cd9e8",
+            "403060aa",
+            "4043e76c",
+            "40576e2e",
+            "406af4f0",
+            "407e7bb2",
+            "4089013a",
+            "4092c49b",
+            "409c87fc",
+            "40a64b5d",
+            "40b00ebe",
+            "40b9d21f",
+            "40c39580",
+            "40cd58e1"
+          ],
+          "balanceBits": [
+            "3ea154ca",
+            "3f1ec56e",
+            "3f6ce077",
+            "3f9d7dc0",
+            "3fc48b44",
+            "3feb98c8",
+            "40095326",
+            "401cd9e8",
+            "403060aa",
+            "4043e76c",
+            "40576e2e",
+            "406af4f0",
+            "407e7bb2",
+            "4089013a",
+            "4092c49b",
+            "409c87fc",
+            "40a64b5d",
+            "40b00ebe",
+            "40b9d21f",
+            "40c39580",
+            "40cd58e1"
+          ],
+          "integerReadout": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "id": "many-tiny-increments",
+        "status": "known",
+        "value": {
+          "perApplication": 1.9049999536946416e-05,
+          "balances": [
+            17.125019073486328,
+            17.125038146972656,
+            17.125057220458984,
+            17.125076293945312,
+            17.12509536743164,
+            17.12511444091797,
+            17.125133514404297,
+            17.125152587890625,
+            17.125171661376953,
+            17.12519073486328,
+            17.12520980834961,
+            17.125228881835938,
+            17.125247955322266,
+            17.125267028808594,
+            17.125286102294922,
+            17.12530517578125,
+            17.125324249267578,
+            17.125343322753906,
+            17.125362396240234,
+            17.125381469726562,
+            17.12540054321289,
+            17.12541961669922,
+            17.125438690185547,
+            17.125457763671875,
+            17.125476837158203,
+            17.12549591064453,
+            17.12551498413086,
+            17.125534057617188,
+            17.125553131103516,
+            17.125572204589844,
+            17.125591278076172,
+            17.1256103515625,
+            17.125629425048828
+          ],
+          "integerCounts": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "377ba882",
+            "3fa28f5c",
+            "41890000",
+            "43a6c000"
+          ],
+          "perApplicationBits": "379fcd90",
+          "candidateBeforeClampBits": [
+            "4189000a",
+            "41890014",
+            "4189001e",
+            "41890028",
+            "41890032",
+            "4189003c",
+            "41890046",
+            "41890050",
+            "4189005a",
+            "41890064",
+            "4189006e",
+            "41890078",
+            "41890082",
+            "4189008c",
+            "41890096",
+            "418900a0",
+            "418900aa",
+            "418900b4",
+            "418900be",
+            "418900c8",
+            "418900d2",
+            "418900dc",
+            "418900e6",
+            "418900f0",
+            "418900fa",
+            "41890104",
+            "4189010e",
+            "41890118",
+            "41890122",
+            "4189012c",
+            "41890136",
+            "41890140",
+            "4189014a"
+          ],
+          "balanceBits": [
+            "4189000a",
+            "41890014",
+            "4189001e",
+            "41890028",
+            "41890032",
+            "4189003c",
+            "41890046",
+            "41890050",
+            "4189005a",
+            "41890064",
+            "4189006e",
+            "41890078",
+            "41890082",
+            "4189008c",
+            "41890096",
+            "418900a0",
+            "418900aa",
+            "418900b4",
+            "418900be",
+            "418900c8",
+            "418900d2",
+            "418900dc",
+            "418900e6",
+            "418900f0",
+            "418900fa",
+            "41890104",
+            "4189010e",
+            "41890118",
+            "41890122",
+            "4189012c",
+            "41890136",
+            "41890140",
+            "4189014a"
+          ],
+          "integerReadout": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ]
+        }
+      },
+      {
+        "id": "large-values",
+        "status": "known",
+        "value": {
+          "perApplication": 64.0,
+          "balances": [
+            1000.0,
+            1000.0,
+            1000.0,
+            1000.0,
+            1000.0
+          ],
+          "integerCounts": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "41800000",
+            "40800000",
+            "446b4800",
+            "447a0000"
+          ],
+          "perApplicationBits": "42800000",
+          "candidateBeforeClampBits": [
+            "447b4800",
+            "44850000",
+            "44850000",
+            "44850000",
+            "44850000"
+          ],
+          "balanceBits": [
+            "447a0000",
+            "447a0000",
+            "447a0000",
+            "447a0000",
+            "447a0000"
+          ],
+          "integerReadout": [
+            1000,
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        }
+      },
+      {
+        "id": "maximum-capture-inputs",
+        "status": "known",
+        "value": {
+          "perApplication": 64.0,
+          "balances": [
+            185.5,
+            249.5,
+            313.5,
+            377.5,
+            441.5,
+            505.5,
+            569.5,
+            633.5,
+            697.5,
+            761.5,
+            825.5,
+            889.5,
+            953.5,
+            1000.0,
+            1000.0
+          ],
+          "integerCounts": [
+            185,
+            249,
+            313,
+            377,
+            441,
+            505,
+            569,
+            633,
+            697,
+            761,
+            825,
+            889,
+            953,
+            1000,
+            1000
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "41800000",
+            "40800000",
+            "42f30000",
+            "447a0000"
+          ],
+          "perApplicationBits": "42800000",
+          "candidateBeforeClampBits": [
+            "43398000",
+            "43798000",
+            "439cc000",
+            "43bcc000",
+            "43dcc000",
+            "43fcc000",
+            "440e6000",
+            "441e6000",
+            "442e6000",
+            "443e6000",
+            "444e6000",
+            "445e6000",
+            "446e6000",
+            "447e6000",
+            "44850000"
+          ],
+          "balanceBits": [
+            "43398000",
+            "43798000",
+            "439cc000",
+            "43bcc000",
+            "43dcc000",
+            "43fcc000",
+            "440e6000",
+            "441e6000",
+            "442e6000",
+            "443e6000",
+            "444e6000",
+            "445e6000",
+            "446e6000",
+            "447a0000",
+            "447a0000"
+          ],
+          "integerReadout": [
+            185,
+            249,
+            313,
+            377,
+            441,
+            505,
+            569,
+            633,
+            697,
+            761,
+            825,
+            889,
+            953,
+            1000,
+            1000
+          ]
+        }
+      },
+      {
+        "id": "already-full",
+        "status": "known",
+        "value": {
+          "perApplication": 14.875,
+          "balances": [
+            253.75,
+            253.75,
+            253.75,
+            253.75
+          ],
+          "integerCounts": [
+            253,
+            253,
+            253,
+            253
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "40e00000",
+            "40080000",
+            "437dc000",
+            "437dc000"
+          ],
+          "perApplicationBits": "416e0000",
+          "candidateBeforeClampBits": [
+            "43865000",
+            "43865000",
+            "43865000",
+            "43865000"
+          ],
+          "balanceBits": [
+            "437dc000",
+            "437dc000",
+            "437dc000",
+            "437dc000"
+          ],
+          "integerReadout": [
+            253,
+            253,
+            253,
+            253
+          ]
+        }
+      },
+      {
+        "id": "zero-gathering",
+        "status": "known",
+        "value": {
+          "perApplication": 0.0,
+          "balances": [
+            19.875,
+            19.875,
+            19.875,
+            19.875
+          ],
+          "integerCounts": [
+            19,
+            19,
+            19,
+            19
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "00000000",
+            "3fc00000",
+            "419f0000",
+            "43960000"
+          ],
+          "perApplicationBits": "00000000",
+          "candidateBeforeClampBits": [
+            "419f0000",
+            "419f0000",
+            "419f0000",
+            "419f0000"
+          ],
+          "balanceBits": [
+            "419f0000",
+            "419f0000",
+            "419f0000",
+            "419f0000"
+          ],
+          "integerReadout": [
+            19,
+            19,
+            19,
+            19
+          ]
+        }
+      },
+      {
+        "id": "zero-multiplier",
+        "status": "known",
+        "value": {
+          "perApplication": 0.0,
+          "balances": [
+            11.25,
+            11.25,
+            11.25,
+            11.25
+          ],
+          "integerCounts": [
+            11,
+            11,
+            11,
+            11
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "409c0000",
+            "00000000",
+            "41340000",
+            "43960000"
+          ],
+          "perApplicationBits": "00000000",
+          "candidateBeforeClampBits": [
+            "41340000",
+            "41340000",
+            "41340000",
+            "41340000"
+          ],
+          "balanceBits": [
+            "41340000",
+            "41340000",
+            "41340000",
+            "41340000"
+          ],
+          "integerReadout": [
+            11,
+            11,
+            11,
+            11
+          ]
+        }
+      },
+      {
+        "id": "zero-cap",
+        "status": "known",
+        "value": {
+          "perApplication": 4.5,
+          "balances": [
+            0.0,
+            0.0
+          ],
+          "integerCounts": [
+            0,
+            0
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "40400000",
+            "3fc00000",
+            "00000000",
+            "00000000"
+          ],
+          "perApplicationBits": "40900000",
+          "candidateBeforeClampBits": [
+            "40900000",
+            "40900000"
+          ],
+          "balanceBits": [
+            "00000000",
+            "00000000"
+          ],
+          "integerReadout": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "zero-applications-still-capture",
+        "status": "known",
+        "value": {
+          "perApplication": 6.727499961853027,
+          "balances": [],
+          "integerCounts": []
+        },
+        "trace": {
+          "captureInputBits": [
+            "40b80000",
+            "3f95c28f",
+            "40e40000",
+            "41a20000"
+          ],
+          "perApplicationBits": "40d747ae",
+          "candidateBeforeClampBits": [],
+          "balanceBits": [],
+          "integerReadout": []
+        }
+      },
+      {
+        "id": "fractional-integer-crossing",
+        "status": "known",
+        "value": {
+          "perApplication": 0.32499998807907104,
+          "balances": [
+            1.274999976158142,
+            1.5999999046325684,
+            1.9249999523162842,
+            2.25,
+            2.575000047683716,
+            2.9000000953674316,
+            3.2250001430511475,
+            3.5500001907348633,
+            3.875000238418579
+          ],
+          "integerCounts": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "3e800000",
+            "3fa66666",
+            "3f733333",
+            "41200000"
+          ],
+          "perApplicationBits": "3ea66666",
+          "candidateBeforeClampBits": [
+            "3fa33333",
+            "3fcccccc",
+            "3ff66666",
+            "40100000",
+            "4024cccd",
+            "4039999a",
+            "404e6667",
+            "40633334",
+            "40780001"
+          ],
+          "balanceBits": [
+            "3fa33333",
+            "3fcccccc",
+            "3ff66666",
+            "40100000",
+            "4024cccd",
+            "4039999a",
+            "404e6667",
+            "40633334",
+            "40780001"
+          ],
+          "integerReadout": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      {
+        "id": "lower-binary32-grid",
+        "status": "known",
+        "value": {
+          "perApplication": 1.0,
+          "balances": [
+            1.0,
+            2.0,
+            3.0,
+            4.0
+          ],
+          "integerCounts": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "3f7fffff",
+            "3f800001",
+            "00000000",
+            "41300000"
+          ],
+          "perApplicationBits": "3f800000",
+          "candidateBeforeClampBits": [
+            "3f800000",
+            "40000000",
+            "40400000",
+            "40800000"
+          ],
+          "balanceBits": [
+            "3f800000",
+            "40000000",
+            "40400000",
+            "40800000"
+          ],
+          "integerReadout": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      {
+        "id": "readout-boundary",
+        "status": "known",
+        "value": {
+          "perApplication": 0.5625,
+          "balances": [
+            1.0,
+            1.5625
+          ],
+          "integerCounts": [
+            1,
+            1
+          ]
+        },
+        "trace": {
+          "captureInputBits": [
+            "3f100000",
+            "3f800000",
+            "3ee00000",
+            "41b60000"
+          ],
+          "perApplicationBits": "3f100000",
+          "candidateBeforeClampBits": [
+            "3f800000",
+            "3fc80000"
+          ],
+          "balanceBits": [
+            "3f800000",
+            "3fc80000"
+          ],
+          "integerReadout": [
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "unknown-gathering",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-cap",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "invalid-range",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "invalid-multiplier",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "overfull-start",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "invalid-applications",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "unsupported-capture-context",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "siphon": [
+      {
+        "id": "tier-1-source-13",
+        "status": "known",
+        "value": {
+          "nextSeed": 110729624,
+          "low23": 1677720,
+          "success": true,
+          "requested": 1
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccc0",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310326
+          },
+          "requestTerminalRva": "0xac94f6",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 1
+        }
+      },
+      {
+        "id": "tier-1-source-19",
+        "status": "known",
+        "value": {
+          "nextSeed": 161061273,
+          "low23": 1677721,
+          "success": true,
+          "requested": 1
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccc8",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310326
+          },
+          "requestTerminalRva": "0xac94f6",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 1
+        }
+      },
+      {
+        "id": "tier-1-source-29",
+        "status": "known",
+        "value": {
+          "nextSeed": 244947354,
+          "low23": 1677722,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccd0",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "tier-1-source-39",
+        "status": "known",
+        "value": {
+          "nextSeed": 328833435,
+          "low23": 1677723,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccd8",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "tier-2-source-123",
+        "status": "known",
+        "value": {
+          "nextSeed": 1032132117,
+          "low23": 333333,
+          "success": true,
+          "requested": 3
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3d22c2a0",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310326
+          },
+          "requestTerminalRva": "0xac94f6",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 3
+        }
+      },
+      {
+        "id": "tier-2-source-231",
+        "status": "known",
+        "value": {
+          "nextSeed": 1941879559,
+          "low23": 4111111,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3efaec1c",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "tier-2-source-312",
+        "status": "known",
+        "value": {
+          "nextSeed": 2618923417,
+          "low23": 1677721,
+          "success": true,
+          "requested": 3
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccc8",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310326
+          },
+          "requestTerminalRva": "0xac94f6",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 3
+        }
+      },
+      {
+        "id": "tier-2-source-401",
+        "status": "known",
+        "value": {
+          "nextSeed": 3365509530,
+          "low23": 1677722,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccd0",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "tier-3-source-511",
+        "status": "known",
+        "value": {
+          "nextSeed": 4287356465,
+          "low23": 777777,
+          "success": true,
+          "requested": 5
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3dbde310",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310326
+          },
+          "requestTerminalRva": "0xac94f6",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 5
+        }
+      },
+      {
+        "id": "tier-3-source-105",
+        "status": "known",
+        "value": {
+          "nextSeed": 884016161,
+          "low23": 3212321,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3ec41084",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "tier-3-source-203",
+        "status": "known",
+        "value": {
+          "nextSeed": 1704565144,
+          "low23": 1677720,
+          "success": true,
+          "requested": 5
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccc0",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310326
+          },
+          "requestTerminalRva": "0xac94f6",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 5
+        }
+      },
+      {
+        "id": "tier-3-source-303",
+        "status": "known",
+        "value": {
+          "nextSeed": 2543425947,
+          "low23": 1677723,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3e4cccd8",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "full-uint32-seed",
+        "status": "known",
+        "value": {
+          "nextSeed": 711319350,
+          "low23": 6676278,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3f4bbe6c",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "no-authority-successful-roll",
+        "status": "known",
+        "value": {
+          "nextSeed": 461380563,
+          "low23": 7123,
+          "success": true,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3a5e9800",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310341
+          },
+          "requestTerminalRva": "0xac9505",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "component-absent-successful-roll",
+        "status": "known",
+        "value": {
+          "nextSeed": 469770336,
+          "low23": 8288,
+          "success": true,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3a818000",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310103,
+            "requestTerminal": 11310331
+          },
+          "requestTerminalRva": "0xac94fb",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "component-absent-failed-roll",
+        "status": "known",
+        "value": {
+          "nextSeed": 485272878,
+          "low23": 7122222,
+          "success": false,
+          "requested": 0
+        },
+        "trace": {
+          "decision": {
+            "randomBits": "3f595a5c",
+            "thresholdBits": "3e4ccccd",
+            "terminal": 11310685
+          },
+          "requestTerminalRva": "0xac965d",
+          "nextSeedStoredAt": "stream+4",
+          "requested": 0
+        }
+      },
+      {
+        "id": "unknown-seed",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-component",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "negative-seed",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "overflow-seed",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "tier-outside",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "role-outside-contract",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "invalid-extra-context",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "gathering": [
+      {
+        "id": "empty-known",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-knife",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-eternal-knife",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-truthseeker",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-frost-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-jailors-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-skull-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-moon-daggers",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-fists",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-sword",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-bow",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-bow-of-lost-souls",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-nocturnal-bow",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-shivering-bow",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-crossbow",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-feral-soul-crossbow",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-hunter-crossbow",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-voidcaller",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-bow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-harvester",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-lightning-rod",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-corrupted-beacon",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-corrupted-pumpkin",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-shadow-shifter",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-healer",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-lantern",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-tome-of-duplication",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-torment-quiver",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-totem-of-casting",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-siphon",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-anima-conduit-melee",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-anima-conduit-ranged",
+        "status": "known",
+        "value": {
+          "gathering": 1.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "3f800000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "single-soul-gathering-boost",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.5
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3fc00000"
+        }
+      },
+      {
+        "id": "excluded-soul-knife",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-eternal-knife",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-truthseeker",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-frost-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-jailors-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-skull-scythe",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-moon-daggers",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-fists",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-sword",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-bow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-bow-of-lost-souls",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-nocturnal-bow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-shivering-bow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-crossbow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-feral-soul-crossbow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-hunter-crossbow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-voidcaller",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-bow",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-harvester",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-lightning-rod",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-corrupted-beacon",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-corrupted-pumpkin",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-shadow-shifter",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-healer",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-lantern",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-tome-of-duplication",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-torment-quiver",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-totem-of-casting",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-siphon",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-anima-conduit-melee",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-anima-conduit-ranged",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "excluded-soul-gathering-boost",
+        "status": "known",
+        "value": {
+          "gathering": 0.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "00000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "ordinary-weapon-and-two-eligible-artifacts",
+        "status": "known",
+        "value": {
+          "gathering": 2.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "40000000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "truthseeker-with-two-anima",
+        "status": "known",
+        "value": {
+          "gathering": 4.0,
+          "multiplier": 1.5
+        },
+        "trace": {
+          "gatheringBits": "40800000",
+          "multiplierBits": "3fc00000"
+        }
+      },
+      {
+        "id": "eternal-fixed-siphon-once",
+        "status": "known",
+        "value": {
+          "gathering": 4.0,
+          "multiplier": 1.5
+        },
+        "trace": {
+          "gatheringBits": "40800000",
+          "multiplierBits": "3fc00000"
+        }
+      },
+      {
+        "id": "maximum-distinct-sources",
+        "status": "known",
+        "value": {
+          "gathering": 8.0,
+          "multiplier": 1.5
+        },
+        "trace": {
+          "gatheringBits": "41000000",
+          "multiplierBits": "3fc00000"
+        }
+      },
+      {
+        "id": "mixed-qualifications",
+        "status": "known",
+        "value": {
+          "gathering": 3.0,
+          "multiplier": 1.0
+        },
+        "trace": {
+          "gatheringBits": "40400000",
+          "multiplierBits": "3f800000"
+        }
+      },
+      {
+        "id": "unknown-qualification",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-id",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "duplicate-artifact",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "duplicate-effect",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "two-melee",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "two-ranged",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "too-many-artifacts",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "unreviewed-armor-quantity",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "unreviewed-false-id",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "nonboolean-qualification",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "gate": [
+      {
+        "id": "harvester-slot-1-adjacent--1",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": true,
+          "soulsInputBits": "421fffff",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 39,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "421c0000"
+        }
+      },
+      {
+        "id": "harvester-slot-1-adjacent-0",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": true,
+          "soulsInputBits": "42200000",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 40,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "42200000"
+        }
+      },
+      {
+        "id": "harvester-slot-1-adjacent-1",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": true,
+          "soulsInputBits": "42200001",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 40,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "42200000"
+        }
+      },
+      {
+        "id": "harvester-slot-1-blocked",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": false
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": false,
+          "soulsInputBits": "4390f000",
+          "terminalRva": "0xaecd90"
+        }
+      },
+      {
+        "id": "harvester-slot-2-adjacent--1",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": true,
+          "soulsInputBits": "421fffff",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 39,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "421c0000"
+        }
+      },
+      {
+        "id": "harvester-slot-2-adjacent-0",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": true,
+          "soulsInputBits": "42200000",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 40,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "42200000"
+        }
+      },
+      {
+        "id": "harvester-slot-2-adjacent-1",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": true,
+          "soulsInputBits": "42200001",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 40,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "42200000"
+        }
+      },
+      {
+        "id": "harvester-slot-2-blocked",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": false
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": false,
+          "soulsInputBits": "4390f000",
+          "terminalRva": "0xaecd90"
+        }
+      },
+      {
+        "id": "harvester-slot-3-adjacent--1",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "421fffff",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 39,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "421c0000"
+        }
+      },
+      {
+        "id": "harvester-slot-3-adjacent-0",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "42200000",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 40,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "42200000"
+        }
+      },
+      {
+        "id": "harvester-slot-3-adjacent-1",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "42200001",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 40,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "42200000"
+        }
+      },
+      {
+        "id": "harvester-slot-3-blocked",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": false
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": false,
+          "soulsInputBits": "4390f000",
+          "terminalRva": "0xaecd90"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-1-adjacent--1",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": true,
+          "soulsInputBits": "416fffff",
+          "terminalRva": "0x839680",
+          "integerReadout": 14,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41600000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-1-adjacent-0",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": true,
+          "soulsInputBits": "41700000",
+          "terminalRva": "0x839680",
+          "integerReadout": 15,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41700000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-1-adjacent-1",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": true,
+          "soulsInputBits": "41700001",
+          "terminalRva": "0x839680",
+          "integerReadout": 15,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41700000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-1-blocked",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": false
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": false,
+          "soulsInputBits": "4390f000",
+          "terminalRva": "0x839680"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-2-adjacent--1",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": true,
+          "soulsInputBits": "416fffff",
+          "terminalRva": "0x839680",
+          "integerReadout": 14,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41600000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-2-adjacent-0",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": true,
+          "soulsInputBits": "41700000",
+          "terminalRva": "0x839680",
+          "integerReadout": 15,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41700000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-2-adjacent-1",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": true,
+          "soulsInputBits": "41700001",
+          "terminalRva": "0x839680",
+          "integerReadout": 15,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41700000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-2-blocked",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": false
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": false,
+          "soulsInputBits": "4390f000",
+          "terminalRva": "0x839680"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-3-adjacent--1",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "416fffff",
+          "terminalRva": "0x839680",
+          "integerReadout": 14,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41600000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-3-adjacent-0",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "41700000",
+          "terminalRva": "0x839680",
+          "integerReadout": 15,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41700000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-3-adjacent-1",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "41700001",
+          "terminalRva": "0x839680",
+          "integerReadout": 15,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41700000"
+        }
+      },
+      {
+        "id": "lightning-rod-slot-3-blocked",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": false
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": false,
+          "soulsInputBits": "4390f000",
+          "terminalRva": "0x839680"
+        }
+      },
+      {
+        "id": "fractional-readout-below-harvester",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "421f8000",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 39,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "421c0000"
+        }
+      },
+      {
+        "id": "separate-tags-free-lightning",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 1,
+          "slotTagKey": "0x100000581",
+          "decoyTagKey": "0x1100000581",
+          "checkedSouls": true,
+          "soulsInputBits": "417e0000",
+          "terminalRva": "0x839680",
+          "integerReadout": 15,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "41700000"
+        }
+      },
+      {
+        "id": "all-zero-tags",
+        "status": "known",
+        "value": {
+          "canUse": true,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 2,
+          "slotTagKey": "0x200000582",
+          "decoyTagKey": "0x1200000582",
+          "checkedSouls": true,
+          "soulsInputBits": "42f28000",
+          "terminalRva": "0xaecd90",
+          "integerReadout": 121,
+          "thresholdBits": "42200000",
+          "integerComparisonBits": "42f20000"
+        }
+      },
+      {
+        "id": "zero-souls",
+        "status": "known",
+        "value": {
+          "canUse": false,
+          "checkedSouls": true
+        },
+        "trace": {
+          "slot": 3,
+          "slotTagKey": "0x300000583",
+          "decoyTagKey": "0x1300000583",
+          "checkedSouls": true,
+          "soulsInputBits": "00000000",
+          "terminalRva": "0x839680",
+          "integerReadout": 0,
+          "thresholdBits": "41700000",
+          "integerComparisonBits": "00000000"
+        }
+      },
+      {
+        "id": "unknown-role",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-own-tag",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-owner",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "outside-role",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "owner-absent",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "targeting-bypass",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "slot-outside",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "negative-tag-count",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "outside-artifact",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "outside-soul-range",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "affector": [
+      {
+        "id": "factor-1-count-0",
+        "status": "known",
+        "value": 0,
+        "trace": {
+          "integerStore": 0,
+          "requestedCallbacks": 0,
+          "entryId": 13,
+          "entryValue": 1
+        }
+      },
+      {
+        "id": "factor-1-count-2",
+        "status": "known",
+        "value": 2,
+        "trace": {
+          "integerStore": 2,
+          "requestedCallbacks": 2,
+          "entryId": 13,
+          "entryValue": 1
+        }
+      },
+      {
+        "id": "factor-1-count-7",
+        "status": "known",
+        "value": 7,
+        "trace": {
+          "integerStore": 7,
+          "requestedCallbacks": 7,
+          "entryId": 13,
+          "entryValue": 1
+        }
+      },
+      {
+        "id": "factor-1-count-17",
+        "status": "known",
+        "value": 17,
+        "trace": {
+          "integerStore": 17,
+          "requestedCallbacks": 17,
+          "entryId": 13,
+          "entryValue": 1
+        }
+      },
+      {
+        "id": "factor-1-count-89",
+        "status": "known",
+        "value": 89,
+        "trace": {
+          "integerStore": 89,
+          "requestedCallbacks": 89,
+          "entryId": 13,
+          "entryValue": 1
+        }
+      },
+      {
+        "id": "factor-1-count-257",
+        "status": "known",
+        "value": 257,
+        "trace": {
+          "integerStore": 257,
+          "requestedCallbacks": 257,
+          "entryId": 13,
+          "entryValue": 1
+        }
+      },
+      {
+        "id": "factor-2-count-0",
+        "status": "known",
+        "value": 0,
+        "trace": {
+          "integerStore": 0,
+          "requestedCallbacks": 0,
+          "entryId": 13,
+          "entryValue": 2
+        }
+      },
+      {
+        "id": "factor-2-count-2",
+        "status": "known",
+        "value": 4,
+        "trace": {
+          "integerStore": 4,
+          "requestedCallbacks": 4,
+          "entryId": 13,
+          "entryValue": 2
+        }
+      },
+      {
+        "id": "factor-2-count-7",
+        "status": "known",
+        "value": 14,
+        "trace": {
+          "integerStore": 14,
+          "requestedCallbacks": 14,
+          "entryId": 13,
+          "entryValue": 2
+        }
+      },
+      {
+        "id": "factor-2-count-17",
+        "status": "known",
+        "value": 34,
+        "trace": {
+          "integerStore": 34,
+          "requestedCallbacks": 34,
+          "entryId": 13,
+          "entryValue": 2
+        }
+      },
+      {
+        "id": "factor-2-count-89",
+        "status": "known",
+        "value": 178,
+        "trace": {
+          "integerStore": 178,
+          "requestedCallbacks": 178,
+          "entryId": 13,
+          "entryValue": 2
+        }
+      },
+      {
+        "id": "factor-2-count-257",
+        "status": "known",
+        "value": 514,
+        "trace": {
+          "integerStore": 514,
+          "requestedCallbacks": 514,
+          "entryId": 13,
+          "entryValue": 2
+        }
+      },
+      {
+        "id": "unknown-affector",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unknown-count",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "outside-multiplier",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "negative-count",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "outside-count",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ]
+  },
+  "nativeControls": {
+    "targeting-bypass-false": {
+      "value": {
+        "canUse": false,
+        "checkedSouls": false
+      },
+      "trace": {
+        "slot": 2,
+        "slotTagKey": "0x200000582",
+        "decoyTagKey": "0x1200000582",
+        "checkedSouls": false,
+        "soulsInputBits": "00000000",
+        "terminalRva": "0x839680"
+      },
+      "promotion": "excluded-control"
+    },
+    "targeting-bypass-true": {
+      "value": {
+        "canUse": true,
+        "checkedSouls": false
+      },
+      "trace": {
+        "slot": 1,
+        "slotTagKey": "0x100000581",
+        "decoyTagKey": "0x1100000581",
+        "checkedSouls": false,
+        "soulsInputBits": "00000000",
+        "terminalRva": "0x839680"
+      },
+      "promotion": "excluded-control"
+    },
+    "missing-affector-entry": {
+      "value": null,
+      "trace": {
+        "missingEntry": true,
+        "terminalRva": "0x8478f2"
+      },
+      "promotion": "excluded-control"
+    }
+  },
+  "sourceProofSha256": "2973be4853328c4672059ba0f14da739a5641035be76563c58edfeaaf265783d"
+}

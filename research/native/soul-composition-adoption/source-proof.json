@@ -1,0 +1,2289 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "authenticatedBuildPath": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+  "authenticatedBuildSha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93",
+  "releaseIndexSha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+  "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+  "originalExecutable": {
+    "size": 37613072,
+    "sha1": "ea0a48f392a871f3d891122dba66a908ae9846ae",
+    "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8"
+  },
+  "mappedImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "reconstructionReceiptSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "pakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "originalPaks": {
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "size": 1191551442,
+      "sha1": "9bf0e2f29719af1ef88e2bcfdbe9800266baf70c",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a"
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "size": 1324896477,
+      "sha1": "772868b3e364d0f864c0e34d22a6a008263bdf3f",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "size": 23461827,
+      "sha1": "7256c770f701da59fce3a70dc3220a4b96e8282a",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3"
+    }
+  },
+  "readerSha256": {
+    "Probe.dll": "8bf9a1137079397b126eef26c6118933feb1b24ca7cc3f0dd7dad812ecb43df2",
+    "UAssetAPI.dll": "4048337707660c7c3d810b37747049c85c228d0ed602112685098047bd59dbab"
+  },
+  "members": {
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 57477120,
+      "payloadOffset": 57477170,
+      "size": 5638,
+      "sha1": "659baf6b543b1fb225628bccc5e8340c3e54c377",
+      "sha256": "165a2f3d58199a908b7049b471187e07108e8f097bbb37b308930532ea8d5cdd"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 57482808,
+      "payloadOffset": 57482858,
+      "size": 8057,
+      "sha1": "9180b2befb49b2ac0b6595071dccbdc1837985f9",
+      "sha256": "b36fd22b795cb1cfab82d16a3c279d1892cdb0d423775d153789794bb2220a06"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 61415424,
+      "payloadOffset": 61415474,
+      "size": 6740,
+      "sha1": "16c92790d870cd30b3921dbfa51916ee4b86f538",
+      "sha256": "08909f5c0aea072704ecf871b33001e219c28ac073dd909fe1328aaa9c8e7ea0"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 61422214,
+      "payloadOffset": 61422264,
+      "size": 9245,
+      "sha1": "935940fc3a686c5419925e0496c072f964a5f633",
+      "sha256": "1ebae2b661e6f729ec174a32c5aaf222a19011082d7c6b9890bd2378491506b7"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 76146688,
+      "payloadOffset": 76146738,
+      "size": 5088,
+      "sha1": "14f9fd61992cdda3644b479d65a1aa546fbd222a",
+      "sha256": "f8d6db495023900f16e1689acaff5b97d8b96325690245919c07339e7d9f52e9"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 76151826,
+      "payloadOffset": 76151876,
+      "size": 1900,
+      "sha1": "0c73318ec8fb89c9c68a6744e15b7e6387f180dc",
+      "sha256": "3a44b40fb8b07957465a567f7f8a2de29e9fa5f760e54ee606338bc8f5f52bc9"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 76804096,
+      "payloadOffset": 76804146,
+      "size": 4975,
+      "sha1": "7a6f12b71a54d5dd46d06995310538d0c092fbb4",
+      "sha256": "2d9b9e4995d88305ca6c9b60f314e93944fbe008fca0a2fce9200b438c08d19a"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 76809121,
+      "payloadOffset": 76809171,
+      "size": 1871,
+      "sha1": "0a23c0dbb15dee582ac5e58c63d9a4546c53ae5b",
+      "sha256": "50dfaa4ca82e1454cdd9b69123bf8ffdf8a269ae7b01f25c854dd30528ea24cd"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 77459456,
+      "payloadOffset": 77459506,
+      "size": 4995,
+      "sha1": "bef1116825733fbacc6fa2b06d9a6c44326cc953",
+      "sha256": "058acf94950679287ce15641d6edb56487dcf98dab8c0c3ea4077ad3e1863d35"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 77464501,
+      "payloadOffset": 77464551,
+      "size": 1871,
+      "sha1": "e9d4ad5e3c25064b19f83f9218c3c3dc30dd40bf",
+      "sha256": "79a56e8933e1bd7b7a0f0488d306f2aa0118c6c3e8dfd62c493508dafc9cf6e0"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 78157824,
+      "payloadOffset": 78157874,
+      "size": 5319,
+      "sha1": "8f2c38f83b20a3d887abfc820b48f3b7cfb36da2",
+      "sha256": "bf4d0ebf0269a073687d6254ba925971ca90bfe7f934944662fcf668aeda1d9c"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 78163193,
+      "payloadOffset": 78163243,
+      "size": 3129,
+      "sha1": "89c668806d583060da341cf83779e95374ff6978",
+      "sha256": "84e76e437523ed678425ec36b424621b82dc1c753bd2303a1eeebfeaf3b2eb91"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 89155584,
+      "payloadOffset": 89155634,
+      "size": 5256,
+      "sha1": "46bb00ed8005c34ff0ac184d550aad16fbfa2ed9",
+      "sha256": "6a84b0d4026b031eeb3bd44ad79ce8cfe4da6fe3ecc13e818608b28d22bea668"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 89160890,
+      "payloadOffset": 89160940,
+      "size": 3100,
+      "sha1": "7b2fb76e99d35ed3e2f0dc85b088c0af7dd8f330",
+      "sha256": "cfe7d927f54d61b6011f44e19d29658659f280919c98ee9fe722aca5bc511b91"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 78841856,
+      "payloadOffset": 78841906,
+      "size": 5208,
+      "sha1": "6face3d3fb2c7c2d0f1031781186f50bd60b51a1",
+      "sha256": "1cfdf697357c19e8bcab631c4dd8cb167a6b9551a43ae3c6fed25d4f112eb2fd"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 78847114,
+      "payloadOffset": 78847164,
+      "size": 3100,
+      "sha1": "47c9d951b0aa617c1b5ec63d15e5c2f3dc2c55b2",
+      "sha256": "47723c6bd3faa20ad04c09b6ebf2a143d3d4056442e9dc97fea29e849e727073"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 79599616,
+      "payloadOffset": 79599666,
+      "size": 5248,
+      "sha1": "796e6f91eb262398110f7050b5b69e4c5c4040f2",
+      "sha256": "1610a010916ec1204b4b1fd6926d4bf92d2587c289aa25c828a2ab90a3a1073b"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 79604914,
+      "payloadOffset": 79604964,
+      "size": 3100,
+      "sha1": "776638efa6f733d16f462a5b61b1031bd556b295",
+      "sha256": "5145dfefca9c7f568ab9595c238b130272d6ce6d716af63030f87884f2414a64"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 82372608,
+      "payloadOffset": 82372658,
+      "size": 7571,
+      "sha1": "0c26b0512a5631f1946a66ae0fcbad4971a6279e",
+      "sha256": "42c07b4bf1adfb159ea0a7765a37f7070b268262d55b9f4139370726728fee61"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 82380229,
+      "payloadOffset": 82380279,
+      "size": 4960,
+      "sha1": "2a4c68702dd7c292ddcc79083079ec8114033705",
+      "sha256": "bb15b17f8a5dc15f7155717860cdc46c990a47b1f194d0ea0607a67c06269e4a"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 86050816,
+      "payloadOffset": 86050866,
+      "size": 5892,
+      "sha1": "b193858e695af93e6a3d3e5040419055d983526e",
+      "sha256": "d76b0406234db03a8ba2759358329c656d97fe310657ebacb50a66ae4663712b"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 86056758,
+      "payloadOffset": 86056808,
+      "size": 1869,
+      "sha1": "30ded860e5a07a43d897ba5c1a5362d9e917869d",
+      "sha256": "cdadefb52493639c71bf00591268897c85573df496449aa648d575b3c283fe7b"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 115132416,
+      "payloadOffset": 115132466,
+      "size": 6425,
+      "sha1": "6f3acbc601070f8f30356632f43a047d1d18746d",
+      "sha256": "acc1c9f6fc26044c844720c0241228fffde5cf39913a33a172364fb87a006f4d"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 115138891,
+      "payloadOffset": 115138941,
+      "size": 1959,
+      "sha1": "2e934ac5f0146ce4cffc25ff6b725d7871d21de9",
+      "sha256": "61ea09499de2c47a3834fdc3378e28e60253c6791c957ff04457a2c298dea3d6"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 116049920,
+      "payloadOffset": 116049970,
+      "size": 5483,
+      "sha1": "b649bf8fbc5bb0d51b1be2680f47d9cb7ff1660c",
+      "sha256": "1b7788bbb499278bcc053296b34b4bf536b07c3803d19718fabd94356ae589c9"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 116055453,
+      "payloadOffset": 116055503,
+      "size": 1724,
+      "sha1": "ba982af0b3c111fcb56e517ce717ad12cb1d52ed",
+      "sha256": "8e161b4e7516cd0ecfe607559252f847c222153760bd81f5bc34fceca24866af"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 116867072,
+      "payloadOffset": 116867122,
+      "size": 5629,
+      "sha1": "af98d2c5870e3f4dbf69d92bc1eda1814c18bc2b",
+      "sha256": "b37f6b821d6f02f0e405dcb1943189bad1975f3c6038cc5f050329ea9a85eec8"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 116872751,
+      "payloadOffset": 116872801,
+      "size": 1724,
+      "sha1": "9a6677423e70d973fe6cc7a13791edd58e6fbcb2",
+      "sha256": "f60493f6a4cb12c447d802e10b45310cbd354e55c8aad639895fd81553622063"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 117647360,
+      "payloadOffset": 117647410,
+      "size": 4878,
+      "sha1": "0a697388a0cbc1782ae3048db570a300d953b076",
+      "sha256": "5462a24fde3be18e463906d242aefeaf40ef9d847fb76fabcd93f4543b00894d"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 117652288,
+      "payloadOffset": 117652338,
+      "size": 1171,
+      "sha1": "574a21485016e4c80c9f26f32016395265ed89b2",
+      "sha256": "e25787496ae3bbb4201b955277d7726d894281910240aeea59de017d3b08757c"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 118544384,
+      "payloadOffset": 118544434,
+      "size": 5909,
+      "sha1": "492e91259edb016db57b7a4c8dea01b03426f2f3",
+      "sha256": "e026322c33b600d547df428686101fdd27903b7b8f9867a5021586c6f5467afa"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 118550343,
+      "payloadOffset": 118550393,
+      "size": 1724,
+      "sha1": "b73509d25594075c63979f1e3ba75a72e733328b",
+      "sha256": "094cc96fddb77ffd4eebb7721a4e799130ffc433451b4bd0487265b921a9ce1a"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 119566336,
+      "payloadOffset": 119566386,
+      "size": 5875,
+      "sha1": "1423e40a191e7ac00d07767bc5264baa0ef1cf35",
+      "sha256": "254bc0fff38b3639fe914e95648098a79660f7edb745eb762fee17824bb871fc"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 119572261,
+      "payloadOffset": 119572311,
+      "size": 1724,
+      "sha1": "41819aa88856b3f6a42af4f5fe682b6ac122ed8f",
+      "sha256": "b7ff9cd0a5cd52cf92e16ff6817a0fe123ed8b0ff0c7cf7c43cbd1a30ba22bdb"
+    },
+    "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 128600064,
+      "payloadOffset": 128600114,
+      "size": 2914,
+      "sha1": "3edee4c8cbba5403226795e2dec6b66ffc57ee8f",
+      "sha256": "a34f454995582d414732120972b93e6107355201727df036629dd6820eece9d3"
+    },
+    "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 128603028,
+      "payloadOffset": 128603078,
+      "size": 697,
+      "sha1": "2a3f23b9f967ddc002470405bc4a06048178a93b",
+      "sha256": "ee6ed41ecebf51ea9f2bfff7d90e455a707ea350500b7e9a85566ce24fc13561"
+    },
+    "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 144263168,
+      "payloadOffset": 144263218,
+      "size": 3309,
+      "sha1": "f96994cada486b1dae49fc06d647d269ee529ff1",
+      "sha256": "ccf7fee76b6b5824659c137c296c18a932e62f4f5a238ccf2ee7c48bb4c62b46"
+    },
+    "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 144266527,
+      "payloadOffset": 144266577,
+      "size": 726,
+      "sha1": "a8d81c8dde86d67261a3b05f2114382422dfd74f",
+      "sha256": "0dfc915604e6ab99bdb1024720b6f24529df619a8bdb25b5ec2ee1e5d3e19753"
+    },
+    "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 149415936,
+      "payloadOffset": 149415986,
+      "size": 3630,
+      "sha1": "33b8f0b4f70e6c1d6785a1dfc90aba1d49ef7604",
+      "sha256": "dec57e28fd54747db8fa72d18725159ba62d072b5f1a9fc8f6190f4fda8ef30a"
+    },
+    "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 149419616,
+      "payloadOffset": 149419666,
+      "size": 614,
+      "sha1": "951632b1b276eb66344affd8b86cc698734413e4",
+      "sha256": "c7aae46dfad8815ccfa6e5df643fcfd9d490d830bef198cf57cff7f4cc1be531"
+    },
+    "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 168351744,
+      "payloadOffset": 168351794,
+      "size": 3640,
+      "sha1": "3de5221426831ba5e0da2c32919edc2002727110",
+      "sha256": "b6cbd1df70055229b452939865d0dbbefffa313b9692be7acb5be57a94ff6eab"
+    },
+    "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 168355434,
+      "payloadOffset": 168355484,
+      "size": 614,
+      "sha1": "c553bfe337e0491aa0749c5fb2adbeb8f1107c7d",
+      "sha256": "8bca3afa48d6db12f36e7980f336055eaa52d8511f46ae12a45eeb60a22aea2b"
+    },
+    "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 104435712,
+      "payloadOffset": 104435762,
+      "size": 4226,
+      "sha1": "65d8a11b35b77cdd45fa593681811de90d6c1af3",
+      "sha256": "d91ef54420d0bf9fe16467be83d68461a64c4dc67ddfe483da09d7d023f7d7a3"
+    },
+    "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 104439988,
+      "payloadOffset": 104440038,
+      "size": 585,
+      "sha1": "4a6f4030907a0999d523de3a25d808a2f6833cf6",
+      "sha256": "80fa2ae952377f59a147da167952a4aa495dcad14e24e5ae26f9bc48e3c7883a"
+    },
+    "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 106960896,
+      "payloadOffset": 106960946,
+      "size": 3296,
+      "sha1": "a159d752c14cc3d0897fe649f75c7b2c9c6c962f",
+      "sha256": "8b9a75a2a13dc4f779053a250ea834f71584cce3f03c64a470794aa1e72223b1"
+    },
+    "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 106964242,
+      "payloadOffset": 106964292,
+      "size": 614,
+      "sha1": "3bacc735f0942e72422f34411150bd5f003a8181",
+      "sha256": "889090e75f2c4300fee6c7d20878a6f311a88caf6b04dbbc4fc328b7e6818985"
+    },
+    "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 173006848,
+      "payloadOffset": 173006898,
+      "size": 2739,
+      "sha1": "bc6f20500e447feb3ecfdd8feb82f97870366e04",
+      "sha256": "f9a68e73d804225e1805aeb5438f060cfeb4ef6d197170f672b59360107a7c90"
+    },
+    "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 173009637,
+      "payloadOffset": 173009687,
+      "size": 617,
+      "sha1": "77ab30956a4b8d12ec84e0b2a8314591d7c81157",
+      "sha256": "f4cba306f9f6db27e4390f9d9272b9d0c53c3598045d416cc2ff3205482a499e"
+    },
+    "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 204800,
+      "payloadOffset": 204850,
+      "size": 1223,
+      "sha1": "8609637cf88748d4b271192a8c02dd66fd93b9c8",
+      "sha256": "22ca34e3d52b83d2d20cb79515328f8231c0020375c6e7a53f9ce0d03847e9b0"
+    },
+    "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 206073,
+      "payloadOffset": 206123,
+      "size": 239,
+      "sha1": "c9e336e10e63294faab4646cbce316b77351c4b5",
+      "sha256": "67007a58ed068d084ec11749561c22d6110e42eef04d9d86dd8b78cf41788497"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1024000,
+      "payloadOffset": 1024050,
+      "size": 1096,
+      "sha1": "df6edcd8b0bfc3feaeb611795c08aa9c2c5ac723",
+      "sha256": "ab975fedbb612df2d8a3f6d3728de005628a32c1b08cc2f3a8d4146d1d5ea4a9"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1025146,
+      "payloadOffset": 1025196,
+      "size": 88,
+      "sha1": "bce2934c49c8504c832c6591e4102e7395a3618b",
+      "sha256": "47856c1b97ae70f97839fe4045f076715b7dcb4b54544b01a1b93cc9ddc1b7a6"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1333248,
+      "payloadOffset": 1333298,
+      "size": 1157,
+      "sha1": "53d105dca0438122d52cdcfb9b0cb8daf101f2a7",
+      "sha256": "c78b73d48ca499e25431ef7207a9595e3ec9eb74e1299040789a31fb296f0a82"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1334455,
+      "payloadOffset": 1334505,
+      "size": 117,
+      "sha1": "afb6d8307c1fce9884aba26f548843b5b9707714",
+      "sha256": "cd93712bd957e230d0534a708c62062d3338a6f5ab53304c6aa23083e0430aca"
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 18477056,
+      "payloadOffset": 18477106,
+      "size": 1146,
+      "sha1": "00ed69a8596d4d5275a885cabd35db4bf7fbba31",
+      "sha256": "346d56ae011f4e2e493713ec20a836fd2fefcc5bc5c6aa286cefb9cb5fa0856f"
+    },
+    "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 18478252,
+      "payloadOffset": 18478302,
+      "size": 146,
+      "sha1": "6c5a63ce3df575971e36ad746de6c9a0d26d40ac",
+      "sha256": "29f74059a0cd09b165b4c0629c19b6d3ef66412bb028385d01a38b3c9967041b"
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 595814400,
+      "payloadOffset": 595814450,
+      "size": 5490,
+      "sha1": "9ba30ff94ee4cf8217b3f051d74ea8fd88392a23",
+      "sha256": "bab09e5e63493b5933a039a6314631a2b1f572b5bbb0a9c2c0b0ddbcbd2f2edf"
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 595819940,
+      "payloadOffset": 595819990,
+      "size": 1724,
+      "sha1": "6396e7cc2a0c3e409b59cdea2bc6a87932259ce9",
+      "sha256": "98c827ac9235807ed0877e3d93c2d27d50dc129380f83f36a3a33f09f1d15a39"
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 601591808,
+      "payloadOffset": 601591858,
+      "size": 3246,
+      "sha1": "32b7e18f768a10e905d39daa32f3ca8cf018ad72",
+      "sha256": "4fc75742992b4aeca2eeb574eec7e34f1f48ddadc1316b25655a96308f63f599"
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 601595104,
+      "payloadOffset": 601595154,
+      "size": 585,
+      "sha1": "5ea0dc3528195476ab83bbd4dbc38e4d79ad5662",
+      "sha256": "b968c2103b775cde23899dcad633e0f03aa666641776030a578e33e171335824"
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 186310656,
+      "payloadOffset": 186310706,
+      "size": 3800,
+      "sha1": "11872df6ae71b9e39001e72e853596ffae6bdc52",
+      "sha256": "58663ce8fed1591c89bbec5969c4def5de59cc73c74fdc0a9793ba8bd1b7963d"
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 186314506,
+      "payloadOffset": 186314556,
+      "size": 672,
+      "sha1": "699f75389ca932f9227ba8b9c9d65ba2f5a875cf",
+      "sha256": "a05451709c39f921aecc28380c766fbbc13a5737e4d0c79a92a7d5e7e6598d5e"
+    },
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 1042886656,
+      "payloadOffset": 1042886706,
+      "size": 391734,
+      "sha1": "0e4104c0b556f3c3cb470e1920de1dbbe2c871c7",
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6"
+    },
+    "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 924270592,
+      "payloadOffset": 924270642,
+      "size": 6095,
+      "sha1": "4d1d2a8760e78d35f72699e89b425a273ffdf21e",
+      "sha256": "3c4b804f82aa06b4b550af4a6af1acc0fb2ad92d91f2229bb5e0d567c09475a4"
+    },
+    "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 924276737,
+      "payloadOffset": 924276787,
+      "size": 1724,
+      "sha1": "63ee9ef7e925f85e072bd6608f06063d6351d084",
+      "sha256": "74d6eb931c7ce930f2028fbab8bd091adcb5e304d12ccf817609cc11be07b839"
+    },
+    "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 927561728,
+      "payloadOffset": 927561778,
+      "size": 3262,
+      "sha1": "c7503697281ef0d1107404e8c0f57cf56a1797a5",
+      "sha256": "40fbeab97f7ba3f1d3a202b12889b787a6668ff4cdc707f151e4eedbc1773a42"
+    },
+    "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 927565040,
+      "payloadOffset": 927565090,
+      "size": 614,
+      "sha1": "6fa1373f08760f3db1f24cc72f1a8da54212e382",
+      "sha256": "5a5a099a43ca08f1628bf00cd6c8e55574703fd33d151669dfbe467061a3c583"
+    }
+  },
+  "localizedItemTypeIdentities": {
+    "soul-knife": {
+      "key": "SoulKnife",
+      "display": "Soul Knife",
+      "keyRange": [
+        134335,
+        134361
+      ],
+      "stringRange": [
+        329136,
+        329155
+      ]
+    },
+    "eternal-knife": {
+      "key": "SoulKnife_Unique2",
+      "display": "Eternal knife",
+      "keyRange": [
+        122542,
+        122576
+      ],
+      "stringRange": [
+        314879,
+        314901
+      ]
+    },
+    "truthseeker": {
+      "key": "SoulKnife_Unique1",
+      "display": "Truthseeker",
+      "keyRange": [
+        143394,
+        143428
+      ],
+      "stringRange": [
+        346539,
+        346559
+      ]
+    },
+    "soul-scythe": {
+      "key": "SoulScythe",
+      "display": "Soul Scythe",
+      "keyRange": [
+        134414,
+        134441
+      ],
+      "stringRange": [
+        329194,
+        329214
+      ]
+    },
+    "frost-scythe": {
+      "key": "SoulScythe_Unique2",
+      "display": "Frost Scythe",
+      "keyRange": [
+        124317,
+        124352
+      ],
+      "stringRange": [
+        316999,
+        317020
+      ]
+    },
+    "jailors-scythe": {
+      "key": "SoulScythe_Unique1",
+      "display": "Jailor's Scythe",
+      "keyRange": [
+        128497,
+        128532
+      ],
+      "stringRange": [
+        321961,
+        321985
+      ]
+    },
+    "skull-scythe": {
+      "key": "SoulScythe_Spooky2",
+      "display": "Skull Scythe",
+      "keyRange": [
+        133878,
+        133913
+      ],
+      "stringRange": [
+        267339,
+        267360
+      ]
+    },
+    "moon-daggers": {
+      "key": "Daggers_Unique2",
+      "display": "Moon Daggers",
+      "keyRange": [
+        129951,
+        129983
+      ],
+      "stringRange": [
+        324098,
+        324119
+      ]
+    },
+    "soul-fists": {
+      "key": "Gauntlets_Unique1",
+      "display": "Soul Fists",
+      "keyRange": [
+        134194,
+        134228
+      ],
+      "stringRange": [
+        328975,
+        328994
+      ]
+    },
+    "sword": {
+      "key": "Sword",
+      "display": "Sword",
+      "keyRange": [
+        136372,
+        136394
+      ],
+      "stringRange": [
+        330982,
+        330996
+      ]
+    },
+    "soul-bow": {
+      "key": "SoulBow",
+      "display": "Soul Bow",
+      "keyRange": [
+        134141,
+        134165
+      ],
+      "stringRange": [
+        328936,
+        328953
+      ]
+    },
+    "bow-of-lost-souls": {
+      "key": "SoulBow_Unique2",
+      "display": "Bow of Lost Souls",
+      "keyRange": [
+        118277,
+        118309
+      ],
+      "stringRange": [
+        310036,
+        310062
+      ]
+    },
+    "nocturnal-bow": {
+      "key": "SoulBow_Unique1",
+      "display": "Nocturnal Bow",
+      "keyRange": [
+        130576,
+        130608
+      ],
+      "stringRange": [
+        325037,
+        325059
+      ]
+    },
+    "shivering-bow": {
+      "key": "SoulBow_Winter1",
+      "display": "Shivering Bow",
+      "keyRange": [
+        133496,
+        133528
+      ],
+      "stringRange": [
+        328294,
+        328316
+      ]
+    },
+    "soul-crossbow": {
+      "key": "SoulCrossbow",
+      "display": "Soul Crossbow",
+      "keyRange": [
+        134165,
+        134194
+      ],
+      "stringRange": [
+        328953,
+        328975
+      ]
+    },
+    "feral-soul-crossbow": {
+      "key": "SoulCrossbow_Unique1",
+      "display": "Feral Soul Crossbow",
+      "keyRange": [
+        123295,
+        123332
+      ],
+      "stringRange": [
+        315835,
+        315863
+      ]
+    },
+    "soul-hunter-crossbow": {
+      "key": "BurstCrossbow_Unique1",
+      "display": "Soul Hunter Crossbow",
+      "keyRange": [
+        134297,
+        134335
+      ],
+      "stringRange": [
+        329107,
+        329136
+      ]
+    },
+    "voidcaller": {
+      "key": "SoulCrossbow_Unique2",
+      "display": "Voidcaller",
+      "keyRange": [
+        144020,
+        144057
+      ],
+      "stringRange": [
+        347147,
+        347166
+      ]
+    },
+    "bow": {
+      "key": "Bow",
+      "display": "Bow",
+      "keyRange": [
+        118257,
+        118277
+      ],
+      "stringRange": [
+        310024,
+        310036
+      ]
+    },
+    "harvester": {
+      "key": "Harvester",
+      "display": "Harvester",
+      "keyRange": [
+        126500,
+        126526
+      ],
+      "stringRange": [
+        319571,
+        319589
+      ]
+    },
+    "lightning-rod": {
+      "key": "LightningRod",
+      "display": "Lightning Rod",
+      "keyRange": [
+        129018,
+        129047
+      ],
+      "stringRange": [
+        322750,
+        322772
+      ]
+    },
+    "corrupted-beacon": {
+      "key": "CorruptedBeacon",
+      "display": "Corrupted Beacon",
+      "keyRange": [
+        120299,
+        120331
+      ],
+      "stringRange": [
+        312050,
+        312075
+      ]
+    },
+    "corrupted-pumpkin": {
+      "key": "CorruptedBeacon_Spooky1",
+      "display": "Corrupted Pumpkin",
+      "keyRange": [
+        120369,
+        120409
+      ],
+      "stringRange": [
+        312102,
+        312128
+      ]
+    },
+    "shadow-shifter": {
+      "key": "ShadowSplinter",
+      "display": "Shadow Shifter",
+      "keyRange": [
+        133397,
+        133428
+      ],
+      "stringRange": [
+        328227,
+        328250
+      ]
+    },
+    "soul-healer": {
+      "key": "SoulHealer",
+      "display": "Soul Healer",
+      "keyRange": [
+        134270,
+        134297
+      ],
+      "stringRange": [
+        329087,
+        329107
+      ]
+    },
+    "soul-lantern": {
+      "key": "SoulLantern",
+      "display": "Soul Lantern",
+      "keyRange": [
+        134361,
+        134389
+      ],
+      "stringRange": [
+        329155,
+        329176
+      ]
+    },
+    "tome-of-duplication": {
+      "key": "TomeOfDuplication",
+      "display": "Tome Of Duplication",
+      "keyRange": [
+        142975,
+        143009
+      ],
+      "stringRange": [
+        346199,
+        346227
+      ]
+    },
+    "torment-quiver": {
+      "key": "TormentQuiver",
+      "display": "Torment Quiver",
+      "keyRange": [
+        143044,
+        143074
+      ],
+      "stringRange": [
+        346249,
+        346272
+      ]
+    },
+    "totem-of-casting": {
+      "key": "SoulTotemOfCasting",
+      "display": "Totem of Casting",
+      "keyRange": [
+        143074,
+        143109
+      ],
+      "stringRange": [
+        346272,
+        346297
+      ]
+    }
+  },
+  "packages": {
+    "skull-scythe": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance",
+      "export": "Default__BP_SoulScythe_Spooky2Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulScythe_Unique2Instance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulScythe_Spooky2",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulScythe_Spooky2"
+          }
+        ]
+      }
+    },
+    "totem-of-casting": {
+      "path": "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance",
+      "export": "Default__BP_SoulTotemOfCastingInstance_C",
+      "nativeOrBlueprintParent": "SoulTotemOfCastingInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulTotemOfCasting",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulTotemOfCasting"
+          }
+        ]
+      }
+    },
+    "tome-of-duplication": {
+      "path": "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance",
+      "export": "Default__BP_TomeOfDuplicationInstance_C",
+      "nativeOrBlueprintParent": "TomeOfDuplicationInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "TomeOfDuplication",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "TomeOfDuplication"
+          }
+        ]
+      }
+    },
+    "shadow-shifter": {
+      "path": "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance",
+      "export": "Default__BP_ShadowSplinterInstance_C",
+      "nativeOrBlueprintParent": "ShadowSplinterInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "ShadowSplinter",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "ShadowSplinter"
+          }
+        ]
+      }
+    },
+    "moon-daggers": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance",
+      "export": "Default__BP_Daggers_Unique2Instance_C",
+      "nativeOrBlueprintParent": "BP_DaggersInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "Daggers_Unique2",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "Daggers_Unique2"
+          }
+        ]
+      }
+    },
+    "soul-fists": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance",
+      "export": "Default__BP_Gauntlets_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_GauntletsInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "Gauntlets_Unique1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "Gauntlets_Unique1"
+          }
+        ]
+      }
+    },
+    "soul-knife": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance",
+      "export": "Default__BP_SoulKnifeInstance_C",
+      "nativeOrBlueprintParent": "MeleeWeaponGearItemInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulKnife",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulKnife"
+          }
+        ]
+      }
+    },
+    "truthseeker": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance",
+      "export": "Default__BP_SoulKnife_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulKnifeInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulKnife_Unique1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulKnife_Unique1"
+          }
+        ]
+      }
+    },
+    "eternal-knife": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance",
+      "export": "Default__BP_SoulKnife_Unique2Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulKnifeInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulKnife_Unique2",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulKnife_Unique2"
+          }
+        ]
+      }
+    },
+    "soul-scythe": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance",
+      "export": "Default__BP_SoulScytheInstance_C",
+      "nativeOrBlueprintParent": "MeleeWeaponGearItemInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulScythe",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulScythe"
+          }
+        ]
+      }
+    },
+    "jailors-scythe": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance",
+      "export": "Default__BP_SoulScythe_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulScytheInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulScythe_Unique1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulScythe_Unique1"
+          }
+        ]
+      }
+    },
+    "frost-scythe": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance",
+      "export": "Default__BP_SoulScythe_Unique2Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulScytheInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulScythe_Unique2",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulScythe_Unique2"
+          }
+        ]
+      }
+    },
+    "sword": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance",
+      "export": "Default__BP_Sword_SteelInstance_C",
+      "nativeOrBlueprintParent": "MeleeWeaponGearItemInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {}
+    },
+    "bow": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance",
+      "export": "Default__BP_BowInstance_C",
+      "nativeOrBlueprintParent": "BP_ArrowBaseRangedWeapon_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "Bow",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "Bow"
+          }
+        ]
+      }
+    },
+    "soul-bow": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance",
+      "export": "Default__BP_SoulBowInstance_C",
+      "nativeOrBlueprintParent": "BP_ArrowBaseRangedWeapon_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulBow",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulBow"
+          }
+        ]
+      }
+    },
+    "nocturnal-bow": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance",
+      "export": "Default__Bp_SoulBow_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulBowInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulBow_Unique1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulBow_Unique1"
+          }
+        ]
+      }
+    },
+    "bow-of-lost-souls": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance",
+      "export": "Default__BP_SoulBow_Unique2Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulBowInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulBow_Unique2",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulBow_Unique2"
+          }
+        ]
+      }
+    },
+    "soul-crossbow": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance",
+      "export": "Default__BP_SoulCrossbowInstance_C",
+      "nativeOrBlueprintParent": "BP_ArrowBaseRangedWeapon_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulCrossbow",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulCrossbow"
+          }
+        ]
+      }
+    },
+    "feral-soul-crossbow": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance",
+      "export": "Default__BP_SoulCrossbow_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulCrossbowInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulCrossbow_Unique1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulCrossbow_Unique1"
+          }
+        ]
+      }
+    },
+    "voidcaller": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance",
+      "export": "Default__BP_SoulCrossbow_Unique2Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulCrossbowInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulCrossbow_Unique2",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulCrossbow_Unique2"
+          }
+        ]
+      }
+    },
+    "corrupted-beacon": {
+      "path": "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance",
+      "export": "Default__BP_CorruptedBeaconInstance_C",
+      "nativeOrBlueprintParent": "CorruptedBeacon",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "CorruptedBeacon",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "CorruptedBeacon"
+          }
+        ]
+      }
+    },
+    "harvester": {
+      "path": "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance",
+      "export": "Default__BP_HarvesterInstance_C",
+      "nativeOrBlueprintParent": "HarvesterInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "Harvester",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "Harvester"
+          }
+        ]
+      }
+    },
+    "lightning-rod": {
+      "path": "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance",
+      "export": "Default__BP_LightningRodInstance_C",
+      "nativeOrBlueprintParent": "TargetingStrikeItem",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "LightningRod",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "LightningRod"
+          }
+        ]
+      }
+    },
+    "soul-healer": {
+      "path": "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance",
+      "export": "Default__BP_SoulHealerInstance_C",
+      "nativeOrBlueprintParent": "SoulHealer",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulHealer",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulHealer"
+          }
+        ]
+      }
+    },
+    "torment-quiver": {
+      "path": "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance",
+      "export": "Default__BP_TormentQuiverInstance_C",
+      "nativeOrBlueprintParent": "TormentQuiver",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "TormentQuiver",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "TormentQuiver"
+          }
+        ]
+      }
+    },
+    "shivering-bow": {
+      "path": "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance",
+      "export": "Default__Bp_SoulBow_Winter1Instance_C",
+      "nativeOrBlueprintParent": "BP_SoulBowInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulBow_Winter1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulBow_Winter1"
+          }
+        ]
+      }
+    },
+    "corrupted-pumpkin": {
+      "path": "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance",
+      "export": "Default__BP_CorruptedBeacon_Spooky1Instance_C",
+      "nativeOrBlueprintParent": "BP_CorruptedBeaconInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "CorruptedBeacon_Spooky1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "CorruptedBeacon_Spooky1"
+          }
+        ]
+      }
+    },
+    "soul-hunter-crossbow": {
+      "path": "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance",
+      "export": "Default__BP_BurstCrossbow_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_BurstCrossbowInstance_C",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "BurstCrossbow_Unique1",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "BurstCrossbow_Unique1"
+          }
+        ]
+      }
+    },
+    "soul-lantern": {
+      "path": "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance",
+      "export": "Default__BP_SoulLanternInstance_C",
+      "nativeOrBlueprintParent": "SoulLanternInstance",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "ItemIdName": "SoulLantern",
+        "ItemId": [
+          {
+            "$type": "UAssetAPI.PropertyTypes.Objects.NamePropertyData, UAssetAPI",
+            "Name": "SerializedId",
+            "ArrayIndex": 0,
+            "PropertyGuid": null,
+            "IsZero": false,
+            "PropertyTagFlags": "None",
+            "PropertyTypeName": null,
+            "PropertyTagExtensions": "NoExtension",
+            "Value": "SoulLantern"
+          }
+        ]
+      }
+    },
+    "soul-gathering-boost": {
+      "path": "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost",
+      "export": "Default__BP_SoulGatheringBoost_C",
+      "nativeOrBlueprintParent": "SoulGatheringBoost",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {},
+      "declaredFieldNames": [
+        "PropertyColorPrio"
+      ]
+    },
+    "anima-conduit-melee": {
+      "path": "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee",
+      "export": "Default__BP_AnimaConduitMelee_C",
+      "nativeOrBlueprintParent": "AnimaConduitMelee",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {},
+      "declaredFieldNames": []
+    },
+    "anima-conduit-ranged": {
+      "path": "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged",
+      "export": "Default__BP_AnimaConduitRanged_C",
+      "nativeOrBlueprintParent": "AnimaConduitRanged",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "HealingPerSoulFactorBase": 0.03999999910593033
+      },
+      "declaredFieldNames": [
+        "HealingPerSoulFactorBase"
+      ]
+    },
+    "soul-siphon": {
+      "path": "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon",
+      "export": "Default__BP_SoulSiphon_C",
+      "nativeOrBlueprintParent": "SoulSiphon",
+      "binaryEquality": true,
+      "relevantDeclaredFields": {
+        "BaseSoulSpawnAmount": 1,
+        "TriggerChance": 0.20000000298023224
+      },
+      "declaredFieldNames": [
+        "BaseSoulSpawnAmount",
+        "TriggerChance"
+      ]
+    }
+  },
+  "nativeBinding": {
+    "catalogue": {
+      "soul-knife": {
+        "rawItemType": "SoulKnife",
+        "nameXrefRva": "0x1727bf",
+        "nameStringRva": "0x32d1d60",
+        "builderWriterRva": "0x1728be",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "eternal-knife": {
+        "rawItemType": "SoulKnife_Unique2",
+        "nameXrefRva": "0x172d0f",
+        "nameStringRva": "0x32d23b0",
+        "builderWriterRva": "0x172e39",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "truthseeker": {
+        "rawItemType": "SoulKnife_Unique1",
+        "nameXrefRva": "0x172a68",
+        "nameStringRva": "0x32d2220",
+        "builderWriterRva": "0x172b81",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "soul-scythe": {
+        "rawItemType": "SoulScythe",
+        "nameXrefRva": "0x173733",
+        "nameStringRva": "0x32d1110",
+        "builderWriterRva": "0x173806",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "frost-scythe": {
+        "rawItemType": "SoulScythe_Unique2",
+        "nameXrefRva": "0x173e6c",
+        "nameStringRva": "0x32d14c8",
+        "builderWriterRva": "0x173f58",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "jailors-scythe": {
+        "rawItemType": "SoulScythe_Unique1",
+        "nameXrefRva": "0x173c0c",
+        "nameStringRva": "0x32d1340",
+        "builderWriterRva": "0x173cf8",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "skull-scythe": {
+        "rawItemType": "SoulScythe_Spooky2",
+        "nameXrefRva": "0x17399c",
+        "nameStringRva": "0x32d1838",
+        "builderWriterRva": "0x173a8e",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "moon-daggers": {
+        "rawItemType": "Daggers_Unique2",
+        "nameXrefRva": "0x1553f8",
+        "nameStringRva": "0x32e9368",
+        "builderWriterRva": "0x155505",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "soul-fists": {
+        "rawItemType": "Gauntlets_Unique1",
+        "nameXrefRva": "0x15d108",
+        "nameStringRva": "0x32e3fc8",
+        "builderWriterRva": "0x15d215",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "sword": {
+        "rawItemType": "Sword",
+        "nameXrefRva": "0x176bb3",
+        "nameStringRva": "0x32dca08",
+        "builderWriterRva": null,
+        "gathering": 0.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "soul-bow": {
+        "rawItemType": "SoulBow",
+        "nameXrefRva": "0x171483",
+        "nameStringRva": "0x32dbf78",
+        "builderWriterRva": "0x171556",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "bow-of-lost-souls": {
+        "rawItemType": "SoulBow_Unique2",
+        "nameXrefRva": "0x17194c",
+        "nameStringRva": "0x32dc5a8",
+        "builderWriterRva": "0x171a38",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "nocturnal-bow": {
+        "rawItemType": "SoulBow_Unique1",
+        "nameXrefRva": "0x1716ec",
+        "nameStringRva": "0x32dc2e8",
+        "builderWriterRva": "0x1717d8",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "shivering-bow": {
+        "rawItemType": "SoulBow_Winter1",
+        "nameXrefRva": "0x171bac",
+        "nameStringRva": "0x32dda10",
+        "builderWriterRva": "0x171c9e",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "soul-crossbow": {
+        "rawItemType": "SoulCrossbow",
+        "nameXrefRva": "0x171df3",
+        "nameStringRva": "0x32e7658",
+        "builderWriterRva": "0x171ec6",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "feral-soul-crossbow": {
+        "rawItemType": "SoulCrossbow_Unique1",
+        "nameXrefRva": "0x172051",
+        "nameStringRva": "0x32e7880",
+        "builderWriterRva": "0x17214c",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "soul-hunter-crossbow": {
+        "rawItemType": "BurstCrossbow_Unique1",
+        "nameXrefRva": "0x14f618",
+        "nameStringRva": "0x32e5c58",
+        "builderWriterRva": "0x14f739",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "voidcaller": {
+        "rawItemType": "SoulCrossbow_Unique2",
+        "nameXrefRva": "0x1722cc",
+        "nameStringRva": "0x32e7b50",
+        "builderWriterRva": "0x1723b8",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "bow": {
+        "rawItemType": "Bow",
+        "nameXrefRva": "0x14db23",
+        "nameStringRva": "0x3267898",
+        "builderWriterRva": null,
+        "gathering": 0.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "harvester": {
+        "rawItemType": "Harvester",
+        "nameXrefRva": "0x161133",
+        "nameStringRva": "0x32ebbc8",
+        "builderWriterRva": "0x1611d6",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090",
+        "catalogFieldPrice": 40.0
+      },
+      "lightning-rod": {
+        "rawItemType": "LightningRod",
+        "nameXrefRva": "0x164453",
+        "nameStringRva": "0x32daf48",
+        "builderWriterRva": "0x1644f6",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090",
+        "catalogFieldPrice": 15.0
+      },
+      "corrupted-beacon": {
+        "rawItemType": "CorruptedBeacon",
+        "nameXrefRva": "0x152a53",
+        "nameStringRva": "0x32d83f8",
+        "builderWriterRva": "0x152af6",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "corrupted-pumpkin": {
+        "rawItemType": "CorruptedBeacon_Spooky1",
+        "nameXrefRva": "0x152d03",
+        "nameStringRva": "0x32d9b18",
+        "builderWriterRva": "0x152dad",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "shadow-shifter": {
+        "rawItemType": "ShadowSplinter",
+        "nameXrefRva": "0x16e7e3",
+        "nameStringRva": "0x32ed658",
+        "builderWriterRva": "0x16e8cb",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "soul-healer": {
+        "rawItemType": "SoulHealer",
+        "nameXrefRva": "0x172510",
+        "nameStringRva": "0x32db930",
+        "builderWriterRva": "0x1725da",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "soul-lantern": {
+        "rawItemType": "SoulLantern",
+        "nameXrefRva": "0x172fb4",
+        "nameStringRva": "0x32e2488",
+        "builderWriterRva": "0x173088",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "tome-of-duplication": {
+        "rawItemType": "TomeOfDuplication",
+        "nameXrefRva": "0x178623",
+        "nameStringRva": "0x32cd8f0",
+        "builderWriterRva": "0x1786c6",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "torment-quiver": {
+        "rawItemType": "TormentQuiver",
+        "nameXrefRva": "0x178ab0",
+        "nameStringRva": "0x32e09b0",
+        "builderWriterRva": "0x178b7a",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      },
+      "totem-of-casting": {
+        "rawItemType": "SoulTotemOfCasting",
+        "nameXrefRva": "0x1740a3",
+        "nameStringRva": "0x32df5b8",
+        "builderWriterRva": "0x174146",
+        "gathering": 1.0,
+        "descriptorGatheringRva": "0xa20090"
+      }
+    },
+    "enchantments": {
+      "soul-siphon": {
+        "registryId": 22,
+        "writerRva": "0x143c28",
+        "gathering": 1.0
+      },
+      "anima-conduit-melee": {
+        "registryId": 16,
+        "writerRva": "0x137cc0",
+        "gathering": 1.0
+      },
+      "anima-conduit-ranged": {
+        "registryId": 61,
+        "writerRva": "0x137e7e",
+        "gathering": 1.0
+      },
+      "soul-gathering-boost": {
+        "constructorRva": "0x92176f",
+        "multiplierBits": "3fc00000",
+        "setByCallerRva": "0x937f01",
+        "modifierOpRva": "0x921972"
+      }
+    },
+    "attributeDefaults": {
+      "MaxSouls": 300.0,
+      "Souls": 0.0,
+      "SoulGathering": 0.0,
+      "SoulGatheringMultiplier": 1.0
+    },
+    "reflection": {
+      "0x4271270": [
+        "TriggerChance",
+        512
+      ],
+      "0x4271298": [
+        "PerLevelSoulSpawnAmount",
+        508
+      ],
+      "0x42712c0": [
+        "BaseSoulSpawnAmount",
+        504
+      ],
+      "0x41e3660": [
+        "HealingPerSoulFactorBase",
+        516
+      ],
+      "0x41e3688": [
+        "HealingPerSoulFactorPerLevel",
+        512
+      ],
+      "0x422c000": [
+        "MaxSouls",
+        84
+      ],
+      "0x422c028": [
+        "Souls",
+        80
+      ],
+      "0x422c0f0": [
+        "SoulGathering",
+        60
+      ],
+      "0x422c0c8": [
+        "SoulGatheringMultiplier",
+        64
+      ]
+    },
+    "attributeBinding": {
+      "gatheringAttribute": "0x4484f38",
+      "multiplierAttribute": "0x4484f60",
+      "gatheringSetByCallerKey": "0x44844b8",
+      "enchantSetByCallerKey": "0x44844b8",
+      "boostSetByCallerKey": "0x449aa90",
+      "boostModifierKey": "0x449aa90",
+      "nativeModifierOperations": {
+        "gathering": 0,
+        "multiplier": 1,
+        "absorb": 0
+      }
+    },
+    "fixedEternalKnife": {
+      "enchantmentId": 22,
+      "tier": 1,
+      "writerRva": "0x172c95"
+    },
+    "normalCatalogDefault": {
+      "defaultSlice": [
+        "0xb1c17c",
+        "0xb1c1e7"
+      ],
+      "swordRegistration": [
+        "0x176c1e",
+        "0x176c8d"
+      ],
+      "bowRegistration": [
+        "0x14db8e",
+        "0x14dbfd"
+      ],
+      "otherHelperFields": [
+        "0xb8",
+        "0x1d8",
+        "0x48"
+      ]
+    },
+    "unicorn": "2.1.4",
+    "mxcsr": "1f80",
+    "codeWindows": [
+      {
+        "beginRva": "0xb1c17c",
+        "endRva": "0xb1c1e7",
+        "sha256": "69539110b24d2929dd1bf5a73e628007a87c7570d69f5ba05c60f9ce32770246"
+      },
+      {
+        "beginRva": "0xb67770",
+        "endRva": "0xb67958",
+        "sha256": "841ed11bd7ec9e6adbdcd52e65a260191a9cd7e8c57088dbaccf47fec2c83417"
+      },
+      {
+        "beginRva": "0xb64820",
+        "endRva": "0xb64898",
+        "sha256": "8b3349db3f27d8dc00566c802e3a1590ff088bb2a955a6bfbf4c8f82341e5fe8"
+      },
+      {
+        "beginRva": "0xa7b460",
+        "endRva": "0xa7b4d8",
+        "sha256": "f867c44fdfda16c5745fa651227e1168e2b2a3ef9b27a9e67787abad4d619a7c"
+      },
+      {
+        "beginRva": "0xa14220",
+        "endRva": "0xa142e0",
+        "sha256": "482364337d1b9609fa8174c67b381425c5300e4f9527477f1cc558c2dfac3208"
+      },
+      {
+        "beginRva": "0x3c9c1f",
+        "endRva": "0x3c9c4f",
+        "sha256": "ddbd8da707f64a52a243990a05803d18dcda4b8ced26eb2fc57843f1cc2dc90c"
+      },
+      {
+        "beginRva": "0xac93d8",
+        "endRva": "0xac9417",
+        "sha256": "063a2d2ceb482f816d0b016ac20f0e4b088ded32fc44cae2cec73f211388af09"
+      },
+      {
+        "beginRva": "0xac9417",
+        "endRva": "0xac94f6",
+        "sha256": "4a5127dbb7fc8b0fb6211067491e4012879545b2f26c7d058c9bf57efb6922c8"
+      },
+      {
+        "beginRva": "0xc124e0",
+        "endRva": "0xc125b6",
+        "sha256": "efcd481d5c7d9adcbc792a94f9dda105f97a97234495ad14cb6d8b494085f426"
+      },
+      {
+        "beginRva": "0xaecd90",
+        "endRva": "0xaece10",
+        "sha256": "534c63a5dd654e0e4eb01bf3b81ee6fa901dab9d1f5f6b87cab3415c0c082a1d"
+      },
+      {
+        "beginRva": "0x839680",
+        "endRva": "0x839696",
+        "sha256": "340baa0fb6500c914b07bc9861dc31f8ece64836eb0a6a5361d8b743dc9f0043"
+      },
+      {
+        "beginRva": "0x8478c0",
+        "endRva": "0x8478f6",
+        "sha256": "f4fc34c6ae6816a7e064ffc98bac2c918c9123534da4eef8a0e67b90a4f2b14b"
+      },
+      {
+        "beginRva": "0xa26c0c",
+        "endRva": "0xa26c65",
+        "sha256": "b3da92a917b2e10dfedf3e1c00fdfb88a219c631a2bcf1c4f22c9dc7f65607f4"
+      }
+    ],
+    "replayedIntervals": [
+      [
+        "0x12a64c",
+        "0x12a64e"
+      ],
+      [
+        "0x137cc0",
+        "0x137cca"
+      ],
+      [
+        "0x137e7e",
+        "0x137e88"
+      ],
+      [
+        "0x143c28",
+        "0x143c32"
+      ],
+      [
+        "0x14f739",
+        "0x14f743"
+      ],
+      [
+        "0x152af6",
+        "0x152b00"
+      ],
+      [
+        "0x152dad",
+        "0x152db7"
+      ],
+      [
+        "0x155505",
+        "0x15550f"
+      ],
+      [
+        "0x15d215",
+        "0x15d21f"
+      ],
+      [
+        "0x1611d6",
+        "0x1611ea"
+      ],
+      [
+        "0x1644f6",
+        "0x16450a"
+      ],
+      [
+        "0x16e8cb",
+        "0x16e8d5"
+      ],
+      [
+        "0x171556",
+        "0x171560"
+      ],
+      [
+        "0x1717d8",
+        "0x1717e2"
+      ],
+      [
+        "0x171a38",
+        "0x171a42"
+      ],
+      [
+        "0x171c9e",
+        "0x171ca8"
+      ],
+      [
+        "0x171ec6",
+        "0x171ed0"
+      ],
+      [
+        "0x17214c",
+        "0x172156"
+      ],
+      [
+        "0x1723b8",
+        "0x1723c2"
+      ],
+      [
+        "0x1725da",
+        "0x1725e4"
+      ],
+      [
+        "0x1728be",
+        "0x1728c8"
+      ],
+      [
+        "0x172b81",
+        "0x172b8b"
+      ],
+      [
+        "0x172c95",
+        "0x172ccc"
+      ],
+      [
+        "0x172e39",
+        "0x172e43"
+      ],
+      [
+        "0x173088",
+        "0x173092"
+      ],
+      [
+        "0x173806",
+        "0x173810"
+      ],
+      [
+        "0x173a8e",
+        "0x173a98"
+      ],
+      [
+        "0x173cf8",
+        "0x173d02"
+      ],
+      [
+        "0x173f58",
+        "0x173f62"
+      ],
+      [
+        "0x174146",
+        "0x174150"
+      ],
+      [
+        "0x1786c6",
+        "0x1786d0"
+      ],
+      [
+        "0x178b7a",
+        "0x178b84"
+      ],
+      [
+        "0x3c9c1f",
+        "0x3c9c4f"
+      ],
+      [
+        "0x3d2510",
+        "return"
+      ],
+      [
+        "0x3d30e0",
+        "return"
+      ],
+      [
+        "0x7a48e0",
+        "0x7a48e7"
+      ],
+      [
+        "0x7e1fbb",
+        "0x7e1fca"
+      ],
+      [
+        "0x7e203a",
+        "0x7e2049"
+      ],
+      [
+        "0x7e20c2",
+        "0x7e20d1"
+      ],
+      [
+        "0x839680",
+        "return"
+      ],
+      [
+        "0x8478c0",
+        "0x8478f2"
+      ],
+      [
+        "0x92176f",
+        "0x921779"
+      ],
+      [
+        "0x921972",
+        "0x921979"
+      ],
+      [
+        "0x937f01",
+        "0x937f18"
+      ],
+      [
+        "0xa05fe5",
+        "0xa05feb"
+      ],
+      [
+        "0xa0605a",
+        "0xa06060"
+      ],
+      [
+        "0xa080f4",
+        "0xa080fb"
+      ],
+      [
+        "0xa14220",
+        "return"
+      ],
+      [
+        "0xa20090",
+        "return"
+      ],
+      [
+        "0xa22097",
+        "0xa2209b"
+      ],
+      [
+        "0xa26c0c",
+        "0xa26c65"
+      ],
+      [
+        "0xa30a2c",
+        "0xa30a3b"
+      ],
+      [
+        "0xa44feb",
+        "0xa45002"
+      ],
+      [
+        "0xa5ba6f",
+        "0xa5ba88"
+      ],
+      [
+        "0xa5bc67",
+        "0xa5bc7a"
+      ],
+      [
+        "0xa74c20",
+        "return"
+      ],
+      [
+        "0xa7b525",
+        "0xa7b548"
+      ],
+      [
+        "0xa98975",
+        "0xa989f0"
+      ],
+      [
+        "0xaea85f",
+        "0xaea861"
+      ],
+      [
+        "0xaea861",
+        "0xaeaaa2"
+      ],
+      [
+        "0xaea936",
+        "0xaea948"
+      ],
+      [
+        "0xaecd90",
+        "return"
+      ],
+      [
+        "0xb028e3",
+        "0xb028ea"
+      ],
+      [
+        "0xb18731",
+        "0xb1873b"
+      ],
+      [
+        "0xb19ec1",
+        "0xb19ecb"
+      ],
+      [
+        "0xb1b58f",
+        "0xb1b5ab"
+      ],
+      [
+        "0xb1bd12",
+        "0xb1bd36"
+      ],
+      [
+        "0xb1c17c",
+        "0xb1c1e7"
+      ],
+      [
+        "0xb65029",
+        "0xb6504c"
+      ],
+      [
+        "0xf165e9",
+        "0xf1662a"
+      ]
+    ]
+  }
+}

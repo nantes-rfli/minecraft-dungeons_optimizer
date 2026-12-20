@@ -52,6 +52,13 @@ describe('deterministic Native Evidence gates', () => {
     }, dossier)).toThrow('Emerald record checksums require an explicit Emerald scope')
   })
 
+  it('keeps Soul record checksums out of existing scalar contracts', () => {
+    expect(() => requireNativeContract({
+      ...claim,
+      contract: { ...claim.contract, output: { ...claim.contract.output, format: 'soul-records-sha256' } },
+    }, dossier)).toThrow('Soul record checksums require an explicit Soul scope')
+  })
+
   it('requires held status for a conflict and preserves the reason', () => {
     const conflicted = { ...claim, decision: { ...claim.decision, conflict: 'open' as const } }
     expect(() => requireNativeContract(conflicted, dossier)).toThrow('accepted with conflict')

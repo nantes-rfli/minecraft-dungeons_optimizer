@@ -60,6 +60,10 @@
     {
       "path": "research/native/emerald-composition-adoption/authenticated-build.json",
       "sha256": "c89acfd7f0902636b20137d62eee0712eec162201ac9296a2d4332845aeb3f33"
+    },
+    {
+      "path": "research/native/soul-composition-adoption/authenticated-build.json",
+      "sha256": "682da6a422832b382e10eddfb23b203c3fabff3a9dd73dd35edd3989488af6f9"
     }
   ],
   "claims": [
@@ -6791,6 +6795,627 @@
         "contractReview": {
           "path": "research/native/emerald-composition-adoption/r3-contract-review.json",
           "sha256": "49508810c0c182565cb98f03e673f5af73c977e2b95084e57f9f16c8d7081bc3"
+        }
+      }
+    },
+    {
+      "id": "soul.composition.capture",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/soul-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-composition-ordinary",
+          "soulMechanicId": "capture"
+        },
+        "inputs": [
+          {
+            "name": "gathering",
+            "format": "finite decimal to IEEE binary32",
+            "unit": "attribute",
+            "range": "0..16; positive zero only"
+          },
+          {
+            "name": "multiplier",
+            "format": "finite decimal to IEEE binary32",
+            "unit": "multiplier",
+            "range": "0..4; positive zero only"
+          },
+          {
+            "name": "start",
+            "format": "finite decimal to IEEE binary32",
+            "unit": "Soul units",
+            "range": "0..maximum; positive zero only"
+          },
+          {
+            "name": "maximum",
+            "format": "finite decimal to IEEE binary32",
+            "unit": "Soul units",
+            "range": "0..1000; positive zero only"
+          },
+          {
+            "name": "applications",
+            "format": "integer",
+            "unit": "accepted application count",
+            "range": "0..10000"
+          }
+        ],
+        "terminal": "soul-capture-apply-clamp-and-integer-read",
+        "output": {
+          "format": "soul-records-sha256",
+          "unit": "binary32-soul-balances-and-integer-reads"
+        },
+        "path": [
+          "a05f86..a0605a captures source Soul Gathering and target Gathering Multiplier in the AddSoulModCalculation. Resolved snapshots are supplied to a14220, and the original a142ca multiplies the two binary32 captures.",
+          "Apply the same resolved value to Souls, using the additive attribute calculation 3d30e0 then 3c9c1f..3c9c4f → 7ceaf0 → 1230d60 for clamp and actual float write. a22040 → a22097 supplies the integer read separately."
+        ],
+        "branches": [
+          "All inputs are rounded to binary32. Negative signed floating zero is outside the contract. Per accepted application, add the captured increment and clamp to the current maximum. Integer reads truncate positive balances without replacing the float accumulator. Zero applications still have a captured increment.",
+          "SHA-256 of UTF-8 JSON.stringify([float32BEhex(perApplication), balances.map(float32BEhex), integerCounts]); float32BEhex is the lower-case eight-hex-digit big-endian IEEE 754 binary32 word."
+        ],
+        "externalDependencies": [
+          "Explicit same-owner valid snapshots, fixed gathering/multiplier/maximum and every delivery accepted exactly once; other writer, spending, owner resolution, changing capture, time, movement and pickup count are external.",
+          "Native scope is an authenticated deterministic arithmetic terminal; the Application has a narrower exact half-unit conditional scenario."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/soulComposition.ts",
+          "exportName": "soulCaptureNative",
+          "resultKey": "capture",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing or unconfirmed source/target captures, initial/current balance, maximum or number of accepted applications."
+        ],
+        "unsupported": [
+          "Other attributes/owners, invalid or extra inputs, negative/out-of-range values, signed negative floating zero, changed snapshot, spending, other writer, different version and unsupported paths."
+        ]
+      },
+      "holdoutGroup": "soul-composition-capture",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Soul Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Soul Native verifier)",
+        "frozenAt": "2026-12-20T04:54:39Z",
+        "evaluator": [
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/soul-composition-adoption/holdout.json",
+          "sha256": "537ff26d5bbfc3ba0ce38ebbd31319fc2a9158aeefd6c0b8901ed8dbc59af058"
+        },
+        "oracle": {
+          "path": "research/native/soul-composition-adoption/oracle.py",
+          "sha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41"
+        },
+        "result": {
+          "path": "research/native/soul-composition-adoption/r3-replay-attestation.json",
+          "sha256": "5618a8803b7ca62ceb0a9b2764b4ddc6ef2b24883a1c4b11d7f6c507ecb47951"
+        },
+        "contractReview": {
+          "path": "research/native/soul-composition-adoption/r3-contract-review.json",
+          "sha256": "741b56769e79443a0fc81de6bc33f016cf75f3747dcc582edf2a99a7f38ebe1e"
+        }
+      }
+    },
+    {
+      "id": "soul.composition.siphon",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/soul-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-composition-ordinary",
+          "soulMechanicId": "siphon"
+        },
+        "inputs": [
+          {
+            "name": "tier",
+            "format": "integer",
+            "unit": "active object Tier",
+            "range": "1..3"
+          },
+          {
+            "name": "seed",
+            "format": "unsigned 32-bit integer",
+            "unit": "selected stream state",
+            "range": "0..4294967295"
+          },
+          {
+            "name": "role",
+            "format": "integer",
+            "unit": "resolved owner network role",
+            "range": "2 or 3"
+          },
+          {
+            "name": "soulComponent",
+            "format": "boolean",
+            "unit": "resolved component present",
+            "range": "true or false"
+          }
+        ],
+        "terminal": "soul-siphon-stream-and-generation-requests",
+        "output": {
+          "format": "soul-records-sha256",
+          "unit": "stream-seed-23-bit-draw-and-count"
+        },
+        "path": [
+          "Authenticated Cooked BP_SoulSiphon overrides base request count 1 and threshold 0.2f; increment per Tier 2. For an already eligible normal event with a selected stream, ac93d8..ac9411 updates the integer seed and compares the low23 fraction.",
+          "On successful comparison, original owner/role/component guards and Tier dispatcher acff90 enter ac94d3..ac94f6 with the Native integer request count."
+        ],
+        "branches": [
+          "Seed transition (0x0bb38435 × seed + 0x3619636b) modulo 2^32. Strict binary32 comparison of low23/8388608 to 0.2f succeeds for 0..1677721. A successful compare requests 2×Tier−1 only with role3 and resolved SoulComponent.",
+          "SHA-256 of UTF-8 JSON.stringify([nextSeed, low23, success, requested]); unsigned integer seed/low23, boolean compare result, integer request count."
+        ],
+        "externalDependencies": [
+          "Explicit eligible event, resolved owner and chosen stream; melee/ranged registration and actual event eligibility, seed selection/distribution, request delivery and resource application are external."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/soulComposition.ts",
+          "exportName": "soulSiphonNative",
+          "resultKey": "siphon",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing Tier, stream state, owner role or component presence."
+        ],
+        "unsupported": [
+          "Unreviewed role, Tier, foreign field, unreachable/ineligible event, other overrides or game builds."
+        ]
+      },
+      "holdoutGroup": "soul-composition-siphon",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Soul Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Soul Native verifier)",
+        "frozenAt": "2026-12-20T04:54:39Z",
+        "evaluator": [
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/soul-composition-adoption/holdout.json",
+          "sha256": "537ff26d5bbfc3ba0ce38ebbd31319fc2a9158aeefd6c0b8901ed8dbc59af058"
+        },
+        "oracle": {
+          "path": "research/native/soul-composition-adoption/oracle.py",
+          "sha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41"
+        },
+        "result": {
+          "path": "research/native/soul-composition-adoption/r3-replay-attestation.json",
+          "sha256": "5618a8803b7ca62ceb0a9b2764b4ddc6ef2b24883a1c4b11d7f6c507ecb47951"
+        },
+        "contractReview": {
+          "path": "research/native/soul-composition-adoption/r3-contract-review.json",
+          "sha256": "741b56769e79443a0fc81de6bc33f016cf75f3747dcc582edf2a99a7f38ebe1e"
+        }
+      }
+    },
+    {
+      "id": "soul.composition.gathering",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/soul-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-composition-ordinary",
+          "soulMechanicId": "gathering"
+        },
+        "inputs": [
+          {
+            "name": "contributions",
+            "format": "array of [id:string,qualified:boolean]",
+            "unit": "separate resolved contribution records",
+            "range": "33 named IDs from the verified binding; each ID at most once, at most 1 melee/1 ranged/3 Artifact, one eligible stack/channel per supplied contribution"
+          }
+        ],
+        "terminal": "soul-qualified-gathering-and-multiplier",
+        "output": {
+          "format": "soul-records-sha256",
+          "unit": "binary32-gathering-and-multiplier"
+        },
+        "path": [
+          "Authenticated ItemType identities and raw Locres, catalog builder+9c write, b1bd12 and b65042 → b1b595 copy into catalog+90, a20090 lookup and aea886/aea936 contribution; 29 named equipment identities include 2 zero baselines.",
+          "Soul Siphon, melee and ranged Anima Conduit registration records carry +1 independent of Tier; a5ba6f..a5bcc0 delivers qualified effect. f87b40→f87fa0→7a4700 constructs addition to Soul Gathering. Qualified standard Soul Gathering Boost native 1.5f via 92176f/921779, 937f01..937f5f and multiplier op 1.",
+          "Native additive/multiplication aggregator 3d2510/3d30e0 resolves the specified eligible single-stack/channel records."
+        ],
+        "branches": [
+          "Known base Soul equipment contributes its independently traced catalog value; Sword and Bow base zero. A qualified Siphon or Anima object contributes one. Eligible standard Boost yields 1.5. Unqualified records do not contribute. Eternal Knife base and fixed Siphon are separate records.",
+          "SHA-256 of UTF-8 JSON.stringify([float32BEhex(gathering), float32BEhex(multiplier)]); float32BEhex is the lower-case eight-hex-digit big-endian IEEE 754 binary32 word."
+        ],
+        "externalDependencies": [
+          "Explicit contribution identity and qualification; no implicit default for unknown equipment and no repeated ID, unknown stack, extra armor contributor, dynamic owner, event source or other modifier.",
+          "Catalog source plus exact eligible SetByCaller/aggregation boundary. Real legal assignment, all actual active contributions and game-world eligibility are separate Application inputs."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Daggers_unique2/BP_Daggers_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Gauntlets_Unique1/BP_Gauntlets_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife/BP_SoulKnifeInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique1/BP_SoulKnife_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulKnife_Unique2/BP_SoulKnife_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe/BP_SoulScytheInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Spooky2/BP_SoulScythe_Spooky2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique1/BP_SoulScythe_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/SoulScythe_Unique2/BP_SoulScythe_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Sword_Steel/BP_Sword_SteelInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow/BP_SoulBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique1/Bp_SoulBow_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulBow_Unique2/BP_SoulBow_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow/BP_SoulCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique1/BP_SoulCrossbow_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/SoulCrossbow_Unique2/BP_SoulCrossbow_Unique2Instance.uexp",
+          "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uasset",
+          "Dungeons/Content/Actors/Items/CorruptedBeacon/BP_CorruptedBeaconInstance.uexp",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp",
+          "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uasset",
+          "Dungeons/Content/Actors/Items/SoulHealer/Bp_SoulHealerInstance.uexp",
+          "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uasset",
+          "Dungeons/Content/Actors/Items/SoulTotemOfCasting/BP_SoulTotemOfCastingInstance.uexp",
+          "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uasset",
+          "Dungeons/Content/Actors/Items/TomeOfDuplication/BP_TomeOfDuplicationInstance.uexp",
+          "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uasset",
+          "Dungeons/Content/Actors/Items/TormentQuiver/BP_TormentQuiverInstance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uasset",
+          "Dungeons/Content/Components/ArmorProperties/SoulGatheringBoost/BP_SoulGatheringBoost.uexp",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uasset",
+          "Dungeons/Content/Components/Enchantments/SoulSiphon/BP_SoulSiphon.uexp",
+          "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Equipment/RangedWeapons/SoulBow_Winter1/Bp_SoulBow_Winter1Instance.uexp",
+          "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/CorruptedBeacon_Spooky1/BP_CorruptedBeacon_Spooky1Instance.uexp",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres",
+          "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uasset",
+          "Dungeons/Content/Patch2/Actors/Equipment/RangedWeapons/BurstCrossbow_Unique1/BP_BurstCrossbow_Unique1Instance.uexp",
+          "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uasset",
+          "Dungeons/Content/Patch2/Actors/Items/SoulLantern/BP_SoulLanternInstance.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/soulComposition.ts",
+          "exportName": "soulGatheringNative",
+          "resultKey": "gathering",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing array, member, identity or qualification; unresolved eligibility or actual contribution."
+        ],
+        "unsupported": [
+          "Foreign ID, duplicate ID or equipment slot conflict, multiple unreviewed stacks/modifiers, malformed conditions, unsupported routes."
+        ]
+      },
+      "holdoutGroup": "soul-composition-gathering",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Soul Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Soul Native verifier)",
+        "frozenAt": "2026-12-20T04:54:39Z",
+        "evaluator": [
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/soul-composition-adoption/holdout.json",
+          "sha256": "537ff26d5bbfc3ba0ce38ebbd31319fc2a9158aeefd6c0b8901ed8dbc59af058"
+        },
+        "oracle": {
+          "path": "research/native/soul-composition-adoption/oracle.py",
+          "sha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41"
+        },
+        "result": {
+          "path": "research/native/soul-composition-adoption/r3-replay-attestation.json",
+          "sha256": "5618a8803b7ca62ceb0a9b2764b4ddc6ef2b24883a1c4b11d7f6c507ecb47951"
+        },
+        "contractReview": {
+          "path": "research/native/soul-composition-adoption/r3-contract-review.json",
+          "sha256": "741b56769e79443a0fc81de6bc33f016cf75f3747dcc582edf2a99a7f38ebe1e"
+        }
+      }
+    },
+    {
+      "id": "soul.composition.artifact-gate",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/soul-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-composition-ordinary",
+          "soulMechanicId": "gate"
+        },
+        "inputs": [
+          {
+            "name": "artifact",
+            "format": "identity",
+            "unit": "normal Artifact class",
+            "range": "harvester or lightning-rod"
+          },
+          {
+            "name": "slot",
+            "format": "integer",
+            "unit": "equipped slot index",
+            "range": "1..3"
+          },
+          {
+            "name": "souls",
+            "format": "finite decimal to IEEE binary32",
+            "unit": "Soul units",
+            "range": "0..1000"
+          },
+          {
+            "name": "cooldownCounts",
+            "format": "three integer counts",
+            "unit": "resolved matching slot tags",
+            "range": "0..1000 per entry"
+          },
+          {
+            "name": "role",
+            "format": "integer",
+            "unit": "owner role",
+            "range": "3"
+          },
+          {
+            "name": "owner",
+            "format": "boolean",
+            "unit": "same owner resolved",
+            "range": "true"
+          },
+          {
+            "name": "bypass",
+            "format": "boolean",
+            "unit": "Lightning Rod special branch",
+            "range": "false"
+          }
+        ],
+        "terminal": "soul-artifact-normal-use-predicate",
+        "output": {
+          "format": "soul-records-sha256",
+          "unit": "predicate-and-integer-read-branch"
+        },
+        "path": [
+          "Catalog builder+9c and +a4 for Harvester (1,40f) or Lightning Rod (1,15f), propagation into catalog+90/+94; actual virtual threshold af7c70→af6440→b66690. Verified class and slot identity.",
+          "Harvester aecd90 or Lightning Rod normal 839680 → aecd90, slot lookup b57bb0→c124e0 checks full 64-bit own tag and positive count. a22040/a22097 supplies truncated integer Souls then compares against actual catalog threshold."
+        ],
+        "branches": [
+          "Own slot active tag returns false before reading Souls. Distinct slot tags, including same low32/different high32, do not block. Otherwise trunc(binary32 balance) ≥ normal threshold 40 or 15 is true.",
+          "SHA-256 of UTF-8 JSON.stringify([canUse, checkedSouls]); two booleans in this exact order."
+        ],
+        "externalDependencies": [
+          "Same resolved owner and active slot binding; role3; actual tag lifetime, consumption, concurrent artifact scheduling and bypass state changes outside scope."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/soulComposition.ts",
+          "exportName": "soulArtifactGateNative",
+          "resultKey": "gate",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing artifact identity, slot, Soul balance, matching tag counts, role, owner or bypass flag; unresolved actual value."
+        ],
+        "unsupported": [
+          "Unsupported artifact identity, slot, tag count, role, owner, bypass or other branch/version; actual consumption and reuse time."
+        ]
+      },
+      "holdoutGroup": "soul-composition-gate",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Soul Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Soul Native verifier)",
+        "frozenAt": "2026-12-20T04:54:39Z",
+        "evaluator": [
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/soul-composition-adoption/holdout.json",
+          "sha256": "537ff26d5bbfc3ba0ce38ebbd31319fc2a9158aeefd6c0b8901ed8dbc59af058"
+        },
+        "oracle": {
+          "path": "research/native/soul-composition-adoption/oracle.py",
+          "sha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41"
+        },
+        "result": {
+          "path": "research/native/soul-composition-adoption/r3-replay-attestation.json",
+          "sha256": "5618a8803b7ca62ceb0a9b2764b4ddc6ef2b24883a1c4b11d7f6c507ecb47951"
+        },
+        "contractReview": {
+          "path": "research/native/soul-composition-adoption/r3-contract-review.json",
+          "sha256": "741b56769e79443a0fc81de6bc33f016cf75f3747dcc582edf2a99a7f38ebe1e"
+        }
+      }
+    },
+    {
+      "id": "soul.composition.affector",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/soul-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-soul-composition-ordinary",
+          "soulMechanicId": "affector"
+        },
+        "inputs": [
+          {
+            "name": "count",
+            "format": "integer",
+            "unit": "generation request count before multiplier",
+            "range": "0..10000"
+          },
+          {
+            "name": "multiplier",
+            "format": "integer",
+            "unit": "resolved soulCountMul map entry",
+            "range": "1 or 2"
+          }
+        ],
+        "terminal": "soul-generation-count-after-affector",
+        "output": {
+          "format": "int32",
+          "unit": "request-count"
+        },
+        "path": [
+          "soulCountMul descriptor 12a62d..12a66d; resolved matching configuration map key via a30a2c..a30a3b, 8478c0 and a30a34 integer multiply of request count."
+        ],
+        "branches": [
+          "Use the resolved valid entry 1 or 2 once. No value inferred for missing, reset or mismatched entry.",
+          "Output is the lower-case eight-hex-digit signed int32 big-endian two's-complement word for the integer request count."
+        ],
+        "externalDependencies": [
+          "Resolved same-world affector map and initialized presence; external actual value, mission/difficulty assignment and subsequent delivery/acceptance remain explicit."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/soulComposition.ts",
+          "exportName": "soulAffectorNative",
+          "resultKey": "affector",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing or null configured value or request count; unknown actual service/configuration, unresolved or absent map entry supplies no scalar value."
+        ],
+        "unsupported": [
+          "Foreign value, malformed/out-of-range integer/count, extra condition or field, other version. Explicit out-of-contract Native controls are unpromoted."
+        ]
+      },
+      "holdoutGroup": "soul-composition-affector",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Soul Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Soul Native verifier)",
+        "frozenAt": "2026-12-20T04:54:39Z",
+        "evaluator": [
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/soul-composition-adoption/holdout.json",
+          "sha256": "537ff26d5bbfc3ba0ce38ebbd31319fc2a9158aeefd6c0b8901ed8dbc59af058"
+        },
+        "oracle": {
+          "path": "research/native/soul-composition-adoption/oracle.py",
+          "sha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41"
+        },
+        "result": {
+          "path": "research/native/soul-composition-adoption/r3-replay-attestation.json",
+          "sha256": "5618a8803b7ca62ceb0a9b2764b4ddc6ef2b24883a1c4b11d7f6c507ecb47951"
+        },
+        "contractReview": {
+          "path": "research/native/soul-composition-adoption/r3-contract-review.json",
+          "sha256": "741b56769e79443a0fc81de6bc33f016cf75f3747dcc582edf2a99a7f38ebe1e"
         }
       }
     }

@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 51 · Eligible 49 · Promoted 49。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 56 · Eligible 54 · Promoted 54。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -59,6 +59,11 @@ Candidate 51 · Eligible 49 · Promoted 49。各対象のcoverageはatomic bundl
 | emerald.drop.selection | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/47/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/48) |
 | emerald.drop.quantity | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/48/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/49) |
 | emerald.lucky.generation | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/49/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/50) |
+| soul.composition.capture | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/50/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/51) |
+| soul.composition.siphon | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/51/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/52) |
+| soul.composition.gathering | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/52/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/53) |
+| soul.composition.artifact-gate | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/53/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/54) |
+| soul.composition.affector | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/54/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/55) |
 
 ## Independent gates
 
