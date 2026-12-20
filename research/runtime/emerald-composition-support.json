@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "revision": "emerald-composition-v1",
+  "claims": {
+    "selection": "emerald.drop.selection",
+    "quantity": "emerald.drop.quantity",
+    "lucky": "emerald.lucky.generation"
+  }
+}

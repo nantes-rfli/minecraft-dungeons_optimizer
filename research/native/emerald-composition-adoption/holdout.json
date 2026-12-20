@@ -1,0 +1,2323 @@
+{
+  "schemaVersion": 1,
+  "baseline": "66e4e6ccafacb614b8e9a379ac46b02863dfc236",
+  "frozenAt": "2026-12-18T05:15:12Z",
+  "origin": "Independent verifier selected new concrete draw sequences and quantity interior draws (local Python seed 18122026) from development source boundary descriptions, prior to any native replay or evaluator inspection. The exact outputs are intentionally not frozen from a formula.",
+  "scope": {
+    "gameVersion": "1.17.0.0",
+    "build": "12688467_cert_bugfixpatch1_2022-11-23",
+    "platform": "windows-x64",
+    "selection": "One ordinary enabled Ingame ItemDropChanceActor with the four authentic ordered Cooked rows, same resolved owner, normal context; assignment per-item levels already aggregated. History absent, maximum valid for all rows, or explicit valid record food finite 0..1, integer lastConsumable/lastArrow/now in 0..2000 with both last timestamps <= now. Draws are explicit finite prefix buffer; extra unused values are permitted. Roles, disabled, no owner and excluded controls are outside this contract.",
+    "quantity": "Selected kind4 record with explicit minimum 1 maximum 5 and valid world profile service a=1..3 b=1..7; supply one integer draw.",
+    "lucky": "One resolved owner and tier I..III; zero-initialized carry, each ordinary notification strictly positive, at most 64 deltas each 1..1000; requested generation units all report a nonnull successful return. Spatial random values fixed independently of decision input; other returns are outside the claim.",
+    "classification": "Required missing/null/nested missing or exhausted draw prefix -> unknown. Additional/invalid/out-of-domain fields -> unsupported."
+  },
+  "cases": {
+    "selection": [
+      {
+        "id": "ordinary-baseline-edge",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            11111,
+            22222,
+            30000,
+            1310,
+            7777
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "ordinary-baseline-first-miss",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            31111,
+            29103,
+            25102,
+            1311
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "food-then-base",
+        "input": {
+          "prospector": [
+            6
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            333,
+            777
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "food-blocks-additional",
+        "input": {
+          "prospector": [
+            4,
+            5
+          ],
+          "looting": [
+            3
+          ],
+          "history": "absent",
+          "draws": [
+            220,
+            30333,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "consumable-base-blocks",
+        "input": {
+          "prospector": [
+            4
+          ],
+          "looting": [
+            5
+          ],
+          "history": "absent",
+          "draws": [
+            28888,
+            505,
+            30888
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "arrow-blocks-additional",
+        "input": {
+          "prospector": [
+            2,
+            7
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            28000,
+            28001,
+            230,
+            1401
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "looting-additional-blocks",
+        "input": {
+          "prospector": [
+            9
+          ],
+          "looting": [
+            2
+          ],
+          "history": "absent",
+          "draws": [
+            25000,
+            25000,
+            600,
+            1510
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "looting-fails-prospector-wins",
+        "input": {
+          "prospector": [
+            2
+          ],
+          "looting": [
+            1
+          ],
+          "history": "absent",
+          "draws": [
+            25000,
+            25000,
+            30000,
+            25000,
+            25000,
+            2100
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "grouped-seven",
+        "input": {
+          "prospector": [
+            7
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            29501,
+            29502,
+            29503,
+            29504,
+            8400,
+            8400
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "separate-four-three",
+        "input": {
+          "prospector": [
+            4,
+            3
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            29501,
+            29502,
+            29503,
+            29504,
+            8400,
+            8400
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "three-objects-win-one-record",
+        "input": {
+          "prospector": [
+            2,
+            4,
+            9
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            30000,
+            30001,
+            30002,
+            30003,
+            400,
+            500,
+            600
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "first-and-third-win",
+        "input": {
+          "prospector": [
+            3,
+            1,
+            6
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            29000,
+            29001,
+            29002,
+            29003,
+            600,
+            32000,
+            550
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "last-of-three-only",
+        "input": {
+          "prospector": [
+            1,
+            2,
+            9
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            28000,
+            28001,
+            28002,
+            28003,
+            32000,
+            30000,
+            10000
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "max-history-food",
+        "input": {
+          "prospector": [
+            8
+          ],
+          "looting": [
+            7
+          ],
+          "history": "max",
+          "draws": [
+            3900,
+            30400
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "max-history-looting",
+        "input": {
+          "prospector": [
+            9
+          ],
+          "looting": [
+            4
+          ],
+          "history": "max",
+          "draws": [
+            4000,
+            2700,
+            9000,
+            1301
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "max-history-clear",
+        "input": {
+          "prospector": [
+            6
+          ],
+          "looting": [
+            5
+          ],
+          "history": "max",
+          "draws": [
+            5000,
+            5001,
+            20000,
+            5002,
+            1400,
+            8000
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "max-history-arrow",
+        "input": {
+          "prospector": [
+            7
+          ],
+          "looting": [],
+          "history": "max",
+          "draws": [
+            4000,
+            4001,
+            1950,
+            1400
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "max-history-no-hit",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": "max",
+          "draws": [
+            32600,
+            32601,
+            32602,
+            32603
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "max-stream-all-miss",
+        "input": {
+          "prospector": [
+            2,
+            5,
+            8
+          ],
+          "looting": [
+            9
+          ],
+          "history": "max",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "largest-group-nonzero",
+        "input": {
+          "prospector": [
+            9
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            19000,
+            19001,
+            19002,
+            19003,
+            11999
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "double-category-one-object",
+        "input": {
+          "prospector": [
+            3
+          ],
+          "looting": [
+            4
+          ],
+          "history": "max",
+          "draws": [
+            20000,
+            32000,
+            30000,
+            20001,
+            30001,
+            1600
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "no-draw-buffer",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": "max",
+          "draws": []
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "intermediate-three-times",
+        "input": {
+          "prospector": [
+            7
+          ],
+          "looting": [
+            1
+          ],
+          "history": {
+            "food": 0.4,
+            "lastConsumable": 77,
+            "lastArrow": 30,
+            "now": 100
+          },
+          "draws": [
+            2010,
+            1000,
+            30000,
+            995,
+            20000
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "intermediate-food-success",
+        "input": {
+          "prospector": [
+            3,
+            4
+          ],
+          "looting": [],
+          "history": {
+            "food": 0.61,
+            "lastConsumable": 105,
+            "lastArrow": 85,
+            "now": 160
+          },
+          "draws": [
+            2510,
+            1309
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "intermediate-looting-success",
+        "input": {
+          "prospector": [
+            6
+          ],
+          "looting": [
+            3
+          ],
+          "history": {
+            "food": 0.21,
+            "lastConsumable": 500,
+            "lastArrow": 470,
+            "now": 580
+          },
+          "draws": [
+            25000,
+            1500,
+            2000,
+            26000
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "intermediate-clear-with-maximum-clamp",
+        "input": {
+          "prospector": [
+            5,
+            7
+          ],
+          "looting": [
+            3
+          ],
+          "history": {
+            "food": 0.13,
+            "lastConsumable": 600,
+            "lastArrow": 400,
+            "now": 1000
+          },
+          "draws": [
+            8000,
+            8100,
+            30000,
+            8200,
+            1410,
+            7000,
+            29000
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "valid-history-zero-elapsed",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": {
+            "food": 0,
+            "lastConsumable": 2000,
+            "lastArrow": 2000,
+            "now": 2000
+          },
+          "draws": [
+            31112,
+            31212,
+            30100,
+            1301
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "unconfirmed-history-component",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": {
+            "food": 0.3,
+            "lastConsumable": null,
+            "lastArrow": 4,
+            "now": 5
+          },
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "future-history-timestamp",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": {
+            "food": 0.3,
+            "lastConsumable": 6,
+            "lastArrow": 4,
+            "now": 5
+          },
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "too-short-for-extra",
+        "input": {
+          "prospector": [
+            2,
+            4,
+            6
+          ],
+          "looting": [
+            8
+          ],
+          "history": "max",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "missing-level-in-list",
+        "input": {
+          "prospector": [
+            2,
+            null
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "missing-history",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": null,
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "too-many-objects",
+        "input": {
+          "prospector": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "too-many-looting",
+        "input": {
+          "prospector": [],
+          "looting": [
+            2,
+            3
+          ],
+          "history": "max",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "level-outside-range",
+        "input": {
+          "prospector": [
+            10
+          ],
+          "looting": [],
+          "history": "absent",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "draw-outside-range",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": "max",
+          "draws": [
+            32768
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "unsupported-history-policy",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": "remaining-unknown",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "out-of-scope-request",
+        "input": {
+          "prospector": [],
+          "looting": [],
+          "history": "max",
+          "draws": [
+            32767,
+            32767,
+            32767,
+            32767
+          ],
+          "role": 2
+        },
+        "expectedStatus": "unsupported"
+      }
+    ],
+    "quantity": [
+      {
+        "id": "profile-1-1-band-1",
+        "input": {
+          "draw": 1593,
+          "profile": [
+            1,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-1-band-2",
+        "input": {
+          "draw": 7066,
+          "profile": [
+            1,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-1-band-3",
+        "input": {
+          "draw": 13253,
+          "profile": [
+            1,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-1-band-4",
+        "input": {
+          "draw": 20289,
+          "profile": [
+            1,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-1-band-5",
+        "input": {
+          "draw": 30416,
+          "profile": [
+            1,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-2-band-1",
+        "input": {
+          "draw": 683,
+          "profile": [
+            1,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-2-band-2",
+        "input": {
+          "draw": 10191,
+          "profile": [
+            1,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-2-band-3",
+        "input": {
+          "draw": 16430,
+          "profile": [
+            1,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-2-band-4",
+        "input": {
+          "draw": 22376,
+          "profile": [
+            1,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-2-band-5",
+        "input": {
+          "draw": 27218,
+          "profile": [
+            1,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-3-band-1",
+        "input": {
+          "draw": 6285,
+          "profile": [
+            1,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-3-band-2",
+        "input": {
+          "draw": 12201,
+          "profile": [
+            1,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-3-band-3",
+        "input": {
+          "draw": 17471,
+          "profile": [
+            1,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-3-band-4",
+        "input": {
+          "draw": 24885,
+          "profile": [
+            1,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-3-band-5",
+        "input": {
+          "draw": 29013,
+          "profile": [
+            1,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-4-band-1",
+        "input": {
+          "draw": 789,
+          "profile": [
+            1,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-4-band-2",
+        "input": {
+          "draw": 10208,
+          "profile": [
+            1,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-4-band-3",
+        "input": {
+          "draw": 15538,
+          "profile": [
+            1,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-4-band-4",
+        "input": {
+          "draw": 21551,
+          "profile": [
+            1,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-4-band-5",
+        "input": {
+          "draw": 27955,
+          "profile": [
+            1,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-5-band-1",
+        "input": {
+          "draw": 1733,
+          "profile": [
+            1,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-5-band-2",
+        "input": {
+          "draw": 10024,
+          "profile": [
+            1,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-5-band-3",
+        "input": {
+          "draw": 13672,
+          "profile": [
+            1,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-5-band-4",
+        "input": {
+          "draw": 23958,
+          "profile": [
+            1,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-5-band-5",
+        "input": {
+          "draw": 27892,
+          "profile": [
+            1,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-6-band-1",
+        "input": {
+          "draw": 6042,
+          "profile": [
+            1,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-6-band-2",
+        "input": {
+          "draw": 12518,
+          "profile": [
+            1,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-6-band-3",
+        "input": {
+          "draw": 19420,
+          "profile": [
+            1,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-6-band-4",
+        "input": {
+          "draw": 21553,
+          "profile": [
+            1,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-6-band-5",
+        "input": {
+          "draw": 32013,
+          "profile": [
+            1,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-7-band-1",
+        "input": {
+          "draw": 6493,
+          "profile": [
+            1,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-7-band-2",
+        "input": {
+          "draw": 12548,
+          "profile": [
+            1,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-7-band-3",
+        "input": {
+          "draw": 18654,
+          "profile": [
+            1,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-7-band-4",
+        "input": {
+          "draw": 23164,
+          "profile": [
+            1,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-1-7-band-5",
+        "input": {
+          "draw": 27748,
+          "profile": [
+            1,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-1-band-1",
+        "input": {
+          "draw": 3009,
+          "profile": [
+            2,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-1-band-2",
+        "input": {
+          "draw": 12378,
+          "profile": [
+            2,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-1-band-3",
+        "input": {
+          "draw": 19341,
+          "profile": [
+            2,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-1-band-4",
+        "input": {
+          "draw": 25684,
+          "profile": [
+            2,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-1-band-5",
+        "input": {
+          "draw": 27821,
+          "profile": [
+            2,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-2-band-1",
+        "input": {
+          "draw": 5518,
+          "profile": [
+            2,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-2-band-2",
+        "input": {
+          "draw": 12734,
+          "profile": [
+            2,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-2-band-3",
+        "input": {
+          "draw": 13993,
+          "profile": [
+            2,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-2-band-4",
+        "input": {
+          "draw": 20188,
+          "profile": [
+            2,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-2-band-5",
+        "input": {
+          "draw": 30339,
+          "profile": [
+            2,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-3-band-1",
+        "input": {
+          "draw": 2499,
+          "profile": [
+            2,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-3-band-2",
+        "input": {
+          "draw": 11390,
+          "profile": [
+            2,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-3-band-3",
+        "input": {
+          "draw": 19573,
+          "profile": [
+            2,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-3-band-4",
+        "input": {
+          "draw": 21736,
+          "profile": [
+            2,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-3-band-5",
+        "input": {
+          "draw": 31200,
+          "profile": [
+            2,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-4-band-1",
+        "input": {
+          "draw": 4710,
+          "profile": [
+            2,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-4-band-2",
+        "input": {
+          "draw": 8082,
+          "profile": [
+            2,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-4-band-3",
+        "input": {
+          "draw": 14854,
+          "profile": [
+            2,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-4-band-4",
+        "input": {
+          "draw": 22527,
+          "profile": [
+            2,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-4-band-5",
+        "input": {
+          "draw": 31596,
+          "profile": [
+            2,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-5-band-1",
+        "input": {
+          "draw": 4348,
+          "profile": [
+            2,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-5-band-2",
+        "input": {
+          "draw": 9324,
+          "profile": [
+            2,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-5-band-3",
+        "input": {
+          "draw": 14370,
+          "profile": [
+            2,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-5-band-4",
+        "input": {
+          "draw": 20585,
+          "profile": [
+            2,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-5-band-5",
+        "input": {
+          "draw": 32366,
+          "profile": [
+            2,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-6-band-1",
+        "input": {
+          "draw": 2431,
+          "profile": [
+            2,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-6-band-2",
+        "input": {
+          "draw": 11246,
+          "profile": [
+            2,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-6-band-3",
+        "input": {
+          "draw": 18430,
+          "profile": [
+            2,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-6-band-4",
+        "input": {
+          "draw": 21423,
+          "profile": [
+            2,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-6-band-5",
+        "input": {
+          "draw": 27628,
+          "profile": [
+            2,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-7-band-1",
+        "input": {
+          "draw": 2473,
+          "profile": [
+            2,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-7-band-2",
+        "input": {
+          "draw": 8052,
+          "profile": [
+            2,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-7-band-3",
+        "input": {
+          "draw": 17559,
+          "profile": [
+            2,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-7-band-4",
+        "input": {
+          "draw": 25861,
+          "profile": [
+            2,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-2-7-band-5",
+        "input": {
+          "draw": 30361,
+          "profile": [
+            2,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-1-band-1",
+        "input": {
+          "draw": 5480,
+          "profile": [
+            3,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-1-band-2",
+        "input": {
+          "draw": 8705,
+          "profile": [
+            3,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-1-band-3",
+        "input": {
+          "draw": 17757,
+          "profile": [
+            3,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-1-band-4",
+        "input": {
+          "draw": 24679,
+          "profile": [
+            3,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-1-band-5",
+        "input": {
+          "draw": 27468,
+          "profile": [
+            3,
+            1
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-2-band-1",
+        "input": {
+          "draw": 294,
+          "profile": [
+            3,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-2-band-2",
+        "input": {
+          "draw": 9532,
+          "profile": [
+            3,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-2-band-3",
+        "input": {
+          "draw": 13617,
+          "profile": [
+            3,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-2-band-4",
+        "input": {
+          "draw": 20492,
+          "profile": [
+            3,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-2-band-5",
+        "input": {
+          "draw": 26294,
+          "profile": [
+            3,
+            2
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-3-band-1",
+        "input": {
+          "draw": 4222,
+          "profile": [
+            3,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-3-band-2",
+        "input": {
+          "draw": 7165,
+          "profile": [
+            3,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-3-band-3",
+        "input": {
+          "draw": 13201,
+          "profile": [
+            3,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-3-band-4",
+        "input": {
+          "draw": 22111,
+          "profile": [
+            3,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-3-band-5",
+        "input": {
+          "draw": 31104,
+          "profile": [
+            3,
+            3
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-4-band-1",
+        "input": {
+          "draw": 470,
+          "profile": [
+            3,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-4-band-2",
+        "input": {
+          "draw": 6757,
+          "profile": [
+            3,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-4-band-3",
+        "input": {
+          "draw": 13380,
+          "profile": [
+            3,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-4-band-4",
+        "input": {
+          "draw": 24651,
+          "profile": [
+            3,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-4-band-5",
+        "input": {
+          "draw": 31985,
+          "profile": [
+            3,
+            4
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-5-band-1",
+        "input": {
+          "draw": 4759,
+          "profile": [
+            3,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-5-band-2",
+        "input": {
+          "draw": 9685,
+          "profile": [
+            3,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-5-band-3",
+        "input": {
+          "draw": 16897,
+          "profile": [
+            3,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-5-band-4",
+        "input": {
+          "draw": 22209,
+          "profile": [
+            3,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-5-band-5",
+        "input": {
+          "draw": 32621,
+          "profile": [
+            3,
+            5
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-6-band-1",
+        "input": {
+          "draw": 1222,
+          "profile": [
+            3,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-6-band-2",
+        "input": {
+          "draw": 10808,
+          "profile": [
+            3,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-6-band-3",
+        "input": {
+          "draw": 19392,
+          "profile": [
+            3,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-6-band-4",
+        "input": {
+          "draw": 19851,
+          "profile": [
+            3,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-6-band-5",
+        "input": {
+          "draw": 31942,
+          "profile": [
+            3,
+            6
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-7-band-1",
+        "input": {
+          "draw": 6416,
+          "profile": [
+            3,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-7-band-2",
+        "input": {
+          "draw": 10907,
+          "profile": [
+            3,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-7-band-3",
+        "input": {
+          "draw": 18988,
+          "profile": [
+            3,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-7-band-4",
+        "input": {
+          "draw": 23363,
+          "profile": [
+            3,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "profile-3-7-band-5",
+        "input": {
+          "draw": 28483,
+          "profile": [
+            3,
+            7
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "draw-null",
+        "input": {
+          "draw": null,
+          "profile": [
+            1,
+            5
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "profile-null-entry",
+        "input": {
+          "draw": 2111,
+          "profile": [
+            2,
+            null
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "draw-negative",
+        "input": {
+          "draw": -1,
+          "profile": [
+            3,
+            2
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "profile-upper",
+        "input": {
+          "draw": 31100,
+          "profile": [
+            2,
+            8
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "profile-lower",
+        "input": {
+          "draw": 1200,
+          "profile": [
+            0,
+            2
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "quantity-other-record",
+        "input": {
+          "draw": 2500,
+          "profile": [
+            1,
+            1
+          ],
+          "recordType": 2
+        },
+        "expectedStatus": "unsupported"
+      }
+    ],
+    "lucky": [
+      {
+        "id": "tier-one-group-carry",
+        "input": {
+          "tier": 1,
+          "notifications": [
+            3,
+            1,
+            2,
+            1,
+            4
+          ],
+          "draws": [
+            1120,
+            1639,
+            32767,
+            1638,
+            432
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "tier-two-scattered",
+        "input": {
+          "tier": 2,
+          "notifications": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "draws": [
+            32766,
+            1012,
+            1739,
+            1222,
+            0,
+            3232
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "tier-three-carry",
+        "input": {
+          "tier": 3,
+          "notifications": [
+            7,
+            2,
+            3,
+            1
+          ],
+          "draws": [
+            1610,
+            2000,
+            800,
+            1670
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "tier-three-max-delta",
+        "input": {
+          "tier": 3,
+          "notifications": [
+            1000,
+            1,
+            1000
+          ],
+          "draws": [
+            1511,
+            1637,
+            1640
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "only-failed-draws",
+        "input": {
+          "tier": 2,
+          "notifications": [
+            9,
+            1,
+            1,
+            4
+          ],
+          "draws": [
+            1639,
+            31212,
+            1680,
+            30120
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "empty-notifications",
+        "input": {
+          "tier": 3,
+          "notifications": [],
+          "draws": []
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "too-few-draws",
+        "input": {
+          "tier": 1,
+          "notifications": [
+            1,
+            2
+          ],
+          "draws": [
+            1000
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "unknown-notification",
+        "input": {
+          "tier": 1,
+          "notifications": [
+            null
+          ],
+          "draws": [
+            800
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "unknown-tier",
+        "input": {
+          "tier": null,
+          "notifications": [
+            3
+          ],
+          "draws": [
+            800
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "zero-notification-outside-normal-path",
+        "input": {
+          "tier": 2,
+          "notifications": [
+            2,
+            0
+          ],
+          "draws": [
+            1000,
+            1001
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "tier-four",
+        "input": {
+          "tier": 4,
+          "notifications": [
+            1
+          ],
+          "draws": [
+            0
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "too-large-delta",
+        "input": {
+          "tier": 2,
+          "notifications": [
+            1001
+          ],
+          "draws": [
+            100
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "invalid-lucky-roll",
+        "input": {
+          "tier": 3,
+          "notifications": [
+            1
+          ],
+          "draws": [
+            32768
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "nonzero-carry-outside-fixed-initial-state",
+        "input": {
+          "tier": 2,
+          "notifications": [
+            2
+          ],
+          "draws": [
+            1000
+          ],
+          "carry": 1
+        },
+        "expectedStatus": "unsupported"
+      }
+    ]
+  },
+  "nativeControls": [
+    {
+      "id": "other-role",
+      "kind": "selection",
+      "input": {
+        "prospector": [
+          4
+        ],
+        "looting": [
+          2
+        ],
+        "history": "max",
+        "draws": [
+          32767,
+          32767,
+          32767,
+          32767,
+          32767,
+          32767,
+          32767,
+          32767
+        ]
+      },
+      "override": {
+        "role": 2
+      }
+    },
+    {
+      "id": "disabled-drop",
+      "kind": "selection",
+      "input": {
+        "prospector": [
+          7
+        ],
+        "looting": [],
+        "history": "absent",
+        "draws": [
+          32767,
+          32767,
+          32767,
+          32767,
+          32767,
+          32767,
+          32767,
+          32767
+        ]
+      },
+      "override": {
+        "disabled": 1
+      }
+    },
+    {
+      "id": "no-emerald-flag",
+      "kind": "selection",
+      "input": {
+        "prospector": [
+          9
+        ],
+        "looting": [],
+        "history": "absent",
+        "draws": [
+          20200,
+          20201,
+          20202,
+          800
+        ]
+      },
+      "override": {
+        "excluded": 1
+      }
+    },
+    {
+      "id": "no-extra-owner",
+      "kind": "selection",
+      "input": {
+        "prospector": [
+          9
+        ],
+        "looting": [
+          9
+        ],
+        "history": "absent",
+        "draws": [
+          21000,
+          21001,
+          21002,
+          999,
+          111
+        ]
+      },
+      "override": {
+        "owner": false
+      }
+    },
+    {
+      "id": "lucky-terminal-spawn-failure",
+      "kind": "lucky",
+      "input": {
+        "tier": 3,
+        "notifications": [
+          2,
+          1
+        ],
+        "draws": [
+          1111,
+          2222
+        ]
+      },
+      "override": {
+        "failureOrdinal": 4
+      }
+    }
+  ],
+  "exhaustive": {
+    "quantityBaseDraws": {
+      "draws": "integer 0..32767",
+      "profile": [
+        1,
+        1
+      ],
+      "terminal": "post-random count before optional service or actual full return with unchanged profile"
+    },
+    "selectionThresholds": "ordered draw-site raw binary32 threshold and Native callback count for each known selection case"
+  }
+}

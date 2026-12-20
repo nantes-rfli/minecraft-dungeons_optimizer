@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex /root/independent_merge_reviewer",
+  "reviewedAt": "2026-12-19T22:17:12.617Z",
+  "resultSha256": "eae89bec4c0002288d28d06366ea6f4f0bd303e2959460107bea0ba3c0e06918",
+  "claims": [
+    {
+      "id": "emerald.drop.selection",
+      "contractSha256": "1183a3f7f1cef955eb4b65e928de7f31a311265206087c814d339826873adad9"
+    },
+    {
+      "id": "emerald.drop.quantity",
+      "contractSha256": "13fdaacc4bb6f965992bef8334233016d2c3948e9d3138951291cad61fc12fee"
+    },
+    {
+      "id": "emerald.lucky.generation",
+      "contractSha256": "58fa8c4d3ca1fb08cbb63fdeb76fb97f767dd927d473b364d79b5f26863208dd"
+    }
+  ]
+}

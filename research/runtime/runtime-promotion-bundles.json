@@ -1424,5 +1424,98 @@
       "strategy": "revert-commit",
       "note": "Withdraw the three dependent enchant composition grants, coverage and their bundles together. The owned inventory and card comparison have separate contracts."
     }
+  },
+  {
+    "targetId": "emerald.drop.selection",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/47/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/emeraldComposition.ts",
+        "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+      },
+      "support-manifest": {
+        "path": "research/runtime/emerald-composition-support.json",
+        "sha256": "1c46351a7d1672ea47331c6470e3ded0f76c81a485f863288e5c27baddf0bc11"
+      },
+      "explanation": {
+        "path": "docs/emerald-composition.md",
+        "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+      },
+      "coverage": {
+        "path": "research/runtime/emerald-composition-coverage.json",
+        "sha256": "fe244e97e4484d91b567acec6dc47d719346ccfbd73f8ea721edda6ae04c83ed"
+      },
+      "regression": {
+        "path": "e2e/emerald-composition.spec.ts",
+        "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Emerald claims, combined purpose grants, coverage and all corresponding bundles together; preserve the independent Enchant projection and existing card purpose."
+    }
+  },
+  {
+    "targetId": "emerald.drop.quantity",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/48/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/emeraldComposition.ts",
+        "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+      },
+      "support-manifest": {
+        "path": "research/runtime/emerald-composition-support.json",
+        "sha256": "1c46351a7d1672ea47331c6470e3ded0f76c81a485f863288e5c27baddf0bc11"
+      },
+      "explanation": {
+        "path": "docs/emerald-composition.md",
+        "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+      },
+      "coverage": {
+        "path": "research/runtime/emerald-composition-coverage.json",
+        "sha256": "fe244e97e4484d91b567acec6dc47d719346ccfbd73f8ea721edda6ae04c83ed"
+      },
+      "regression": {
+        "path": "e2e/emerald-composition.spec.ts",
+        "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Emerald claims, combined purpose grants, coverage and all corresponding bundles together; preserve the independent Enchant projection and existing card purpose."
+    }
+  },
+  {
+    "targetId": "emerald.lucky.generation",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/49/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/emeraldComposition.ts",
+        "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+      },
+      "support-manifest": {
+        "path": "research/runtime/emerald-composition-support.json",
+        "sha256": "1c46351a7d1672ea47331c6470e3ded0f76c81a485f863288e5c27baddf0bc11"
+      },
+      "explanation": {
+        "path": "docs/emerald-composition.md",
+        "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+      },
+      "coverage": {
+        "path": "research/runtime/emerald-composition-coverage.json",
+        "sha256": "fe244e97e4484d91b567acec6dc47d719346ccfbd73f8ea721edda6ae04c83ed"
+      },
+      "regression": {
+        "path": "e2e/emerald-composition.spec.ts",
+        "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Emerald claims, combined purpose grants, coverage and all corresponding bundles together; preserve the independent Enchant projection and existing card purpose."
+    }
   }
 ]

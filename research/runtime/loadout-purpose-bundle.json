@@ -71,7 +71,7 @@
       "decision": "accepted",
       "reviewer": "Codex /root/independent_merge_reviewer",
       "implementer": "Codex loadout_implementer",
-      "reviewedAt": "2026-12-18T01:13:58Z",
+      "reviewedAt": "2026-12-19T22:19:57.050Z",
       "evidence": [
         {
           "path": "src/core/purpose/purposeLoadouts.ts",
@@ -115,7 +115,7 @@
         },
         {
           "path": "research/runtime/inventory-purpose-bundle.json",
-          "sha256": "52ec652cf4a3a8da0c78ded85f66ee06813613f44205351445b8d03df0aafeb0"
+          "sha256": "938a8766a6da08383b3b87e819ee0fdb95b4ea897d8ac882a77d1a7b8cd0f3e2"
         }
       ]
     },
@@ -123,7 +123,7 @@
       "author": "Codex loadout_product_regression",
       "runner": "/root/enchant_product_regression",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-18T01:18:14.408Z",
+      "passedAt": "2026-12-19T22:17:30.642Z",
       "testsPassed": 9,
       "testedArtifacts": [
         {
@@ -188,7 +188,7 @@
         },
         {
           "path": "src/screens/InventoryPurposePage.tsx",
-          "sha256": "8fd56a252357a91b1aab984c1a291fb6e9fb1b36c8cdd9ddd25b24356188a598"
+          "sha256": "6051f8632e438426d92c1edd3d07119f801cd93f483c884434fb986103d6055c"
         },
         {
           "path": "src/screens/cardPurposePresentation.ts",
