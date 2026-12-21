@@ -59,6 +59,13 @@ describe('deterministic Native Evidence gates', () => {
     }, dossier)).toThrow('Soul record checksums require an explicit Soul scope')
   })
 
+  it('keeps cooldown record checksums out of existing scalar contracts', () => {
+    expect(() => requireNativeContract({
+      ...claim,
+      contract: { ...claim.contract, output: { ...claim.contract.output, format: 'cooldown-records-sha256' } },
+    }, dossier)).toThrow('cooldown record checksums require an explicit cooldown scope')
+  })
+
   it('requires held status for a conflict and preserves the reason', () => {
     const conflicted = { ...claim, decision: { ...claim.decision, conflict: 'open' as const } }
     expect(() => requireNativeContract(conflicted, dossier)).toThrow('accepted with conflict')

@@ -10,13 +10,14 @@ interface NativeBuildScope {
 }
 
 export type NativeScope = NativeBuildScope & (
-  | { readonly artifactId: string; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never }
-  | { readonly armorId: string; readonly artifactId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never }
-  | { readonly rangedId: string; readonly artifactId?: never; readonly armorId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never }
-  | { readonly meleeId: string; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never }
-  | { readonly enchantMechanicId: 'enumeration' | 'aggregation' | 'selection'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never }
-  | { readonly emeraldMechanicId: 'selection' | 'quantity' | 'lucky'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly soulMechanicId?: never }
-  | { readonly soulMechanicId: 'capture' | 'siphon' | 'gathering' | 'gate' | 'affector'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never }
+  | { readonly artifactId: string; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly armorId: string; readonly artifactId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly rangedId: string; readonly artifactId?: never; readonly armorId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly meleeId: string; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly enchantMechanicId: 'enumeration' | 'aggregation' | 'selection'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly emeraldMechanicId: 'selection' | 'quantity' | 'lucky'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly soulMechanicId: 'capture' | 'siphon' | 'gathering' | 'gate' | 'affector'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly cooldownMechanicId: 'level' | 'card' | 'formatter' | 'composition'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never }
 )
 
 export interface NativeContract {
@@ -89,6 +90,7 @@ export interface NativeResult {
   readonly enchantMechanicId?: NativeScope['enchantMechanicId']
   readonly emeraldMechanicId?: NativeScope['emeraldMechanicId']
   readonly soulMechanicId?: NativeScope['soulMechanicId']
+  readonly cooldownMechanicId?: NativeScope['cooldownMechanicId']
   readonly gameVersion: string
   readonly build: string
   readonly platform: string
@@ -134,7 +136,8 @@ function sameScope(expected: NativeScope, actual: NativeScope) {
   return sameRelease(expected, actual) && expected.artifactId === actual.artifactId
     && expected.armorId === actual.armorId && expected.rangedId === actual.rangedId
     && expected.meleeId === actual.meleeId && expected.enchantMechanicId === actual.enchantMechanicId && expected.emeraldMechanicId === actual.emeraldMechanicId
-    && expected.soulMechanicId === actual.soulMechanicId && expected.context === actual.context
+    && expected.soulMechanicId === actual.soulMechanicId && expected.cooldownMechanicId === actual.cooldownMechanicId
+    && expected.context === actual.context
 }
 
 export function requireConsistentBuildSources(builds: readonly BuildEvidence[]) {
@@ -157,8 +160,8 @@ export function requireNativeContract(claim: NativeClaim, sources: BuildEvidence
   const contract = claim.contract
   assert(claim.kind === 'deterministic-native' && /^[a-z0-9]+(?:[.-][a-z0-9]+)+$/.test(claim.id) && text(claim.buildSource), 'Invalid Native claim ID, kind or source reference')
   assert(Object.values(contract.scope).length === 5 && Object.values(contract.scope).every(text) && sameRelease(contract.scope, sources), `${claim.id}: source build mismatch`)
-  assert([contract.scope.artifactId, contract.scope.armorId, contract.scope.rangedId, contract.scope.meleeId, contract.scope.enchantMechanicId, contract.scope.emeraldMechanicId, contract.scope.soulMechanicId].filter(text).length === 1,
-    `${claim.id}: one equipment, enchant, Emerald or Soul mechanic identity is required`)
+  assert([contract.scope.artifactId, contract.scope.armorId, contract.scope.rangedId, contract.scope.meleeId, contract.scope.enchantMechanicId, contract.scope.emeraldMechanicId, contract.scope.soulMechanicId, contract.scope.cooldownMechanicId].filter(text).length === 1,
+    `${claim.id}: one equipment, enchant, Emerald, Soul or cooldown mechanic identity is required`)
   assert(Boolean(contract.scope.enchantMechanicId) === (contract.output.format === 'enchant-records-sha256')
     && (contract.scope.enchantMechanicId === undefined
       || ['enumeration', 'aggregation', 'selection'].includes(contract.scope.enchantMechanicId)),
@@ -172,6 +175,9 @@ export function requireNativeContract(claim: NativeClaim, sources: BuildEvidence
     && (contract.scope.soulMechanicId === undefined || ['capture', 'siphon', 'gathering', 'gate', 'affector'].includes(contract.scope.soulMechanicId))
     && (contract.scope.soulMechanicId !== 'affector' || contract.output.format === 'int32'),
     `${claim.id}: Soul record checksums require an explicit Soul scope`)
+  assert((contract.scope.cooldownMechanicId !== undefined) === (contract.output.format === 'cooldown-records-sha256')
+    && (contract.scope.cooldownMechanicId === undefined || ['level', 'card', 'formatter', 'composition'].includes(contract.scope.cooldownMechanicId)),
+    `${claim.id}: cooldown record checksums require an explicit cooldown scope`)
   assert(contract.inputs.length && entries(contract.inputs.map((input) => input.name))
     && contract.inputs.every((input) => [input.format, input.unit, input.range].every(text)), `${claim.id}: incomplete input contract`)
   assert(text(contract.terminal) && text(contract.output.format) && text(contract.output.unit)
@@ -233,6 +239,7 @@ export function verifyNativeHoldout(
     && result.enchantMechanicId === claim.contract.scope.enchantMechanicId
     && result.emeraldMechanicId === claim.contract.scope.emeraldMechanicId
     && result.soulMechanicId === claim.contract.scope.soulMechanicId
+    && result.cooldownMechanicId === claim.contract.scope.cooldownMechanicId
     && claim.contract.scope.context === result.context, `${claim.id}: holdout or oracle scope mismatch`)
   const digests = Object.entries(result.sourceSha256)
     .flatMap(([id, digest]) => typeof digest === 'string' ? [[id, digest] as const] : Object.entries(digest))
@@ -251,7 +258,7 @@ export function verifyNativeHoldout(
     && guardCases.some((row) => row.state === 'unknown') && guardCases.some((row) => row.state === 'unsupported'), `${claim.id}: incomplete holdout across output and boundary cases`)
   for (const row of nativeCases) {
     const output = outputs.find((item) => item.id === row.id)
-    const encoding = ['enchant-records-sha256', 'emerald-records-sha256', 'soul-records-sha256'].includes(claim.contract.output.format) ? sha256 : wordBits
+    const encoding = ['enchant-records-sha256', 'emerald-records-sha256', 'soul-records-sha256', 'cooldown-records-sha256'].includes(claim.contract.output.format) ? sha256 : wordBits
     assert(output?.terminal === claim.contract.terminal && encoding.test(output.bits), `${claim.id}/${row.id}: oracle terminal or bits mismatch`)
     assert.deepEqual(evaluate(row.input), { state: 'known', terminal: output.terminal, bits: output.bits }, `${claim.id}/${row.id}: Native output mismatch`)
   }

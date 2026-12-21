@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "revision": "cooldown-composition-v1",
+  "claims": {
+    "level": "cooldown.celerity.level",
+    "card": "cooldown.artifact.native-base",
+    "formatter": "cooldown.artifact.description-argument",
+    "composition": "cooldown.artifact.division-composition"
+  }
+}

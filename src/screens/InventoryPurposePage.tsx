@@ -9,6 +9,7 @@ import { findPurposeLoadouts, type ArtifactCount } from '../core/purpose/purpose
 import { InventoryLoadoutPanel, PurposeLoadoutExample } from './InventoryLoadoutPanel'
 import { InventoryEmeraldComposition } from './InventoryEmeraldComposition'
 import { InventorySoulComposition } from './InventorySoulComposition'
+import { InventoryCooldownComposition } from './InventoryCooldownComposition'
 import { INVENTORY_PURPOSE_EFFECTS } from '../core/purpose/inventoryPurposeSupport'
 import { ENCHANTMENT_CATALOG } from '../data/enchantmentCatalog'
 import { EQUIPMENT_CATALOG, type EquipmentCatalogEntry } from '../data/equipmentCatalog'
@@ -310,6 +311,7 @@ export function InventoryPurposePage() {
         onSearch={() => setSearchLoadouts(true)} facts={renderFacts} itemName={itemName} />}
       {purpose === 'emeralds' && <InventoryEmeraldComposition items={items} />}
       {purpose === 'souls' && <InventorySoulComposition items={items} />}
+      {(purpose === 'artifact-use' || purpose === 'artifact-timing') && <InventoryCooldownComposition items={items} />}
       <section className="panel method-card" aria-labelledby="trial-purpose-title">
         <h2 id="trial-purpose-title">入手候補を試す</h2>
         <p>入力したカードを所持装備と比較します。Inventoryには追加されません。</p>

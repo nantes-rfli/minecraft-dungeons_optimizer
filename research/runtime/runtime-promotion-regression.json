@@ -3609,7 +3609,7 @@
         "claimContractSha256": "1183a3f7f1cef955eb4b65e928de7f31a311265206087c814d339826873adad9",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 6,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
@@ -3678,7 +3678,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/cardPurposePresentation.ts",
@@ -3716,7 +3716,7 @@
         "claimContractSha256": "13fdaacc4bb6f965992bef8334233016d2c3948e9d3138951291cad61fc12fee",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 6,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
@@ -3785,7 +3785,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/cardPurposePresentation.ts",
@@ -3823,7 +3823,7 @@
         "claimContractSha256": "58fa8c4d3ca1fb08cbb63fdeb76fb97f767dd927d473b364d79b5f26863208dd",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 6,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
@@ -3892,7 +3892,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/cardPurposePresentation.ts",
@@ -3930,7 +3930,7 @@
         "claimContractSha256": "e790890624b7937d218b587ccafbf108c89997d0c03f74d8ed69801979dc2e40",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4115,7 +4115,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4141,7 +4141,7 @@
         "claimContractSha256": "ef370318ae7e4b4cfe0f630d769a93449a7482056cd03ec863edc9a06d8394dc",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4326,7 +4326,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4352,7 +4352,7 @@
         "claimContractSha256": "6c8bb4902f3568ed65aa03cebd2fc3f655399a308889151481fffcf4c4bd9437",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4537,7 +4537,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4563,7 +4563,7 @@
         "claimContractSha256": "578138b257fd979bcd5da23f88d9638f8804af32b2c21e27a0a11dec3146a922",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4748,7 +4748,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4774,7 +4774,7 @@
         "claimContractSha256": "bfb7787ae0af71e171b298232a1d09081ae945414b5e1f057cfb143cd68bedf1",
         "author": "/root/enchant_product_regression",
         "harness": "playwright",
-        "passedAt": "2026-12-20T11:01:32.954Z",
+        "passedAt": "2026-12-21T04:26:56.977Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4959,7 +4959,979 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "de632a2efeed8dedc6220b133e3f475b05906678e34b7150702622f783a46286"
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
+          },
+          {
+            "path": "src/screens/InventorySoulComposition.tsx",
+            "sha256": "dec34006882c359e407f5742f0b0ac594a3a1029096ca356a9c8242a56c0ca6f"
+          },
+          {
+            "path": "src/screens/PurposeEvaluationPage.tsx",
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
+          },
+          {
+            "path": "src/screens/cardPurposePresentation.ts",
+            "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "cooldown.celerity.level",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/cooldown-composition.spec.ts",
+      "native": {
+        "claimContractSha256": "8724e2825340ea25cfe376d90b1bbb8bb7cb95ecf855ff9184b9f72a5fd3c6ca",
+        "author": "/root/enchant_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-21T04:26:56.977Z",
+        "testsPassed": 7,
+        "spec": {
+          "path": "e2e/cooldown-composition.spec.ts",
+          "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+        },
+        "testedArtifacts": [
+          {
+            "path": "docs/cooldown-composition.md",
+            "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+          },
+          {
+            "path": "docs/emerald-composition.md",
+            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+          },
+          {
+            "path": "docs/inventory-purpose.md",
+            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+          },
+          {
+            "path": "docs/loadout-purpose.md",
+            "sha256": "4f8695593bfe0e349e9c7de8c6862aa72832f3c76d6c2e6056fc1bc21212150d"
+          },
+          {
+            "path": "docs/soul-composition.md",
+            "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+          },
+          {
+            "path": "e2e/cooldown-composition.spec.ts",
+            "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+          },
+          {
+            "path": "e2e/emerald-composition.spec.ts",
+            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+          },
+          {
+            "path": "e2e/inventory-purpose.spec.ts",
+            "sha256": "fbd9b6f176fe075ca65d97041bb9702035b8707ad202629bb6d9d58a2f450c42"
+          },
+          {
+            "path": "e2e/purpose-loadouts.spec.ts",
+            "sha256": "0463ff3774dbaaf0a6a27ba12f9b3cb946533c47c4b503c4833f179c95a04e27"
+          },
+          {
+            "path": "e2e/soul-composition.spec.ts",
+            "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-bundle.json",
+            "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-review.json",
+            "sha256": "24fa2e602f69e804b9f4264591ab86fb3300aa5bbb2ab4fbf156c3c47dd1ae80"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-support.json",
+            "sha256": "66fd2e19c66ce9d9e64affd5aaa32255d18b663935650ca9c746f324aadd8785"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-coverage.json",
+            "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-support.json",
+            "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+          },
+          {
+            "path": "research/runtime/emerald-composition-coverage.json",
+            "sha256": "fe244e97e4484d91b567acec6dc47d719346ccfbd73f8ea721edda6ae04c83ed"
+          },
+          {
+            "path": "research/runtime/emerald-composition-support.json",
+            "sha256": "1c46351a7d1672ea47331c6470e3ded0f76c81a485f863288e5c27baddf0bc11"
+          },
+          {
+            "path": "research/runtime/enchant-composition-support.json",
+            "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-coverage.json",
+            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-support.json",
+            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-coverage.json",
+            "sha256": "702b4e18f0c7b1981434342f0c4318a4378405d7acd932616fdcb2aeeb47af86"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-support.json",
+            "sha256": "c9f2ca494e28adbcb39faa1d30bc2729be33877b520c6fe5c5ffbdfedb0c66f1"
+          },
+          {
+            "path": "research/runtime/soul-composition-coverage.json",
+            "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+          },
+          {
+            "path": "research/runtime/soul-composition-support.json",
+            "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+          },
+          {
+            "path": "src/app/AppShell.tsx",
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
+          },
+          {
+            "path": "src/app/routes.ts",
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
+          },
+          {
+            "path": "src/core/purpose/cardEffectSupport.ts",
+            "sha256": "f1a0122475ad0491a300e13d2f1ef284d2113bee9e6ba03f700acd711602a3f2"
+          },
+          {
+            "path": "src/core/purpose/cardEffects.ts",
+            "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
+          },
+          {
+            "path": "src/core/purpose/cooldownComposition.ts",
+            "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+          },
+          {
+            "path": "src/core/purpose/cooldownCompositionSupport.ts",
+            "sha256": "7a58fc1b8baea5ce8fc8ccbca9f694de0dd026ab23ef02d5ac299dae0c92736d"
+          },
+          {
+            "path": "src/core/purpose/emeraldComposition.ts",
+            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+          },
+          {
+            "path": "src/core/purpose/emeraldCompositionSupport.ts",
+            "sha256": "88e614b8750bc8f6987780418ee2d6d2ca0364c02ee947a9558920a634ae16b7"
+          },
+          {
+            "path": "src/core/purpose/enchantComposition.ts",
+            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+          },
+          {
+            "path": "src/core/purpose/enchantCompositionSupport.ts",
+            "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurpose.ts",
+            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurposeSupport.ts",
+            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+          },
+          {
+            "path": "src/core/purpose/loadoutPurposeSupport.ts",
+            "sha256": "6e67d530317ff7a25ae1e734420a4e0acad160be148bf259835fcddc1d34f0f6"
+          },
+          {
+            "path": "src/core/purpose/purposeLoadouts.ts",
+            "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+          },
+          {
+            "path": "src/core/purpose/soulComposition.ts",
+            "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+          },
+          {
+            "path": "src/core/purpose/soulCompositionSupport.ts",
+            "sha256": "e583a24d2493cde678744d6cc1cdcb11f61162f618bd60dc2a56e7ac84c86c15"
+          },
+          {
+            "path": "src/data/enchantmentCatalog.ts",
+            "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+          },
+          {
+            "path": "src/data/equipmentCatalog.ts",
+            "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+          },
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          },
+          {
+            "path": "src/domain/emeraldComposition.ts",
+            "sha256": "0f9657d44ca76a8ff24fd65e30b6e57f0a2cb37cab356544de3fadbc11b1a614"
+          },
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          },
+          {
+            "path": "src/domain/equipmentCardEffects.ts",
+            "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
+          },
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/screens/InventoryCooldownComposition.tsx",
+            "sha256": "80ab07181aaef20d115e37d2b0b0b6fd56e08f128387d02bd73744792fb0cfd5"
+          },
+          {
+            "path": "src/screens/InventoryEmeraldComposition.tsx",
+            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+          },
+          {
+            "path": "src/screens/InventoryLoadoutPanel.tsx",
+            "sha256": "c9f9a7616c0baee52ef61506d02b72583a07d2510ef7db95c413ab85a1251846"
+          },
+          {
+            "path": "src/screens/InventoryPurposePage.tsx",
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
+          },
+          {
+            "path": "src/screens/InventorySoulComposition.tsx",
+            "sha256": "dec34006882c359e407f5742f0b0ac594a3a1029096ca356a9c8242a56c0ca6f"
+          },
+          {
+            "path": "src/screens/PurposeEvaluationPage.tsx",
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
+          },
+          {
+            "path": "src/screens/cardPurposePresentation.ts",
+            "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "cooldown.artifact.native-base",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/cooldown-composition.spec.ts",
+      "native": {
+        "claimContractSha256": "534bdc42638bfe1ad0d872ff02adc795ea23335fe7b14f0206cffffca44a5f2d",
+        "author": "/root/enchant_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-21T04:26:56.977Z",
+        "testsPassed": 7,
+        "spec": {
+          "path": "e2e/cooldown-composition.spec.ts",
+          "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+        },
+        "testedArtifacts": [
+          {
+            "path": "docs/cooldown-composition.md",
+            "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+          },
+          {
+            "path": "docs/emerald-composition.md",
+            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+          },
+          {
+            "path": "docs/inventory-purpose.md",
+            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+          },
+          {
+            "path": "docs/loadout-purpose.md",
+            "sha256": "4f8695593bfe0e349e9c7de8c6862aa72832f3c76d6c2e6056fc1bc21212150d"
+          },
+          {
+            "path": "docs/soul-composition.md",
+            "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+          },
+          {
+            "path": "e2e/cooldown-composition.spec.ts",
+            "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+          },
+          {
+            "path": "e2e/emerald-composition.spec.ts",
+            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+          },
+          {
+            "path": "e2e/inventory-purpose.spec.ts",
+            "sha256": "fbd9b6f176fe075ca65d97041bb9702035b8707ad202629bb6d9d58a2f450c42"
+          },
+          {
+            "path": "e2e/purpose-loadouts.spec.ts",
+            "sha256": "0463ff3774dbaaf0a6a27ba12f9b3cb946533c47c4b503c4833f179c95a04e27"
+          },
+          {
+            "path": "e2e/soul-composition.spec.ts",
+            "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-bundle.json",
+            "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-review.json",
+            "sha256": "24fa2e602f69e804b9f4264591ab86fb3300aa5bbb2ab4fbf156c3c47dd1ae80"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-support.json",
+            "sha256": "66fd2e19c66ce9d9e64affd5aaa32255d18b663935650ca9c746f324aadd8785"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-coverage.json",
+            "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-support.json",
+            "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+          },
+          {
+            "path": "research/runtime/emerald-composition-coverage.json",
+            "sha256": "fe244e97e4484d91b567acec6dc47d719346ccfbd73f8ea721edda6ae04c83ed"
+          },
+          {
+            "path": "research/runtime/emerald-composition-support.json",
+            "sha256": "1c46351a7d1672ea47331c6470e3ded0f76c81a485f863288e5c27baddf0bc11"
+          },
+          {
+            "path": "research/runtime/enchant-composition-support.json",
+            "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-coverage.json",
+            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-support.json",
+            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-coverage.json",
+            "sha256": "702b4e18f0c7b1981434342f0c4318a4378405d7acd932616fdcb2aeeb47af86"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-support.json",
+            "sha256": "c9f2ca494e28adbcb39faa1d30bc2729be33877b520c6fe5c5ffbdfedb0c66f1"
+          },
+          {
+            "path": "research/runtime/soul-composition-coverage.json",
+            "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+          },
+          {
+            "path": "research/runtime/soul-composition-support.json",
+            "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+          },
+          {
+            "path": "src/app/AppShell.tsx",
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
+          },
+          {
+            "path": "src/app/routes.ts",
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
+          },
+          {
+            "path": "src/core/purpose/cardEffectSupport.ts",
+            "sha256": "f1a0122475ad0491a300e13d2f1ef284d2113bee9e6ba03f700acd711602a3f2"
+          },
+          {
+            "path": "src/core/purpose/cardEffects.ts",
+            "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
+          },
+          {
+            "path": "src/core/purpose/cooldownComposition.ts",
+            "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+          },
+          {
+            "path": "src/core/purpose/cooldownCompositionSupport.ts",
+            "sha256": "7a58fc1b8baea5ce8fc8ccbca9f694de0dd026ab23ef02d5ac299dae0c92736d"
+          },
+          {
+            "path": "src/core/purpose/emeraldComposition.ts",
+            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+          },
+          {
+            "path": "src/core/purpose/emeraldCompositionSupport.ts",
+            "sha256": "88e614b8750bc8f6987780418ee2d6d2ca0364c02ee947a9558920a634ae16b7"
+          },
+          {
+            "path": "src/core/purpose/enchantComposition.ts",
+            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+          },
+          {
+            "path": "src/core/purpose/enchantCompositionSupport.ts",
+            "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurpose.ts",
+            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurposeSupport.ts",
+            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+          },
+          {
+            "path": "src/core/purpose/loadoutPurposeSupport.ts",
+            "sha256": "6e67d530317ff7a25ae1e734420a4e0acad160be148bf259835fcddc1d34f0f6"
+          },
+          {
+            "path": "src/core/purpose/purposeLoadouts.ts",
+            "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+          },
+          {
+            "path": "src/core/purpose/soulComposition.ts",
+            "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+          },
+          {
+            "path": "src/core/purpose/soulCompositionSupport.ts",
+            "sha256": "e583a24d2493cde678744d6cc1cdcb11f61162f618bd60dc2a56e7ac84c86c15"
+          },
+          {
+            "path": "src/data/enchantmentCatalog.ts",
+            "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+          },
+          {
+            "path": "src/data/equipmentCatalog.ts",
+            "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+          },
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          },
+          {
+            "path": "src/domain/emeraldComposition.ts",
+            "sha256": "0f9657d44ca76a8ff24fd65e30b6e57f0a2cb37cab356544de3fadbc11b1a614"
+          },
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          },
+          {
+            "path": "src/domain/equipmentCardEffects.ts",
+            "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
+          },
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/screens/InventoryCooldownComposition.tsx",
+            "sha256": "80ab07181aaef20d115e37d2b0b0b6fd56e08f128387d02bd73744792fb0cfd5"
+          },
+          {
+            "path": "src/screens/InventoryEmeraldComposition.tsx",
+            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+          },
+          {
+            "path": "src/screens/InventoryLoadoutPanel.tsx",
+            "sha256": "c9f9a7616c0baee52ef61506d02b72583a07d2510ef7db95c413ab85a1251846"
+          },
+          {
+            "path": "src/screens/InventoryPurposePage.tsx",
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
+          },
+          {
+            "path": "src/screens/InventorySoulComposition.tsx",
+            "sha256": "dec34006882c359e407f5742f0b0ac594a3a1029096ca356a9c8242a56c0ca6f"
+          },
+          {
+            "path": "src/screens/PurposeEvaluationPage.tsx",
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
+          },
+          {
+            "path": "src/screens/cardPurposePresentation.ts",
+            "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "cooldown.artifact.description-argument",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/cooldown-composition.spec.ts",
+      "native": {
+        "claimContractSha256": "e7f02f92027e4b4b65e18f9e098a848cdb51e7eb2c851b9e302aae9c49f8cefe",
+        "author": "/root/enchant_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-21T04:26:56.977Z",
+        "testsPassed": 7,
+        "spec": {
+          "path": "e2e/cooldown-composition.spec.ts",
+          "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+        },
+        "testedArtifacts": [
+          {
+            "path": "docs/cooldown-composition.md",
+            "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+          },
+          {
+            "path": "docs/emerald-composition.md",
+            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+          },
+          {
+            "path": "docs/inventory-purpose.md",
+            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+          },
+          {
+            "path": "docs/loadout-purpose.md",
+            "sha256": "4f8695593bfe0e349e9c7de8c6862aa72832f3c76d6c2e6056fc1bc21212150d"
+          },
+          {
+            "path": "docs/soul-composition.md",
+            "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+          },
+          {
+            "path": "e2e/cooldown-composition.spec.ts",
+            "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+          },
+          {
+            "path": "e2e/emerald-composition.spec.ts",
+            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+          },
+          {
+            "path": "e2e/inventory-purpose.spec.ts",
+            "sha256": "fbd9b6f176fe075ca65d97041bb9702035b8707ad202629bb6d9d58a2f450c42"
+          },
+          {
+            "path": "e2e/purpose-loadouts.spec.ts",
+            "sha256": "0463ff3774dbaaf0a6a27ba12f9b3cb946533c47c4b503c4833f179c95a04e27"
+          },
+          {
+            "path": "e2e/soul-composition.spec.ts",
+            "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-bundle.json",
+            "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-review.json",
+            "sha256": "24fa2e602f69e804b9f4264591ab86fb3300aa5bbb2ab4fbf156c3c47dd1ae80"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-support.json",
+            "sha256": "66fd2e19c66ce9d9e64affd5aaa32255d18b663935650ca9c746f324aadd8785"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-coverage.json",
+            "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-support.json",
+            "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+          },
+          {
+            "path": "research/runtime/emerald-composition-coverage.json",
+            "sha256": "fe244e97e4484d91b567acec6dc47d719346ccfbd73f8ea721edda6ae04c83ed"
+          },
+          {
+            "path": "research/runtime/emerald-composition-support.json",
+            "sha256": "1c46351a7d1672ea47331c6470e3ded0f76c81a485f863288e5c27baddf0bc11"
+          },
+          {
+            "path": "research/runtime/enchant-composition-support.json",
+            "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-coverage.json",
+            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-support.json",
+            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-coverage.json",
+            "sha256": "702b4e18f0c7b1981434342f0c4318a4378405d7acd932616fdcb2aeeb47af86"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-support.json",
+            "sha256": "c9f2ca494e28adbcb39faa1d30bc2729be33877b520c6fe5c5ffbdfedb0c66f1"
+          },
+          {
+            "path": "research/runtime/soul-composition-coverage.json",
+            "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+          },
+          {
+            "path": "research/runtime/soul-composition-support.json",
+            "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+          },
+          {
+            "path": "src/app/AppShell.tsx",
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
+          },
+          {
+            "path": "src/app/routes.ts",
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
+          },
+          {
+            "path": "src/core/purpose/cardEffectSupport.ts",
+            "sha256": "f1a0122475ad0491a300e13d2f1ef284d2113bee9e6ba03f700acd711602a3f2"
+          },
+          {
+            "path": "src/core/purpose/cardEffects.ts",
+            "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
+          },
+          {
+            "path": "src/core/purpose/cooldownComposition.ts",
+            "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+          },
+          {
+            "path": "src/core/purpose/cooldownCompositionSupport.ts",
+            "sha256": "7a58fc1b8baea5ce8fc8ccbca9f694de0dd026ab23ef02d5ac299dae0c92736d"
+          },
+          {
+            "path": "src/core/purpose/emeraldComposition.ts",
+            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+          },
+          {
+            "path": "src/core/purpose/emeraldCompositionSupport.ts",
+            "sha256": "88e614b8750bc8f6987780418ee2d6d2ca0364c02ee947a9558920a634ae16b7"
+          },
+          {
+            "path": "src/core/purpose/enchantComposition.ts",
+            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+          },
+          {
+            "path": "src/core/purpose/enchantCompositionSupport.ts",
+            "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurpose.ts",
+            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurposeSupport.ts",
+            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+          },
+          {
+            "path": "src/core/purpose/loadoutPurposeSupport.ts",
+            "sha256": "6e67d530317ff7a25ae1e734420a4e0acad160be148bf259835fcddc1d34f0f6"
+          },
+          {
+            "path": "src/core/purpose/purposeLoadouts.ts",
+            "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+          },
+          {
+            "path": "src/core/purpose/soulComposition.ts",
+            "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+          },
+          {
+            "path": "src/core/purpose/soulCompositionSupport.ts",
+            "sha256": "e583a24d2493cde678744d6cc1cdcb11f61162f618bd60dc2a56e7ac84c86c15"
+          },
+          {
+            "path": "src/data/enchantmentCatalog.ts",
+            "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+          },
+          {
+            "path": "src/data/equipmentCatalog.ts",
+            "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+          },
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          },
+          {
+            "path": "src/domain/emeraldComposition.ts",
+            "sha256": "0f9657d44ca76a8ff24fd65e30b6e57f0a2cb37cab356544de3fadbc11b1a614"
+          },
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          },
+          {
+            "path": "src/domain/equipmentCardEffects.ts",
+            "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
+          },
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/screens/InventoryCooldownComposition.tsx",
+            "sha256": "80ab07181aaef20d115e37d2b0b0b6fd56e08f128387d02bd73744792fb0cfd5"
+          },
+          {
+            "path": "src/screens/InventoryEmeraldComposition.tsx",
+            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+          },
+          {
+            "path": "src/screens/InventoryLoadoutPanel.tsx",
+            "sha256": "c9f9a7616c0baee52ef61506d02b72583a07d2510ef7db95c413ab85a1251846"
+          },
+          {
+            "path": "src/screens/InventoryPurposePage.tsx",
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
+          },
+          {
+            "path": "src/screens/InventorySoulComposition.tsx",
+            "sha256": "dec34006882c359e407f5742f0b0ac594a3a1029096ca356a9c8242a56c0ca6f"
+          },
+          {
+            "path": "src/screens/PurposeEvaluationPage.tsx",
+            "sha256": "6b4a8957784568566a900af6f878507ab1ba9bef315efc828fee3fbc70a78719"
+          },
+          {
+            "path": "src/screens/cardPurposePresentation.ts",
+            "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          }
+        ]
+      }
+    },
+    {
+      "targetId": "cooldown.artifact.division-composition",
+      "status": "passed",
+      "gameVersion": "1.17.0.0",
+      "sourceRef": "e2e/cooldown-composition.spec.ts",
+      "native": {
+        "claimContractSha256": "6a2e254af8f7648eef19cb9a3fee626a6236a6ed851268e5b8067dd0ac0cb058",
+        "author": "/root/enchant_product_regression",
+        "harness": "playwright",
+        "passedAt": "2026-12-21T04:26:56.977Z",
+        "testsPassed": 7,
+        "spec": {
+          "path": "e2e/cooldown-composition.spec.ts",
+          "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+        },
+        "testedArtifacts": [
+          {
+            "path": "docs/cooldown-composition.md",
+            "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+          },
+          {
+            "path": "docs/emerald-composition.md",
+            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+          },
+          {
+            "path": "docs/inventory-purpose.md",
+            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+          },
+          {
+            "path": "docs/loadout-purpose.md",
+            "sha256": "4f8695593bfe0e349e9c7de8c6862aa72832f3c76d6c2e6056fc1bc21212150d"
+          },
+          {
+            "path": "docs/soul-composition.md",
+            "sha256": "0a8f147e89340d64e4142e1865bc73388b61fed0a2569e19af6e5e5e1e7cff67"
+          },
+          {
+            "path": "e2e/cooldown-composition.spec.ts",
+            "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+          },
+          {
+            "path": "e2e/emerald-composition.spec.ts",
+            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+          },
+          {
+            "path": "e2e/inventory-purpose.spec.ts",
+            "sha256": "fbd9b6f176fe075ca65d97041bb9702035b8707ad202629bb6d9d58a2f450c42"
+          },
+          {
+            "path": "e2e/purpose-loadouts.spec.ts",
+            "sha256": "0463ff3774dbaaf0a6a27ba12f9b3cb946533c47c4b503c4833f179c95a04e27"
+          },
+          {
+            "path": "e2e/soul-composition.spec.ts",
+            "sha256": "3620b5590bf956cee5ede2b72667fdd28d9acb5e2d231c941b6bae47e2c84db3"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-bundle.json",
+            "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-review.json",
+            "sha256": "24fa2e602f69e804b9f4264591ab86fb3300aa5bbb2ab4fbf156c3c47dd1ae80"
+          },
+          {
+            "path": "research/runtime/card-effect-purpose-support.json",
+            "sha256": "66fd2e19c66ce9d9e64affd5aaa32255d18b663935650ca9c746f324aadd8785"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-coverage.json",
+            "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+          },
+          {
+            "path": "research/runtime/cooldown-composition-support.json",
+            "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+          },
+          {
+            "path": "research/runtime/emerald-composition-coverage.json",
+            "sha256": "fe244e97e4484d91b567acec6dc47d719346ccfbd73f8ea721edda6ae04c83ed"
+          },
+          {
+            "path": "research/runtime/emerald-composition-support.json",
+            "sha256": "1c46351a7d1672ea47331c6470e3ded0f76c81a485f863288e5c27baddf0bc11"
+          },
+          {
+            "path": "research/runtime/enchant-composition-support.json",
+            "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-coverage.json",
+            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+          },
+          {
+            "path": "research/runtime/inventory-purpose-support.json",
+            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-coverage.json",
+            "sha256": "702b4e18f0c7b1981434342f0c4318a4378405d7acd932616fdcb2aeeb47af86"
+          },
+          {
+            "path": "research/runtime/loadout-purpose-support.json",
+            "sha256": "c9f2ca494e28adbcb39faa1d30bc2729be33877b520c6fe5c5ffbdfedb0c66f1"
+          },
+          {
+            "path": "research/runtime/soul-composition-coverage.json",
+            "sha256": "01e0458433aba32d55651d3161d288f54fbe89ce3b2ad5042a5c7ea1b0f56875"
+          },
+          {
+            "path": "research/runtime/soul-composition-support.json",
+            "sha256": "609c98c783000cc64620e124b82741d1bad6a7d18aa258274960c29df0011831"
+          },
+          {
+            "path": "src/app/AppShell.tsx",
+            "sha256": "cfc584647d87aed5995c0476a07ef4f2b7952dd15aab0da20c008cbda2ec5874"
+          },
+          {
+            "path": "src/app/routes.ts",
+            "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
+          },
+          {
+            "path": "src/core/purpose/cardEffectSupport.ts",
+            "sha256": "f1a0122475ad0491a300e13d2f1ef284d2113bee9e6ba03f700acd711602a3f2"
+          },
+          {
+            "path": "src/core/purpose/cardEffects.ts",
+            "sha256": "13018d09599877bfea999c6cb4f4cab9ca6e99a32c78048216e93489fac484af"
+          },
+          {
+            "path": "src/core/purpose/cooldownComposition.ts",
+            "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+          },
+          {
+            "path": "src/core/purpose/cooldownCompositionSupport.ts",
+            "sha256": "7a58fc1b8baea5ce8fc8ccbca9f694de0dd026ab23ef02d5ac299dae0c92736d"
+          },
+          {
+            "path": "src/core/purpose/emeraldComposition.ts",
+            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+          },
+          {
+            "path": "src/core/purpose/emeraldCompositionSupport.ts",
+            "sha256": "88e614b8750bc8f6987780418ee2d6d2ca0364c02ee947a9558920a634ae16b7"
+          },
+          {
+            "path": "src/core/purpose/enchantComposition.ts",
+            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+          },
+          {
+            "path": "src/core/purpose/enchantCompositionSupport.ts",
+            "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurpose.ts",
+            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+          },
+          {
+            "path": "src/core/purpose/inventoryPurposeSupport.ts",
+            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+          },
+          {
+            "path": "src/core/purpose/loadoutPurposeSupport.ts",
+            "sha256": "6e67d530317ff7a25ae1e734420a4e0acad160be148bf259835fcddc1d34f0f6"
+          },
+          {
+            "path": "src/core/purpose/purposeLoadouts.ts",
+            "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+          },
+          {
+            "path": "src/core/purpose/soulComposition.ts",
+            "sha256": "01c710eac8c5f7900a2c1251b5c1f3f86f3f148e39293e08f9c43caf1737f8fa"
+          },
+          {
+            "path": "src/core/purpose/soulCompositionSupport.ts",
+            "sha256": "e583a24d2493cde678744d6cc1cdcb11f61162f618bd60dc2a56e7ac84c86c15"
+          },
+          {
+            "path": "src/data/enchantmentCatalog.ts",
+            "sha256": "358571047e9ba1a2d455b0ded9be5a5cfbd6bbd196eafd1d49ffb9259b814652"
+          },
+          {
+            "path": "src/data/equipmentCatalog.ts",
+            "sha256": "40efd423f4584bc352b71137f7c8bc95114631e3abcc4efb3fcb3f9d811ab563"
+          },
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          },
+          {
+            "path": "src/domain/emeraldComposition.ts",
+            "sha256": "0f9657d44ca76a8ff24fd65e30b6e57f0a2cb37cab356544de3fadbc11b1a614"
+          },
+          {
+            "path": "src/domain/enchantComposition.ts",
+            "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+          },
+          {
+            "path": "src/domain/equipmentCardEffects.ts",
+            "sha256": "6120ccde3a1c8c201524376d9726f5750cd4f42d8ac373fa42808ddd27671426"
+          },
+          {
+            "path": "src/domain/soulComposition.ts",
+            "sha256": "69104c73974b7662b5db1e0131c051d19ca95d4759710032688d161b27ff902c"
+          },
+          {
+            "path": "src/inventory/gridPresentation.ts",
+            "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "src/inventory/storage.ts",
+            "sha256": "77a4e2774fb5fa2ec253ffb74ae197006918c85e15eaec9093cca66647cd6228"
+          },
+          {
+            "path": "src/screens/InventoryCooldownComposition.tsx",
+            "sha256": "80ab07181aaef20d115e37d2b0b0b6fd56e08f128387d02bd73744792fb0cfd5"
+          },
+          {
+            "path": "src/screens/InventoryEmeraldComposition.tsx",
+            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+          },
+          {
+            "path": "src/screens/InventoryLoadoutPanel.tsx",
+            "sha256": "c9f9a7616c0baee52ef61506d02b72583a07d2510ef7db95c413ab85a1251846"
+          },
+          {
+            "path": "src/screens/InventoryPurposePage.tsx",
+            "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",

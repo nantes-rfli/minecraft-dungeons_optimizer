@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "nativeExecutor": "Codex /root/enchant_product_implementer (Cooldown Native verifier)",
+  "frozenCommit": "4d185c640dfe9f4dcf8050c19a4f4662d6f475d5",
+  "holdoutFrozenAt": "2026-12-21T03:58:15Z",
+  "startedAt": "2026-12-21T04:09:05.835443Z",
+  "verifiedAt": "2026-12-21T04:09:15.529831Z",
+  "holdoutSha256": "541b9966c9b8cbc49526eec687f01c50445d0af8cf6973fefb36ac22fd261223",
+  "oracleSha256": "13712a9548a19ce044374225c58959ae2eec7d27517f8a5497947643ae3c13ce",
+  "sourceProofSha256": "a3c66033517e093d0c846d253c2b42bcb661032b64bbd2439a88c3cb7e3e0087",
+  "oracleResultSha256": "a7f6b8cefadf6d1640e3e72f4d04e3afe7576e7ddeeb043ba6ba23a143798761",
+  "replay": {
+    "path": "research/native/cooldown-composition-adoption/oracle-result.json",
+    "sha256": "a7f6b8cefadf6d1640e3e72f4d04e3afe7576e7ddeeb043ba6ba23a143798761"
+  }
+}
