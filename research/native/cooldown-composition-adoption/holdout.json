@@ -1,0 +1,1593 @@
+{
+  "schemaVersion": 1,
+  "baseline": "f99e1fd3a8ce6ec445d3e5edcca77bc85fdcc361",
+  "frozenAt": "2026-12-21T03:58:15Z",
+  "origin": "Independent verifier developed new fractional/Around-F32 formatter inputs, new merged Levels including 10..12, ordered qualified records and new per-artifact getter conditions from source boundaries before any Native execution. Fixed named values and Level1..9 are explicitly labeled published-domain source reconstructions only. No original research results or Product evaluator used as expected outputs.",
+  "scope": {
+    "gameVersion": "1.17.0.0",
+    "build": "12688467_cert_bugfixpatch1_2022-11-23",
+    "platform": "windows-x64",
+    "level": "Resolved Celerity object ID94 normal Level integer1..12, authenticated SDK reference powf SSE2 and MXCSR1f80. Negative card description sign as nonnegative integer reduction magnitude for level1..3 only; aggregated levels must not be treated as ordinary card tier.",
+    "card": "Eight resolved named Native catalogue ItemType positive base seconds and exact integer card formatter argument; no translation/output-screen or gameplay cooldown assertion.",
+    "formatter": "Explicit finite number 0..1000 rounded to binary32, allow +0 only and positive nonzero representable (including subnormal); reject -0 and positive underflow-to-zero. Positive item base is eligible to emit line even if actual integer argument is zero.",
+    "composition": "Ordinary resolved same owner ASC ItemCooldownMultiplier base1, all records same Division channel, 1 stack each, known ordered list of at most one aggregate Celerity object and one standard Guard property ID6. Explicit eligibility and override seconds 0..1000 as formatter including +0 only. No other records. Seven named native getter pathways. Lightning Rod/Enchanters Tome are targeting-end ordinary getter branch (r8b=0 and +489=1); Boots, Harvester, Seeds, Gong, Totem usual non-bypass branch. Getter return before provider/timer; no claims about accepted cast/reuse.",
+    "classification": "Missing required/null/nested required -> unknown; extra/bad/outside-scope -> unsupported. Negative Native controls are outside promotion."
+  },
+  "eligible": {
+    "card": [
+      "boots-of-swiftness",
+      "harvester",
+      "lightning-rod",
+      "corrupted-seeds",
+      "gong-of-weakening",
+      "totem-of-shielding",
+      "enchanters-tome",
+      "shadow-shifter"
+    ],
+    "composition": [
+      "boots-of-swiftness",
+      "harvester",
+      "lightning-rod",
+      "corrupted-seeds",
+      "gong-of-weakening",
+      "totem-of-shielding",
+      "enchanters-tome"
+    ]
+  },
+  "cases": {
+    "level": [
+      {
+        "id": "level-1",
+        "input": {
+          "level": 1
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-2",
+        "input": {
+          "level": 2
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-3",
+        "input": {
+          "level": 3
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-4",
+        "input": {
+          "level": 4
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-5",
+        "input": {
+          "level": 5
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-6",
+        "input": {
+          "level": 6
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-7",
+        "input": {
+          "level": 7
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-8",
+        "input": {
+          "level": 8
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-9",
+        "input": {
+          "level": 9
+        },
+        "expectedStatus": "known",
+        "origin": "public-domain reconstruction by independent original instructions"
+      },
+      {
+        "id": "level-10",
+        "input": {
+          "level": 10
+        },
+        "expectedStatus": "known",
+        "origin": "new independent extended-level input"
+      },
+      {
+        "id": "level-11",
+        "input": {
+          "level": 11
+        },
+        "expectedStatus": "known",
+        "origin": "new independent extended-level input"
+      },
+      {
+        "id": "level-12",
+        "input": {
+          "level": 12
+        },
+        "expectedStatus": "known",
+        "origin": "new independent extended-level input"
+      },
+      {
+        "id": "missing-level",
+        "input": {
+          "level": null
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "missing-field",
+        "input": {},
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "level-zero",
+        "input": {
+          "level": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "level-thirteen",
+        "input": {
+          "level": 13
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "fractional-level",
+        "input": {
+          "level": 3.5
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "boolean-level",
+        "input": {
+          "level": true
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "other-version",
+        "input": {
+          "level": 4,
+          "gameVersion": "1.16"
+        },
+        "expectedStatus": "unsupported"
+      }
+    ],
+    "card": [
+      {
+        "id": "boots-of-swiftness",
+        "input": {
+          "artifactId": "boots-of-swiftness"
+        },
+        "expectedStatus": "known",
+        "origin": "public catalog regression re-read from source"
+      },
+      {
+        "id": "harvester",
+        "input": {
+          "artifactId": "harvester"
+        },
+        "expectedStatus": "known",
+        "origin": "public catalog regression re-read from source"
+      },
+      {
+        "id": "lightning-rod",
+        "input": {
+          "artifactId": "lightning-rod"
+        },
+        "expectedStatus": "known",
+        "origin": "public catalog regression re-read from source"
+      },
+      {
+        "id": "corrupted-seeds",
+        "input": {
+          "artifactId": "corrupted-seeds"
+        },
+        "expectedStatus": "known",
+        "origin": "public catalog regression re-read from source"
+      },
+      {
+        "id": "gong-of-weakening",
+        "input": {
+          "artifactId": "gong-of-weakening"
+        },
+        "expectedStatus": "known",
+        "origin": "public catalog regression re-read from source"
+      },
+      {
+        "id": "totem-of-shielding",
+        "input": {
+          "artifactId": "totem-of-shielding"
+        },
+        "expectedStatus": "known",
+        "origin": "public catalog regression re-read from source"
+      },
+      {
+        "id": "enchanters-tome",
+        "input": {
+          "artifactId": "enchanters-tome"
+        },
+        "expectedStatus": "known",
+        "origin": "independent named catalogue proof"
+      },
+      {
+        "id": "shadow-shifter",
+        "input": {
+          "artifactId": "shadow-shifter"
+        },
+        "expectedStatus": "known",
+        "origin": "public catalog regression re-read from source"
+      },
+      {
+        "id": "missing-identity",
+        "input": {
+          "artifactId": null
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "unreviewed-artifact",
+        "input": {
+          "artifactId": "death-cap-mushroom"
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "other-template",
+        "input": {
+          "artifactId": "harvester",
+          "context": "modified-card"
+        },
+        "expectedStatus": "unsupported"
+      }
+    ],
+    "formatter": [
+      {
+        "id": "explicit-positive-zero",
+        "input": {
+          "seconds": 0.0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "small-positive",
+        "input": {
+          "seconds": 0.00325
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "smallest-normal",
+        "input": {
+          "seconds": 1.1754943508222875e-38
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "smallest-subnormal",
+        "input": {
+          "seconds": 1.401298464324817e-45
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "positive-rounds-to-zero",
+        "input": {
+          "seconds": 0.1875
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "first-half-predecessor",
+        "input": {
+          "seconds": 0.4999999701976776
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "first-half",
+        "input": {
+          "seconds": 0.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "first-half-successor",
+        "input": {
+          "seconds": 0.5000000596046448
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "one-point-two-five",
+        "input": {
+          "seconds": 1.25
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "second-half-predecessor",
+        "input": {
+          "seconds": 1.4999998807907104
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "second-half",
+        "input": {
+          "seconds": 1.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "second-half-successor",
+        "input": {
+          "seconds": 1.5000001192092896
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "even-tie-low",
+        "input": {
+          "seconds": 2.25
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "odd-tie-high",
+        "input": {
+          "seconds": 2.75
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "next-half-predecessor",
+        "input": {
+          "seconds": 2.499999761581421
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "next-half-exact",
+        "input": {
+          "seconds": 2.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "mixed-decimal",
+        "input": {
+          "seconds": 7.489
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "another-mixed-decimal",
+        "input": {
+          "seconds": 7.501
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "upper-bound",
+        "input": {
+          "seconds": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "near-upper-half",
+        "input": {
+          "seconds": 998.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "missing-seconds",
+        "input": {
+          "seconds": null
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "negative-zero",
+        "input": {
+          "seconds": -0.0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "negative",
+        "input": {
+          "seconds": -0.25
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "positive-underflow",
+        "input": {
+          "seconds": 3.503246160812043e-46
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "beyond-range",
+        "input": {
+          "seconds": 1000.125
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "wrong-type",
+        "input": {
+          "seconds": "1.25"
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "unreviewed-comparator",
+        "input": {
+          "seconds": 4,
+          "rounding": "floor"
+        },
+        "expectedStatus": "unsupported"
+      }
+    ],
+    "composition": [
+      {
+        "id": "boots-of-swiftness-baseline",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-of-swiftness-guard-then-merged-level-10",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 10,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-of-swiftness-merged-level-10-then-guard",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 10,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-of-swiftness-guard-unqualified",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": false
+            },
+            {
+              "kind": "cool-down",
+              "level": 4,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-of-swiftness-cool-down-unqualified",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 7,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-of-swiftness-both-unqualified-smaller-override",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "harvester-baseline",
+        "input": {
+          "artifactId": "harvester",
+          "records": [],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "harvester-guard-then-merged-level-5",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "harvester-merged-level-5-then-guard",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 5,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "harvester-guard-unqualified",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": false
+            },
+            {
+              "kind": "cool-down",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "harvester-cool-down-unqualified",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 8,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "harvester-both-unqualified-smaller-override",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "lightning-rod-baseline",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "lightning-rod-guard-then-merged-level-11",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 11,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "lightning-rod-merged-level-11-then-guard",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 11,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "lightning-rod-guard-unqualified",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": false
+            },
+            {
+              "kind": "cool-down",
+              "level": 6,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "lightning-rod-cool-down-unqualified",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 9,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "lightning-rod-both-unqualified-smaller-override",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "corrupted-seeds-baseline",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "corrupted-seeds-guard-then-merged-level-12",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 12,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "corrupted-seeds-merged-level-12-then-guard",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 12,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "corrupted-seeds-guard-unqualified",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": false
+            },
+            {
+              "kind": "cool-down",
+              "level": 4,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "corrupted-seeds-cool-down-unqualified",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 7,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "corrupted-seeds-both-unqualified-smaller-override",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "gong-of-weakening-baseline",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "gong-of-weakening-guard-then-merged-level-7",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 7,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "gong-of-weakening-merged-level-7-then-guard",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 7,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "gong-of-weakening-guard-unqualified",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": false
+            },
+            {
+              "kind": "cool-down",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "gong-of-weakening-cool-down-unqualified",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 8,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "gong-of-weakening-both-unqualified-smaller-override",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "totem-of-shielding-baseline",
+        "input": {
+          "artifactId": "totem-of-shielding",
+          "records": [],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "totem-of-shielding-guard-then-merged-level-8",
+        "input": {
+          "artifactId": "totem-of-shielding",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 8,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "totem-of-shielding-merged-level-8-then-guard",
+        "input": {
+          "artifactId": "totem-of-shielding",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 8,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "totem-of-shielding-guard-unqualified",
+        "input": {
+          "artifactId": "totem-of-shielding",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": false
+            },
+            {
+              "kind": "cool-down",
+              "level": 6,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "totem-of-shielding-cool-down-unqualified",
+        "input": {
+          "artifactId": "totem-of-shielding",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 9,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "totem-of-shielding-both-unqualified-smaller-override",
+        "input": {
+          "artifactId": "totem-of-shielding",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "enchanters-tome-baseline",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "enchanters-tome-guard-then-merged-level-6",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 6,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "enchanters-tome-merged-level-6-then-guard",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 6,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "enchanters-tome-guard-unqualified",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": false
+            },
+            {
+              "kind": "cool-down",
+              "level": 4,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "enchanters-tome-cool-down-unqualified",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 7,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "enchanters-tome-both-unqualified-smaller-override",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": false
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-equal-override",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [],
+          "overrideSeconds": 5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-predecessor-override",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [],
+          "overrideSeconds": 4.999999523162842
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "boots-successor-override",
+        "input": {
+          "artifactId": "boots-of-swiftness",
+          "records": [],
+          "overrideSeconds": 5.000000476837158
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "harvester-override-above-effective",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 6,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 8.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "rod-positive-subnormal-override",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 4,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 1.401298464324817e-45
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seeds-guard-only",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "tome-full-merged",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 12,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0.11
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "gong-all-zero-override",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0.0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "shielding-large-override",
+        "input": {
+          "artifactId": "totem-of-shielding",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 12,
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "missing-artifact",
+        "input": {
+          "artifactId": null,
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "missing-qualification",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": null
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "missing-level",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": null,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "missing-records",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": null,
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "missing-override",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [],
+          "overrideSeconds": null
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "two-merged-objects",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 4,
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 2,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "two-guard-properties",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "guard",
+              "qualified": false
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "unreviewed-source",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "armor-other",
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "unreviewed-level",
+        "input": {
+          "artifactId": "corrupted-seeds",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 13,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "shadow-initial-candidate-held",
+        "input": {
+          "artifactId": "shadow-shifter",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true
+            },
+            {
+              "kind": "cool-down",
+              "level": 3,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "negative-override",
+        "input": {
+          "artifactId": "enchanters-tome",
+          "records": [
+            {
+              "kind": "cool-down",
+              "level": 4,
+              "qualified": true
+            }
+          ],
+          "overrideSeconds": -1
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "negative-zero-override",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [],
+          "overrideSeconds": -0.0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "positive-underflow-override",
+        "input": {
+          "artifactId": "lightning-rod",
+          "records": [],
+          "overrideSeconds": 3.503246160812043e-46
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "nonboolean-qualified",
+        "input": {
+          "artifactId": "gong-of-weakening",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": 1
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "guard-injected-level",
+        "input": {
+          "artifactId": "harvester",
+          "records": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "level": 1
+            }
+          ],
+          "overrideSeconds": 0
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "alternate-owner-channel",
+        "input": "input",
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "other-context",
+        "input": {
+          "artifactId": "harvester",
+          "records": [],
+          "overrideSeconds": 0,
+          "activation": "cancelled"
+        },
+        "expectedStatus": "unsupported"
+      }
+    ]
+  },
+  "nativeControls": [
+    {
+      "id": "native-negative-zero-card-hidden",
+      "family": "formatter",
+      "input": {
+        "seconds": -0.0
+      }
+    },
+    {
+      "id": "native-negative-card-hidden",
+      "family": "formatter",
+      "input": {
+        "seconds": -1.25
+      }
+    },
+    {
+      "id": "native-separate-objects-comparison",
+      "family": "composition",
+      "input": {
+        "artifactId": "harvester",
+        "records": [
+          {
+            "kind": "cool-down",
+            "level": 4,
+            "qualified": true
+          },
+          {
+            "kind": "cool-down",
+            "level": 7,
+            "qualified": true
+          }
+        ],
+        "overrideSeconds": 0
+      }
+    }
+  ]
+}
