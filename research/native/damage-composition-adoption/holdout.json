@@ -1,0 +1,2467 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2026-12-21T04:50:18.380926Z",
+  "author": "Codex /root/enchant_product_implementer (Damage Native verifier)",
+  "scope": {
+    "gameVersion": "1.17.0.0",
+    "build": "12688467_cert_bugfixpatch1_2022-11-23",
+    "platform": "windows-x64",
+    "coefficient": "Power ID51 normal player tier 1..3, already same-item aggregated Sharpness ID1 level 1..12, standard ranged-armor ID11 level1 Cooked 1.30 override; role3 only; SDK reference powf",
+    "hit": "One ordinary explicit synthetic hit. Signed pre-H and flat increase, finite positive base <=1000; positive normal F32 M in [1,2^24]; positive normal F32 or positive zero increase [0,1000]; only stated records, all others multipliers1; one of each qualifying modifier at operation1, one stack with existing source-snapshots, native ordering provided; Unchanting role2 or 3 and explicit gear/target/tag booleans, at most one; melee Committed I one current/max ratio, at most one, explicit order. Direct Cue display requires equality to absolute custom and int32 representable output. Zero non-negative inputs must have positive zero; reject true underflow. No actual target HP consequences, repeated events, live effect lifecycle or DPS.",
+    "card": "One explicitly neutral ordinary same-individual card per authenticated weapon at item power magnitude word 3f800000..4b800000, base-card stat profile; bow-type two integer readings; heavy crossbow one. No equipped/innate buff application beyond intrinsic base route.",
+    "inverse": "Complete positive ordered binary32 inverse domain with exact Native card formatter. Card integers 0..INT32_MAX; empty means impossible under the stated reference conditions only. At least one endpoint evaluation if bounded; adjacent words inside domain; no power-roll generation model.",
+    "guardian": "Guardian Bow fixed ID66 registration Level1 separate Rarity2. Conditional isolated charged callback with explicit ordinary role2/3 and charged flag, base (0,1000], chargeMultiplier (0,16], aux [0,1000]. Explicit synthetic values, no assertion real base Guardian profile or runtime repeated dispatch. Tier other than 1 unsupported for this identity.",
+    "classification": "Missing or null required fields unknown. Extra keys, malformed/otherwise unverified values unsupported. Contract guards check declared boundary and are not Native error claims. Independent input values chosen without Native replay; necessary publicly identified full domain levels and extrema separated by group. No result expected fields."
+  },
+  "cases": {
+    "coefficient": [
+      {
+        "id": "coefficient-power-1",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "power",
+          "level": 1,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-power-2",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "power",
+          "level": 2,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-power-3",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "power",
+          "level": 3,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-1",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "sharpness",
+          "level": 1,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-2",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "sharpness",
+          "level": 2,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-3",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "sharpness",
+          "level": 3,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-4",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "sharpness",
+          "level": 4,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-5",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "sharpness",
+          "level": 5,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-6",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "sharpness",
+          "level": 6,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-7",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "sharpness",
+          "level": 7,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-8",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "sharpness",
+          "level": 8,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-9",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "sharpness",
+          "level": 9,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-10",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "sharpness",
+          "level": 10,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-11",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "sharpness",
+          "level": 11,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-12",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "sharpness",
+          "level": 12,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-ranged-armor-1",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "ranged-armor",
+          "level": 1,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-role2",
+        "group": "contract-guard",
+        "input": {
+          "kind": "power",
+          "level": 2,
+          "role": 2
+        }
+      },
+      {
+        "id": "coefficient-power-4",
+        "group": "contract-guard",
+        "input": {
+          "kind": "power",
+          "level": 4,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-armor-tier2",
+        "group": "contract-guard",
+        "input": {
+          "kind": "ranged-armor",
+          "level": 2,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-0",
+        "group": "contract-guard",
+        "input": {
+          "kind": "sharpness",
+          "level": 0,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-13",
+        "group": "contract-guard",
+        "input": {
+          "kind": "sharpness",
+          "level": 13,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-sharpness-fraction",
+        "group": "contract-guard",
+        "input": {
+          "kind": "sharpness",
+          "level": 1.5,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-wrong-effect",
+        "group": "contract-guard",
+        "input": {
+          "kind": "critical-hit",
+          "level": 2,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-missing",
+        "group": "contract-guard",
+        "input": {
+          "kind": "power",
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-null",
+        "group": "contract-guard",
+        "input": {
+          "kind": "sharpness",
+          "level": null,
+          "role": 3
+        }
+      },
+      {
+        "id": "coefficient-extra",
+        "group": "contract-guard",
+        "input": {
+          "kind": "power",
+          "level": 1,
+          "role": 3,
+          "gameVersion": "1.16.0.0"
+        }
+      }
+    ],
+    "hit": [
+      {
+        "id": "hit-ranged-neutral",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-neutral",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 83.447,
+          "itemPowerMagnitude": 8.65,
+          "increase": 0.375,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-small-positive",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 0.031,
+          "itemPowerMagnitude": 1,
+          "increase": 0.019,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-power1-armor",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 37.875,
+          "itemPowerMagnitude": 71342.25,
+          "increase": 13.7,
+          "records": [
+            {
+              "kind": "power",
+              "level": 1,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-armor-power1",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 37.875,
+          "itemPowerMagnitude": 71342.25,
+          "increase": 13.7,
+          "records": [
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            },
+            {
+              "kind": "power",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-armor-power2",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 123.456,
+          "itemPowerMagnitude": 23.123,
+          "increase": 1.25,
+          "records": [
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            },
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-power3-armor-excluded",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 84.323,
+          "itemPowerMagnitude": 273.33,
+          "increase": 0.8125,
+          "records": [
+            {
+              "kind": "power",
+              "level": 3,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": false
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-armor-only-power-excluded",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 18.777,
+          "itemPowerMagnitude": 19.72,
+          "increase": 0.23,
+          "records": [
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            },
+            {
+              "kind": "power",
+              "level": 3,
+              "qualified": false
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-all-excluded",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 300,
+          "itemPowerMagnitude": 186.225,
+          "increase": 0.0,
+          "records": [
+            {
+              "kind": "power",
+              "level": 3,
+              "qualified": false
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": false
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-sharpness7",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 19.54,
+          "itemPowerMagnitude": 812.125,
+          "increase": 0.67,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 7,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-sharpness11",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 73.15,
+          "itemPowerMagnitude": 17.018,
+          "increase": 20.55,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 11,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-sharpness12-upperM",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 1000,
+          "itemPowerMagnitude": 16777216,
+          "increase": 1000,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 12,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": false
+        }
+      },
+      {
+        "id": "hit-melee-sharpness-excluded",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 67.45,
+          "itemPowerMagnitude": 101.75,
+          "increase": 7.1,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 8,
+              "qualified": false
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-cue-cancel",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 5.01234,
+          "itemPowerMagnitude": 14.1,
+          "increase": 1.17,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": false
+        }
+      },
+      {
+        "id": "hit-melee-u1",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 42.16525806451613,
+          "itemPowerMagnitude": 101.7725,
+          "increase": 6.4375,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u2",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 42.19751612903226,
+          "itemPowerMagnitude": 101.835,
+          "increase": 6.4375,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u3",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 42.22977419354839,
+          "itemPowerMagnitude": 101.8975,
+          "increase": 6.4375,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 3,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-role",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 2,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-gearMatches",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": false,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-targetResolved",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": false,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-targetIsMob",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": false,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-enchanted",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 9,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": false
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u1",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 42.16525806451613,
+          "itemPowerMagnitude": 101.7725,
+          "increase": 6.4375,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u2",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 42.19751612903226,
+          "itemPowerMagnitude": 101.835,
+          "increase": 6.4375,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u3",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 42.22977419354839,
+          "itemPowerMagnitude": 101.8975,
+          "increase": 6.4375,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 3,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-role",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 2,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-gearMatches",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": false,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-targetResolved",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": false,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-targetIsMob",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": false,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-enchanted",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "ranged",
+          "base": 34.593,
+          "itemPowerMagnitude": 7.123,
+          "increase": 3.8125,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            },
+            {
+              "kind": "ranged-armor",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": false
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-committed-only",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 63.125831,
+          "itemPowerMagnitude": 3919.154,
+          "increase": 15.78,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 276.13,
+              "maximum": 541.02
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-committed-full",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 63.125831,
+          "itemPowerMagnitude": 3919.154,
+          "increase": 15.78,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 81.33,
+              "maximum": 81.33
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-committed-zero",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 63.125831,
+          "itemPowerMagnitude": 3919.154,
+          "increase": 15.78,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 0,
+              "maximum": 857.125
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u-c",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 63.125831,
+          "itemPowerMagnitude": 3919.154,
+          "increase": 15.78,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            },
+            {
+              "kind": "committed",
+              "current": 731.125,
+              "maximum": 1231.25
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-c-u",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 63.125831,
+          "itemPowerMagnitude": 3919.154,
+          "increase": 15.78,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 731.125,
+              "maximum": 1231.25
+            },
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-u-c-alt",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 63.125831,
+          "itemPowerMagnitude": 3919.154,
+          "increase": 15.78,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            },
+            {
+              "kind": "committed",
+              "current": 39.125,
+              "maximum": 85.25
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-melee-c-u-alt",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 63.125831,
+          "itemPowerMagnitude": 3919.154,
+          "increase": 15.78,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 5,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 39.125,
+              "maximum": 85.25
+            },
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-overflow-hud",
+        "group": "independent-holdout",
+        "input": {
+          "attack": "melee",
+          "base": 1000,
+          "itemPowerMagnitude": 16777216,
+          "increase": 1000,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 12,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-negative-base",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": -23,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-zero-base",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 0,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-base-underflow",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 1e-49,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-negative-zero-increase",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": -0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-M-outside",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 0.99,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-increase-outside",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 1001,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-duplicate-power",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [
+            {
+              "kind": "power",
+              "level": 1,
+              "qualified": true
+            },
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-cross-channel",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [
+            {
+              "kind": "sharpness",
+              "level": 1,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-committed-ranged",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 4,
+              "maximum": 9
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-pre-u-duplicate",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            },
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-checkpoint-not-bool",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 3,
+              "role": 3,
+              "gearMatches": true,
+              "targetResolved": 1,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-owner-invalid",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "role": 1,
+              "gearMatches": true,
+              "targetResolved": true,
+              "targetIsMob": true,
+              "enchanted": true
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-target-current-above-max",
+        "group": "contract-guard",
+        "input": {
+          "attack": "melee",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 6,
+              "maximum": 5
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-target-max-zero",
+        "group": "contract-guard",
+        "input": {
+          "attack": "melee",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "current": 0,
+              "maximum": 0
+            }
+          ],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-missing-record-qualification",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-nested-null",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [
+            {
+              "kind": "power",
+              "level": null,
+              "qualified": true
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-missing-magnitude",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-null-cue",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": null
+        }
+      },
+      {
+        "id": "hit-extra-record",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [
+            {
+              "kind": "power",
+              "level": 2,
+              "qualified": true,
+              "context": "special"
+            }
+          ],
+          "preModifiers": [],
+          "directCue": true
+        }
+      },
+      {
+        "id": "hit-extra-top",
+        "group": "contract-guard",
+        "input": {
+          "attack": "ranged",
+          "base": 67.321,
+          "itemPowerMagnitude": 31.1234,
+          "increase": 0.0,
+          "records": [],
+          "preModifiers": [],
+          "directCue": true,
+          "projectiles": 2
+        }
+      }
+    ],
+    "card": [
+      {
+        "id": "card-bow-lower",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "3f800000"
+        }
+      },
+      {
+        "id": "card-bow-near-unit",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "3f860419"
+        }
+      },
+      {
+        "id": "card-bow-typical",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "4145779a"
+        }
+      },
+      {
+        "id": "card-bow-mid-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "47be4eb0"
+        }
+      },
+      {
+        "id": "card-bow-upper",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "4b800000"
+        }
+      },
+      {
+        "id": "card-shortbow-lower",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "shortbow",
+          "itemPowerMagnitudeBits": "3f800000"
+        }
+      },
+      {
+        "id": "card-shortbow-near-unit",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "itemPowerMagnitudeBits": "3f876c8b"
+        }
+      },
+      {
+        "id": "card-shortbow-typical",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "itemPowerMagnitudeBits": "4194a12d"
+        }
+      },
+      {
+        "id": "card-shortbow-mid-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "itemPowerMagnitudeBits": "47c02050"
+        }
+      },
+      {
+        "id": "card-shortbow-upper",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "shortbow",
+          "itemPowerMagnitudeBits": "4b800000"
+        }
+      },
+      {
+        "id": "card-longbow-lower",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "longbow",
+          "itemPowerMagnitudeBits": "3f800000"
+        }
+      },
+      {
+        "id": "card-longbow-near-unit",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "itemPowerMagnitudeBits": "3f88d4fe"
+        }
+      },
+      {
+        "id": "card-longbow-typical",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "itemPowerMagnitudeBits": "41c6868e"
+        }
+      },
+      {
+        "id": "card-longbow-mid-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "itemPowerMagnitudeBits": "47c1f1f0"
+        }
+      },
+      {
+        "id": "card-longbow-upper",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "longbow",
+          "itemPowerMagnitudeBits": "4b800000"
+        }
+      },
+      {
+        "id": "card-power-bow-lower",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "power-bow",
+          "itemPowerMagnitudeBits": "3f800000"
+        }
+      },
+      {
+        "id": "card-power-bow-near-unit",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "itemPowerMagnitudeBits": "3f8a3d71"
+        }
+      },
+      {
+        "id": "card-power-bow-typical",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "itemPowerMagnitudeBits": "41f86bee"
+        }
+      },
+      {
+        "id": "card-power-bow-mid-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "itemPowerMagnitudeBits": "47c3c390"
+        }
+      },
+      {
+        "id": "card-power-bow-upper",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "power-bow",
+          "itemPowerMagnitudeBits": "4b800000"
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-lower",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "itemPowerMagnitudeBits": "3f800000"
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-near-unit",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "itemPowerMagnitudeBits": "3f8ba5e3"
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-typical",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "itemPowerMagnitudeBits": "421528a7"
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-mid-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "itemPowerMagnitudeBits": "47c59530"
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-upper",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "itemPowerMagnitudeBits": "4b800000"
+        }
+      },
+      {
+        "id": "card-fixed-power",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "elite-power-bow",
+          "itemPowerMagnitudeBits": "41200000"
+        }
+      },
+      {
+        "id": "card-too-large",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "4b800001"
+        }
+      },
+      {
+        "id": "card-too-small",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "3f7fffff"
+        }
+      },
+      {
+        "id": "card-nan",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "7fc00000"
+        }
+      },
+      {
+        "id": "card-missing",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow"
+        }
+      },
+      {
+        "id": "card-null",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": null
+        }
+      },
+      {
+        "id": "card-non-canonical",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "0x3f800000"
+        }
+      },
+      {
+        "id": "card-extra",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "itemPowerMagnitudeBits": "3f800000",
+          "charged": true
+        }
+      }
+    ],
+    "inverse": [
+      {
+        "id": "inverse-bow-small",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            10,
+            26
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-middle",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            773,
+            1933
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-large",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            16251918,
+            40629796
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-ceiling",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            167772160,
+            419430400
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-no-model",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            379,
+            955
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-too-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            2147483647,
+            2147483647
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-small",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "readings": [
+            8,
+            13
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-middle",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "readings": [
+            634,
+            1046
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-large",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "readings": [
+            12273924,
+            20251976
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-ceiling",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "shortbow",
+          "readings": [
+            125829120,
+            207618048
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-no-model",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "readings": [
+            293,
+            490
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-too-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "shortbow",
+          "readings": [
+            2147483647,
+            2147483647
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-small",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "readings": [
+            13,
+            39
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-middle",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "readings": [
+            1101,
+            3303
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-large",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "readings": [
+            19774258,
+            59322772
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-ceiling",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "longbow",
+          "readings": [
+            201326608,
+            603979776
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-no-model",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "readings": [
+            482,
+            1453
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-too-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "longbow",
+          "readings": [
+            2147483647,
+            2147483647
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-small",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "readings": [
+            22,
+            66
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-middle",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "readings": [
+            1979,
+            5938
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-large",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "readings": [
+            33183726,
+            99551176
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-ceiling",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "power-bow",
+          "readings": [
+            335544320,
+            1006632960
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-no-model",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "readings": [
+            826,
+            2485
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-too-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "power-bow",
+          "readings": [
+            2147483647,
+            2147483647
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-small",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "readings": [
+            30
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-middle",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "readings": [
+            2867
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-large",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "readings": [
+            45103980
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-ceiling",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "readings": [
+            452984832
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-no-model",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "readings": [
+            3
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-too-high",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "readings": [
+            2147483647
+          ]
+        }
+      },
+      {
+        "id": "inverse-fixed-power",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "phantom-bow",
+          "readings": [
+            65,
+            195
+          ]
+        }
+      },
+      {
+        "id": "inverse-zero",
+        "group": "independent-holdout",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "inverse-wrong-arity",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "heavy-crossbow",
+          "readings": [
+            27,
+            27
+          ]
+        }
+      },
+      {
+        "id": "inverse-non-integral",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "longbow",
+          "readings": [
+            17.2,
+            51
+          ]
+        }
+      },
+      {
+        "id": "inverse-negative",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "shortbow",
+          "readings": [
+            -1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "inverse-overflow",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "power-bow",
+          "readings": [
+            2147483648,
+            2147483648
+          ]
+        }
+      },
+      {
+        "id": "inverse-missing",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow"
+        }
+      },
+      {
+        "id": "inverse-null-entry",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            17,
+            null
+          ]
+        }
+      },
+      {
+        "id": "inverse-extra",
+        "group": "contract-guard",
+        "input": {
+          "weaponId": "bow",
+          "readings": [
+            17,
+            43
+          ],
+          "armorKnown": false
+        }
+      }
+    ],
+    "guardian": [
+      {
+        "id": "guardian-charged",
+        "group": "independent-holdout",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-charged-alt",
+        "group": "independent-holdout",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": true,
+          "base": 19.31247,
+          "chargeMultiplier": 1.17,
+          "aux": 0.23
+        }
+      },
+      {
+        "id": "guardian-charged-role2",
+        "group": "independent-holdout",
+        "input": {
+          "tier": 1,
+          "role": 2,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-uncharged",
+        "group": "independent-holdout",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": false,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-uncharged-role2",
+        "group": "independent-holdout",
+        "input": {
+          "tier": 1,
+          "role": 2,
+          "charged": false,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-unity-charge",
+        "group": "independent-holdout",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": true,
+          "base": 82.345,
+          "chargeMultiplier": 1,
+          "aux": 1000
+        }
+      },
+      {
+        "id": "guardian-tier2-not-guardian",
+        "group": "contract-guard",
+        "input": {
+          "tier": 2,
+          "role": 3,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-tier0",
+        "group": "contract-guard",
+        "input": {
+          "tier": 0,
+          "role": 3,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-bad-role",
+        "group": "contract-guard",
+        "input": {
+          "tier": 1,
+          "role": 0,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-bad-charge",
+        "group": "contract-guard",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 0,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-base-null",
+        "group": "contract-guard",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": true,
+          "base": null,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125
+        }
+      },
+      {
+        "id": "guardian-negative-aux",
+        "group": "contract-guard",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": -1
+        }
+      },
+      {
+        "id": "guardian-extra",
+        "group": "contract-guard",
+        "input": {
+          "tier": 1,
+          "role": 3,
+          "charged": true,
+          "base": 83.271,
+          "chargeMultiplier": 2.83,
+          "aux": 17.125,
+          "weaponId": "bow"
+        }
+      }
+    ]
+  }
+}
