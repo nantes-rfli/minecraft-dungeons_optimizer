@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 56 · Eligible 54 · Promoted 54。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 60 · Eligible 58 · Promoted 58。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -64,6 +64,10 @@ Candidate 56 · Eligible 54 · Promoted 54。各対象のcoverageはatomic bundl
 | soul.composition.gathering | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/52/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/53) |
 | soul.composition.artifact-gate | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/53/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/54) |
 | soul.composition.affector | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/54/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/55) |
+| cooldown.celerity.level | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/55/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/56) |
+| cooldown.artifact.native-base | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/56/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/57) |
+| cooldown.artifact.description-argument | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/57/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/58) |
+| cooldown.artifact.division-composition | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/58/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/59) |
 
 ## Independent gates
 

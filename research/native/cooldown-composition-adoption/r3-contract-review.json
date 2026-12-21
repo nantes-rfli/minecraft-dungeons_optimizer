@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex /root/independent_merge_reviewer",
+  "reviewedAt": "2026-12-21T04:26:53.478Z",
+  "resultSha256": "c972f1bf6f31ff2166d08f814a8141447dbfda9bbec6943db38bf571538d2054",
+  "claims": [
+    {
+      "id": "cooldown.celerity.level",
+      "contractSha256": "8724e2825340ea25cfe376d90b1bbb8bb7cb95ecf855ff9184b9f72a5fd3c6ca"
+    },
+    {
+      "id": "cooldown.artifact.native-base",
+      "contractSha256": "534bdc42638bfe1ad0d872ff02adc795ea23335fe7b14f0206cffffca44a5f2d"
+    },
+    {
+      "id": "cooldown.artifact.description-argument",
+      "contractSha256": "e7f02f92027e4b4b65e18f9e098a848cdb51e7eb2c851b9e302aae9c49f8cefe"
+    },
+    {
+      "id": "cooldown.artifact.division-composition",
+      "contractSha256": "6a2e254af8f7648eef19cb9a3fee626a6236a6ed851268e5b8067dd0ac0cb058"
+    }
+  ]
+}

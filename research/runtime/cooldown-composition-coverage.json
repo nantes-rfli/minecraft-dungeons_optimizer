@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "surface": "/purpose/inventory",
+  "claims": [
+    "cooldown.celerity.level",
+    "cooldown.artifact.native-base",
+    "cooldown.artifact.description-argument",
+    "cooldown.artifact.division-composition"
+  ],
+  "equipment": [
+    "boots-of-swiftness",
+    "harvester",
+    "lightning-rod",
+    "corrupted-seeds",
+    "gong-of-weakening",
+    "totem-of-shielding",
+    "enchanters-tome",
+    "shadow-shifter"
+  ],
+  "catalogEquipmentAdded": 0,
+  "observedInputsRemoved": 0
+}

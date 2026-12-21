@@ -64,6 +64,10 @@
     {
       "path": "research/native/soul-composition-adoption/authenticated-build.json",
       "sha256": "682da6a422832b382e10eddfb23b203c3fabff3a9dd73dd35edd3989488af6f9"
+    },
+    {
+      "path": "research/native/cooldown-composition-adoption/authenticated-build.json",
+      "sha256": "29d3bff3efb8eee539e1d06ab737ea10eed1f1b0f252062b78aaf735fbe7a22f"
     }
   ],
   "claims": [
@@ -7416,6 +7420,439 @@
         "contractReview": {
           "path": "research/native/soul-composition-adoption/r3-contract-review.json",
           "sha256": "741b56769e79443a0fc81de6bc33f016cf75f3747dcc582edf2a99a7f38ebe1e"
+        }
+      }
+    },
+    {
+      "id": "cooldown.celerity.level",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/cooldown-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-cooldown-composition-ordinary",
+          "cooldownMechanicId": "level"
+        },
+        "inputs": [
+          {
+            "name": "level",
+            "format": "integer",
+            "unit": "explicit active aggregate Celerity Level",
+            "range": "1..12; ordinary card Tier exists only for 1..3"
+          }
+        ],
+        "terminal": "cooldown-celerity-level-and-description",
+        "output": {
+          "format": "cooldown-records-sha256",
+          "unit": "binary32-multiplier-division-and-percent"
+        },
+        "path": [
+          "Native Celerity ID94 constructor/registration and property definition, authenticated SDK SSE2 powf reference, MXCSR 0x1f80. Original a7a940 computes exponent and q, with binary32 operands; a71ab0..a71af5 writes Division magnitude into that effect's resolved spec key 44ac388.",
+          "a64252 and c87a30/c87afa..c87b13 format the individual negative percentage sign and integer argument. The extra aggregate Levels have no ordinary card mapping in this contract."
+        ],
+        "branches": [
+          "q=powf(F(0.85), F(F(level × F(0.85)) + F(0.4))); q and Division magnitude F(1/q) are binary32. For Level1..3 only, positive reduction integer magnitude from Native negative description sign/formatter, with nearest-even arithmetic.",
+          "Output is SHA-256 of UTF-8 JSON.stringify([multiplierBits, divisionBits, cardPercent or null]); bits are lower-case eight-hex-digit big-endian IEEE754 binary32 words; null denotes an aggregated Level without a card Tier.",
+          "Independently reconstructed published-domain source cases are checked separately and excluded from the unused R3 holdout population."
+        ],
+        "externalDependencies": [
+          "Resolved matching active Celerity object and explicit effective Level; real enchant allocation, reattach, eligibility and spec capture are inputs from existing Enchant grants and explicit conditions. SDK is the authenticated reference rather than a measured game provider.",
+          "No actual display-string, other contextual paths, timer scheduling, reuse or real-world effects."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Components/Enchantments/Celerity/BP_Celerity.uasset",
+          "Dungeons/Content/Components/Enchantments/Celerity/BP_Celerity.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/cooldownComposition.ts",
+          "exportName": "cooldownLevelNative",
+          "resultKey": "level",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing/null effective Level or unconfirmed active object/ownership."
+        ],
+        "unsupported": [
+          "Outside 1..12 integer, other fields, different build/context, unreviewed actual allocation, other routes."
+        ]
+      },
+      "holdoutGroup": "cooldown-composition-level",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Cooldown Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Cooldown Native verifier)",
+        "frozenAt": "2026-12-21T03:58:15Z",
+        "evaluator": [
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/cooldown-composition-adoption/holdout.json",
+          "sha256": "541b9966c9b8cbc49526eec687f01c50445d0af8cf6973fefb36ac22fd261223"
+        },
+        "oracle": {
+          "path": "research/native/cooldown-composition-adoption/oracle.py",
+          "sha256": "13712a9548a19ce044374225c58959ae2eec7d27517f8a5497947643ae3c13ce"
+        },
+        "result": {
+          "path": "research/native/cooldown-composition-adoption/r3-replay-attestation.json",
+          "sha256": "c972f1bf6f31ff2166d08f814a8141447dbfda9bbec6943db38bf571538d2054"
+        },
+        "contractReview": {
+          "path": "research/native/cooldown-composition-adoption/r3-contract-review.json",
+          "sha256": "330ab3736f70747f598f72c669f20ba57d03ba3a5f739ae6cff4de76f3ebaf1b"
+        }
+      }
+    },
+    {
+      "id": "cooldown.artifact.native-base",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/cooldown-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-cooldown-composition-ordinary",
+          "cooldownMechanicId": "card"
+        },
+        "inputs": [
+          {
+            "name": "artifactId",
+            "format": "canonical named artifact identity",
+            "unit": "catalog ItemType",
+            "range": "eight reviewed names: Boots of Swiftness, Harvester, Lightning Rod, Corrupted Seeds, Gong of Weakening, Totem of Shielding, Enchanter's Tome, Shadow Shifter"
+          }
+        ],
+        "terminal": "cooldown-artifact-catalog-and-description",
+        "output": {
+          "format": "cooldown-records-sha256",
+          "unit": "binary32-base-seconds-and-integer-argument"
+        },
+        "path": [
+          "Authenticated named item identity, base cooldown builder+a8, transport b6500d/b1b5ab into resolved catalog+98; artifact-specific original constants and CDO/Locres binding independently verified.",
+          "Original af4aad..b4c480 positivity and formatter dispatch, c86b40 integer argument for these eight exact positive integer bases."
+        ],
+        "branches": [
+          "Every named case returns actual catalog base binary32 seconds and integer description argument. Corrupted Seeds raw key and localization identity separately matched. Shadow Shifter base is distinct from initial saved candidate.",
+          "Output is SHA-256 of UTF-8 JSON.stringify([baseSecondsBits, cardSeconds]); baseSecondsBits is an eight-digit lower-case binary32 BE word and cardSeconds is the integer argument.",
+          "Independently reconstructed published-domain source cases are checked separately and excluded from the unused R3 holdout population."
+        ],
+        "externalDependencies": [
+          "Resolved named catalog ItemType/build, same source-bound identity. This output is Native catalog and description argument, not actual observed UI, timer start/cast/reuse or Soul cost."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp",
+          "Dungeons/Content/Actors/Items/CorruptedSeeds/BP_CorruptedSeedsInstance.uasset",
+          "Dungeons/Content/Actors/Items/CorruptedSeeds/BP_CorruptedSeedsInstance.uexp",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/cooldownComposition.ts",
+          "exportName": "cooldownCardNative",
+          "resultKey": "card",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing/null named identity, unconfirmed actual ItemType/source."
+        ],
+        "unsupported": [
+          "Unreviewed Artifact, invalid/extra field, other version/context, actual use or real elapsed time."
+        ]
+      },
+      "holdoutGroup": "cooldown-composition-card",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Cooldown Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Cooldown Native verifier)",
+        "frozenAt": "2026-12-21T03:58:15Z",
+        "evaluator": [
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/cooldown-composition-adoption/holdout.json",
+          "sha256": "541b9966c9b8cbc49526eec687f01c50445d0af8cf6973fefb36ac22fd261223"
+        },
+        "oracle": {
+          "path": "research/native/cooldown-composition-adoption/oracle.py",
+          "sha256": "13712a9548a19ce044374225c58959ae2eec7d27517f8a5497947643ae3c13ce"
+        },
+        "result": {
+          "path": "research/native/cooldown-composition-adoption/r3-replay-attestation.json",
+          "sha256": "c972f1bf6f31ff2166d08f814a8141447dbfda9bbec6943db38bf571538d2054"
+        },
+        "contractReview": {
+          "path": "research/native/cooldown-composition-adoption/r3-contract-review.json",
+          "sha256": "330ab3736f70747f598f72c669f20ba57d03ba3a5f739ae6cff4de76f3ebaf1b"
+        }
+      }
+    },
+    {
+      "id": "cooldown.artifact.description-argument",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/cooldown-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-cooldown-composition-ordinary",
+          "cooldownMechanicId": "formatter"
+        },
+        "inputs": [
+          {
+            "name": "seconds",
+            "format": "finite decimal to IEEE754 binary32",
+            "unit": "base seconds",
+            "range": "0..1000; positive zero only, positive inputs must round to positive binary32 (subnormal allowed)"
+          }
+        ],
+        "terminal": "cooldown-native-description-argument",
+        "output": {
+          "format": "cooldown-records-sha256",
+          "unit": "formatter-kind-and-numeric-argument"
+        },
+        "path": [
+          "af4aad..b4c480 checks positive resolved catalog base for the cooldown description line; zero skips.",
+          "b4c480..b4c4e2 rounds a candidate integer then roundtrips to float and compares the original. Equality uses c86b40 with integer template %i, otherwise c86d40 with binary32 expanded to binary64 for %.1f."
+        ],
+        "branches": [
+          "Explicit +0 yields visible=false. Positive exact integers yield visible=true with integer numeric argument; fractional positive values yield visible=true with fractional numeric argument exactly equal to binary32 value. Raw argument and kind are the terminal, external formatting/string display remains outside.",
+          "Output is SHA-256 of UTF-8 JSON.stringify([visible, formatterKind or null, argumentBits or null]); integer argumentBits is lower-case signed int32 big-endian two's-complement hex, fractional argumentBits is lower-case sixteen-hex-digit binary64 big-endian word, and visible=false has both nulls."
+        ],
+        "externalDependencies": [
+          "Resolved catalog value in the specified input range, ordinary card construction, MXCSR 0x1f80. This is not the formatted final string or a formatter for actual effective/reuse seconds."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/cooldownComposition.ts",
+          "exportName": "cooldownFormatterNative",
+          "resultKey": "formatter",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing/null base seconds or unresolved source value."
+        ],
+        "unsupported": [
+          "Invalid/nonfinite/negative/signed-negative-zero/out-of-domain/positive-underflow-to-zero, extra fields, other route/version."
+        ]
+      },
+      "holdoutGroup": "cooldown-composition-formatter",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Cooldown Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Cooldown Native verifier)",
+        "frozenAt": "2026-12-21T03:58:15Z",
+        "evaluator": [
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/cooldown-composition-adoption/holdout.json",
+          "sha256": "541b9966c9b8cbc49526eec687f01c50445d0af8cf6973fefb36ac22fd261223"
+        },
+        "oracle": {
+          "path": "research/native/cooldown-composition-adoption/oracle.py",
+          "sha256": "13712a9548a19ce044374225c58959ae2eec7d27517f8a5497947643ae3c13ce"
+        },
+        "result": {
+          "path": "research/native/cooldown-composition-adoption/r3-replay-attestation.json",
+          "sha256": "c972f1bf6f31ff2166d08f814a8141447dbfda9bbec6943db38bf571538d2054"
+        },
+        "contractReview": {
+          "path": "research/native/cooldown-composition-adoption/r3-contract-review.json",
+          "sha256": "330ab3736f70747f598f72c669f20ba57d03ba3a5f739ae6cff4de76f3ebaf1b"
+        }
+      }
+    },
+    {
+      "id": "cooldown.artifact.division-composition",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/cooldown-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-cooldown-composition-ordinary",
+          "cooldownMechanicId": "composition"
+        },
+        "inputs": [
+          {
+            "name": "artifactId",
+            "format": "canonical named artifact identity",
+            "unit": "resolved getter path",
+            "range": "seven named IDs; Shadow Shifter excluded, Lightning Rod and Tome targeting-end only"
+          },
+          {
+            "name": "records",
+            "format": "ordered array of {kind,qualified,level?}",
+            "unit": "resolved Division magnitudes",
+            "range": "0..2 records; at most one cool-down (integer Level1..12) and one standard guard (no Level); explicit boolean qualification and exact ordered list"
+          },
+          {
+            "name": "overrideSeconds",
+            "format": "finite decimal to IEEE754 binary32",
+            "unit": "owner effective override seconds",
+            "range": "0..1000; positive zero only; positive inputs must round to positive binary32"
+          }
+        ],
+        "terminal": "cooldown-division-and-named-ordinary-getter",
+        "output": {
+          "format": "cooldown-records-sha256",
+          "unit": "binary32-attribute-and-getter-seconds"
+        },
+        "path": [
+          "Native Celerity pair key 44ac388 and standard Guard property ID6 pair key 449aa38 are independently bound to ItemCooldownMultiplier descriptor and Division op. Same-owner base 1, one stack/channel eligibility and exact order are explicitly supplied.",
+          "Native 3d2510→3d30e0 executes Division; each eligible record updates D from 1 via F(F(D + magnitude) − 1), final multiplier F(1/D). Standard Guard magnitude F(1/0.6f), Celerity F(1/q) from reviewed Level result.",
+          "Named ordinary getter paths for Boots/Harvester/Seeds/Gong/Totem reach the usual non-bypass getter; Rod and Enchanter's Tome reach the ordinary getter from targeting-end state r8b=0,+489=1, resolved same owner/provider and normal branch. Read the resolved effective multiplier/override, native base × multiplier then use a strictly smaller positive override; record return before provider/timer."
+        ],
+        "branches": [
+          "Order of the at most two qualified records is material in binary32. Skip explicitly ineligible records. F(base × multiplier) is the reference return unless override is positive and smaller; no override for explicit 0.",
+          "Output is SHA-256 of UTF-8 JSON.stringify([multiplierBits, secondsBits]); two lower-case eight-digit IEEE754 binary32 BE words in that order."
+        ],
+        "externalDependencies": [
+          "Same resolved owner/ASC, one stack each, same Division channel, explicit record eligibility and order, normal named getter path and no other modifiers/overrides. The item identity and preserved normal/targeting-end route must be confirmed.",
+          "Actual effect attachment/removal and active-array order, tag duration, timer start/expiry, actual use or Soul consumption, next accepted use and gameplay rate outside scope."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset",
+          "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp",
+          "Dungeons/Content/Actors/Items/CorruptedSeeds/BP_CorruptedSeedsInstance.uasset",
+          "Dungeons/Content/Actors/Items/CorruptedSeeds/BP_CorruptedSeedsInstance.uexp",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset",
+          "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset",
+          "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset",
+          "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset",
+          "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/ItemCooldownDecrease/BP_ItemCooldownDecrease.uasset",
+          "Dungeons/Content/Components/ArmorProperties/ItemCooldownDecrease/BP_ItemCooldownDecrease.uexp",
+          "Dungeons/Content/Components/Enchantments/Celerity/BP_Celerity.uasset",
+          "Dungeons/Content/Components/Enchantments/Celerity/BP_Celerity.uexp",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset",
+          "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset",
+          "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/cooldownComposition.ts",
+          "exportName": "cooldownCompositionNative",
+          "resultKey": "composition",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing/null Artifact, record list or nested required kind/Level/qualification, override or unresolved actual path/owner."
+        ],
+        "unsupported": [
+          "Foreign artifact identity/record/kind/field, duplicate source, >2 records, invalid Level or qualification, signed-negative-zero/negative/nonfinite/out-of-range/underflow override, unreviewed route or version, Shadow initial-store path."
+        ]
+      },
+      "holdoutGroup": "cooldown-composition-composition",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Cooldown Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Cooldown Native verifier)",
+        "frozenAt": "2026-12-21T03:58:15Z",
+        "evaluator": [
+          {
+            "path": "src/domain/cooldownComposition.ts",
+            "sha256": "1368e44a201d64a45717fb4a430e56d593adecc26782a4fe723dc5a8f72dfba0"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/cooldown-composition-adoption/holdout.json",
+          "sha256": "541b9966c9b8cbc49526eec687f01c50445d0af8cf6973fefb36ac22fd261223"
+        },
+        "oracle": {
+          "path": "research/native/cooldown-composition-adoption/oracle.py",
+          "sha256": "13712a9548a19ce044374225c58959ae2eec7d27517f8a5497947643ae3c13ce"
+        },
+        "result": {
+          "path": "research/native/cooldown-composition-adoption/r3-replay-attestation.json",
+          "sha256": "c972f1bf6f31ff2166d08f814a8141447dbfda9bbec6943db38bf571538d2054"
+        },
+        "contractReview": {
+          "path": "research/native/cooldown-composition-adoption/r3-contract-review.json",
+          "sha256": "330ab3736f70747f598f72c669f20ba57d03ba3a5f739ae6cff4de76f3ebaf1b"
         }
       }
     }

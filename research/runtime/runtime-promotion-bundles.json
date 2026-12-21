@@ -1672,5 +1672,129 @@
       "strategy": "revert-commit",
       "note": "Withdraw Soul composition claims, grants, coverage and dependent bundles together; preserve existing Enchant and Emerald purpose comparisons."
     }
+  },
+  {
+    "targetId": "cooldown.celerity.level",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/55/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/cooldownComposition.ts",
+        "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+      },
+      "support-manifest": {
+        "path": "research/runtime/cooldown-composition-support.json",
+        "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+      },
+      "explanation": {
+        "path": "docs/cooldown-composition.md",
+        "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+      },
+      "coverage": {
+        "path": "research/runtime/cooldown-composition-coverage.json",
+        "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+      },
+      "regression": {
+        "path": "e2e/cooldown-composition.spec.ts",
+        "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Cooldown claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
+  },
+  {
+    "targetId": "cooldown.artifact.native-base",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/56/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/cooldownComposition.ts",
+        "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+      },
+      "support-manifest": {
+        "path": "research/runtime/cooldown-composition-support.json",
+        "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+      },
+      "explanation": {
+        "path": "docs/cooldown-composition.md",
+        "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+      },
+      "coverage": {
+        "path": "research/runtime/cooldown-composition-coverage.json",
+        "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+      },
+      "regression": {
+        "path": "e2e/cooldown-composition.spec.ts",
+        "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Cooldown claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
+  },
+  {
+    "targetId": "cooldown.artifact.description-argument",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/57/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/cooldownComposition.ts",
+        "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+      },
+      "support-manifest": {
+        "path": "research/runtime/cooldown-composition-support.json",
+        "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+      },
+      "explanation": {
+        "path": "docs/cooldown-composition.md",
+        "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+      },
+      "coverage": {
+        "path": "research/runtime/cooldown-composition-coverage.json",
+        "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+      },
+      "regression": {
+        "path": "e2e/cooldown-composition.spec.ts",
+        "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Cooldown claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
+  },
+  {
+    "targetId": "cooldown.artifact.division-composition",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/58/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/cooldownComposition.ts",
+        "sha256": "aaaecb27b2861c7b87851a0f4039d359185dcfc841b12aca032a9547df1cf05b"
+      },
+      "support-manifest": {
+        "path": "research/runtime/cooldown-composition-support.json",
+        "sha256": "5a760d75f84a7a9e93ae77e6dd848c49a9c5d9e2f76317194215a1700ae9d284"
+      },
+      "explanation": {
+        "path": "docs/cooldown-composition.md",
+        "sha256": "57371e97849a702c07bbcca6311b60fa2a98c9d9ea77f946f930cb8ed7d269b8"
+      },
+      "coverage": {
+        "path": "research/runtime/cooldown-composition-coverage.json",
+        "sha256": "824d5bd4b1e32135cb5e099d598954883541093b7f0dc2010eed0ffae66f3386"
+      },
+      "regression": {
+        "path": "e2e/cooldown-composition.spec.ts",
+        "sha256": "53e4db1c681078c84201fa63bb7abc0b5cd201873cdc2e24c33f0f1771f13337"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Cooldown claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
   }
 ]

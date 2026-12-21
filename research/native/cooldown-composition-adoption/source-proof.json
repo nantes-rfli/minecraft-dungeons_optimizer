@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "authenticatedBuildPath": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+  "authenticatedBuildSha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93",
+  "releaseIndexSha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+  "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+  "originalExecutable": {
+    "size": 37613072,
+    "sha1": "ea0a48f392a871f3d891122dba66a908ae9846ae",
+    "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8"
+  },
+  "mappedImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "reconstructionReceiptSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "pakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "originalPaks": {
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "size": 1191551442,
+      "sha1": "9bf0e2f29719af1ef88e2bcfdbe9800266baf70c",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a"
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "size": 1324896477,
+      "sha1": "772868b3e364d0f864c0e34d22a6a008263bdf3f",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "size": 23461827,
+      "sha1": "7256c770f701da59fce3a70dc3220a4b96e8282a",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3"
+    }
+  },
+  "readerSha256": {
+    "Probe.dll": "8bf9a1137079397b126eef26c6118933feb1b24ca7cc3f0dd7dad812ecb43df2",
+    "UAssetAPI.dll": "4048337707660c7c3d810b37747049c85c228d0ed602112685098047bd59dbab"
+  },
+  "members": {
+    "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 24672256,
+      "payloadOffset": 24672306,
+      "size": 3265,
+      "sha1": "b6a738c7bf3cfaa452891349a04a534702d548d9",
+      "sha256": "cfe675e65c49ba86d44518cff6fc3916e6c1614ece938685477c8211bbd3aa6c"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 24675571,
+      "payloadOffset": 24675621,
+      "size": 556,
+      "sha1": "99ec8fa135409dc3b48666f1b5d9be1378118c7e",
+      "sha256": "1a12dc421bd2deb4c4ca6d4a02f8006396f4f395aa26e3a81b04520229ef7216"
+    },
+    "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 125495296,
+      "payloadOffset": 125495346,
+      "size": 3031,
+      "sha1": "835899667b0bcc7c7eb3a40c4c00156e16a5e79d",
+      "sha256": "c46ec372c2d7d09f9ad8356af58da32871caca0328532c67adda2fa21e1bdf6d"
+    },
+    "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 125498377,
+      "payloadOffset": 125498427,
+      "size": 556,
+      "sha1": "66ae80407a79c28c5a1810e902f138663ec13cca",
+      "sha256": "b4441d73c8b449cb806368d1e6200119939f45157577664b7f3d5d11af79577f"
+    },
+    "Dungeons/Content/Actors/Items/CorruptedSeeds/BP_CorruptedSeedsInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 130402304,
+      "payloadOffset": 130402354,
+      "size": 3309,
+      "sha1": "ac2476d7c6368f7837e32690e7ae9fa1df9944e4",
+      "sha256": "42bd45486d65d2d94edbbddf3626ae6e700c3109c5526c5816a5d6576b85a216"
+    },
+    "Dungeons/Content/Actors/Items/CorruptedSeeds/BP_CorruptedSeedsInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 130405663,
+      "payloadOffset": 130405713,
+      "size": 672,
+      "sha1": "164af244119eb9a9e3478214adeaaa1142a52779",
+      "sha256": "60fa8eecdffc29e104cda0201ff4e433e6dbec7b8b434893e0b4b9817dedc26a"
+    },
+    "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 142673920,
+      "payloadOffset": 142673970,
+      "size": 3418,
+      "sha1": "df983170a826af350ae79e1fb1c5cdaf964d9bf1",
+      "sha256": "a77f775a32568bd9106ec4297733e11e5b25e010c8ec6fbcdd31c09bf0934d4c"
+    },
+    "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 142677388,
+      "payloadOffset": 142677438,
+      "size": 643,
+      "sha1": "ac0c4fbb483acdcf1b1ace995e876b5889e4938c",
+      "sha256": "c5dee720479131fb308abf8d88c87766fa06d6aa2ba40b6e304b63db67d4aea2"
+    },
+    "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 144263168,
+      "payloadOffset": 144263218,
+      "size": 3309,
+      "sha1": "f96994cada486b1dae49fc06d647d269ee529ff1",
+      "sha256": "ccf7fee76b6b5824659c137c296c18a932e62f4f5a238ccf2ee7c48bb4c62b46"
+    },
+    "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 144266527,
+      "payloadOffset": 144266577,
+      "size": 726,
+      "sha1": "a8d81c8dde86d67261a3b05f2114382422dfd74f",
+      "sha256": "0dfc915604e6ab99bdb1024720b6f24529df619a8bdb25b5ec2ee1e5d3e19753"
+    },
+    "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 149415936,
+      "payloadOffset": 149415986,
+      "size": 3630,
+      "sha1": "33b8f0b4f70e6c1d6785a1dfc90aba1d49ef7604",
+      "sha256": "dec57e28fd54747db8fa72d18725159ba62d072b5f1a9fc8f6190f4fda8ef30a"
+    },
+    "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 149419616,
+      "payloadOffset": 149419666,
+      "size": 614,
+      "sha1": "951632b1b276eb66344affd8b86cc698734413e4",
+      "sha256": "c7aae46dfad8815ccfa6e5df643fcfd9d490d830bef198cf57cff7f4cc1be531"
+    },
+    "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 175798272,
+      "payloadOffset": 175798322,
+      "size": 3804,
+      "sha1": "ec49ac79512ed8ffc0bf2575df5a43e1bdb9c08b",
+      "sha256": "24a68e5e8dc8e5133cb4f0b4c309b92a878cb1292391fb3eacb5c9167f1e3e59"
+    },
+    "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 175802126,
+      "payloadOffset": 175802176,
+      "size": 585,
+      "sha1": "5e5dd85479213351f5c829019d8537dfe9273dca",
+      "sha256": "e25b74738ed86e354bbd0d5153e14e71bc8879bc35803ab26b6a3434b38ba197"
+    },
+    "Dungeons/Content/Components/ArmorProperties/ItemCooldownDecrease/BP_ItemCooldownDecrease.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 182272,
+      "payloadOffset": 182322,
+      "size": 1348,
+      "sha1": "98477e3313ab2352567218ba4bce449913e9fe09",
+      "sha256": "c70d2aae90c57d015c2f0fc6f8b330ce5058e654b80ba45d73d7d136a3726c05"
+    },
+    "Dungeons/Content/Components/ArmorProperties/ItemCooldownDecrease/BP_ItemCooldownDecrease.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 183670,
+      "payloadOffset": 183720,
+      "size": 268,
+      "sha1": "5927080983abb224607f5932ce4f0bef41c33134",
+      "sha256": "e1806b1e0752a23014ee42e8aa971b7185b83fbfa5a49a337c84f4ca35f566e0"
+    },
+    "Dungeons/Content/Components/Enchantments/Celerity/BP_Celerity.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 2615296,
+      "payloadOffset": 2615346,
+      "size": 1042,
+      "sha1": "422b8b74f154ee30df9658a7041e24e94d9986d7",
+      "sha256": "08d32678b382df486caaed816b9d965f4fcd6718ab90ef2e523008f158bd11d4"
+    },
+    "Dungeons/Content/Components/Enchantments/Celerity/BP_Celerity.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 2616388,
+      "payloadOffset": 2616438,
+      "size": 88,
+      "sha1": "bce2934c49c8504c832c6591e4102e7395a3618b",
+      "sha256": "47856c1b97ae70f97839fe4045f076715b7dcb4b54544b01a1b93cc9ddc1b7a6"
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 603265024,
+      "payloadOffset": 603265074,
+      "size": 3405,
+      "sha1": "b3085068812db59cbdc51a8ef87fe671767ecc0f",
+      "sha256": "86bf405875f51eee89c5f257271cf2cb0727dff0f5ad690aa7bc49ef04757f03"
+    },
+    "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 603268479,
+      "payloadOffset": 603268529,
+      "size": 585,
+      "sha1": "7966810e4925cba81b3f32a4ea85659351c6e181",
+      "sha256": "b6a32ba0e5c63c14d5e4af3edd40f72e90d061bee4c5d23dd88c9e56ce4de961"
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 186310656,
+      "payloadOffset": 186310706,
+      "size": 3800,
+      "sha1": "11872df6ae71b9e39001e72e853596ffae6bdc52",
+      "sha256": "58663ce8fed1591c89bbec5969c4def5de59cc73c74fdc0a9793ba8bd1b7963d"
+    },
+    "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 186314506,
+      "payloadOffset": 186314556,
+      "size": 672,
+      "sha1": "699f75389ca932f9227ba8b9c9d65ba2f5a875cf",
+      "sha256": "a05451709c39f921aecc28380c766fbbc13a5737e4d0c79a92a7d5e7e6598d5e"
+    },
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 1042886656,
+      "payloadOffset": 1042886706,
+      "size": 391734,
+      "sha1": "0e4104c0b556f3c3cb470e1920de1dbbe2c871c7",
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6"
+    }
+  },
+  "localizedItemTypeIdentities": {
+    "boots-of-swiftness": {
+      "key": "BootsOfSwiftness",
+      "display": "Boots of Swiftness",
+      "keyRange": [
+        118224,
+        118257
+      ],
+      "stringRange": [
+        309997,
+        310024
+      ]
+    },
+    "harvester": {
+      "key": "Harvester",
+      "display": "Harvester",
+      "keyRange": [
+        126500,
+        126526
+      ],
+      "stringRange": [
+        319571,
+        319589
+      ]
+    },
+    "lightning-rod": {
+      "key": "LightningRod",
+      "display": "Lightning Rod",
+      "keyRange": [
+        129018,
+        129047
+      ],
+      "stringRange": [
+        322750,
+        322772
+      ]
+    },
+    "corrupted-seeds": {
+      "key": "CorruptedSeeds_Unique1",
+      "display": "Corrupted Seeds",
+      "keyRange": [
+        120409,
+        120448
+      ],
+      "stringRange": [
+        312128,
+        312152
+      ]
+    },
+    "gong-of-weakening": {
+      "key": "GongOfWeakening",
+      "display": "Gong of Weakening",
+      "keyRange": [
+        125594,
+        125626
+      ],
+      "stringRange": [
+        318404,
+        318430
+      ]
+    },
+    "totem-of-shielding": {
+      "key": "TotemOfShielding",
+      "display": "Totem of Shielding",
+      "keyRange": [
+        143186,
+        143219
+      ],
+      "stringRange": [
+        346355,
+        346382
+      ]
+    },
+    "enchanters-tome": {
+      "key": "EnchantersTome",
+      "display": "Enchanters Tome",
+      "keyRange": [
+        122335,
+        122366
+      ],
+      "stringRange": [
+        314667,
+        314691
+      ]
+    },
+    "shadow-shifter": {
+      "key": "ShadowSplinter",
+      "display": "Shadow Shifter",
+      "keyRange": [
+        133397,
+        133428
+      ],
+      "stringRange": [
+        328227,
+        328250
+      ]
+    },
+    "guard-s-armor": {
+      "key": "CowardsArmor",
+      "display": "Guard's Armor",
+      "keyRange": [
+        126253,
+        126282
+      ],
+      "stringRange": [
+        319330,
+        319352
+      ]
+    }
+  },
+  "packages": {
+    "shadow-shifter": {
+      "path": "Dungeons/Content/Content_DLC6/Actors/Items/ShadowSplinter/BP_ShadowSplinterInstance",
+      "export": "Default__BP_ShadowSplinterInstance_C",
+      "nativeOrBlueprintParent": "ShadowSplinterInstance",
+      "declaredFieldNames": [
+        "ActivationAnimation",
+        "Effect",
+        "InventoryDropSound",
+        "ItemActorClass",
+        "ItemId",
+        "ItemIdName",
+        "PercentageOfTotalCooldownRefunded",
+        "RootComponent",
+        "SharedPassiveCooldown"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "ShadowSplinter"
+    },
+    "guard-s-armor": {
+      "path": "Dungeons/Content/Actors/Equipment/Armor/CowardsArmor/BP_CowardsArmorInstance",
+      "export": "Default__BP_CowardsArmorInstance_C",
+      "nativeOrBlueprintParent": "ArmorGearItemInstance",
+      "declaredFieldNames": [
+        "GearActor",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "CowardsArmor"
+    },
+    "boots-of-swiftness": {
+      "path": "Dungeons/Content/Actors/Items/BootsOfSwiftness/BP_BootsOfSwiftnessInstance",
+      "export": "Default__BP_BootsOfSwiftnessInstance_C",
+      "nativeOrBlueprintParent": "BootsOfSwiftnessInstance",
+      "declaredFieldNames": [
+        "Effect",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "BootsOfSwiftness"
+    },
+    "corrupted-seeds": {
+      "path": "Dungeons/Content/Actors/Items/CorruptedSeeds/BP_CorruptedSeedsInstance",
+      "export": "Default__BP_CorruptedSeedsInstance_C",
+      "nativeOrBlueprintParent": "CorruptedSeeds",
+      "declaredFieldNames": [
+        "ActivationAnimation",
+        "InventoryDropSound",
+        "ItemActorClass",
+        "ItemId",
+        "ItemIdName",
+        "PoisonDamageScale",
+        "Radius",
+        "RootComponent",
+        "TargetCount"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "CorruptedSeeds"
+    },
+    "gong-of-weakening": {
+      "path": "Dungeons/Content/Actors/Items/GongOfWeakening/BP_GongOfWeakeningInstance",
+      "export": "Default__BP_GongOfWeakeningInstance_C",
+      "nativeOrBlueprintParent": "GongOfWeakeningInstance",
+      "declaredFieldNames": [
+        "ActivationAnimation",
+        "EnemyTakeDamageMultiplier",
+        "InventoryDropSound",
+        "ItemActorClass",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent",
+        "WeakenRange"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "GongOfWeakening"
+    },
+    "harvester": {
+      "path": "Dungeons/Content/Actors/Items/Harvester/BP_HarvesterInstance",
+      "export": "Default__BP_HarvesterInstance_C",
+      "nativeOrBlueprintParent": "HarvesterInstance",
+      "declaredFieldNames": [
+        "ActivationAnimation",
+        "InventoryDropSound",
+        "ItemActorClass",
+        "ItemId",
+        "ItemIdName",
+        "OnKillPushback",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "Harvester"
+    },
+    "lightning-rod": {
+      "path": "Dungeons/Content/Actors/Items/LightningRod/BP_LightningRodInstance",
+      "export": "Default__BP_LightningRodInstance_C",
+      "nativeOrBlueprintParent": "TargetingStrikeItem",
+      "declaredFieldNames": [
+        "ActivationAnimation",
+        "InventoryDropSound",
+        "ItemActorClass",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent",
+        "TargetingActorClass"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "LightningRod"
+    },
+    "totem-of-shielding": {
+      "path": "Dungeons/Content/Actors/Items/TotemOfShielding/BP_TotemOfShieldingInstance",
+      "export": "Default__BP_TotemOfShieldingInstance_C",
+      "nativeOrBlueprintParent": "TotemOfShieldingInstance",
+      "declaredFieldNames": [
+        "ActivationAnimation",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent",
+        "TotemClass"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "TotemOfShielding"
+    },
+    "enchanters-tome": {
+      "path": "Dungeons/Content/Content_DLC3/Actors/Items/EnchantersTome/BP_EnchantersTomeInstance",
+      "export": "Default__BP_EnchantersTomeInstance_C",
+      "nativeOrBlueprintParent": "EnchantersTome",
+      "declaredFieldNames": [
+        "ActivationAnimation",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent",
+        "TomeActorClass"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "EnchantersTome"
+    },
+    "item-cooldown-decrease": {
+      "path": "Dungeons/Content/Components/ArmorProperties/ItemCooldownDecrease/BP_ItemCooldownDecrease",
+      "export": "Default__BP_ItemCooldownDecrease_C",
+      "nativeOrBlueprintParent": "ItemCooldownDecrease",
+      "declaredFieldNames": [
+        "Effect",
+        "PropertyColorPrio"
+      ],
+      "binaryEquality": true,
+      "effectNativeClass": "ItemCooldownDecreaseGameplayEffect"
+    },
+    "cool-down": {
+      "path": "Dungeons/Content/Components/Enchantments/Celerity/BP_Celerity",
+      "export": "Default__BP_Celerity_C",
+      "nativeOrBlueprintParent": "Celerity",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    }
+  },
+  "referenceUcrt": {
+    "sha256": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+    "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/ucrtbase.dll",
+    "powfExportRva": "0x34630"
+  },
+  "referenceCrtForwarder": {
+    "sha256": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+    "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/api-ms-win-crt-math-l1-1-0.dll",
+    "powfForwardedTo": "ucrtbase.powf"
+  },
+  "referenceSdk": {
+    "ucrtbaseSha256": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+    "forwarderSha256": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+    "readerSha256": "05c657cd5a1f73577fdaaaa6ab25e5fe9bf9070b9cc88970c95095658c6f9a2d",
+    "readerPath": "research/native/ranged-final-20261101/pe_math.py",
+    "powfExportRva": "0x34630",
+    "forwarder": "ucrtbase.powf",
+    "dispatch": "reference SDK 10.0.22621.1 SSE2"
+  },
+  "nativeBinding": {
+    "enumRows": [
+      {
+        "rva": "0x33c6280",
+        "id": 6,
+        "name": "EArmorPropertyID::ItemCooldownDecrease"
+      },
+      {
+        "rva": "0x3414ec0",
+        "id": 94,
+        "name": "EEnchantmentTypeID::Celerity"
+      }
+    ],
+    "guard": {
+      "rawItemType": "CowardsArmor",
+      "nameXrefRva": "0x15334a",
+      "propertyIds": [
+        6,
+        8
+      ],
+      "ownerListWriterRva": "0x153364",
+      "scalarBits": "3f19999a",
+      "divisorBits": "3fd55555"
+    },
+    "cooldownAttributeNameRva": "0x31b7250",
+    "celeritySpecKeyRva": "0x44ac388",
+    "guardSpecKeyRva": "0x449aa38",
+    "divisionOp": 2,
+    "nativeCatalogProfiles": {
+      "boots-of-swiftness": {
+        "rawItemType": "BootsOfSwiftness",
+        "nameXrefRva": "0x14d863",
+        "nameStringRva": "0x32cfef0",
+        "baseBits": "40a00000",
+        "catalogWriterRvas": [
+          "0x14d96e",
+          "0x14d996"
+        ],
+        "constructorStoreRva": "0xad8291",
+        "vtableRva": "0x32c4688",
+        "activationEntryRva": "0xae5e60",
+        "dispatchRva": "0xae6070",
+        "route": "ordinary"
+      },
+      "harvester": {
+        "rawItemType": "Harvester",
+        "nameXrefRva": "0x161133",
+        "nameStringRva": "0x32ebbc8",
+        "baseBits": "40800000",
+        "catalogWriterRvas": [
+          "0x16124f",
+          "0x161264"
+        ],
+        "constructorStoreRva": "0xb18731",
+        "vtableRva": "0x32f9ec8",
+        "activationEntryRva": "0xb41370",
+        "dispatchRva": "0xb413cc",
+        "route": "ordinary"
+      },
+      "lightning-rod": {
+        "rawItemType": "LightningRod",
+        "nameXrefRva": "0x164453",
+        "nameStringRva": "0x32daf48",
+        "baseBits": "40000000",
+        "catalogWriterRvas": [
+          "0x16456f",
+          "0x164584"
+        ],
+        "constructorStoreRva": "0xb19ec1",
+        "vtableRva": "0x33010e0",
+        "activationEntryRva": "0x833a80",
+        "dispatchRva": "0xb626c6",
+        "route": "targeting-end"
+      },
+      "corrupted-seeds": {
+        "rawItemType": "CorruptedSeeds",
+        "nameXrefRva": "0x152ff9",
+        "nameStringRva": "0x32ed358",
+        "baseBits": "41200000",
+        "catalogWriterRvas": [
+          "0x15317d",
+          "0x1531a6"
+        ],
+        "constructorStoreRva": "0xad8741",
+        "vtableRva": "0x32c7938",
+        "activationEntryRva": "0xae7470",
+        "dispatchRva": "0xae7936",
+        "route": "ordinary",
+        "displayKeyXrefRva": "0x1530ad"
+      },
+      "gong-of-weakening": {
+        "rawItemType": "GongOfWeakening",
+        "nameXrefRva": "0x15f3b3",
+        "nameStringRva": "0x32cde20",
+        "baseBits": "41a00000",
+        "catalogWriterRvas": [
+          "0x15f4be",
+          "0x15f4e6"
+        ],
+        "constructorStoreRva": "0xb18521",
+        "vtableRva": "0x32f8f88",
+        "activationEntryRva": "0xb41260",
+        "dispatchRva": "0xb41318",
+        "route": "ordinary"
+      },
+      "totem-of-shielding": {
+        "rawItemType": "TotemOfShielding",
+        "nameXrefRva": "0x179024",
+        "nameStringRva": "0x32dc140",
+        "baseBits": "41a00000",
+        "catalogWriterRvas": [
+          "0x17911f",
+          "0x179147"
+        ],
+        "constructorStoreRva": "0xb1a6f9",
+        "vtableRva": "0x330bf08",
+        "activationEntryRva": "0xb44ee0",
+        "dispatchRva": "0xb44eed",
+        "route": "ordinary"
+      },
+      "enchanters-tome": {
+        "rawItemType": "EnchantersTome",
+        "nameXrefRva": "0x158b43",
+        "nameStringRva": "0x32e5a30",
+        "baseBits": "41700000",
+        "catalogWriterRvas": [
+          "0x158c4e",
+          "0x158c76"
+        ],
+        "constructorStoreRva": "0xad89a1",
+        "vtableRva": "0x32c9760",
+        "activationEntryRva": "0x833a80",
+        "dispatchRva": "0xb06846",
+        "route": "targeting-end"
+      },
+      "shadow-shifter": {
+        "rawItemType": "ShadowSplinter",
+        "nameXrefRva": "0x16e7e3",
+        "nameStringRva": "0x32ed658",
+        "baseBits": "40a00000",
+        "catalogWriterRvas": [
+          "0x16e902",
+          "0x16e92a"
+        ],
+        "constructorStoreRva": "0xb19756",
+        "vtableRva": "0x3302058",
+        "activationEntryRva": "0xb437d0",
+        "dispatchRva": "0xb43a76",
+        "route": "card-only"
+      }
+    },
+    "formatterTemplates": {
+      "outer": "{0} cooldown",
+      "integer": "%i",
+      "fractional": "%.1f"
+    },
+    "targetingEndPath": {
+      "activationEntryRva": "0x833a80",
+      "virtualSlot": "0x730",
+      "lightningRodEntryRva": "0xb62680",
+      "tomeEntryRva": "0xb06830",
+      "sharedTargetingEntryRva": "0x862b00",
+      "targetingEndBranchRva": "0x862cfd",
+      "inheritedBypassStoreRva": "0x82628b",
+      "getterBranchRva": "0x862d85",
+      "getterCallRva": "0x862daf"
+    },
+    "unicorn": "2.1.4",
+    "mxcsr": "1f80",
+    "codeWindows": [
+      {
+        "beginRva": "0xa7a940",
+        "endRva": "0xa7a960",
+        "sha256": "034668c4289f8e51e0f8db686348563b8630814191722a02531d4a8775064e87"
+      },
+      {
+        "beginRva": "0xa71ab0",
+        "endRva": "0xa71af5",
+        "sha256": "352e170d6dda113b7372f8da4708678f779e5d91ee16f38490a9f2e5413d2dd2"
+      },
+      {
+        "beginRva": "0xc87a30",
+        "endRva": "0xc87b16",
+        "sha256": "33ee9250adde38d652333cd5897510fe8219733c9ed5cd3abc884eaa0802d427"
+      },
+      {
+        "beginRva": "0xb4c480",
+        "endRva": "0xb4c4ef",
+        "sha256": "32c8f8c94b8f0d0a197ff112ccf87a3a166336e5010afafe3360ac0d48a3ebd7"
+      },
+      {
+        "beginRva": "0xc86b40",
+        "endRva": "0xc86b7b",
+        "sha256": "d060e434ee26c069fd97a77e2ce072a15fbfc7b21250bd5db16333b34f2ec57e"
+      },
+      {
+        "beginRva": "0xc86d40",
+        "endRva": "0xc86d7c",
+        "sha256": "97bbdd33217fc57cdce19d9200eb9333a261a3448237fe3938de63261aa5039f"
+      },
+      {
+        "beginRva": "0x3d2510",
+        "endRva": "0x3d26a0",
+        "sha256": "d76a186359108be25aefbc7ffe02f72bc84d6aab7064c2b62eb331673387a735"
+      },
+      {
+        "beginRva": "0x3d30e0",
+        "endRva": "0x3d31d6",
+        "sha256": "dcbf72f36bd28b181fb5135fb57a8de8f2ee5d5a3787ac94a1f74322d071c3c1"
+      },
+      {
+        "beginRva": "0xaecae0",
+        "endRva": "0xaecc7d",
+        "sha256": "05672c5348dea3a6e9dfe0e0f0a4205bac463c83855b1f6b799b831961a9ea2e"
+      },
+      {
+        "beginRva": "0xae8c90",
+        "endRva": "0xae8d22",
+        "sha256": "46c407e76a5929265d0b90e2691897933a44e0a23bad6c143beb7d247e1bbba8"
+      },
+      {
+        "beginRva": "0x833a80",
+        "endRva": "0x833b2b",
+        "sha256": "e9a1e472803052b723ad9471464101d1b359c84096a0226a001f2bc2541790a1"
+      },
+      {
+        "beginRva": "0xb62680",
+        "endRva": "0xb626cb",
+        "sha256": "cd7006490f30814523773a664e1dfd30b9be00253c095eaa66bf869794550832"
+      },
+      {
+        "beginRva": "0xb06830",
+        "endRva": "0xb0684b",
+        "sha256": "3aaa06078394f2c49a34a693bd3c41fa964722284d4c302a46135869e5eb9794"
+      },
+      {
+        "beginRva": "0x862d85",
+        "endRva": "0x862dc2",
+        "sha256": "7c9dfcd6ed9f524011621f60ef3dd15320446b9a96c1fe027ebabb003071a10c"
+      }
+    ],
+    "replayedIntervals": [
+      [
+        "0x14d96e",
+        "0x14d996"
+      ],
+      [
+        "0x15317d",
+        "0x1531a6"
+      ],
+      [
+        "0x153364",
+        "0x15336b"
+      ],
+      [
+        "0x153457",
+        "0x15345f"
+      ],
+      [
+        "0x158c4e",
+        "0x158c76"
+      ],
+      [
+        "0x15f4be",
+        "0x15f4e6"
+      ],
+      [
+        "0x16124f",
+        "0x161264"
+      ],
+      [
+        "0x16456f",
+        "0x164584"
+      ],
+      [
+        "0x16e902",
+        "0x16e92a"
+      ],
+      [
+        "0x17911f",
+        "0x179147"
+      ],
+      [
+        "0x3b5140",
+        "return"
+      ],
+      [
+        "0x3d2510",
+        "return"
+      ],
+      [
+        "0x3d30e0",
+        "return"
+      ],
+      [
+        "0x6df440",
+        "return"
+      ],
+      [
+        "0x826282",
+        "0x826299"
+      ],
+      [
+        "0x862d85",
+        "0x862db4"
+      ],
+      [
+        "0x91eaee",
+        "0x91eaf8"
+      ],
+      [
+        "0x91ed12",
+        "0x91ed19"
+      ],
+      [
+        "0x936421",
+        "0x936431"
+      ],
+      [
+        "0x936421",
+        "0x936445"
+      ],
+      [
+        "0xa47dca",
+        "0xa47e68"
+      ],
+      [
+        "0xa48052",
+        "0xa48059"
+      ],
+      [
+        "0xa4d03e",
+        "0xa4d106"
+      ],
+      [
+        "0xa64252",
+        "0xc87aa4"
+      ],
+      [
+        "0xa71ab0",
+        "0xa71af5"
+      ],
+      [
+        "0xa7a940",
+        "return"
+      ],
+      [
+        "0xad8291",
+        "0xad829b"
+      ],
+      [
+        "0xad8741",
+        "0xad874b"
+      ],
+      [
+        "0xad89a1",
+        "0xad89ab"
+      ],
+      [
+        "0xad91e9",
+        "0xad91f9"
+      ],
+      [
+        "0xae6070",
+        "0xae8d12"
+      ],
+      [
+        "0xae7936",
+        "0xae8d12"
+      ],
+      [
+        "0xb18521",
+        "0xb1852b"
+      ],
+      [
+        "0xb18731",
+        "0xb1873b"
+      ],
+      [
+        "0xb19756",
+        "0xb19760"
+      ],
+      [
+        "0xb19ec1",
+        "0xb19ecb"
+      ],
+      [
+        "0xb1a6f9",
+        "0xb1a703"
+      ],
+      [
+        "0xb1b575",
+        "0xb1b582"
+      ],
+      [
+        "0xb1b5ab",
+        "0xb1b5cb"
+      ],
+      [
+        "0xb41318",
+        "0xae8d12"
+      ],
+      [
+        "0xb413cc",
+        "0xae8d12"
+      ],
+      [
+        "0xb44eed",
+        "0xae8d12"
+      ],
+      [
+        "0xb6500d",
+        "0xb65057"
+      ],
+      [
+        "0xb67306",
+        "0xb6730a"
+      ],
+      [
+        "0xb67320",
+        "0xb67344"
+      ],
+      [
+        "0xc87afa",
+        "0xc87b16"
+      ]
+    ]
+  }
+}

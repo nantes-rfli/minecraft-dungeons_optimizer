@@ -1,0 +1,3431 @@
+{
+  "schemaVersion": 1,
+  "holdoutSha256": "541b9966c9b8cbc49526eec687f01c50445d0af8cf6973fefb36ac22fd261223",
+  "cases": {
+    "level": [
+      {
+        "id": "level-1",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f50efa9",
+          "cardPercent": 18,
+          "divisionBits": "3f9cd524"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "3fa00000"
+          },
+          "multiplierBits": "3f50efa9",
+          "cardSign": "-",
+          "cardPercent": 18,
+          "specDivisionBits": "3f9cd524",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-2",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f35fa75",
+          "cardPercent": 29,
+          "divisionBits": "3fb410bd"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "40066667"
+          },
+          "multiplierBits": "3f35fa75",
+          "cardSign": "-",
+          "cardPercent": 29,
+          "specDivisionBits": "3fb410bd",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-3",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f1e7fad",
+          "cardPercent": 38,
+          "divisionBits": "3fcebd65"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "403cccce"
+          },
+          "multiplierBits": "3f1e7fad",
+          "cardSign": "-",
+          "cardPercent": 38,
+          "specDivisionBits": "3fcebd65",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-4",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f0a0c6f",
+          "divisionBits": "3fed5da1"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "40733334"
+          },
+          "multiplierBits": "3f0a0c6f",
+          "specDivisionBits": "3fed5da1",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-5",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ef07954",
+          "divisionBits": "400843a6"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "4094cccd"
+          },
+          "multiplierBits": "3ef07954",
+          "specDivisionBits": "400843a6",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-6",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ed1726d",
+          "divisionBits": "401c733a"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "40b00001"
+          },
+          "multiplierBits": "3ed1726d",
+          "specDivisionBits": "401c733a",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-7",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3eb66c5a",
+          "divisionBits": "4033a050"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "40cb3334"
+          },
+          "multiplierBits": "3eb66c5a",
+          "specDivisionBits": "4033a050",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-8",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e9ee2e1",
+          "divisionBits": "404e3c50"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "40e66667"
+          },
+          "multiplierBits": "3e9ee2e1",
+          "specDivisionBits": "404e3c50",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-9",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e8a62d6",
+          "divisionBits": "406cc96d"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "4100cccd"
+          },
+          "multiplierBits": "3e8a62d6",
+          "specDivisionBits": "406cc96d",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-10",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e710fd7",
+          "divisionBits": "4087ee91"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "410e6666"
+          },
+          "multiplierBits": "3e710fd7",
+          "specDivisionBits": "4087ee91",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-11",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e51f584",
+          "divisionBits": "409c118b"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "411c0000"
+          },
+          "multiplierBits": "3e51f584",
+          "specDivisionBits": "409c118b",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "level-12",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e36de87",
+          "divisionBits": "40b3302a"
+        },
+        "trace": {
+          "powf": {
+            "baseBits": "3f59999a",
+            "exponentBits": "4129999a"
+          },
+          "multiplierBits": "3e36de87",
+          "specDivisionBits": "40b3302a",
+          "specKeyRva": "0x44ac388"
+        }
+      },
+      {
+        "id": "missing-level",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "missing-field",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "level-zero",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "level-thirteen",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "fractional-level",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "boolean-level",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "other-version",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "card": [
+      {
+        "id": "boots-of-swiftness",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "40a00000",
+          "cardSeconds": 5
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "nameStringRva": "0x32cfef0",
+          "format": {
+            "roundedCandidate": 5,
+            "comparisonInputBits": "40a00000",
+            "comparisonRoundTripBits": "40a00000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 5,
+            "argumentBits": "00000005",
+            "template": "%i",
+            "inputBits": "40a00000"
+          }
+        }
+      },
+      {
+        "id": "harvester",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "40800000",
+          "cardSeconds": 4
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "nameStringRva": "0x32ebbc8",
+          "format": {
+            "roundedCandidate": 4,
+            "comparisonInputBits": "40800000",
+            "comparisonRoundTripBits": "40800000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 4,
+            "argumentBits": "00000004",
+            "template": "%i",
+            "inputBits": "40800000"
+          }
+        }
+      },
+      {
+        "id": "lightning-rod",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "40000000",
+          "cardSeconds": 2
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "nameStringRva": "0x32daf48",
+          "format": {
+            "roundedCandidate": 2,
+            "comparisonInputBits": "40000000",
+            "comparisonRoundTripBits": "40000000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 2,
+            "argumentBits": "00000002",
+            "template": "%i",
+            "inputBits": "40000000"
+          }
+        }
+      },
+      {
+        "id": "corrupted-seeds",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "41200000",
+          "cardSeconds": 10
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "nameStringRva": "0x32ed358",
+          "format": {
+            "roundedCandidate": 10,
+            "comparisonInputBits": "41200000",
+            "comparisonRoundTripBits": "41200000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 10,
+            "argumentBits": "0000000a",
+            "template": "%i",
+            "inputBits": "41200000"
+          }
+        }
+      },
+      {
+        "id": "gong-of-weakening",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "41a00000",
+          "cardSeconds": 20
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "nameStringRva": "0x32cde20",
+          "format": {
+            "roundedCandidate": 20,
+            "comparisonInputBits": "41a00000",
+            "comparisonRoundTripBits": "41a00000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 20,
+            "argumentBits": "00000014",
+            "template": "%i",
+            "inputBits": "41a00000"
+          }
+        }
+      },
+      {
+        "id": "totem-of-shielding",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "41a00000",
+          "cardSeconds": 20
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "nameStringRva": "0x32dc140",
+          "format": {
+            "roundedCandidate": 20,
+            "comparisonInputBits": "41a00000",
+            "comparisonRoundTripBits": "41a00000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 20,
+            "argumentBits": "00000014",
+            "template": "%i",
+            "inputBits": "41a00000"
+          }
+        }
+      },
+      {
+        "id": "enchanters-tome",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "41700000",
+          "cardSeconds": 15
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "nameStringRva": "0x32e5a30",
+          "format": {
+            "roundedCandidate": 15,
+            "comparisonInputBits": "41700000",
+            "comparisonRoundTripBits": "41700000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 15,
+            "argumentBits": "0000000f",
+            "template": "%i",
+            "inputBits": "41700000"
+          }
+        }
+      },
+      {
+        "id": "shadow-shifter",
+        "status": "known",
+        "value": {
+          "baseSecondsBits": "40a00000",
+          "cardSeconds": 5
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "nameStringRva": "0x32ed658",
+          "format": {
+            "roundedCandidate": 5,
+            "comparisonInputBits": "40a00000",
+            "comparisonRoundTripBits": "40a00000",
+            "terminalRva": "0xc86b7b",
+            "formatterKind": "integer",
+            "cardSeconds": 5,
+            "argumentBits": "00000005",
+            "template": "%i",
+            "inputBits": "40a00000"
+          }
+        }
+      },
+      {
+        "id": "missing-identity",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "unreviewed-artifact",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "other-template",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "formatter": [
+      {
+        "id": "explicit-positive-zero",
+        "status": "known",
+        "value": {
+          "visible": false
+        },
+        "trace": {
+          "terminalRva": "0xaf4b77",
+          "inputBits": "00000000"
+        }
+      },
+      {
+        "id": "small-positive",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 0.0032500000670552254,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 0,
+          "comparisonInputBits": "3b54fdf4",
+          "comparisonRoundTripBits": "00000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 0.0032500000670552254,
+          "argumentBits": "3f6a9fbe80000000",
+          "template": "%.1f",
+          "inputBits": "3b54fdf4"
+        }
+      },
+      {
+        "id": "smallest-normal",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 1.1754943508222875e-38,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 0,
+          "comparisonInputBits": "00800000",
+          "comparisonRoundTripBits": "00000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 1.1754943508222875e-38,
+          "argumentBits": "3810000000000000",
+          "template": "%.1f",
+          "inputBits": "00800000"
+        }
+      },
+      {
+        "id": "smallest-subnormal",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 1.401298464324817e-45,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 0,
+          "comparisonInputBits": "00000001",
+          "comparisonRoundTripBits": "00000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 1.401298464324817e-45,
+          "argumentBits": "36a0000000000000",
+          "template": "%.1f",
+          "inputBits": "00000001"
+        }
+      },
+      {
+        "id": "positive-rounds-to-zero",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 0.1875,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 0,
+          "comparisonInputBits": "3e400000",
+          "comparisonRoundTripBits": "00000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 0.1875,
+          "argumentBits": "3fc8000000000000",
+          "template": "%.1f",
+          "inputBits": "3e400000"
+        }
+      },
+      {
+        "id": "first-half-predecessor",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 0.4999999701976776,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 1,
+          "comparisonInputBits": "3effffff",
+          "comparisonRoundTripBits": "3f800000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 0.4999999701976776,
+          "argumentBits": "3fdfffffe0000000",
+          "template": "%.1f",
+          "inputBits": "3effffff"
+        }
+      },
+      {
+        "id": "first-half",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 0.5,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 1,
+          "comparisonInputBits": "3f000000",
+          "comparisonRoundTripBits": "3f800000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 0.5,
+          "argumentBits": "3fe0000000000000",
+          "template": "%.1f",
+          "inputBits": "3f000000"
+        }
+      },
+      {
+        "id": "first-half-successor",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 0.5000000596046448,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 1,
+          "comparisonInputBits": "3f000001",
+          "comparisonRoundTripBits": "3f800000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 0.5000000596046448,
+          "argumentBits": "3fe0000020000000",
+          "template": "%.1f",
+          "inputBits": "3f000001"
+        }
+      },
+      {
+        "id": "one-point-two-five",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 1.25,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 1,
+          "comparisonInputBits": "3fa00000",
+          "comparisonRoundTripBits": "3f800000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 1.25,
+          "argumentBits": "3ff4000000000000",
+          "template": "%.1f",
+          "inputBits": "3fa00000"
+        }
+      },
+      {
+        "id": "second-half-predecessor",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 1.4999998807907104,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 1,
+          "comparisonInputBits": "3fbfffff",
+          "comparisonRoundTripBits": "3f800000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 1.4999998807907104,
+          "argumentBits": "3ff7ffffe0000000",
+          "template": "%.1f",
+          "inputBits": "3fbfffff"
+        }
+      },
+      {
+        "id": "second-half",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 1.5,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 2,
+          "comparisonInputBits": "3fc00000",
+          "comparisonRoundTripBits": "40000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 1.5,
+          "argumentBits": "3ff8000000000000",
+          "template": "%.1f",
+          "inputBits": "3fc00000"
+        }
+      },
+      {
+        "id": "second-half-successor",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 1.5000001192092896,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 2,
+          "comparisonInputBits": "3fc00001",
+          "comparisonRoundTripBits": "40000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 1.5000001192092896,
+          "argumentBits": "3ff8000020000000",
+          "template": "%.1f",
+          "inputBits": "3fc00001"
+        }
+      },
+      {
+        "id": "even-tie-low",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 2.25,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 2,
+          "comparisonInputBits": "40100000",
+          "comparisonRoundTripBits": "40000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 2.25,
+          "argumentBits": "4002000000000000",
+          "template": "%.1f",
+          "inputBits": "40100000"
+        }
+      },
+      {
+        "id": "odd-tie-high",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 2.75,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 3,
+          "comparisonInputBits": "40300000",
+          "comparisonRoundTripBits": "40400000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 2.75,
+          "argumentBits": "4006000000000000",
+          "template": "%.1f",
+          "inputBits": "40300000"
+        }
+      },
+      {
+        "id": "next-half-predecessor",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 2.499999761581421,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 2,
+          "comparisonInputBits": "401fffff",
+          "comparisonRoundTripBits": "40000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 2.499999761581421,
+          "argumentBits": "4003ffffe0000000",
+          "template": "%.1f",
+          "inputBits": "401fffff"
+        }
+      },
+      {
+        "id": "next-half-exact",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 2.5,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 3,
+          "comparisonInputBits": "40200000",
+          "comparisonRoundTripBits": "40400000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 2.5,
+          "argumentBits": "4004000000000000",
+          "template": "%.1f",
+          "inputBits": "40200000"
+        }
+      },
+      {
+        "id": "mixed-decimal",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 7.488999843597412,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 7,
+          "comparisonInputBits": "40efa5e3",
+          "comparisonRoundTripBits": "40e00000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 7.488999843597412,
+          "argumentBits": "401df4bc60000000",
+          "template": "%.1f",
+          "inputBits": "40efa5e3"
+        }
+      },
+      {
+        "id": "another-mixed-decimal",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 7.500999927520752,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 8,
+          "comparisonInputBits": "40f00831",
+          "comparisonRoundTripBits": "41000000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 7.500999927520752,
+          "argumentBits": "401e010620000000",
+          "template": "%.1f",
+          "inputBits": "40f00831"
+        }
+      },
+      {
+        "id": "upper-bound",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 1000,
+          "formatterKind": "integer"
+        },
+        "trace": {
+          "roundedCandidate": 1000,
+          "comparisonInputBits": "447a0000",
+          "comparisonRoundTripBits": "447a0000",
+          "terminalRva": "0xc86b7b",
+          "formatterKind": "integer",
+          "cardSeconds": 1000,
+          "argumentBits": "000003e8",
+          "template": "%i",
+          "inputBits": "447a0000"
+        }
+      },
+      {
+        "id": "near-upper-half",
+        "status": "known",
+        "value": {
+          "visible": true,
+          "cardSeconds": 998.5,
+          "formatterKind": "fractional"
+        },
+        "trace": {
+          "roundedCandidate": 999,
+          "comparisonInputBits": "4479a000",
+          "comparisonRoundTripBits": "4479c000",
+          "terminalRva": "0xc86d7c",
+          "formatterKind": "fractional",
+          "cardSeconds": 998.5,
+          "argumentBits": "408f340000000000",
+          "template": "%.1f",
+          "inputBits": "4479a000"
+        }
+      },
+      {
+        "id": "missing-seconds",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "negative-zero",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "negative",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "positive-underflow",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "beyond-range",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "wrong-type",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "unreviewed-comparator",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ],
+    "composition": [
+      {
+        "id": "boots-of-swiftness-baseline",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "40a00000"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40a00000",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "40a00000"
+        }
+      },
+      {
+        "id": "boots-of-swiftness-guard-then-merged-level-10",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e505c83",
+          "secondsBits": "3f8239d2"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3f8239d2",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "409d43e6"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "409d43e6",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "4087ee91",
+              "stackedMagnitudeBits": "4087ee91"
+            }
+          ],
+          "multiplierBits": "3e505c83",
+          "getterSecondsBits": "3f8239d2"
+        }
+      },
+      {
+        "id": "boots-of-swiftness-merged-level-10-then-guard",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e505c83",
+          "secondsBits": "3f8239d2"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3f8239d2",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "4087ee91",
+            "409d43e6"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "409d43e6",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "4087ee91",
+              "stackedMagnitudeBits": "4087ee91"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3e505c83",
+          "getterSecondsBits": "3f8239d2"
+        }
+      },
+      {
+        "id": "boots-of-swiftness-guard-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f0a0c6f",
+          "secondsBits": "402c8f8b"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "402c8f8b",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fed5da0"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fed5da0",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "3fed5da1",
+              "stackedMagnitudeBits": "3fed5da1"
+            }
+          ],
+          "multiplierBits": "3f0a0c6f",
+          "getterSecondsBits": "402c8f8b"
+        }
+      },
+      {
+        "id": "boots-of-swiftness-cool-down-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "40400002"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40400002",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "4033a050",
+              "stackedMagnitudeBits": "4033a050"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "40400002"
+        }
+      },
+      {
+        "id": "boots-of-swiftness-both-unqualified-smaller-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "3ea00000"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "40a00000",
+          "overrideBits": "3ea00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "3fb410bd",
+              "stackedMagnitudeBits": "3fb410bd"
+            },
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "3ea00000"
+        }
+      },
+      {
+        "id": "harvester-baseline",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "40800000"
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40800000",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "40800000"
+        }
+      },
+      {
+        "id": "harvester-guard-then-merged-level-5",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3eb721d4",
+          "secondsBits": "3fb721d4"
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3fb721d4",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4032ee50"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "4032ee50",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "400843a6",
+              "stackedMagnitudeBits": "400843a6"
+            }
+          ],
+          "multiplierBits": "3eb721d4",
+          "getterSecondsBits": "3fb721d4"
+        }
+      },
+      {
+        "id": "harvester-merged-level-5-then-guard",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3eb721d4",
+          "secondsBits": "3fb721d4"
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3fb721d4",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "400843a6",
+            "4032ee50"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "4032ee50",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "400843a6",
+              "stackedMagnitudeBits": "400843a6"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3eb721d4",
+          "getterSecondsBits": "3fb721d4"
+        }
+      },
+      {
+        "id": "harvester-guard-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ef07953",
+          "secondsBits": "3ff07953"
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3ff07953",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "400843a6"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "400843a6",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "400843a6",
+              "stackedMagnitudeBits": "400843a6"
+            }
+          ],
+          "multiplierBits": "3ef07953",
+          "getterSecondsBits": "3ff07953"
+        }
+      },
+      {
+        "id": "harvester-cool-down-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "4019999b"
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "4019999b",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "404e3c50",
+              "stackedMagnitudeBits": "404e3c50"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "4019999b"
+        }
+      },
+      {
+        "id": "harvester-both-unqualified-smaller-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "3ea00000"
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "40800000",
+          "overrideBits": "3ea00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "3fb410bd",
+              "stackedMagnitudeBits": "3fb410bd"
+            },
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "3ea00000"
+        }
+      },
+      {
+        "id": "lightning-rod-baseline",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "40000000"
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40000000",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "40000000"
+        }
+      },
+      {
+        "id": "lightning-rod-guard-then-merged-level-11",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e38b5e9",
+          "secondsBits": "3eb8b5e9"
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3eb8b5e9",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "40b166e0"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40b166e0",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "409c118b",
+              "stackedMagnitudeBits": "409c118b"
+            }
+          ],
+          "multiplierBits": "3e38b5e9",
+          "getterSecondsBits": "3eb8b5e9"
+        }
+      },
+      {
+        "id": "lightning-rod-merged-level-11-then-guard",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e38b5e9",
+          "secondsBits": "3eb8b5e9"
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3eb8b5e9",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "409c118b",
+            "40b166e0"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40b166e0",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "409c118b",
+              "stackedMagnitudeBits": "409c118b"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3e38b5e9",
+          "getterSecondsBits": "3eb8b5e9"
+        }
+      },
+      {
+        "id": "lightning-rod-guard-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ed1726d",
+          "secondsBits": "3f51726d"
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3f51726d",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "401c733a"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "401c733a",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "401c733a",
+              "stackedMagnitudeBits": "401c733a"
+            }
+          ],
+          "multiplierBits": "3ed1726d",
+          "getterSecondsBits": "3f51726d"
+        }
+      },
+      {
+        "id": "lightning-rod-cool-down-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "3f99999b"
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3f99999b",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "406cc96d",
+              "stackedMagnitudeBits": "406cc96d"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "3f99999b"
+        }
+      },
+      {
+        "id": "lightning-rod-both-unqualified-smaller-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "3ea00000"
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "40000000",
+          "overrideBits": "3ea00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "3fb410bd",
+              "stackedMagnitudeBits": "3fb410bd"
+            },
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "3ea00000"
+        }
+      },
+      {
+        "id": "corrupted-seeds-baseline",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "41200000"
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41200000",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "41200000"
+        }
+      },
+      {
+        "id": "corrupted-seeds-guard-then-merged-level-12",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e2369f7",
+          "secondsBits": "3fcc4475"
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3fcc4475",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "40c8857f"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40c8857f",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "40b3302a",
+              "stackedMagnitudeBits": "40b3302a"
+            }
+          ],
+          "multiplierBits": "3e2369f7",
+          "getterSecondsBits": "3fcc4475"
+        }
+      },
+      {
+        "id": "corrupted-seeds-merged-level-12-then-guard",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e2369f7",
+          "secondsBits": "3fcc4475"
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3fcc4475",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "40b3302a",
+            "40c8857f"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40c8857f",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "40b3302a",
+              "stackedMagnitudeBits": "40b3302a"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3e2369f7",
+          "getterSecondsBits": "3fcc4475"
+        }
+      },
+      {
+        "id": "corrupted-seeds-guard-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f0a0c6f",
+          "secondsBits": "40ac8f8b"
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40ac8f8b",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fed5da0"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fed5da0",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "3fed5da1",
+              "stackedMagnitudeBits": "3fed5da1"
+            }
+          ],
+          "multiplierBits": "3f0a0c6f",
+          "getterSecondsBits": "40ac8f8b"
+        }
+      },
+      {
+        "id": "corrupted-seeds-cool-down-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "40c00002"
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40c00002",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "4033a050",
+              "stackedMagnitudeBits": "4033a050"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "40c00002"
+        }
+      },
+      {
+        "id": "corrupted-seeds-both-unqualified-smaller-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "3ea00000"
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "41200000",
+          "overrideBits": "3ea00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "3fb410bd",
+              "stackedMagnitudeBits": "3fb410bd"
+            },
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "3ea00000"
+        }
+      },
+      {
+        "id": "gong-of-weakening-baseline",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "41a00000"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41a00000",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "41a00000"
+        }
+      },
+      {
+        "id": "gong-of-weakening-guard-then-merged-level-7",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e9368bd",
+          "secondsBits": "40b842ec"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40b842ec",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "405e4afa"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "405e4afa",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "4033a050",
+              "stackedMagnitudeBits": "4033a050"
+            }
+          ],
+          "multiplierBits": "3e9368bd",
+          "getterSecondsBits": "40b842ec"
+        }
+      },
+      {
+        "id": "gong-of-weakening-merged-level-7-then-guard",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e9368bd",
+          "secondsBits": "40b842ec"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40b842ec",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "4033a050",
+            "405e4afa"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "405e4afa",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "4033a050",
+              "stackedMagnitudeBits": "4033a050"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3e9368bd",
+          "getterSecondsBits": "40b842ec"
+        }
+      },
+      {
+        "id": "gong-of-weakening-guard-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ef07953",
+          "secondsBits": "41164bd4"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41164bd4",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "400843a6"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "400843a6",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "400843a6",
+              "stackedMagnitudeBits": "400843a6"
+            }
+          ],
+          "multiplierBits": "3ef07953",
+          "getterSecondsBits": "41164bd4"
+        }
+      },
+      {
+        "id": "gong-of-weakening-cool-down-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "41400002"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41400002",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "404e3c50",
+              "stackedMagnitudeBits": "404e3c50"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "41400002"
+        }
+      },
+      {
+        "id": "gong-of-weakening-both-unqualified-smaller-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "3ea00000"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "41a00000",
+          "overrideBits": "3ea00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "3fb410bd",
+              "stackedMagnitudeBits": "3fb410bd"
+            },
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "3ea00000"
+        }
+      },
+      {
+        "id": "totem-of-shielding-baseline",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "41a00000"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41a00000",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "41a00000"
+        }
+      },
+      {
+        "id": "totem-of-shielding-guard-then-merged-level-8",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e83a66b",
+          "secondsBits": "40a49006"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40a49006",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4078e6fa"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "4078e6fa",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "404e3c50",
+              "stackedMagnitudeBits": "404e3c50"
+            }
+          ],
+          "multiplierBits": "3e83a66b",
+          "getterSecondsBits": "40a49006"
+        }
+      },
+      {
+        "id": "totem-of-shielding-merged-level-8-then-guard",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e83a66b",
+          "secondsBits": "40a49006"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40a49006",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "404e3c50",
+            "4078e6fa"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "4078e6fa",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "404e3c50",
+              "stackedMagnitudeBits": "404e3c50"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3e83a66b",
+          "getterSecondsBits": "40a49006"
+        }
+      },
+      {
+        "id": "totem-of-shielding-guard-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ed1726d",
+          "secondsBits": "4102e784"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "4102e784",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "401c733a"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "401c733a",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "401c733a",
+              "stackedMagnitudeBits": "401c733a"
+            }
+          ],
+          "multiplierBits": "3ed1726d",
+          "getterSecondsBits": "4102e784"
+        }
+      },
+      {
+        "id": "totem-of-shielding-cool-down-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "41400002"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41400002",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "406cc96d",
+              "stackedMagnitudeBits": "406cc96d"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "41400002"
+        }
+      },
+      {
+        "id": "totem-of-shielding-both-unqualified-smaller-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "3ea00000"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "41a00000",
+          "overrideBits": "3ea00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "3fb410bd",
+              "stackedMagnitudeBits": "3fb410bd"
+            },
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "3ea00000"
+        }
+      },
+      {
+        "id": "enchanters-tome-baseline",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "41700000"
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41700000",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "41700000"
+        }
+      },
+      {
+        "id": "enchanters-tome-guard-then-merged-level-6",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ea49117",
+          "secondsBits": "409a4806"
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "409a4806",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "40471de4"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40471de4",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "401c733a",
+              "stackedMagnitudeBits": "401c733a"
+            }
+          ],
+          "multiplierBits": "3ea49117",
+          "getterSecondsBits": "409a4806"
+        }
+      },
+      {
+        "id": "enchanters-tome-merged-level-6-then-guard",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ea49117",
+          "secondsBits": "409a4806"
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "409a4806",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "401c733a",
+            "40471de4"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40471de4",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "401c733a",
+              "stackedMagnitudeBits": "401c733a"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3ea49117",
+          "getterSecondsBits": "409a4806"
+        }
+      },
+      {
+        "id": "enchanters-tome-guard-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f0a0c6f",
+          "secondsBits": "41016ba8"
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41016ba8",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fed5da0"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fed5da0",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "3fed5da1",
+              "stackedMagnitudeBits": "3fed5da1"
+            }
+          ],
+          "multiplierBits": "3f0a0c6f",
+          "getterSecondsBits": "41016ba8"
+        }
+      },
+      {
+        "id": "enchanters-tome-cool-down-unqualified",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "41100001"
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "41100001",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "4033a050",
+              "stackedMagnitudeBits": "4033a050"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "41100001"
+        }
+      },
+      {
+        "id": "enchanters-tome-both-unqualified-smaller-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "3ea00000"
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "41700000",
+          "overrideBits": "3ea00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3f800000",
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": false,
+              "inputMagnitudeBits": "3fb410bd",
+              "stackedMagnitudeBits": "3fb410bd"
+            },
+            {
+              "kind": "guard",
+              "qualified": false,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "3ea00000"
+        }
+      },
+      {
+        "id": "boots-equal-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "40a00000"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40a00000",
+          "overrideBits": "40a00000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "40a00000"
+        }
+      },
+      {
+        "id": "boots-predecessor-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "409fffff"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "40a00000",
+          "overrideBits": "409fffff",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "409fffff"
+        }
+      },
+      {
+        "id": "boots-successor-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f800000",
+          "secondsBits": "40a00000"
+        },
+        "trace": {
+          "baseBits": "40a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40a00000",
+          "overrideBits": "40a00001",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3f800000",
+          "divisionRecords": [],
+          "multiplierBits": "3f800000",
+          "getterSecondsBits": "40a00000"
+        }
+      },
+      {
+        "id": "harvester-override-above-effective",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ea49117",
+          "secondsBits": "3fa49117"
+        },
+        "trace": {
+          "baseBits": "40800000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "3fa49117",
+          "overrideBits": "41080000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "401c733a",
+            "40471de4"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40471de4",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "401c733a",
+              "stackedMagnitudeBits": "401c733a"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3ea49117",
+          "getterSecondsBits": "3fa49117"
+        }
+      },
+      {
+        "id": "rod-positive-subnormal-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ecb164a",
+          "secondsBits": "00000001"
+        },
+        "trace": {
+          "baseBits": "40000000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "3f4b164a",
+          "overrideBits": "00000001",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4021597a"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "4021597a",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "3fed5da1",
+              "stackedMagnitudeBits": "3fed5da1"
+            }
+          ],
+          "multiplierBits": "3ecb164a",
+          "getterSecondsBits": "00000001"
+        }
+      },
+      {
+        "id": "seeds-guard-only",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f19999b",
+          "secondsBits": "40c00002"
+        },
+        "trace": {
+          "baseBits": "41200000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "40c00002",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3fd55554",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3f19999b",
+          "getterSecondsBits": "40c00002"
+        }
+      },
+      {
+        "id": "tome-full-merged",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e2369f7",
+          "secondsBits": "3de147ae"
+        },
+        "trace": {
+          "baseBits": "41700000",
+          "route": "targeting-end",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": true,
+          "unoverriddenSecondsBits": "40193358",
+          "overrideBits": "3de147ae",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0x862db4",
+          "denominatorProgression": [
+            "3f800000",
+            "40b3302a",
+            "40c8857f"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40c8857f",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "40b3302a",
+              "stackedMagnitudeBits": "40b3302a"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3e2369f7",
+          "getterSecondsBits": "3de147ae"
+        }
+      },
+      {
+        "id": "gong-all-zero-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f074fec",
+          "secondsBits": "412923e7"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "412923e7",
+          "overrideBits": "00000000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "3ff22a78"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "3ff22a78",
+          "divisionRecords": [
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            },
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "3f9cd524",
+              "stackedMagnitudeBits": "3f9cd524"
+            }
+          ],
+          "multiplierBits": "3f074fec",
+          "getterSecondsBits": "412923e7"
+        }
+      },
+      {
+        "id": "shielding-large-override",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3e2369f7",
+          "secondsBits": "404c4475"
+        },
+        "trace": {
+          "baseBits": "41a00000",
+          "route": "ordinary",
+          "attributeReads": [
+            "multiplier",
+            "override"
+          ],
+          "overrideApplied": false,
+          "unoverriddenSecondsBits": "404c4475",
+          "overrideBits": "447a0000",
+          "getterReturnSeen": true,
+          "callerTerminalRva": "0xae8d12",
+          "denominatorProgression": [
+            "3f800000",
+            "40b3302a",
+            "40c8857f"
+          ],
+          "numeratorBits": "3f800000",
+          "denominatorBits": "40c8857f",
+          "divisionRecords": [
+            {
+              "kind": "cool-down",
+              "qualified": true,
+              "inputMagnitudeBits": "40b3302a",
+              "stackedMagnitudeBits": "40b3302a"
+            },
+            {
+              "kind": "guard",
+              "qualified": true,
+              "inputMagnitudeBits": "3fd55555",
+              "stackedMagnitudeBits": "3fd55555"
+            }
+          ],
+          "multiplierBits": "3e2369f7",
+          "getterSecondsBits": "404c4475"
+        }
+      },
+      {
+        "id": "missing-artifact",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "missing-qualification",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "missing-level",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "missing-records",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "missing-override",
+        "status": "unknown",
+        "reason": "incomplete-explicit-input"
+      },
+      {
+        "id": "two-merged-objects",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "two-guard-properties",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "unreviewed-source",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "unreviewed-level",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "shadow-initial-candidate-held",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "negative-override",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "negative-zero-override",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "positive-underflow-override",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "nonboolean-qualified",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "guard-injected-level",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "alternate-owner-channel",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      },
+      {
+        "id": "other-context",
+        "status": "unsupported",
+        "reason": "outside-frozen-contract"
+      }
+    ]
+  },
+  "nativeControls": {
+    "native-negative-zero-card-hidden": {
+      "value": {
+        "visible": false
+      },
+      "trace": {
+        "terminalRva": "0xaf4b77",
+        "inputBits": "80000000"
+      },
+      "promotion": "excluded-control"
+    },
+    "native-negative-card-hidden": {
+      "value": {
+        "visible": false
+      },
+      "trace": {
+        "terminalRva": "0xaf4b77",
+        "inputBits": "bfa00000"
+      },
+      "promotion": "excluded-control"
+    },
+    "native-separate-objects-comparison": {
+      "value": {
+        "multiplierBits": "3e8bd977",
+        "secondsBits": "3f8bd977"
+      },
+      "trace": {
+        "baseBits": "40800000",
+        "route": "ordinary",
+        "attributeReads": [
+          "multiplier",
+          "override"
+        ],
+        "overrideApplied": false,
+        "unoverriddenSecondsBits": "3f8bd977",
+        "overrideBits": "00000000",
+        "getterReturnSeen": true,
+        "callerTerminalRva": "0xae8d12",
+        "denominatorProgression": [
+          "3f800000",
+          "3fed5da0",
+          "406a4f20"
+        ],
+        "numeratorBits": "3f800000",
+        "denominatorBits": "406a4f20",
+        "divisionRecords": [
+          {
+            "kind": "cool-down",
+            "qualified": true,
+            "inputMagnitudeBits": "3fed5da1",
+            "stackedMagnitudeBits": "3fed5da1"
+          },
+          {
+            "kind": "cool-down",
+            "qualified": true,
+            "inputMagnitudeBits": "4033a050",
+            "stackedMagnitudeBits": "4033a050"
+          }
+        ],
+        "multiplierBits": "3e8bd977",
+        "getterSecondsBits": "3f8bd977"
+      },
+      "promotion": "excluded-control"
+    }
+  },
+  "supplementalOrderSensitivity": {
+    "purpose": "post-holdout native reconstruction, not independent frozen inputs",
+    "artifactId": "boots-of-swiftness",
+    "rows": [
+      {
+        "level": 1,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3f074fec",
+            "secondsBits": "402923e7"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "3ff22a78"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3f074fec",
+            "secondsBits": "402923e7"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3f9cd524",
+            "3ff22a78"
+          ]
+        }
+      },
+      {
+        "level": 2,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3ef6ef25",
+            "secondsBits": "401a5577"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4004b308"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3ef6ef25",
+            "secondsBits": "401a5577"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fb410bc",
+            "4004b308"
+          ]
+        }
+      },
+      {
+        "level": 3,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3ee061d6",
+            "secondsBits": "400c3d26"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4012095c"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3ee061d6",
+            "secondsBits": "400c3d26"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fcebd64",
+            "4012095c"
+          ]
+        }
+      },
+      {
+        "level": 4,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3ecb164a",
+            "secondsBits": "3ffddbdc"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4021597a"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3ecb164a",
+            "secondsBits": "3ffddbdc"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fed5da0",
+            "4021597a"
+          ]
+        }
+      },
+      {
+        "level": 5,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3eb721d4",
+            "secondsBits": "3fe4ea49"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4032ee50"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3eb721d4",
+            "secondsBits": "3fe4ea49"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "400843a6",
+            "4032ee50"
+          ]
+        }
+      },
+      {
+        "level": 6,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3ea49117",
+            "secondsBits": "3fcdb55d"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "40471de4"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3ea49117",
+            "secondsBits": "3fcdb55d"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "401c733a",
+            "40471de4"
+          ]
+        }
+      },
+      {
+        "level": 7,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3e9368bd",
+            "secondsBits": "3fb842ec"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "405e4afa"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3e9368bd",
+            "secondsBits": "3fb842ec"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "4033a050",
+            "405e4afa"
+          ]
+        }
+      },
+      {
+        "level": 8,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3e83a66b",
+            "secondsBits": "3fa49006"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "4078e6fa"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3e83a66b",
+            "secondsBits": "3fa49006"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "404e3c50",
+            "4078e6fa"
+          ]
+        }
+      },
+      {
+        "level": 9,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3e6a83cf",
+            "secondsBits": "3f929261"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "408bba0c"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3e6a83d0",
+            "secondsBits": "3f929262"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "406cc96c",
+            "408bba0b"
+          ]
+        }
+      },
+      {
+        "level": 10,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3e505c83",
+            "secondsBits": "3f8239d2"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "409d43e6"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3e505c83",
+            "secondsBits": "3f8239d2"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "4087ee91",
+            "409d43e6"
+          ]
+        }
+      },
+      {
+        "level": 11,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3e38b5e9",
+            "secondsBits": "3f66e363"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "40b166e0"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3e38b5e9",
+            "secondsBits": "3f66e363"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "409c118b",
+            "40b166e0"
+          ]
+        }
+      },
+      {
+        "level": 12,
+        "guardFirst": {
+          "value": {
+            "multiplierBits": "3e2369f7",
+            "secondsBits": "3f4c4475"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "3fd55554",
+            "40c8857f"
+          ]
+        },
+        "coolDownFirst": {
+          "value": {
+            "multiplierBits": "3e2369f7",
+            "secondsBits": "3f4c4475"
+          },
+          "denominatorProgression": [
+            "3f800000",
+            "40b3302a",
+            "40c8857f"
+          ]
+        }
+      }
+    ]
+  },
+  "sourceProofSha256": "a3c66033517e093d0c846d253c2b42bcb661032b64bbd2439a88c3cb7e3e0087"
+}
