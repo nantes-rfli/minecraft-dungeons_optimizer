@@ -68,6 +68,10 @@
     {
       "path": "research/native/cooldown-composition-adoption/authenticated-build.json",
       "sha256": "29d3bff3efb8eee539e1d06ab737ea10eed1f1b0f252062b78aaf735fbe7a22f"
+    },
+    {
+      "path": "research/native/damage-composition-adoption/authenticated-build.json",
+      "sha256": "aa81095a46496740375652cc3d7502e3cf05478b6c248c1e014da464751fa225"
     }
   ],
   "claims": [
@@ -7853,6 +7857,703 @@
         "contractReview": {
           "path": "research/native/cooldown-composition-adoption/r3-contract-review.json",
           "sha256": "330ab3736f70747f598f72c669f20ba57d03ba3a5f739ae6cff4de76f3ebaf1b"
+        }
+      }
+    },
+    {
+      "id": "damage.composition.coefficient",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/damage-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-damage-composition-ordinary",
+          "damageMechanicId": "coefficient"
+        },
+        "inputs": [
+          {
+            "name": "kind",
+            "format": "enum",
+            "unit": "resolved effect",
+            "range": "power ID51, sharpness ID1, ranged-armor ID11"
+          },
+          {
+            "name": "level",
+            "format": "integer",
+            "unit": "resolved Tier or aggregate Level",
+            "range": "Power 1..3, Sharpness 1..12, armor 1"
+          },
+          {
+            "name": "role",
+            "format": "integer",
+            "unit": "normal owner role",
+            "range": "3 only"
+          }
+        ],
+        "terminal": "damage-resolved-spec-coefficient",
+        "output": {
+          "format": "damage-records-sha256",
+          "unit": "binary32-multiplier"
+        },
+        "path": [
+          "Original role branch abf8e7, resolved Level, registration and functor acffb0, authentic reference SDK SSE2 powf and original keyed spec write/read. Power and Sharpness use F(powf(1.1f,L)).",
+          "ID11 Native ctor 9210df and authenticated Cooked 1.30f override, writer 937981; registered Multiplication op1 magnitude kind3. Hunter/Archer and Phantom/Frost Bite identity and inherited catalog records re-read; four exact named armors."
+        ],
+        "branches": [
+          "Distinct Power objects and already aggregated Sharpness Level; role3 only. The normal ID11 property returns 1.30f with one qualifying record.",
+          "SHA-256 of UTF-8 JSON.stringify([multiplierBits]), eight lowercase hex digits for binary32 big-endian.",
+          "Published-domain source reconstructions are compared separately from unused R3 cases."
+        ],
+        "externalDependencies": [
+          "Authenticated reference SDK Windows 10.0.22621.1 SSE2/MXCSR 0x1f80; eligible object and active effective Level are explicit; lifecycle remains external."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor/BP_PhantomArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor/BP_PhantomArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor_Unique1/BP_PhantomArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor_Unique1/BP_PhantomArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/RangedDamageBoost/BP_RangedDamageBoost.uasset",
+          "Dungeons/Content/Components/ArmorProperties/RangedDamageBoost/BP_RangedDamageBoost.uexp",
+          "Dungeons/Content/Components/Enchantments/Power/BP_Power.uasset",
+          "Dungeons/Content/Components/Enchantments/Power/BP_Power.uexp",
+          "Dungeons/Content/Components/Enchantments/Sharpness/BP_Sharpness.uasset",
+          "Dungeons/Content/Components/Enchantments/Sharpness/BP_Sharpness.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/damageComposition.ts",
+          "exportName": "damageCoefficientNative",
+          "resultKey": "coefficient",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing kind, role, effective Level or unresolved identity."
+        ],
+        "unsupported": [
+          "Other roles, effects, version, noninteger or out-of-range Level, extra input fields."
+        ]
+      },
+      "holdoutGroup": "damage-composition-coefficient",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Damage Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Damage Native verifier)",
+        "frozenAt": "2026-12-21T04:50:18.380926Z",
+        "evaluator": [
+          {
+            "path": "src/domain/damageComposition.ts",
+            "sha256": "7ca3cf4db46c1d750880557d2d567fa62a4ca9c1aa13b3a78b9308c3be7e2d8e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/damage-composition-adoption/holdout.json",
+          "sha256": "e1df883f1dc0daf02f8772b9d5650e770cf06bfcb8277df38329a57e8a66a805"
+        },
+        "oracle": {
+          "path": "research/native/damage-composition-adoption/oracle.py",
+          "sha256": "9aedeeb800362a30dbfda45dc921e33efd03e436e3c83533e829efd1260c2f55"
+        },
+        "result": {
+          "path": "research/native/damage-composition-adoption/r3-replay-attestation.json",
+          "sha256": "69506519103abf2591030053d12f38f03727f77a28229433147011f62a6a520c"
+        },
+        "contractReview": {
+          "path": "research/native/damage-composition-adoption/r3-contract-review.json",
+          "sha256": "6da2e0cb3628f1ca1f1b30d5e2b663639d961b46c1847b12cf6a9461acb2f5be"
+        }
+      }
+    },
+    {
+      "id": "damage.composition.signed-hit",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/damage-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-damage-composition-ordinary",
+          "damageMechanicId": "hit"
+        },
+        "inputs": [
+          {
+            "name": "attack",
+            "format": "enum",
+            "unit": "resolved attack channel",
+            "range": "melee/ranged"
+          },
+          {
+            "name": "base",
+            "format": "finite decimal to F32",
+            "unit": "positive explicit pre-rewrite H0",
+            "range": "(0,1000], normal positive binary32"
+          },
+          {
+            "name": "itemPowerMagnitude",
+            "format": "finite decimal to F32",
+            "unit": "resolved item-power magnitude M",
+            "range": "1..16777216"
+          },
+          {
+            "name": "increase",
+            "format": "finite decimal to F32",
+            "unit": "nonnegative flat DamageIncrease",
+            "range": "0..1000; positive normal or explicit +0"
+          },
+          {
+            "name": "records",
+            "format": "ordered record list",
+            "unit": "resolved qualifying one-stack modifiers",
+            "range": "0..1 melee Sharpness (L1..12), 0..2 ranged Power(L1..3)/ranged-armor(L1), no duplicate kind, qualified boolean"
+          },
+          {
+            "name": "preModifiers",
+            "format": "ordered rewrite record list",
+            "unit": "resolved before-Increase callbacks",
+            "range": "0..2 melee or 0..1 ranged. Unchanting tier1..3 role2/3 and four booleans gearMatches/targetResolved/targetIsMob/enchanted; Committed I melee only with 0<=current<=maximum<=2^30 and positive maximum, normal or explicit +0; no duplicates"
+          },
+          {
+            "name": "directCue",
+            "format": "boolean",
+            "unit": "direct Cue equality",
+            "range": "true only if the original conditional direct Cue uses the same negative Custom magnitude"
+          }
+        ],
+        "terminal": "damage-signed-custom-magnitude-and-conditional-direct-cue",
+        "output": {
+          "format": "damage-records-sha256",
+          "unit": "binary32-prehit-channel-signed-custom-and-optional-hud-integer"
+        },
+        "path": [
+          "Normal resolved Unchanting ID68 role/gear/target/Mob/Enchanted-tag branch applies tier coefficient 1.5/1.75/2 to signed H before flat increase. Committed I original division a5c0af, coefficient a5c0e0 and keyed update a6a831 multiply signed H by F(1 + F(F(1-F(F(current)/F(maximum)))*F(0.5))). Both orders execute.",
+          "Original stack 3d2510 and capture 3d4120 within 7b0370: Q=F(F(1+M)-1); ordered qualifying attack channel starts at 1, F(F(A+coefficient)-1). Multiply F(Q*F(signedH-increase)) by channel with explicit binary32 rounding.",
+          "Conditional direct Cue 783aa0 sets integer display from the absolute signed custom magnitude with F(.2) scaling then ceil for <1, otherwise floor F(scaled+.5); raw terminal is independent of Cue."
+        ],
+        "branches": [
+          "All other resolved capture magnitudes are explicitly 1, ordered list exhaustive and qualified; false records excluded. For overflow HUD request return unsupported, raw result remains available without direct Cue.",
+          "SHA-256 of UTF-8 JSON.stringify([preHitBits,channelBits,signedCustomBits,hudInteger or null]); lowercase IEEE754 binary32 BE words, optional nonnegative int32 HUD."
+        ],
+        "externalDependencies": [
+          "Same resolved owner role3 and ordinary attack path; role2 guard only for Unchanting callback; target predicates, one-channel stack qualification and no other modifiers explicitly supplied. SDK reference for coefficients, exact order either supplied or enumerated by Application."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor/BP_PhantomArmorInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor/BP_PhantomArmorInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor_Unique1/BP_PhantomArmor_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor_Unique1/BP_PhantomArmor_Unique1Instance.uexp",
+          "Dungeons/Content/Components/ArmorProperties/RangedDamageBoost/BP_RangedDamageBoost.uasset",
+          "Dungeons/Content/Components/ArmorProperties/RangedDamageBoost/BP_RangedDamageBoost.uexp",
+          "Dungeons/Content/Components/Enchantments/Power/BP_Power.uasset",
+          "Dungeons/Content/Components/Enchantments/Power/BP_Power.uexp",
+          "Dungeons/Content/Components/Enchantments/Sharpness/BP_Sharpness.uasset",
+          "Dungeons/Content/Components/Enchantments/Sharpness/BP_Sharpness.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset",
+          "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp",
+          "Dungeons/Content/Components/Enchantments/Unchanting/BP_Unchanting.uasset",
+          "Dungeons/Content/Components/Enchantments/Unchanting/BP_Unchanting.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/damageComposition.ts",
+          "exportName": "damageHitNative",
+          "resultKey": "hit",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing field, unordered or unresolved record state, target predicate or Health."
+        ],
+        "unsupported": [
+          "Invalid nested fields, unreviewed callbacks, extra/duplicate record, invalid channel, nonfinite, negative zero, subnormal/underflow where excluded, direct Cue int32 overflow, final Health/DPS/reuse."
+        ]
+      },
+      "holdoutGroup": "damage-composition-hit",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Damage Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Damage Native verifier)",
+        "frozenAt": "2026-12-21T04:50:18.380926Z",
+        "evaluator": [
+          {
+            "path": "src/domain/damageComposition.ts",
+            "sha256": "7ca3cf4db46c1d750880557d2d567fa62a4ca9c1aa13b3a78b9308c3be7e2d8e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/damage-composition-adoption/holdout.json",
+          "sha256": "e1df883f1dc0daf02f8772b9d5650e770cf06bfcb8277df38329a57e8a66a805"
+        },
+        "oracle": {
+          "path": "research/native/damage-composition-adoption/oracle.py",
+          "sha256": "9aedeeb800362a30dbfda45dc921e33efd03e436e3c83533e829efd1260c2f55"
+        },
+        "result": {
+          "path": "research/native/damage-composition-adoption/r3-replay-attestation.json",
+          "sha256": "69506519103abf2591030053d12f38f03727f77a28229433147011f62a6a520c"
+        },
+        "contractReview": {
+          "path": "research/native/damage-composition-adoption/r3-contract-review.json",
+          "sha256": "6da2e0cb3628f1ca1f1b30d5e2b663639d961b46c1847b12cf6a9461acb2f5be"
+        }
+      }
+    },
+    {
+      "id": "damage.composition.neutral-card",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/damage-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-damage-composition-ordinary",
+          "damageMechanicId": "card"
+        },
+        "inputs": [
+          {
+            "name": "weaponId",
+            "format": "canonical equipment identity",
+            "unit": "normal ranged profile",
+            "range": "bow, shortbow, longbow, power-bow, heavy-crossbow"
+          },
+          {
+            "name": "itemPowerMagnitudeBits",
+            "format": "eight hex digit F32 word",
+            "unit": "neutral card M",
+            "range": "1..16777216 inclusive"
+          }
+        ],
+        "terminal": "damage-neutral-card-formatter",
+        "output": {
+          "format": "damage-records-sha256",
+          "unit": "integer-card-readings"
+        },
+        "path": [
+          "Authenticated Cooked neutral normal single-projectile data and actual a20e30 stat13/14/16 getter, b81c81/b81cd1, c868f0 integer formatter. Neutral stat is F(stat*M) then native display."
+        ],
+        "branches": [
+          "Only exact normal projectile profile, lesser/equal explosion value and no selected projectile override, no applied Enchant/other card contribution. Heavy crossbow one reading; other four two. Shortbow charged card stat differs from combat H0.",
+          "SHA-256 of UTF-8 JSON.stringify(readings); ordered one or two nonnegative signed-int32 card readings.",
+          "Published-domain source reconstructions are compared separately from unused R3 cases."
+        ],
+        "externalDependencies": [
+          "Confirmed same equipment and normal neutral card route, bound prior authenticated ranged Cooked reader; actual rendered text/Power mapping is external."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/damageComposition.ts",
+          "exportName": "damageCardNative",
+          "resultKey": "card",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing identity or multiplier bits."
+        ],
+        "unsupported": [
+          "Other/unique weapon, invalid word or range, unsupported projectile/override or non-neutral card, actual Power relation."
+        ]
+      },
+      "holdoutGroup": "damage-composition-card",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Damage Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Damage Native verifier)",
+        "frozenAt": "2026-12-21T04:50:18.380926Z",
+        "evaluator": [
+          {
+            "path": "src/domain/damageComposition.ts",
+            "sha256": "7ca3cf4db46c1d750880557d2d567fa62a4ca9c1aa13b3a78b9308c3be7e2d8e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/damage-composition-adoption/holdout.json",
+          "sha256": "e1df883f1dc0daf02f8772b9d5650e770cf06bfcb8277df38329a57e8a66a805"
+        },
+        "oracle": {
+          "path": "research/native/damage-composition-adoption/oracle.py",
+          "sha256": "9aedeeb800362a30dbfda45dc921e33efd03e436e3c83533e829efd1260c2f55"
+        },
+        "result": {
+          "path": "research/native/damage-composition-adoption/r3-replay-attestation.json",
+          "sha256": "69506519103abf2591030053d12f38f03727f77a28229433147011f62a6a520c"
+        },
+        "contractReview": {
+          "path": "research/native/damage-composition-adoption/r3-contract-review.json",
+          "sha256": "6da2e0cb3628f1ca1f1b30d5e2b663639d961b46c1847b12cf6a9461acb2f5be"
+        }
+      }
+    },
+    {
+      "id": "damage.composition.card-inverse",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/damage-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-damage-composition-ordinary",
+          "damageMechanicId": "inverse"
+        },
+        "inputs": [
+          {
+            "name": "weaponId",
+            "format": "canonical equipment identity",
+            "unit": "normal ranged profile",
+            "range": "same five neutral-card identities"
+          },
+          {
+            "name": "readings",
+            "format": "ordered integer array",
+            "unit": "neutral card values",
+            "range": "one nonnegative signed-int32 Heavy Crossbow value, two nondecreasing values other profiles"
+          }
+        ],
+        "terminal": "damage-neutral-card-exact-binary32-preimage",
+        "output": {
+          "format": "damage-records-sha256",
+          "unit": "empty-or-inclusive-binary32-word-interval-and-count"
+        },
+        "path": [
+          "Read all comparisons by actual a20e30 stat13/14/16 and c868f0 card formatter; binary search all positive F32 words 3f800000..4b800000 on monotone mappings; intersect per-stat inclusive bounds and check endpoints and in-domain adjacent words."
+        ],
+        "branches": [
+          "Complete finite positive magnitude word preimage, empty when compatible model has no candidate. Every stage nondecreasing for positive operands and int32-safe display.",
+          "SHA-256 of UTF-8 JSON.stringify([\"empty\"]) or [\"bounded\",minBits,maxBits,count], inclusive binary32 big-endian hex word bounds and exact integer count.",
+          "Published-domain source reconstructions are compared separately from unused R3 cases."
+        ],
+        "externalDependencies": [
+          "Same verified neutral-card route and explicit actual card readings from same item/Power; candidate count is a word count with no distribution."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/damageComposition.ts",
+          "exportName": "damageCardInverseNative",
+          "resultKey": "inverse",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing card/reading/identity."
+        ],
+        "unsupported": [
+          "Foreign/unique weapon or wrong reading count/order/range, card effects or other profile, extra fields, inference of actual Power distribution."
+        ]
+      },
+      "holdoutGroup": "damage-composition-inverse",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Damage Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Damage Native verifier)",
+        "frozenAt": "2026-12-21T04:50:18.380926Z",
+        "evaluator": [
+          {
+            "path": "src/domain/damageComposition.ts",
+            "sha256": "7ca3cf4db46c1d750880557d2d567fa62a4ca9c1aa13b3a78b9308c3be7e2d8e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/damage-composition-adoption/holdout.json",
+          "sha256": "e1df883f1dc0daf02f8772b9d5650e770cf06bfcb8277df38329a57e8a66a805"
+        },
+        "oracle": {
+          "path": "research/native/damage-composition-adoption/oracle.py",
+          "sha256": "9aedeeb800362a30dbfda45dc921e33efd03e436e3c83533e829efd1260c2f55"
+        },
+        "result": {
+          "path": "research/native/damage-composition-adoption/r3-replay-attestation.json",
+          "sha256": "69506519103abf2591030053d12f38f03727f77a28229433147011f62a6a520c"
+        },
+        "contractReview": {
+          "path": "research/native/damage-composition-adoption/r3-contract-review.json",
+          "sha256": "6da2e0cb3628f1ca1f1b30d5e2b663639d961b46c1847b12cf6a9461acb2f5be"
+        }
+      }
+    },
+    {
+      "id": "damage.composition.guardian-supercharge",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/damage-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-damage-composition-ordinary",
+          "damageMechanicId": "guardian"
+        },
+        "inputs": [
+          {
+            "name": "tier",
+            "format": "integer",
+            "unit": "Guardian fixed Tier",
+            "range": "1 only"
+          },
+          {
+            "name": "role",
+            "format": "integer",
+            "unit": "callback owner role",
+            "range": "2 or 3"
+          },
+          {
+            "name": "charged",
+            "format": "boolean",
+            "unit": "projectile charged flag",
+            "range": "true or false"
+          },
+          {
+            "name": "base",
+            "format": "finite decimal to F32",
+            "unit": "explicit normalized base",
+            "range": "positive normal F32 <=1000"
+          },
+          {
+            "name": "chargeMultiplier",
+            "format": "finite decimal to F32",
+            "unit": "explicit base charge coefficient",
+            "range": "positive normal F32 <=16"
+          },
+          {
+            "name": "aux",
+            "format": "finite decimal to F32",
+            "unit": "explicit auxiliary field",
+            "range": "0..1000; positive normal or +0"
+          }
+        ],
+        "terminal": "damage-guardian-fixed-tier-and-supercharge-callback",
+        "output": {
+          "format": "damage-records-sha256",
+          "unit": "fixed-tier-rarity-and-three-binary32-words"
+        },
+        "path": [
+          "Named Longbow_Unique1 catalog 164d60..164d95 writes ID66 Level I and independent rarity 2. Actual copies b67390/b1bc40/b64dea/b1b6a2 preserve the 20-byte row. Authenticated Guardian Cooked identity and Supercharge package.",
+          "Original ab8fd0 registered callback reads role and charged flag, conditionally applies F(F(1*0.1f)+1.1f) to projectile charge+a and auxiliary; H0 arithmetic subsequently multiplies explicit base by charged coefficient."
+        ],
+        "branches": [
+          "Original callback disabled for role2/un-charged; coefficient 1 then. Return fixed Tier1 rarity2, q, conditional H0 and aux. A zero or nonnormal charged H0 is outside scope.",
+          "SHA-256 of UTF-8 JSON.stringify([fixedTier,rarity,multiplierBits,chargedBaseBits,auxBits]); fixed integers and lowercase IEEE754 binary32 BE words."
+        ],
+        "externalDependencies": [
+          "Synthetic normal callback objects, exact ordering and explicit base; reference SDK for native copy; actual Guardian arrow has unreviewed ImpactActionHandler and actual neutral card/hit unavailable."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "referenceUcrt",
+          "referenceCrtForwarder",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Arrow.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Arrow.uexp",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Instance.uexp",
+          "Dungeons/Content/Components/Enchantments/Supercharge/BP_Supercharge.uasset",
+          "Dungeons/Content/Components/Enchantments/Supercharge/BP_Supercharge.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/damageComposition.ts",
+          "exportName": "guardianSuperchargeNative",
+          "resultKey": "guardian",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing explicit input or resolved fixed identity."
+        ],
+        "unsupported": [
+          "Wrong tier, role, type/range/signed zero, underflow of required base, unsupported actual card/hit/projectile, extra fields."
+        ]
+      },
+      "holdoutGroup": "damage-composition-guardian",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original executable and Cooked identities; independent frozen Native cases and scoped evaluator agree under an independently reviewed contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Damage Product evaluator)",
+        "verifier": "Codex /root/enchant_product_implementer (Damage Native verifier)",
+        "frozenAt": "2026-12-21T04:50:18.380926Z",
+        "evaluator": [
+          {
+            "path": "src/domain/damageComposition.ts",
+            "sha256": "7ca3cf4db46c1d750880557d2d567fa62a4ca9c1aa13b3a78b9308c3be7e2d8e"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/damage-composition-adoption/holdout.json",
+          "sha256": "e1df883f1dc0daf02f8772b9d5650e770cf06bfcb8277df38329a57e8a66a805"
+        },
+        "oracle": {
+          "path": "research/native/damage-composition-adoption/oracle.py",
+          "sha256": "9aedeeb800362a30dbfda45dc921e33efd03e436e3c83533e829efd1260c2f55"
+        },
+        "result": {
+          "path": "research/native/damage-composition-adoption/r3-replay-attestation.json",
+          "sha256": "69506519103abf2591030053d12f38f03727f77a28229433147011f62a6a520c"
+        },
+        "contractReview": {
+          "path": "research/native/damage-composition-adoption/r3-contract-review.json",
+          "sha256": "6da2e0cb3628f1ca1f1b30d5e2b663639d961b46c1847b12cf6a9461acb2f5be"
         }
       }
     }

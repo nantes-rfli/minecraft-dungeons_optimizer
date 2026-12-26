@@ -1,0 +1,6867 @@
+{
+  "schemaVersion": 1,
+  "holdoutSha256": "e1df883f1dc0daf02f8772b9d5650e770cf06bfcb8277df38329a57e8a66a805",
+  "sourceProofSha256": "c2b5f06434b0a4ea7221068343ae557d7e74c0a7e5e585a65a7f26fff3b89dbd",
+  "cases": {
+    "coefficient": [
+      {
+        "id": "coefficient-power-1",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f8ccccd"
+        },
+        "trace": {
+          "id": 51,
+          "resolvedLevel": 1,
+          "normalRole": 3,
+          "roleExitRva": "abf8e7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3f8ccccd",
+          "specReadBits": "3f8ccccd",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-power-2",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f9ae148"
+        },
+        "trace": {
+          "id": 51,
+          "resolvedLevel": 2,
+          "normalRole": 3,
+          "roleExitRva": "abf8e7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3f9ae148",
+          "specReadBits": "3f9ae148",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-power-3",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3faa5e36"
+        },
+        "trace": {
+          "id": 51,
+          "resolvedLevel": 3,
+          "normalRole": 3,
+          "roleExitRva": "abf8e7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3faa5e36",
+          "specReadBits": "3faa5e36",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-1",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f8ccccd"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 1,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3f8ccccd",
+          "specReadBits": "3f8ccccd",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-2",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3f9ae148"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 2,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3f9ae148",
+          "specReadBits": "3f9ae148",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-3",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3faa5e36"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 3,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3faa5e36",
+          "specReadBits": "3faa5e36",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-4",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3fbb67a2"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 4,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3fbb67a2",
+          "specReadBits": "3fbb67a2",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-5",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3fce2533"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 5,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3fce2533",
+          "specReadBits": "3fce2533",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-6",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3fe2c285"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 6,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3fe2c285",
+          "specReadBits": "3fe2c285",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-7",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3ff96f92"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 7,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "3ff96f92",
+          "specReadBits": "3ff96f92",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-8",
+        "status": "known",
+        "value": {
+          "multiplierBits": "40093091"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 8,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "40093091",
+          "specReadBits": "40093091",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-9",
+        "status": "known",
+        "value": {
+          "multiplierBits": "4016e89f"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 9,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "4016e89f",
+          "specReadBits": "4016e89f",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-10",
+        "status": "known",
+        "value": {
+          "multiplierBits": "4025ffe3"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 10,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "4025ffe3",
+          "specReadBits": "4025ffe3",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-11",
+        "status": "known",
+        "value": {
+          "multiplierBits": "4036997a"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 11,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "4036997a",
+          "specReadBits": "4036997a",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-sharpness-12",
+        "status": "known",
+        "value": {
+          "multiplierBits": "4048dc06"
+        },
+        "trace": {
+          "id": 1,
+          "resolvedLevel": 12,
+          "normalRole": 3,
+          "roleExitRva": "ac09f7",
+          "functorRva": "acffb0",
+          "specWrittenBits": "4048dc06",
+          "specReadBits": "4048dc06",
+          "sdkPowfCalls": 1,
+          "mobControl": false
+        }
+      },
+      {
+        "id": "coefficient-ranged-armor-1",
+        "status": "known",
+        "value": {
+          "multiplierBits": "3fa66666"
+        },
+        "trace": {
+          "id": 11,
+          "nativeDefaultBits": "3f933333",
+          "cdoOverrideBits": "3fa66666",
+          "writer": "937981",
+          "writtenBits": "3fa66666"
+        }
+      },
+      {
+        "id": "coefficient-role2",
+        "status": "unsupported",
+        "reason": "coefficient role, identity or level outside scope"
+      },
+      {
+        "id": "coefficient-power-4",
+        "status": "unsupported",
+        "reason": "coefficient role, identity or level outside scope"
+      },
+      {
+        "id": "coefficient-armor-tier2",
+        "status": "unsupported",
+        "reason": "coefficient role, identity or level outside scope"
+      },
+      {
+        "id": "coefficient-sharpness-0",
+        "status": "unsupported",
+        "reason": "coefficient role, identity or level outside scope"
+      },
+      {
+        "id": "coefficient-sharpness-13",
+        "status": "unsupported",
+        "reason": "coefficient role, identity or level outside scope"
+      },
+      {
+        "id": "coefficient-sharpness-fraction",
+        "status": "unsupported",
+        "reason": "coefficient role, identity or level outside scope"
+      },
+      {
+        "id": "coefficient-wrong-effect",
+        "status": "unsupported",
+        "reason": "coefficient role, identity or level outside scope"
+      },
+      {
+        "id": "coefficient-missing",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "coefficient-null",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "coefficient-extra",
+        "status": "unsupported",
+        "reason": "not an explicit scoped record"
+      }
+    ],
+    "hit": [
+      {
+        "id": "hit-ranged-neutral",
+        "status": "known",
+        "value": {
+          "preHitBits": "c286a45a",
+          "channelBits": "3f800000",
+          "signedCustomBits": "c502f422",
+          "hudInteger": 419
+        },
+        "trace": {
+          "baseBits": "4286a45a",
+          "increaseBits": "00000000",
+          "powerMagnitudeBits": "41f8fcb9",
+          "recordMagnitudeBits": [],
+          "stackedRecordBits": [],
+          "qualifiedRecords": [],
+          "stackedPowerBits": "41f8fcb9",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3f800000",
+          "powerChannelBits": "41f8fcb8",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c502f422",
+          "nativeHudI32": 419
+        }
+      },
+      {
+        "id": "hit-melee-neutral",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2a6e4dd",
+          "channelBits": "3f800000",
+          "signedCustomBits": "c43543db",
+          "hudInteger": 145
+        },
+        "trace": {
+          "baseBits": "42a6e4dd",
+          "increaseBits": "3ec00000",
+          "powerMagnitudeBits": "410a6666",
+          "recordMagnitudeBits": [],
+          "stackedRecordBits": [],
+          "qualifiedRecords": [],
+          "stackedPowerBits": "410a6666",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3f800000",
+          "powerChannelBits": "410a6666",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c43543db",
+          "nativeHudI32": 145
+        }
+      },
+      {
+        "id": "hit-small-positive",
+        "status": "known",
+        "value": {
+          "preHitBits": "bcfdf3b6",
+          "channelBits": "3f800000",
+          "signedCustomBits": "bd4ccccc",
+          "hudInteger": 1
+        },
+        "trace": {
+          "baseBits": "3cfdf3b6",
+          "increaseBits": "3c9ba5e3",
+          "powerMagnitudeBits": "3f800000",
+          "recordMagnitudeBits": [],
+          "stackedRecordBits": [],
+          "qualifiedRecords": [],
+          "stackedPowerBits": "3f800000",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3f800000",
+          "powerChannelBits": "3f800000",
+          "targetBits": "3f800000",
+          "signedCustomBits": "bd4ccccc",
+          "nativeHudI32": 1
+        }
+      },
+      {
+        "id": "hit-ranged-power1-armor",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2178000",
+          "channelBits": "3fb33332",
+          "signedCustomBits": "ca9d3445",
+          "hudInteger": 1030253
+        },
+        "trace": {
+          "baseBits": "42178000",
+          "increaseBits": "415b3333",
+          "powerMagnitudeBits": "478b5720",
+          "recordMagnitudeBits": [
+            "3f8ccccd",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f8ccccd",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "478b5720",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fb33332",
+          "powerChannelBits": "478b5720",
+          "targetBits": "3f800000",
+          "signedCustomBits": "ca9d3445",
+          "nativeHudI32": 1030253
+        }
+      },
+      {
+        "id": "hit-ranged-armor-power1",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2178000",
+          "channelBits": "3fb33334",
+          "signedCustomBits": "ca9d3447",
+          "hudInteger": 1030254
+        },
+        "trace": {
+          "baseBits": "42178000",
+          "increaseBits": "415b3333",
+          "powerMagnitudeBits": "478b5720",
+          "recordMagnitudeBits": [
+            "3fa66666",
+            "3f8ccccd"
+          ],
+          "stackedRecordBits": [
+            "3fa66666",
+            "3f8ccccd"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "478b5720",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fb33334",
+          "powerChannelBits": "478b5720",
+          "targetBits": "3f800000",
+          "signedCustomBits": "ca9d3447",
+          "nativeHudI32": 1030254
+        }
+      },
+      {
+        "id": "hit-ranged-armor-power2",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2f6e979",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c588119b",
+          "hudInteger": 871
+        },
+        "trace": {
+          "baseBits": "42f6e979",
+          "increaseBits": "3fa00000",
+          "powerMagnitudeBits": "41b8fbe7",
+          "recordMagnitudeBits": [
+            "3fa66666",
+            "3f9ae148"
+          ],
+          "stackedRecordBits": [
+            "3fa66666",
+            "3f9ae148"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "41b8fbe7",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "41b8fbe7",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c588119b",
+          "nativeHudI32": 871
+        }
+      },
+      {
+        "id": "hit-ranged-power3-armor-excluded",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2a8a560",
+          "channelBits": "3faa5e36",
+          "signedCustomBits": "c6f1f8f8",
+          "hudInteger": 6194
+        },
+        "trace": {
+          "baseBits": "42a8a560",
+          "increaseBits": "3f500000",
+          "powerMagnitudeBits": "4388aa3d",
+          "recordMagnitudeBits": [
+            "3faa5e36",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3faa5e36",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            false
+          ],
+          "stackedPowerBits": "4388aa3d",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3faa5e36",
+          "powerChannelBits": "4388aa3d",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c6f1f8f8",
+          "nativeHudI32": 6194
+        }
+      },
+      {
+        "id": "hit-ranged-armor-only-power-excluded",
+        "status": "known",
+        "value": {
+          "preHitBits": "c196374c",
+          "channelBits": "3fa66666",
+          "signedCustomBits": "c3f3a1b8",
+          "hudInteger": 97
+        },
+        "trace": {
+          "baseBits": "4196374c",
+          "increaseBits": "3e6b851f",
+          "powerMagnitudeBits": "419dc28f",
+          "recordMagnitudeBits": [
+            "3fa66666",
+            "3faa5e36"
+          ],
+          "stackedRecordBits": [
+            "3fa66666",
+            "3faa5e36"
+          ],
+          "qualifiedRecords": [
+            true,
+            false
+          ],
+          "stackedPowerBits": "419dc28f",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fa66666",
+          "powerChannelBits": "419dc28f",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c3f3a1b8",
+          "nativeHudI32": 97
+        }
+      },
+      {
+        "id": "hit-ranged-all-excluded",
+        "status": "known",
+        "value": {
+          "preHitBits": "c3960000",
+          "channelBits": "3f800000",
+          "signedCustomBits": "c75a3b80",
+          "hudInteger": 11174
+        },
+        "trace": {
+          "baseBits": "43960000",
+          "increaseBits": "00000000",
+          "powerMagnitudeBits": "433a399a",
+          "recordMagnitudeBits": [
+            "3faa5e36",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3faa5e36",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            false,
+            false
+          ],
+          "stackedPowerBits": "433a399a",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3f800000",
+          "powerChannelBits": "433a399a",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c75a3b80",
+          "nativeHudI32": 11174
+        }
+      },
+      {
+        "id": "hit-melee-sharpness7",
+        "status": "known",
+        "value": {
+          "preHitBits": "c19c51ec",
+          "channelBits": "3ff96f92",
+          "signedCustomBits": "c6f9e0c7",
+          "hudInteger": 6397
+        },
+        "trace": {
+          "baseBits": "419c51ec",
+          "increaseBits": "3f2b851f",
+          "powerMagnitudeBits": "444b0800",
+          "recordMagnitudeBits": [
+            "3ff96f92"
+          ],
+          "stackedRecordBits": [
+            "3ff96f92"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "444b0800",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3ff96f92",
+          "powerChannelBits": "444b0800",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c6f9e0c7",
+          "nativeHudI32": 6397
+        }
+      },
+      {
+        "id": "hit-melee-sharpness11",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2924ccd",
+          "channelBits": "4036997a",
+          "signedCustomBits": "c58e2c58",
+          "hudInteger": 910
+        },
+        "trace": {
+          "baseBits": "42924ccd",
+          "increaseBits": "41a46666",
+          "powerMagnitudeBits": "418824dd",
+          "recordMagnitudeBits": [
+            "4036997a"
+          ],
+          "stackedRecordBits": [
+            "4036997a"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "418824dd",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4036997a",
+          "powerChannelBits": "418824dd",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c58e2c58",
+          "nativeHudI32": 910
+        }
+      },
+      {
+        "id": "hit-melee-sharpness12-upperM",
+        "status": "known",
+        "value": {
+          "preHitBits": "c47a0000",
+          "channelBits": "4048dc06",
+          "signedCustomBits": "d1c426dd"
+        },
+        "trace": {
+          "baseBits": "447a0000",
+          "increaseBits": "447a0000",
+          "powerMagnitudeBits": "4b800000",
+          "recordMagnitudeBits": [
+            "4048dc06"
+          ],
+          "stackedRecordBits": [
+            "4048dc06"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4b800000",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4048dc06",
+          "powerChannelBits": "4b7fffff",
+          "targetBits": "3f800000",
+          "signedCustomBits": "d1c426dd"
+        }
+      },
+      {
+        "id": "hit-melee-sharpness-excluded",
+        "status": "known",
+        "value": {
+          "preHitBits": "c286e666",
+          "channelBits": "3f800000",
+          "signedCustomBits": "c5ed0bb2",
+          "hudInteger": 1517
+        },
+        "trace": {
+          "baseBits": "4286e666",
+          "increaseBits": "40e33333",
+          "powerMagnitudeBits": "42cb8000",
+          "recordMagnitudeBits": [
+            "40093091"
+          ],
+          "stackedRecordBits": [
+            "40093091"
+          ],
+          "qualifiedRecords": [
+            false
+          ],
+          "stackedPowerBits": "42cb8000",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3f800000",
+          "powerChannelBits": "42cb8000",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c5ed0bb2",
+          "nativeHudI32": 1517
+        }
+      },
+      {
+        "id": "hit-melee-cue-cancel",
+        "status": "known",
+        "value": {
+          "preHitBits": "c0a06517",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c30c63ca"
+        },
+        "trace": {
+          "baseBits": "40a06517",
+          "increaseBits": "3f95c28f",
+          "powerMagnitudeBits": "4161999a",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4161999a",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4161999a",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c30c63ca"
+        }
+      },
+      {
+        "id": "hit-melee-u1",
+        "status": "known",
+        "value": {
+          "preHitBits": "c27cfdd6",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c682a566",
+          "hudInteger": 3345
+        },
+        "trace": {
+          "baseBits": "4228a939",
+          "increaseBits": "40ce0000",
+          "powerMagnitudeBits": "42cb8b85",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "42cb8b85",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c228a939",
+              "afterBits": "c27cfdd6"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "42cb8b85",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c682a566",
+          "nativeHudI32": 3345
+        }
+      },
+      {
+        "id": "hit-melee-u2",
+        "status": "known",
+        "value": {
+          "preHitBits": "c293b0fa",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c6969b72",
+          "hudInteger": 3856
+        },
+        "trace": {
+          "baseBits": "4228ca42",
+          "increaseBits": "40ce0000",
+          "powerMagnitudeBits": "42cbab85",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "42cbab85",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c228ca42",
+              "afterBits": "c293b0fa"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "42cbab85",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c6969b72",
+          "nativeHudI32": 3856
+        }
+      },
+      {
+        "id": "hit-melee-u3",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2a8eb4a",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c6aa9f7d",
+          "hudInteger": 4368
+        },
+        "trace": {
+          "baseBits": "4228eb4a",
+          "increaseBits": "40ce0000",
+          "powerMagnitudeBits": "42cbcb85",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "42cbcb85",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 3,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c228eb4a",
+              "afterBits": "c2a8eb4a"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "42cbcb85",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c6aa9f7d",
+          "nativeHudI32": 4368
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-role",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c42142f0",
+          "hudInteger": 129
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba0a2",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c42142f0",
+          "nativeHudI32": 129
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-gearMatches",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c42142f0",
+          "hudInteger": 129
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba0a2",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c42142f0",
+          "nativeHudI32": 129
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-targetResolved",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c42142f0",
+          "hudInteger": 129
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba0a2",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c42142f0",
+          "nativeHudI32": 129
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-targetIsMob",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c42142f0",
+          "hudInteger": 129
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba0a2",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c42142f0",
+          "nativeHudI32": 129
+        }
+      },
+      {
+        "id": "hit-melee-u-noop-enchanted",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "4016e89f",
+          "signedCustomBits": "c42142f0",
+          "hudInteger": 129
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "4016e89f"
+          ],
+          "stackedRecordBits": [
+            "4016e89f"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": false,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4016e89f",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c42142f0",
+          "nativeHudI32": 129
+        }
+      },
+      {
+        "id": "hit-ranged-u1",
+        "status": "known",
+        "value": {
+          "preHitBits": "c27cfdd6",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c6275405",
+          "hudInteger": 2142
+        },
+        "trace": {
+          "baseBits": "4228a939",
+          "increaseBits": "40ce0000",
+          "powerMagnitudeBits": "42cb8b85",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "42cb8b85",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "entryRva": "aba500",
+              "guardExitRva": "aba562",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c228a939",
+              "afterBits": "c27cfdd6"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "42cb8b85",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c6275405",
+          "nativeHudI32": 2142
+        }
+      },
+      {
+        "id": "hit-ranged-u2",
+        "status": "known",
+        "value": {
+          "preHitBits": "c293b0fa",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c640e4d6",
+          "hudInteger": 2469
+        },
+        "trace": {
+          "baseBits": "4228ca42",
+          "increaseBits": "40ce0000",
+          "powerMagnitudeBits": "42cbab85",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "42cbab85",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "aba500",
+              "guardExitRva": "aba562",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c228ca42",
+              "afterBits": "c293b0fa"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "42cbab85",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c640e4d6",
+          "nativeHudI32": 2469
+        }
+      },
+      {
+        "id": "hit-ranged-u3",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2a8eb4a",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c65a8794",
+          "hudInteger": 2797
+        },
+        "trace": {
+          "baseBits": "4228eb4a",
+          "increaseBits": "40ce0000",
+          "powerMagnitudeBits": "42cbcb85",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "42cbcb85",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 3,
+              "entryRva": "aba500",
+              "guardExitRva": "aba562",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c228eb4a",
+              "afterBits": "c2a8eb4a"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "42cbcb85",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c65a8794",
+          "nativeHudI32": 2797
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-role",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c3ce8a23",
+          "hudInteger": 83
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "aba500",
+              "guardExitRva": "aba5a3",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c3ce8a23",
+          "nativeHudI32": 83
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-gearMatches",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c3ce8a23",
+          "hudInteger": 83
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "aba500",
+              "guardExitRva": "aba5a3",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c3ce8a23",
+          "nativeHudI32": 83
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-targetResolved",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c3ce8a23",
+          "hudInteger": 83
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "aba500",
+              "guardExitRva": "aba59e",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c3ce8a23",
+          "nativeHudI32": 83
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-targetIsMob",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c3ce8a23",
+          "hudInteger": 83
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "aba500",
+              "guardExitRva": "aba59e",
+              "statusPredicateSupplied": null,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c3ce8a23",
+          "nativeHudI32": 83
+        }
+      },
+      {
+        "id": "hit-ranged-u-noop-enchanted",
+        "status": "known",
+        "value": {
+          "preHitBits": "c20a5f3b",
+          "channelBits": "3fc147ae",
+          "signedCustomBits": "c3ce8a23",
+          "hudInteger": 83
+        },
+        "trace": {
+          "baseBits": "420a5f3b",
+          "increaseBits": "40740000",
+          "powerMagnitudeBits": "40e3ef9e",
+          "recordMagnitudeBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "stackedRecordBits": [
+            "3f9ae148",
+            "3fa66666"
+          ],
+          "qualifiedRecords": [
+            true,
+            true
+          ],
+          "stackedPowerBits": "40e3ef9e",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "aba500",
+              "guardExitRva": "aba562",
+              "statusPredicateSupplied": false,
+              "applied": false,
+              "beforeBits": "c20a5f3b",
+              "afterBits": "c20a5f3b"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fc147ae",
+          "powerChannelBits": "40e3ef9e",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c3ce8a23",
+          "nativeHudI32": 83
+        }
+      },
+      {
+        "id": "hit-melee-committed-only",
+        "status": "known",
+        "value": {
+          "preHitBits": "c29d28a9",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c91167d5",
+          "hudInteger": 119116
+        },
+        "trace": {
+          "baseBits": "427c80da",
+          "increaseBits": "417c7ae1",
+          "powerMagnitudeBits": "4574f277",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4574f277",
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "tier": 1,
+              "currentBits": "438a10a4",
+              "maximumBits": "44074148",
+              "ratioBits": "3f02a8c6",
+              "coefficientBits": "3f9f55ce",
+              "beforeBits": "c27c80da",
+              "afterBits": "c29d28a9"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4574f277",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c91167d5",
+          "nativeHudI32": 119116
+        }
+      },
+      {
+        "id": "hit-melee-committed-full",
+        "status": "known",
+        "value": {
+          "preHitBits": "c27c80da",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c8f32f1a",
+          "hudInteger": 99608
+        },
+        "trace": {
+          "baseBits": "427c80da",
+          "increaseBits": "417c7ae1",
+          "powerMagnitudeBits": "4574f277",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4574f277",
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "tier": 1,
+              "currentBits": "42a2a8f6",
+              "maximumBits": "42a2a8f6",
+              "ratioBits": "3f800000",
+              "coefficientBits": "3f800000",
+              "beforeBits": "c27c80da",
+              "afterBits": "c27c80da"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4574f277",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c8f32f1a",
+          "nativeHudI32": 99608
+        }
+      },
+      {
+        "id": "hit-melee-committed-zero",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2bd60a4",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c92a3ace",
+          "hudInteger": 139452
+        },
+        "trace": {
+          "baseBits": "427c80da",
+          "increaseBits": "417c7ae1",
+          "powerMagnitudeBits": "4574f277",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4574f277",
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "tier": 1,
+              "currentBits": "00000000",
+              "maximumBits": "44564800",
+              "ratioBits": "00000000",
+              "coefficientBits": "3fc00000",
+              "beforeBits": "c27c80da",
+              "afterBits": "c2bd60a4"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4574f277",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c92a3ace",
+          "nativeHudI32": 139452
+        }
+      },
+      {
+        "id": "hit-melee-u-c",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2e3d6e2",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c947dd37",
+          "hudInteger": 163729
+        },
+        "trace": {
+          "baseBits": "427c80da",
+          "increaseBits": "417c7ae1",
+          "powerMagnitudeBits": "4574f277",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4574f277",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c27c80da",
+              "afterBits": "c2bd60a4"
+            },
+            {
+              "kind": "committed",
+              "tier": 1,
+              "currentBits": "4436c800",
+              "maximumBits": "4499e800",
+              "ratioBits": "3f1803be",
+              "coefficientBits": "3f99ff10",
+              "beforeBits": "c2bd60a4",
+              "afterBits": "c2e3d6e2"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4574f277",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c947dd37",
+          "nativeHudI32": 163729
+        }
+      },
+      {
+        "id": "hit-melee-c-u",
+        "status": "known",
+        "value": {
+          "preHitBits": "c2e3d6e1",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c947dd37",
+          "hudInteger": 163729
+        },
+        "trace": {
+          "baseBits": "427c80da",
+          "increaseBits": "417c7ae1",
+          "powerMagnitudeBits": "4574f277",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4574f277",
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "tier": 1,
+              "currentBits": "4436c800",
+              "maximumBits": "4499e800",
+              "ratioBits": "3f1803be",
+              "coefficientBits": "3f99ff10",
+              "beforeBits": "c27c80da",
+              "afterBits": "c297e496"
+            },
+            {
+              "kind": "unchanting",
+              "tier": 1,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c297e496",
+              "afterBits": "c2e3d6e1"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4574f277",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c947dd37",
+          "nativeHudI32": 163729
+        }
+      },
+      {
+        "id": "hit-melee-u-c-alt",
+        "status": "known",
+        "value": {
+          "preHitBits": "c30c5b00",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c97099dd",
+          "hudInteger": 197100
+        },
+        "trace": {
+          "baseBits": "427c80da",
+          "increaseBits": "417c7ae1",
+          "powerMagnitudeBits": "4574f277",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4574f277",
+          "preModifiers": [
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c27c80da",
+              "afterBits": "c2dcf0bf"
+            },
+            {
+              "kind": "committed",
+              "tier": 1,
+              "currentBits": "421c8000",
+              "maximumBits": "42aa8000",
+              "ratioBits": "3eeafabf",
+              "coefficientBits": "3fa2a0a8",
+              "beforeBits": "c2dcf0bf",
+              "afterBits": "c30c5b00"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4574f277",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c97099dd",
+          "nativeHudI32": 197100
+        }
+      },
+      {
+        "id": "hit-melee-c-u-alt",
+        "status": "known",
+        "value": {
+          "preHitBits": "c30c5b00",
+          "channelBits": "3fce2534",
+          "signedCustomBits": "c97099dd",
+          "hudInteger": 197100
+        },
+        "trace": {
+          "baseBits": "427c80da",
+          "increaseBits": "417c7ae1",
+          "powerMagnitudeBits": "4574f277",
+          "recordMagnitudeBits": [
+            "3fce2533"
+          ],
+          "stackedRecordBits": [
+            "3fce2533"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4574f277",
+          "preModifiers": [
+            {
+              "kind": "committed",
+              "tier": 1,
+              "currentBits": "421c8000",
+              "maximumBits": "42aa8000",
+              "ratioBits": "3eeafabf",
+              "coefficientBits": "3fa2a0a8",
+              "beforeBits": "c27c80da",
+              "afterBits": "c2a06800"
+            },
+            {
+              "kind": "unchanting",
+              "tier": 2,
+              "entryRva": "ab9fc0",
+              "guardExitRva": "aba03f",
+              "statusPredicateSupplied": true,
+              "applied": true,
+              "beforeBits": "c2a06800",
+              "afterBits": "c30c5b00"
+            }
+          ],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "3fce2534",
+          "powerChannelBits": "4574f277",
+          "targetBits": "3f800000",
+          "signedCustomBits": "c97099dd",
+          "nativeHudI32": 197100
+        }
+      },
+      {
+        "id": "hit-overflow-hud",
+        "status": "unsupported",
+        "reason": "conditional HUD not int32 representable",
+        "trace": {
+          "baseBits": "447a0000",
+          "increaseBits": "447a0000",
+          "powerMagnitudeBits": "4b800000",
+          "recordMagnitudeBits": [
+            "4048dc06"
+          ],
+          "stackedRecordBits": [
+            "4048dc06"
+          ],
+          "qualifiedRecords": [
+            true
+          ],
+          "stackedPowerBits": "4b800000",
+          "preModifiers": [],
+          "captureReads": [
+            [
+              "7af7c3",
+              1
+            ],
+            [
+              "7aef90",
+              1
+            ],
+            [
+              "7af053",
+              1
+            ],
+            [
+              "7af538",
+              1
+            ],
+            [
+              "7cf3ac",
+              1
+            ],
+            [
+              "7b0408",
+              1
+            ],
+            [
+              "7b0427",
+              1
+            ],
+            [
+              "7b0446",
+              1
+            ]
+          ],
+          "channelBits": "4048dc06",
+          "powerChannelBits": "4b7fffff",
+          "targetBits": "3f800000",
+          "signedCustomBits": "d1c426dd",
+          "nativeHudI32": -2147483648
+        }
+      },
+      {
+        "id": "hit-negative-base",
+        "status": "unsupported",
+        "reason": "hit inputs outside scope"
+      },
+      {
+        "id": "hit-zero-base",
+        "status": "unsupported",
+        "reason": "hit inputs outside scope"
+      },
+      {
+        "id": "hit-base-underflow",
+        "status": "unsupported",
+        "reason": "hit inputs outside scope"
+      },
+      {
+        "id": "hit-negative-zero-increase",
+        "status": "unsupported",
+        "reason": "hit inputs outside scope"
+      },
+      {
+        "id": "hit-M-outside",
+        "status": "unsupported",
+        "reason": "hit inputs outside scope"
+      },
+      {
+        "id": "hit-increase-outside",
+        "status": "unsupported",
+        "reason": "hit inputs outside scope"
+      },
+      {
+        "id": "hit-duplicate-power",
+        "status": "unsupported",
+        "reason": "duplicate/unsupported effect record"
+      },
+      {
+        "id": "hit-cross-channel",
+        "status": "unsupported",
+        "reason": "duplicate/unsupported effect record"
+      },
+      {
+        "id": "hit-committed-ranged",
+        "status": "unsupported",
+        "reason": "unsupported pre-H modifier"
+      },
+      {
+        "id": "hit-pre-u-duplicate",
+        "status": "unsupported",
+        "reason": "duplicate modifier"
+      },
+      {
+        "id": "hit-checkpoint-not-bool",
+        "status": "unsupported",
+        "reason": "Unchanting input"
+      },
+      {
+        "id": "hit-owner-invalid",
+        "status": "unsupported",
+        "reason": "Unchanting input"
+      },
+      {
+        "id": "hit-target-current-above-max",
+        "status": "unsupported",
+        "reason": "HP ratio input"
+      },
+      {
+        "id": "hit-target-max-zero",
+        "status": "unsupported",
+        "reason": "HP ratio input"
+      },
+      {
+        "id": "hit-missing-record-qualification",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "hit-nested-null",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "hit-missing-magnitude",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "hit-null-cue",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "hit-extra-record",
+        "status": "unsupported",
+        "reason": "not an explicit scoped record"
+      },
+      {
+        "id": "hit-extra-top",
+        "status": "unsupported",
+        "reason": "not an explicit scoped record"
+      }
+    ],
+    "card": [
+      {
+        "id": "card-bow-lower",
+        "status": "known",
+        "value": {
+          "readings": [
+            10,
+            25
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "magnitudeBits": "3f800000",
+          "scaledRawBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "formatterReads": [
+            10,
+            25
+          ]
+        }
+      },
+      {
+        "id": "card-bow-near-unit",
+        "status": "known",
+        "value": {
+          "readings": [
+            10,
+            26
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "magnitudeBits": "3f860419",
+          "scaledRawBits": [
+            "42516667",
+            "4302e000"
+          ],
+          "formatterReads": [
+            10,
+            26
+          ]
+        }
+      },
+      {
+        "id": "card-bow-typical",
+        "status": "known",
+        "value": {
+          "readings": [
+            123,
+            309
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "magnitudeBits": "4145779a",
+          "scaledRawBits": [
+            "441a4570",
+            "44c0d6cc"
+          ],
+          "formatterReads": [
+            123,
+            309
+          ]
+        }
+      },
+      {
+        "id": "card-bow-mid-high",
+        "status": "known",
+        "value": {
+          "readings": [
+            974374,
+            2435935
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "magnitudeBits": "47be4eb0",
+          "scaledRawBits": [
+            "4a94ad7a",
+            "4b39d8d8"
+          ],
+          "formatterReads": [
+            974374,
+            2435935
+          ]
+        }
+      },
+      {
+        "id": "card-bow-upper",
+        "status": "known",
+        "value": {
+          "readings": [
+            167772160,
+            419430400
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "magnitudeBits": "4b800000",
+          "scaledRawBits": [
+            "4e480000",
+            "4efa0000"
+          ],
+          "formatterReads": [
+            167772160,
+            419430400
+          ]
+        }
+      },
+      {
+        "id": "card-shortbow-lower",
+        "status": "known",
+        "value": {
+          "readings": [
+            8,
+            12
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42160000",
+            "42778000"
+          ],
+          "magnitudeBits": "3f800000",
+          "scaledRawBits": [
+            "42160000",
+            "42778000"
+          ],
+          "formatterReads": [
+            8,
+            12
+          ]
+        }
+      },
+      {
+        "id": "card-shortbow-near-unit",
+        "status": "known",
+        "value": {
+          "readings": [
+            8,
+            13
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42160000",
+            "42778000"
+          ],
+          "magnitudeBits": "3f876c8b",
+          "scaledRawBits": [
+            "421eb333",
+            "4282ed70"
+          ],
+          "formatterReads": [
+            8,
+            13
+          ]
+        }
+      },
+      {
+        "id": "card-shortbow-typical",
+        "status": "known",
+        "value": {
+          "readings": [
+            139,
+            230
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42160000",
+            "42778000"
+          ],
+          "magnitudeBits": "4194a12d",
+          "scaledRawBits": [
+            "442e2ce1",
+            "448fb1d3"
+          ],
+          "formatterReads": [
+            139,
+            230
+          ]
+        }
+      },
+      {
+        "id": "card-shortbow-mid-high",
+        "status": "known",
+        "value": {
+          "readings": [
+            737765,
+            1217312
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42160000",
+            "42778000"
+          ],
+          "magnitudeBits": "47c02050",
+          "scaledRawBits": [
+            "4a6125de",
+            "4ab9bf3d"
+          ],
+          "formatterReads": [
+            737765,
+            1217312
+          ]
+        }
+      },
+      {
+        "id": "card-shortbow-upper",
+        "status": "known",
+        "value": {
+          "readings": [
+            125829120,
+            207618048
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42160000",
+            "42778000"
+          ],
+          "magnitudeBits": "4b800000",
+          "scaledRawBits": [
+            "4e160000",
+            "4e778000"
+          ],
+          "formatterReads": [
+            125829120,
+            207618048
+          ]
+        }
+      },
+      {
+        "id": "card-longbow-lower",
+        "status": "known",
+        "value": {
+          "readings": [
+            12,
+            36
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42700001",
+            "43340000"
+          ],
+          "magnitudeBits": "3f800000",
+          "scaledRawBits": [
+            "42700001",
+            "43340000"
+          ],
+          "formatterReads": [
+            12,
+            36
+          ]
+        }
+      },
+      {
+        "id": "card-longbow-near-unit",
+        "status": "known",
+        "value": {
+          "readings": [
+            13,
+            38
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42700001",
+            "43340000"
+          ],
+          "magnitudeBits": "3f88d4fe",
+          "scaledRawBits": [
+            "428047af",
+            "43406b85"
+          ],
+          "formatterReads": [
+            13,
+            38
+          ]
+        }
+      },
+      {
+        "id": "card-longbow-typical",
+        "status": "known",
+        "value": {
+          "readings": [
+            298,
+            893
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42700001",
+            "43340000"
+          ],
+          "magnitudeBits": "41c6868e",
+          "scaledRawBits": [
+            "44ba1e26",
+            "458b969c"
+          ],
+          "formatterReads": [
+            298,
+            893
+          ]
+        }
+      },
+      {
+        "id": "card-longbow-mid-high",
+        "status": "known",
+        "value": {
+          "readings": [
+            1191599,
+            3574796
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42700001",
+            "43340000"
+          ],
+          "magnitudeBits": "47c1f1f0",
+          "scaledRawBits": [
+            "4ab5d2d2",
+            "4b885e1d"
+          ],
+          "formatterReads": [
+            1191599,
+            3574796
+          ]
+        }
+      },
+      {
+        "id": "card-longbow-upper",
+        "status": "known",
+        "value": {
+          "readings": [
+            201326608,
+            603979776
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42700001",
+            "43340000"
+          ],
+          "magnitudeBits": "4b800000",
+          "scaledRawBits": [
+            "4e700001",
+            "4f340000"
+          ],
+          "formatterReads": [
+            201326608,
+            603979776
+          ]
+        }
+      },
+      {
+        "id": "card-power-bow-lower",
+        "status": "known",
+        "value": {
+          "readings": [
+            20,
+            60
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "magnitudeBits": "3f800000",
+          "scaledRawBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "formatterReads": [
+            20,
+            60
+          ]
+        }
+      },
+      {
+        "id": "card-power-bow-near-unit",
+        "status": "known",
+        "value": {
+          "readings": [
+            22,
+            65
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "magnitudeBits": "3f8a3d71",
+          "scaledRawBits": [
+            "42d80001",
+            "43a20000"
+          ],
+          "formatterReads": [
+            22,
+            65
+          ]
+        }
+      },
+      {
+        "id": "card-power-bow-typical",
+        "status": "known",
+        "value": {
+          "readings": [
+            621,
+            1863
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "magnitudeBits": "41f86bee",
+          "scaledRawBits": [
+            "45421452",
+            "46118f3d"
+          ],
+          "formatterReads": [
+            621,
+            1863
+          ]
+        }
+      },
+      {
+        "id": "card-power-bow-mid-high",
+        "status": "known",
+        "value": {
+          "readings": [
+            2004622,
+            6013868
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "magnitudeBits": "47c3c390",
+          "scaledRawBits": [
+            "4b18f0c8",
+            "4be5692d"
+          ],
+          "formatterReads": [
+            2004622,
+            6013868
+          ]
+        }
+      },
+      {
+        "id": "card-power-bow-upper",
+        "status": "known",
+        "value": {
+          "readings": [
+            335544320,
+            1006632960
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "magnitudeBits": "4b800000",
+          "scaledRawBits": [
+            "4ec80000",
+            "4f960000"
+          ],
+          "formatterReads": [
+            335544320,
+            1006632960
+          ]
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-lower",
+        "status": "known",
+        "value": {
+          "readings": [
+            27
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "43070000"
+          ],
+          "magnitudeBits": "3f800000",
+          "scaledRawBits": [
+            "43070000"
+          ],
+          "formatterReads": [
+            27
+          ]
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-near-unit",
+        "status": "known",
+        "value": {
+          "readings": [
+            29
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "43070000"
+          ],
+          "magnitudeBits": "3f8ba5e3",
+          "scaledRawBits": [
+            "431348f5"
+          ],
+          "formatterReads": [
+            29
+          ]
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-typical",
+        "status": "known",
+        "value": {
+          "readings": [
+            1007
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "43070000"
+          ],
+          "magnitudeBits": "421528a7",
+          "scaledRawBits": [
+            "459d50e0"
+          ],
+          "formatterReads": [
+            1007
+          ]
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-mid-high",
+        "status": "known",
+        "value": {
+          "readings": [
+            2731384
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "43070000"
+          ],
+          "magnitudeBits": "47c59530",
+          "scaledRawBits": [
+            "4b506359"
+          ],
+          "formatterReads": [
+            2731384
+          ]
+        }
+      },
+      {
+        "id": "card-heavy-crossbow-upper",
+        "status": "known",
+        "value": {
+          "readings": [
+            452984832
+          ]
+        },
+        "trace": {
+          "sourceStatBits": [
+            "43070000"
+          ],
+          "magnitudeBits": "4b800000",
+          "scaledRawBits": [
+            "4f070000"
+          ],
+          "formatterReads": [
+            452984832
+          ]
+        }
+      },
+      {
+        "id": "card-fixed-power",
+        "status": "unsupported",
+        "reason": "non-ordinary or unidentified profile"
+      },
+      {
+        "id": "card-too-large",
+        "status": "unsupported",
+        "reason": "magnitude word outside closed domain"
+      },
+      {
+        "id": "card-too-small",
+        "status": "unsupported",
+        "reason": "magnitude word outside closed domain"
+      },
+      {
+        "id": "card-nan",
+        "status": "unsupported",
+        "reason": "magnitude word outside closed domain"
+      },
+      {
+        "id": "card-missing",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "card-null",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "card-non-canonical",
+        "status": "unsupported",
+        "reason": "magnitude word outside closed domain"
+      },
+      {
+        "id": "card-extra",
+        "status": "unsupported",
+        "reason": "not an explicit scoped record"
+      }
+    ],
+    "inverse": [
+      {
+        "id": "inverse-bow-small",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "3f828f5c",
+          "maxBits": "3f866666",
+          "count": 251659
+        },
+        "trace": {
+          "statBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "3f800000",
+              "3f866667"
+            ],
+            [
+              "3f828f5c",
+              "3f87ae14"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "3f800000",
+                10
+              ],
+              [
+                "3f866666",
+                10
+              ],
+              [
+                "3f866667",
+                11
+              ]
+            ],
+            [
+              [
+                "3f828f5b",
+                25
+              ],
+              [
+                "3f828f5c",
+                26
+              ],
+              [
+                "3f87ae13",
+                26
+              ],
+              [
+                "3f87ae14",
+                27
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "3f828f5b",
+              [
+                10,
+                25
+              ]
+            ],
+            [
+              "3f828f5c",
+              [
+                10,
+                26
+              ]
+            ],
+            [
+              "3f866666",
+              [
+                10,
+                26
+              ]
+            ],
+            [
+              "3f866667",
+              [
+                11,
+                26
+              ]
+            ]
+          ],
+          "nativeQueries": 125,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-middle",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "429a999a",
+          "maxBits": "429aae13",
+          "count": 5242
+        },
+        "trace": {
+          "statBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "429a8000",
+              "429ab333"
+            ],
+            [
+              "429a999a",
+              "429aae14"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "429a7fff",
+                772
+              ],
+              [
+                "429a8000",
+                773
+              ],
+              [
+                "429ab332",
+                773
+              ],
+              [
+                "429ab333",
+                774
+              ]
+            ],
+            [
+              [
+                "429a9999",
+                1932
+              ],
+              [
+                "429a999a",
+                1933
+              ],
+              [
+                "429aae13",
+                1933
+              ],
+              [
+                "429aae14",
+                1934
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "429a9999",
+              [
+                773,
+                1932
+              ]
+            ],
+            [
+              "429a999a",
+              [
+                773,
+                1933
+              ]
+            ],
+            [
+              "429aae13",
+              [
+                773,
+                1933
+              ]
+            ],
+            [
+              "429aae14",
+              [
+                773,
+                1934
+              ]
+            ]
+          ],
+          "nativeQueries": 127,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-large",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "49c6633e",
+          "maxBits": "49c6633e",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "49c6633d",
+              "49c6633f"
+            ],
+            [
+              "49c6633e",
+              "49c6633f"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "49c6633c",
+                16251916
+              ],
+              [
+                "49c6633d",
+                16251918
+              ],
+              [
+                "49c6633e",
+                16251918
+              ],
+              [
+                "49c6633f",
+                16251920
+              ]
+            ],
+            [
+              [
+                "49c6633d",
+                40629792
+              ],
+              [
+                "49c6633e",
+                40629796
+              ],
+              [
+                "49c6633f",
+                40629800
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "49c6633d",
+              [
+                16251918,
+                40629792
+              ]
+            ],
+            [
+              "49c6633e",
+              [
+                16251918,
+                40629796
+              ]
+            ],
+            [
+              "49c6633f",
+              [
+                16251920,
+                40629800
+              ]
+            ]
+          ],
+          "nativeQueries": 124,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-ceiling",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "4b800000",
+          "maxBits": "4b800000",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800000",
+              "4b800001"
+            ],
+            [
+              "4b800000",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b7fffff",
+                167772144
+              ],
+              [
+                "4b800000",
+                167772160
+              ]
+            ],
+            [
+              [
+                "4b7fffff",
+                419430368
+              ],
+              [
+                "4b800000",
+                419430400
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b7fffff",
+              [
+                167772144,
+                419430368
+              ]
+            ],
+            [
+              "4b800000",
+              [
+                167772160,
+                419430400
+              ]
+            ]
+          ],
+          "nativeQueries": 118,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-no-model",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "42176667",
+              "4217cccd"
+            ],
+            [
+              "4218b852",
+              "4218e148"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "42176666",
+                378
+              ],
+              [
+                "42176667",
+                379
+              ],
+              [
+                "4217cccc",
+                379
+              ],
+              [
+                "4217cccd",
+                380
+              ]
+            ],
+            [
+              [
+                "4218b851",
+                954
+              ],
+              [
+                "4218b852",
+                955
+              ],
+              [
+                "4218e147",
+                955
+              ],
+              [
+                "4218e148",
+                956
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4217cccc",
+              [
+                379,
+                949
+              ]
+            ],
+            [
+              "4217cccd",
+              [
+                380,
+                949
+              ]
+            ],
+            [
+              "4218b851",
+              [
+                382,
+                954
+              ]
+            ],
+            [
+              "4218b852",
+              [
+                382,
+                955
+              ]
+            ]
+          ],
+          "nativeQueries": 127,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-bow-too-high",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800001",
+              "4b800001"
+            ],
+            [
+              "4b800001",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b800000",
+                167772160
+              ]
+            ],
+            [
+              [
+                "4b800000",
+                419430400
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b800000",
+              [
+                167772160,
+                419430400
+              ]
+            ]
+          ],
+          "nativeQueries": 112,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-small",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "3f814afe",
+          "maxBits": "3f8ba2e8",
+          "count": 677867
+        },
+        "trace": {
+          "statBits": [
+            "42160000",
+            "42778000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "3f800000",
+              "3f911111"
+            ],
+            [
+              "3f814afe",
+              "3f8ba2e9"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "3f800000",
+                8
+              ],
+              [
+                "3f911110",
+                8
+              ],
+              [
+                "3f911111",
+                9
+              ]
+            ],
+            [
+              [
+                "3f814afd",
+                12
+              ],
+              [
+                "3f814afe",
+                13
+              ],
+              [
+                "3f8ba2e8",
+                13
+              ],
+              [
+                "3f8ba2e9",
+                14
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "3f814afd",
+              [
+                8,
+                12
+              ]
+            ],
+            [
+              "3f814afe",
+              [
+                8,
+                13
+              ]
+            ],
+            [
+              "3f8ba2e8",
+              [
+                8,
+                13
+              ]
+            ],
+            [
+              "3f8ba2e9",
+              [
+                8,
+                14
+              ]
+            ]
+          ],
+          "nativeQueries": 126,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-middle",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "42a8f83e",
+          "maxBits": "42a9219d",
+          "count": 10592
+        },
+        "trace": {
+          "statBits": [
+            "42160000",
+            "42778000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "42a8eeef",
+              "42a93333"
+            ],
+            [
+              "42a8f83e",
+              "42a9219e"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "42a8eeee",
+                633
+              ],
+              [
+                "42a8eeef",
+                634
+              ],
+              [
+                "42a93332",
+                634
+              ],
+              [
+                "42a93333",
+                635
+              ]
+            ],
+            [
+              [
+                "42a8f83d",
+                1045
+              ],
+              [
+                "42a8f83e",
+                1046
+              ],
+              [
+                "42a9219d",
+                1046
+              ],
+              [
+                "42a9219e",
+                1047
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "42a8f83d",
+              [
+                634,
+                1045
+              ]
+            ],
+            [
+              "42a8f83e",
+              [
+                634,
+                1046
+              ]
+            ],
+            [
+              "42a9219d",
+              [
+                634,
+                1046
+              ]
+            ],
+            [
+              "42a9219e",
+              [
+                634,
+                1047
+              ]
+            ]
+          ],
+          "nativeQueries": 128,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-large",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "49c7c55a",
+          "maxBits": "49c7c55a",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42160000",
+            "42778000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "49c7c558",
+              "49c7c55b"
+            ],
+            [
+              "49c7c55a",
+              "49c7c55c"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "49c7c557",
+                12273922
+              ],
+              [
+                "49c7c558",
+                12273924
+              ],
+              [
+                "49c7c55a",
+                12273924
+              ],
+              [
+                "49c7c55b",
+                12273926
+              ]
+            ],
+            [
+              [
+                "49c7c559",
+                20251974
+              ],
+              [
+                "49c7c55a",
+                20251976
+              ],
+              [
+                "49c7c55b",
+                20251976
+              ],
+              [
+                "49c7c55c",
+                20251978
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "49c7c559",
+              [
+                12273924,
+                20251974
+              ]
+            ],
+            [
+              "49c7c55a",
+              [
+                12273924,
+                20251976
+              ]
+            ],
+            [
+              "49c7c55b",
+              [
+                12273926,
+                20251976
+              ]
+            ]
+          ],
+          "nativeQueries": 125,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-ceiling",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "4b800000",
+          "maxBits": "4b800000",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42160000",
+            "42778000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800000",
+              "4b800001"
+            ],
+            [
+              "4b800000",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b7fffff",
+                125829112
+              ],
+              [
+                "4b800000",
+                125829120
+              ]
+            ],
+            [
+              [
+                "4b7fffff",
+                207618032
+              ],
+              [
+                "4b800000",
+                207618048
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b7fffff",
+              [
+                125829112,
+                207618032
+              ]
+            ],
+            [
+              "4b800000",
+              [
+                125829120,
+                207618048
+              ]
+            ]
+          ],
+          "nativeQueries": 118,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-no-model",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42160000",
+            "42778000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "421c0000",
+              "421c8889"
+            ],
+            [
+              "421e38e4",
+              "421e8ba3"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "421bffff",
+                292
+              ],
+              [
+                "421c0000",
+                293
+              ],
+              [
+                "421c8888",
+                293
+              ],
+              [
+                "421c8889",
+                294
+              ]
+            ],
+            [
+              [
+                "421e38e3",
+                489
+              ],
+              [
+                "421e38e4",
+                490
+              ],
+              [
+                "421e8ba2",
+                490
+              ],
+              [
+                "421e8ba3",
+                491
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "421c8888",
+              [
+                293,
+                484
+              ]
+            ],
+            [
+              "421c8889",
+              [
+                294,
+                484
+              ]
+            ],
+            [
+              "421e38e3",
+              [
+                297,
+                489
+              ]
+            ],
+            [
+              "421e38e4",
+              [
+                297,
+                490
+              ]
+            ]
+          ],
+          "nativeQueries": 126,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-shortbow-too-high",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42160000",
+            "42778000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800001",
+              "4b800001"
+            ],
+            [
+              "4b800001",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b800000",
+                125829120
+              ]
+            ],
+            [
+              [
+                "4b800000",
+                207618048
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b800000",
+              [
+                125829120,
+                207618048
+              ]
+            ]
+          ],
+          "nativeQueries": 112,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-small",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "3f88e38e",
+          "maxBits": "3f8c71c6",
+          "count": 233017
+        },
+        "trace": {
+          "statBits": [
+            "42700001",
+            "43340000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "3f855555",
+              "3f8fffff"
+            ],
+            [
+              "3f88e38e",
+              "3f8c71c7"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "3f855554",
+                12
+              ],
+              [
+                "3f855555",
+                13
+              ],
+              [
+                "3f8ffffe",
+                13
+              ],
+              [
+                "3f8fffff",
+                14
+              ]
+            ],
+            [
+              [
+                "3f88e38d",
+                38
+              ],
+              [
+                "3f88e38e",
+                39
+              ],
+              [
+                "3f8c71c6",
+                39
+              ],
+              [
+                "3f8c71c7",
+                40
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "3f88e38d",
+              [
+                13,
+                38
+              ]
+            ],
+            [
+              "3f88e38e",
+              [
+                13,
+                39
+              ]
+            ],
+            [
+              "3f8c71c6",
+              [
+                13,
+                39
+              ]
+            ],
+            [
+              "3f8c71c7",
+              [
+                13,
+                40
+              ]
+            ]
+          ],
+          "nativeQueries": 126,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-middle",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "42b778e3",
+          "maxBits": "42b7871b",
+          "count": 3641
+        },
+        "trace": {
+          "statBits": [
+            "42700001",
+            "43340000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "42b76aaa",
+              "42b79555"
+            ],
+            [
+              "42b778e3",
+              "42b7871c"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "42b76aa9",
+                1100
+              ],
+              [
+                "42b76aaa",
+                1101
+              ],
+              [
+                "42b79554",
+                1101
+              ],
+              [
+                "42b79555",
+                1102
+              ]
+            ],
+            [
+              [
+                "42b778e2",
+                3302
+              ],
+              [
+                "42b778e3",
+                3303
+              ],
+              [
+                "42b7871b",
+                3303
+              ],
+              [
+                "42b7871c",
+                3304
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "42b778e2",
+              [
+                1101,
+                3302
+              ]
+            ],
+            [
+              "42b778e3",
+              [
+                1101,
+                3303
+              ]
+            ],
+            [
+              "42b7871b",
+              [
+                1101,
+                3303
+              ]
+            ],
+            [
+              "42b7871c",
+              [
+                1101,
+                3304
+              ]
+            ]
+          ],
+          "nativeQueries": 127,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-large",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "49c92776",
+          "maxBits": "49c92776",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42700001",
+            "43340000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "49c92776",
+              "49c92777"
+            ],
+            [
+              "49c92776",
+              "49c92777"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "49c92775",
+                19774256
+              ],
+              [
+                "49c92776",
+                19774258
+              ],
+              [
+                "49c92777",
+                19774260
+              ]
+            ],
+            [
+              [
+                "49c92775",
+                59322764
+              ],
+              [
+                "49c92776",
+                59322772
+              ],
+              [
+                "49c92777",
+                59322780
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "49c92775",
+              [
+                19774256,
+                59322764
+              ]
+            ],
+            [
+              "49c92776",
+              [
+                19774258,
+                59322772
+              ]
+            ],
+            [
+              "49c92777",
+              [
+                19774260,
+                59322780
+              ]
+            ]
+          ],
+          "nativeQueries": 122,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-ceiling",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "4b800000",
+          "maxBits": "4b800000",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42700001",
+            "43340000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800000",
+              "4b800001"
+            ],
+            [
+              "4b800000",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b7fffff",
+                201326592
+              ],
+              [
+                "4b800000",
+                201326608
+              ]
+            ],
+            [
+              [
+                "4b7fffff",
+                603979712
+              ],
+              [
+                "4b800000",
+                603979776
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b7fffff",
+              [
+                201326592,
+                603979712
+              ]
+            ],
+            [
+              "4b800000",
+              [
+                201326608,
+                603979776
+              ]
+            ]
+          ],
+          "nativeQueries": 118,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-no-model",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42700001",
+            "43340000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "42207fff",
+              "4220d555"
+            ],
+            [
+              "4221638e",
+              "42218000"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "42207ffe",
+                481
+              ],
+              [
+                "42207fff",
+                482
+              ],
+              [
+                "4220d554",
+                482
+              ],
+              [
+                "4220d555",
+                483
+              ]
+            ],
+            [
+              [
+                "4221638d",
+                1452
+              ],
+              [
+                "4221638e",
+                1453
+              ],
+              [
+                "42217fff",
+                1453
+              ],
+              [
+                "42218000",
+                1454
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4220d554",
+              [
+                482,
+                1447
+              ]
+            ],
+            [
+              "4220d555",
+              [
+                483,
+                1448
+              ]
+            ],
+            [
+              "4221638d",
+              [
+                484,
+                1452
+              ]
+            ],
+            [
+              "4221638e",
+              [
+                484,
+                1453
+              ]
+            ]
+          ],
+          "nativeQueries": 127,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-longbow-too-high",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42700001",
+            "43340000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800001",
+              "4b800001"
+            ],
+            [
+              "4b800001",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b800000",
+                201326608
+              ]
+            ],
+            [
+              [
+                "4b800000",
+                603979776
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b800000",
+              [
+                201326608,
+                603979776
+              ]
+            ]
+          ],
+          "nativeQueries": 112,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-small",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "3f8bbbbc",
+          "maxBits": "3f8ddddd",
+          "count": 139810
+        },
+        "trace": {
+          "statBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "3f89999a",
+              "3f900000"
+            ],
+            [
+              "3f8bbbbc",
+              "3f8dddde"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "3f899999",
+                21
+              ],
+              [
+                "3f89999a",
+                22
+              ],
+              [
+                "3f8fffff",
+                22
+              ],
+              [
+                "3f900000",
+                23
+              ]
+            ],
+            [
+              [
+                "3f8bbbbb",
+                65
+              ],
+              [
+                "3f8bbbbc",
+                66
+              ],
+              [
+                "3f8ddddd",
+                66
+              ],
+              [
+                "3f8dddde",
+                67
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "3f8bbbbb",
+              [
+                22,
+                65
+              ]
+            ],
+            [
+              "3f8bbbbc",
+              [
+                22,
+                66
+              ]
+            ],
+            [
+              "3f8ddddd",
+              [
+                22,
+                66
+              ]
+            ],
+            [
+              "3f8dddde",
+              [
+                22,
+                67
+              ]
+            ]
+          ],
+          "nativeQueries": 127,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-middle",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "42c5eaab",
+          "maxBits": "42c5f332",
+          "count": 2184
+        },
+        "trace": {
+          "statBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "42c5d999",
+              "42c5f333"
+            ],
+            [
+              "42c5eaab",
+              "42c5f333"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "42c5d998",
+                1978
+              ],
+              [
+                "42c5d999",
+                1979
+              ],
+              [
+                "42c5f332",
+                1979
+              ],
+              [
+                "42c5f333",
+                1980
+              ]
+            ],
+            [
+              [
+                "42c5eaaa",
+                5937
+              ],
+              [
+                "42c5eaab",
+                5938
+              ],
+              [
+                "42c5f332",
+                5938
+              ],
+              [
+                "42c5f333",
+                5939
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "42c5eaaa",
+              [
+                1979,
+                5937
+              ]
+            ],
+            [
+              "42c5eaab",
+              [
+                1979,
+                5938
+              ]
+            ],
+            [
+              "42c5f332",
+              [
+                1979,
+                5938
+              ]
+            ],
+            [
+              "42c5f333",
+              [
+                1980,
+                5939
+              ]
+            ]
+          ],
+          "nativeQueries": 125,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-large",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "49ca8992",
+          "maxBits": "49ca8992",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "49ca8992",
+              "49ca8993"
+            ],
+            [
+              "49ca8992",
+              "49ca8993"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "49ca8991",
+                33183722
+              ],
+              [
+                "49ca8992",
+                33183726
+              ],
+              [
+                "49ca8993",
+                33183728
+              ]
+            ],
+            [
+              [
+                "49ca8991",
+                99551168
+              ],
+              [
+                "49ca8992",
+                99551176
+              ],
+              [
+                "49ca8993",
+                99551184
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "49ca8991",
+              [
+                33183722,
+                99551168
+              ]
+            ],
+            [
+              "49ca8992",
+              [
+                33183726,
+                99551176
+              ]
+            ],
+            [
+              "49ca8993",
+              [
+                33183728,
+                99551184
+              ]
+            ]
+          ],
+          "nativeQueries": 122,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-ceiling",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "4b800000",
+          "maxBits": "4b800000",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800000",
+              "4b800001"
+            ],
+            [
+              "4b800000",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b7fffff",
+                335544288
+              ],
+              [
+                "4b800000",
+                335544320
+              ]
+            ],
+            [
+              [
+                "4b7fffff",
+                1006632896
+              ],
+              [
+                "4b800000",
+                1006632960
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b7fffff",
+              [
+                335544288,
+                1006632896
+              ]
+            ],
+            [
+              "4b800000",
+              [
+                335544320,
+                1006632960
+              ]
+            ]
+          ],
+          "nativeQueries": 118,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-no-model",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "42251999",
+              "42254ccd"
+            ],
+            [
+              "4225a222",
+              "4225b333"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "42251998",
+                825
+              ],
+              [
+                "42251999",
+                826
+              ],
+              [
+                "42254ccc",
+                826
+              ],
+              [
+                "42254ccd",
+                827
+              ]
+            ],
+            [
+              [
+                "4225a221",
+                2484
+              ],
+              [
+                "4225a222",
+                2485
+              ],
+              [
+                "4225b332",
+                2485
+              ],
+              [
+                "4225b333",
+                2486
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "42254ccc",
+              [
+                826,
+                2479
+              ]
+            ],
+            [
+              "42254ccd",
+              [
+                827,
+                2480
+              ]
+            ],
+            [
+              "4225a221",
+              [
+                828,
+                2484
+              ]
+            ],
+            [
+              "4225a222",
+              [
+                828,
+                2485
+              ]
+            ]
+          ],
+          "nativeQueries": 126,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-power-bow-too-high",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42c80000",
+            "43960000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800001",
+              "4b800001"
+            ],
+            [
+              "4b800001",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b800000",
+                335544320
+              ]
+            ],
+            [
+              [
+                "4b800000",
+                1006632960
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b800000",
+              [
+                335544320,
+                1006632960
+              ]
+            ]
+          ],
+          "nativeQueries": 112,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-small",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "3f8bda13",
+          "maxBits": "3f9097b3",
+          "count": 310689
+        },
+        "trace": {
+          "statBits": [
+            "43070000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "3f8bda13",
+              "3f9097b4"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "3f8bda12",
+                29
+              ],
+              [
+                "3f8bda13",
+                30
+              ],
+              [
+                "3f9097b3",
+                30
+              ],
+              [
+                "3f9097b4",
+                31
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "3f8bda12",
+              [
+                29
+              ]
+            ],
+            [
+              "3f8bda13",
+              [
+                30
+              ]
+            ],
+            [
+              "3f9097b3",
+              [
+                30
+              ]
+            ],
+            [
+              "3f9097b4",
+              [
+                31
+              ]
+            ]
+          ],
+          "nativeQueries": 64,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-middle",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "42d45555",
+          "maxBits": "42d4684b",
+          "count": 4855
+        },
+        "trace": {
+          "statBits": [
+            "43070000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "42d45555",
+              "42d4684c"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "42d45554",
+                2866
+              ],
+              [
+                "42d45555",
+                2867
+              ],
+              [
+                "42d4684b",
+                2867
+              ],
+              [
+                "42d4684c",
+                2868
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "42d45554",
+              [
+                2866
+              ]
+            ],
+            [
+              "42d45555",
+              [
+                2867
+              ]
+            ],
+            [
+              "42d4684b",
+              [
+                2867
+              ]
+            ],
+            [
+              "42d4684c",
+              [
+                2868
+              ]
+            ]
+          ],
+          "nativeQueries": 63,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-large",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "49cbebae",
+          "maxBits": "49cbebae",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "43070000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "49cbebae",
+              "49cbebaf"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "49cbebad",
+                45103976
+              ],
+              [
+                "49cbebae",
+                45103980
+              ],
+              [
+                "49cbebaf",
+                45103984
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "49cbebad",
+              [
+                45103976
+              ]
+            ],
+            [
+              "49cbebae",
+              [
+                45103980
+              ]
+            ],
+            [
+              "49cbebaf",
+              [
+                45103984
+              ]
+            ]
+          ],
+          "nativeQueries": 62,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-ceiling",
+        "status": "known",
+        "value": {
+          "state": "bounded",
+          "minBits": "4b800000",
+          "maxBits": "4b800000",
+          "count": 1
+        },
+        "trace": {
+          "statBits": [
+            "43070000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800000",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b7fffff",
+                452984800
+              ],
+              [
+                "4b800000",
+                452984832
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b7fffff",
+              [
+                452984800
+              ]
+            ],
+            [
+              "4b800000",
+              [
+                452984832
+              ]
+            ]
+          ],
+          "nativeQueries": 59,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-no-model",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "43070000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "3f800000",
+              "3f800000"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "3f800000",
+                27
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "3f800000",
+              [
+                27
+              ]
+            ]
+          ],
+          "nativeQueries": 58,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-heavy-crossbow-too-high",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "43070000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "4b800001",
+              "4b800001"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "4b800000",
+                452984832
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "4b800000",
+              [
+                452984832
+              ]
+            ]
+          ],
+          "nativeQueries": 56,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-fixed-power",
+        "status": "unsupported",
+        "reason": "non-ordinary or unidentified profile"
+      },
+      {
+        "id": "inverse-zero",
+        "status": "known",
+        "value": {
+          "state": "empty"
+        },
+        "trace": {
+          "statBits": [
+            "42480000",
+            "42fa0000"
+          ],
+          "perStatBoundsHalfOpen": [
+            [
+              "3f800000",
+              "3f800000"
+            ],
+            [
+              "3f800000",
+              "3f800000"
+            ]
+          ],
+          "perStatNeighbors": [
+            [
+              [
+                "3f800000",
+                10
+              ]
+            ],
+            [
+              [
+                "3f800000",
+                25
+              ]
+            ]
+          ],
+          "intersectionEndpointReads": [
+            [
+              "3f800000",
+              [
+                10,
+                25
+              ]
+            ]
+          ],
+          "nativeQueries": 116,
+          "domainInclusive": [
+            "3f800000",
+            "4b800000"
+          ]
+        }
+      },
+      {
+        "id": "inverse-wrong-arity",
+        "status": "unsupported",
+        "reason": "card arity"
+      },
+      {
+        "id": "inverse-non-integral",
+        "status": "unsupported",
+        "reason": "integer readings outside scope"
+      },
+      {
+        "id": "inverse-negative",
+        "status": "unsupported",
+        "reason": "integer readings outside scope"
+      },
+      {
+        "id": "inverse-overflow",
+        "status": "unsupported",
+        "reason": "integer readings outside scope"
+      },
+      {
+        "id": "inverse-missing",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "inverse-null-entry",
+        "status": "unknown",
+        "reason": "missing reading"
+      },
+      {
+        "id": "inverse-extra",
+        "status": "unsupported",
+        "reason": "not an explicit scoped record"
+      }
+    ],
+    "guardian": [
+      {
+        "id": "guardian-charged",
+        "status": "known",
+        "value": {
+          "fixedTier": 1,
+          "rarity": 2,
+          "multiplierBits": "3f99999a",
+          "chargedBaseBits": "438d64e8",
+          "auxBits": "41a46667"
+        },
+        "trace": {
+          "enchantmentId": 66,
+          "fixedTier": 1,
+          "rarity": 2,
+          "nativeRecordBytes": "4200000001000000000000000000000002000000",
+          "entryRva": "164d60",
+          "endpointRva": "164d95",
+          "callbackTier": 1,
+          "callbackEnabled": true,
+          "projectileChargeBitsBefore": "40351eb8",
+          "projectileChargeBitsAfter": "40595811",
+          "auxBeforeBits": "41890000",
+          "bothMultiplierReadBits": [
+            "3f99999a",
+            "3f99999a"
+          ],
+          "explicitBaseBits": "42a68ac1",
+          "chargedFlagByte": 1
+        }
+      },
+      {
+        "id": "guardian-charged-alt",
+        "status": "known",
+        "value": {
+          "fixedTier": 1,
+          "rarity": 2,
+          "multiplierBits": "3f99999a",
+          "chargedBaseBits": "41d8eaec",
+          "auxBits": "3e8d4fe0"
+        },
+        "trace": {
+          "enchantmentId": 66,
+          "fixedTier": 1,
+          "rarity": 2,
+          "nativeRecordBytes": "4200000001000000000000000000000002000000",
+          "entryRva": "164d60",
+          "endpointRva": "164d95",
+          "callbackTier": 1,
+          "callbackEnabled": true,
+          "projectileChargeBitsBefore": "3f95c28f",
+          "projectileChargeBitsAfter": "3fb3b646",
+          "auxBeforeBits": "3e6b851f",
+          "bothMultiplierReadBits": [
+            "3f99999a",
+            "3f99999a"
+          ],
+          "explicitBaseBits": "419a7ff0",
+          "chargedFlagByte": 1
+        }
+      },
+      {
+        "id": "guardian-charged-role2",
+        "status": "known",
+        "value": {
+          "fixedTier": 1,
+          "rarity": 2,
+          "multiplierBits": "3f800000",
+          "chargedBaseBits": "436ba82d",
+          "auxBits": "41890000"
+        },
+        "trace": {
+          "enchantmentId": 66,
+          "fixedTier": 1,
+          "rarity": 2,
+          "nativeRecordBytes": "4200000001000000000000000000000002000000",
+          "entryRva": "164d60",
+          "endpointRva": "164d95",
+          "callbackTier": 1,
+          "callbackEnabled": false,
+          "projectileChargeBitsBefore": "40351eb8",
+          "projectileChargeBitsAfter": "40351eb8",
+          "auxBeforeBits": "41890000",
+          "bothMultiplierReadBits": [],
+          "explicitBaseBits": "42a68ac1",
+          "chargedFlagByte": 1
+        }
+      },
+      {
+        "id": "guardian-uncharged",
+        "status": "known",
+        "value": {
+          "fixedTier": 1,
+          "rarity": 2,
+          "multiplierBits": "3f800000",
+          "chargedBaseBits": "42a68ac1",
+          "auxBits": "41890000"
+        },
+        "trace": {
+          "enchantmentId": 66,
+          "fixedTier": 1,
+          "rarity": 2,
+          "nativeRecordBytes": "4200000001000000000000000000000002000000",
+          "entryRva": "164d60",
+          "endpointRva": "164d95",
+          "callbackTier": 1,
+          "callbackEnabled": false,
+          "projectileChargeBitsBefore": "3f800000",
+          "projectileChargeBitsAfter": "3f800000",
+          "auxBeforeBits": "41890000",
+          "bothMultiplierReadBits": [],
+          "explicitBaseBits": "42a68ac1",
+          "chargedFlagByte": 0
+        }
+      },
+      {
+        "id": "guardian-uncharged-role2",
+        "status": "known",
+        "value": {
+          "fixedTier": 1,
+          "rarity": 2,
+          "multiplierBits": "3f800000",
+          "chargedBaseBits": "42a68ac1",
+          "auxBits": "41890000"
+        },
+        "trace": {
+          "enchantmentId": 66,
+          "fixedTier": 1,
+          "rarity": 2,
+          "nativeRecordBytes": "4200000001000000000000000000000002000000",
+          "entryRva": "164d60",
+          "endpointRva": "164d95",
+          "callbackTier": 1,
+          "callbackEnabled": false,
+          "projectileChargeBitsBefore": "3f800000",
+          "projectileChargeBitsAfter": "3f800000",
+          "auxBeforeBits": "41890000",
+          "bothMultiplierReadBits": [],
+          "explicitBaseBits": "42a68ac1",
+          "chargedFlagByte": 0
+        }
+      },
+      {
+        "id": "guardian-unity-charge",
+        "status": "known",
+        "value": {
+          "fixedTier": 1,
+          "rarity": 2,
+          "multiplierBits": "3f99999a",
+          "chargedBaseBits": "42c5a0c5",
+          "auxBits": "44960000"
+        },
+        "trace": {
+          "enchantmentId": 66,
+          "fixedTier": 1,
+          "rarity": 2,
+          "nativeRecordBytes": "4200000001000000000000000000000002000000",
+          "entryRva": "164d60",
+          "endpointRva": "164d95",
+          "callbackTier": 1,
+          "callbackEnabled": true,
+          "projectileChargeBitsBefore": "3f800000",
+          "projectileChargeBitsAfter": "3f99999a",
+          "auxBeforeBits": "447a0000",
+          "bothMultiplierReadBits": [
+            "3f99999a",
+            "3f99999a"
+          ],
+          "explicitBaseBits": "42a4b0a4",
+          "chargedFlagByte": 1
+        }
+      },
+      {
+        "id": "guardian-tier2-not-guardian",
+        "status": "unsupported",
+        "reason": "Guardian conditional inputs outside scope"
+      },
+      {
+        "id": "guardian-tier0",
+        "status": "unsupported",
+        "reason": "Guardian conditional inputs outside scope"
+      },
+      {
+        "id": "guardian-bad-role",
+        "status": "unsupported",
+        "reason": "Guardian conditional inputs outside scope"
+      },
+      {
+        "id": "guardian-bad-charge",
+        "status": "unsupported",
+        "reason": "Guardian conditional inputs outside scope"
+      },
+      {
+        "id": "guardian-base-null",
+        "status": "unknown",
+        "reason": "required field absent"
+      },
+      {
+        "id": "guardian-negative-aux",
+        "status": "unsupported",
+        "reason": "Guardian conditional inputs outside scope"
+      },
+      {
+        "id": "guardian-extra",
+        "status": "unsupported",
+        "reason": "not an explicit scoped record"
+      }
+    ]
+  },
+  "nativeControls": {
+    "GERegistration": {
+      "melee": {
+        "sharpness": {
+          "op": 1,
+          "magnitudeKind": 3,
+          "keyRva": "44acca0",
+          "channelCaptureOffset": "e0"
+        }
+      },
+      "ranged": {
+        "power": {
+          "op": 1,
+          "magnitudeKind": 3,
+          "keyRva": "44acc38",
+          "channelCaptureOffset": "e0"
+        },
+        "ranged-armor": {
+          "op": 1,
+          "magnitudeKind": 3,
+          "keyRva": "449aa80",
+          "channelCaptureOffset": "e0"
+        }
+      }
+    },
+    "profiles": {
+      "bow": {
+        "sourceStat13Bits": "42480000",
+        "sourceStat14Bits": "42fa0000",
+        "projectileCountBits": "3f800000",
+        "combatBaselineBits": [
+          "42480000",
+          "42fa0000"
+        ],
+        "explicitExplosionBits": "00000000",
+        "selectedOverrideAbsent": true,
+        "statRoute": "a20e30",
+        "modes": [
+          "uncharged",
+          "charged"
+        ]
+      },
+      "shortbow": {
+        "sourceStat13Bits": "42160000",
+        "sourceStat14Bits": "42778000",
+        "projectileCountBits": "3f800000",
+        "combatBaselineBits": [
+          "42160000",
+          "42777fff"
+        ],
+        "explicitExplosionBits": "00000000",
+        "selectedOverrideAbsent": true,
+        "statRoute": "a20e30",
+        "modes": [
+          "uncharged",
+          "charged"
+        ]
+      },
+      "longbow": {
+        "sourceStat13Bits": "42700001",
+        "sourceStat14Bits": "43340000",
+        "projectileCountBits": "3f800000",
+        "combatBaselineBits": [
+          "42700001",
+          "43340000"
+        ],
+        "explicitExplosionBits": "00000000",
+        "selectedOverrideAbsent": true,
+        "statRoute": "a20e30",
+        "modes": [
+          "uncharged",
+          "charged"
+        ]
+      },
+      "power-bow": {
+        "sourceStat13Bits": "42c80000",
+        "sourceStat14Bits": "43960000",
+        "projectileCountBits": "3f800000",
+        "combatBaselineBits": [
+          "42c80000",
+          "43960000"
+        ],
+        "explicitExplosionBits": "00000000",
+        "selectedOverrideAbsent": true,
+        "statRoute": "a20e30",
+        "modes": [
+          "uncharged",
+          "charged"
+        ]
+      },
+      "heavy-crossbow": {
+        "sourceStat13Bits": "43070000",
+        "sourceStat14Bits": "43070000",
+        "projectileCountBits": "3f800000",
+        "combatBaselineBits": [
+          "43070000"
+        ],
+        "explicitExplosionBits": "00000000",
+        "selectedOverrideAbsent": true,
+        "statRoute": "a20e30",
+        "modes": [
+          "single"
+        ]
+      }
+    },
+    "alternateExplosionControl": {
+      "sourceStat13Bits": "43068000",
+      "sourceStat14Bits": "43c9c000",
+      "projectileCountBits": "3f800000",
+      "combatBaselineBits": [
+        "42c80000",
+        "43960000"
+      ],
+      "explicitExplosionBits": "42868000",
+      "selectedOverrideAbsent": true,
+      "statRoute": "a20e30",
+      "modes": [
+        "uncharged",
+        "charged"
+      ]
+    },
+    "standardRangedArmorCatalog": {
+      "hunter-s-armor": {
+        "rawItemType": "ArchersStrappings",
+        "nativeLiteralRva": "149c84",
+        "propertyRecords": [
+          8,
+          11
+        ],
+        "standardRangedBoostId11Count": 1
+      },
+      "archer-s-armor": {
+        "rawItemType": "ArchersStrappings_Unique1",
+        "nativeParentPointerRva": "149fc5",
+        "parentRawItemType": "ArchersStrappings",
+        "ownPropertyRecords": [
+          525
+        ],
+        "inheritedPropertyRecords": [
+          8,
+          11
+        ],
+        "propertyRecords": [
+          525,
+          8,
+          11
+        ],
+        "standardRangedBoostId11Count": 1,
+        "nativeInheritancePath": [
+          "b64ad0",
+          "b65f70",
+          "b648a0",
+          "b64480"
+        ]
+      },
+      "phantom-armor": {
+        "rawItemType": "PhantomArmor",
+        "nativeLiteralRva": "168fe0",
+        "propertyRecords": [
+          1,
+          11
+        ],
+        "standardRangedBoostId11Count": 1
+      },
+      "frost-bite": {
+        "rawItemType": "PhantomArmor_Unique1",
+        "nativeParentPointerRva": "169354",
+        "parentRawItemType": "PhantomArmor",
+        "ownPropertyRecords": [],
+        "inheritedPropertyRecords": [
+          1,
+          11
+        ],
+        "propertyRecords": [
+          1,
+          11
+        ],
+        "standardRangedBoostId11Count": 1,
+        "nativeInheritancePath": [
+          "b64ad0",
+          "b65f70",
+          "b648a0",
+          "b64480"
+        ]
+      }
+    },
+    "guardianCatalogTransfer": {
+      "rawItemType": "Longbow_Unique1",
+      "nameReferenceRva": "164dd8",
+      "recordPath": [
+        "164d60",
+        "b67390",
+        "b1bc40",
+        "b64dea",
+        "b1b6a2"
+      ],
+      "fixedRecordCopies": [
+        "4200000001000000000000000000000002000000",
+        "4200000001000000000000000000000002000000",
+        "4200000001000000000000000000000002000000",
+        "4200000001000000000000000000000002000000"
+      ],
+      "nativePropertyId": 66,
+      "fixedTier": 1,
+      "rarity": 2
+    },
+    "powerRole2": {
+      "identity": 51,
+      "level": 2,
+      "role": 2,
+      "roleExitRva": "abfaa6",
+      "sdkPowfCalls": 0,
+      "noSpecWriteObserved": true
+    },
+    "sharpnessRole2": {
+      "identity": 1,
+      "level": 5,
+      "role": 2,
+      "roleExitRva": "ac0ba0",
+      "sdkPowfCalls": 0,
+      "noSpecWriteObserved": true
+    },
+    "powerMob": {
+      "value": {
+        "multiplierBits": "40000000"
+      },
+      "trace": {
+        "id": 51,
+        "resolvedLevel": 2,
+        "normalRole": 3,
+        "roleExitRva": "abf8e7",
+        "functorRva": "acffb0",
+        "specWrittenBits": "40000000",
+        "specReadBits": "40000000",
+        "sdkPowfCalls": 0,
+        "mobControl": true
+      }
+    },
+    "superchargeTier2DistinctFromGuardian": {
+      "value": {
+        "fixedTier": 1,
+        "rarity": 2,
+        "multiplierBits": "3fa66667",
+        "chargedBaseBits": "4392e175",
+        "auxBits": "41bdcccd"
+      },
+      "trace": {
+        "enchantmentId": 66,
+        "fixedTier": 1,
+        "rarity": 2,
+        "nativeRecordBytes": "4200000001000000000000000000000002000000",
+        "entryRva": "164d60",
+        "endpointRva": "164d95",
+        "callbackTier": 2,
+        "callbackEnabled": true,
+        "projectileChargeBitsBefore": "404ae148",
+        "projectileChargeBitsAfter": "4083df3c",
+        "auxBeforeBits": "41920000",
+        "bothMultiplierReadBits": [
+          "3fa66667",
+          "3fa66667"
+        ],
+        "explicitBaseBits": "428e9168",
+        "chargedFlagByte": 1
+      }
+    },
+    "executedIntervals": {
+      "149c6a..149c71": 1,
+      "149c84..149c8b": 1,
+      "149e76..149e8c": 1,
+      "149efb..149f02": 1,
+      "149fc5..149fcc": 1,
+      "164d60..164d95": 8,
+      "164dd8..164ddf": 1,
+      "168fc6..168fcd": 1,
+      "168fe0..168fe7": 1,
+      "169251..169258": 1,
+      "169354..16935b": 1,
+      "3b5140..ret": 16,
+      "3d2510..ret": 87,
+      "783aa0..783ae1": 36,
+      "7a2000..7a21ed": 23,
+      "7a35f0..7a37dd": 17,
+      "7b0370..ret": 38,
+      "82f7cd..82f7e7": 8,
+      "83b7a8..83b7c0": 18,
+      "9210df..92110c": 1,
+      "9211b2..921339": 1,
+      "937981..93799d": 1,
+      "a19828..a1982f": 7,
+      "a19894..a198b8": 18,
+      "a20e30..ret": 18,
+      "a49525..a495a7": 7,
+      "a4d03e..a4d106": 7,
+      "a5c0af..a5c0b3": 7,
+      "a5c0e0..a5c133": 7,
+      "a6a831..a6a85e": 7,
+      "a74c20..ret": 52,
+      "a92d2f..a92dd2": 5,
+      "a92ec2..a93049": 1,
+      "a9712f..a971c8": 13,
+      "a972c2..a97449": 1,
+      "a99785..a99847": 7,
+      "a9c5f5..a9c661": 20,
+      "ab8fd0..ab8ffc": 4,
+      "ab8fd0..ab9063": 3,
+      "ab9001..ab9063": 4,
+      "ab9fc0..aba03f": 8,
+      "ab9fc0..aba0a2": 4,
+      "aba044..aba04d": 7,
+      "aba044..aba0a2": 1,
+      "aba052..aba0a2": 7,
+      "aba500..aba562": 4,
+      "aba500..aba59e": 2,
+      "aba500..aba5a3": 2,
+      "aba567..aba570": 3,
+      "aba567..aba59e": 1,
+      "aba575..aba59e": 3,
+      "abf8a0..abf8e7": 4,
+      "abf8a0..abfaa6": 1,
+      "abf9f5..abfa47": 4,
+      "ac09b0..ac09f7": 12,
+      "ac09b0..ac0ba0": 1,
+      "ac0b05..ac0b41": 12,
+      "b1b6a2..b1b6ea": 1,
+      "b1bc40..b1bc89": 1,
+      "b64480..ret": 1,
+      "b648a0..b649c7": 2,
+      "b64ad0..b649c7": 2,
+      "b64dea..b64e25": 1,
+      "b67390..b67400": 1,
+      "b81c81..b81c89": 1915,
+      "b81cd1..b81cd8": 1538,
+      "c868f0..c8696d": 3453
+    },
+    "referenceSdkPowfEntries": 15
+  },
+  "summary": {
+    "coefficient": {
+      "known": 16,
+      "unsupported": 8,
+      "unknown": 2
+    },
+    "hit": {
+      "known": 37,
+      "unsupported": 17,
+      "unknown": 4
+    },
+    "card": {
+      "known": 25,
+      "unsupported": 6,
+      "unknown": 2
+    },
+    "inverse": {
+      "known": 31,
+      "unsupported": 6,
+      "unknown": 2
+    },
+    "guardian": {
+      "known": 6,
+      "unsupported": 6,
+      "unknown": 1
+    }
+  }
+}

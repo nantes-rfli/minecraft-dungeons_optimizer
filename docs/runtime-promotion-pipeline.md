@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 60 · Eligible 58 · Promoted 58。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 65 · Eligible 63 · Promoted 63。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -68,6 +68,11 @@ Candidate 60 · Eligible 58 · Promoted 58。各対象のcoverageはatomic bundl
 | cooldown.artifact.native-base | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/56/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/57) |
 | cooldown.artifact.description-argument | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/57/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/58) |
 | cooldown.artifact.division-composition | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/58/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/59) |
+| damage.composition.coefficient | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/59/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/60) |
+| damage.composition.signed-hit | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/60/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/61) |
+| damage.composition.neutral-card | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/61/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/62) |
+| damage.composition.card-inverse | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/62/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/63) |
+| damage.composition.guardian-supercharge | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/63/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/64) |
 
 ## Independent gates
 

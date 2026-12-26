@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "revision": "damage-composition-v1",
+  "claims": {
+    "coefficient": "damage.composition.coefficient",
+    "hit": "damage.composition.signed-hit",
+    "card": "damage.composition.neutral-card",
+    "inverse": "damage.composition.card-inverse",
+    "guardian": "damage.composition.guardian-supercharge"
+  }
+}

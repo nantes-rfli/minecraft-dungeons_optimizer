@@ -111,7 +111,7 @@
       "harness": "playwright-chromium",
       "author": "Codex inventory_product_regression",
       "runner": "/root/enchant_product_regression",
-      "passedAt": "2026-12-21T04:26:56.977Z",
+      "passedAt": "2026-12-21T11:03:35.401Z",
       "testsPassed": 6,
       "testedArtifacts": [
         {
@@ -164,7 +164,7 @@
         },
         {
           "path": "src/screens/InventoryPurposePage.tsx",
-          "sha256": "1ff3c8dd3a5efeb9a494725141407b2a40b7747319acdba84ac06ad3c89f6465"
+          "sha256": "b4f6aedaf06045731b6a79a57a805445a54344d4e139f66f02db7ff925c7530e"
         },
         {
           "path": "src/screens/cardPurposePresentation.ts",
