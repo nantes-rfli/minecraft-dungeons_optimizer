@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "authenticatedBuildPath": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+  "authenticatedBuildSha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93",
+  "machineRunner": {
+    "path": "research/native/soul-composition-adoption/oracle.py",
+    "sha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41"
+  },
+  "releaseIndexSha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+  "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+  "originalExecutable": {
+    "size": 37613072,
+    "sha1": "ea0a48f392a871f3d891122dba66a908ae9846ae",
+    "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8"
+  },
+  "mappedImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "reconstructionReceiptSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "pakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "originalPaks": {
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "size": 1191551442,
+      "sha1": "9bf0e2f29719af1ef88e2bcfdbe9800266baf70c",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a"
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "size": 1324896477,
+      "sha1": "772868b3e364d0f864c0e34d22a6a008263bdf3f",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "size": 23461827,
+      "sha1": "7256c770f701da59fce3a70dc3220a4b96e8282a",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3"
+    }
+  },
+  "readerSha256": {
+    "Probe.dll": "8bf9a1137079397b126eef26c6118933feb1b24ca7cc3f0dd7dad812ecb43df2",
+    "UAssetAPI.dll": "4048337707660c7c3d810b37747049c85c228d0ed602112685098047bd59dbab"
+  },
+  "members": {
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 50429952,
+      "payloadOffset": 50430002,
+      "size": 6862,
+      "sha1": "372e96d4aaaf8c5086636418af81400c956c2c24",
+      "sha256": "6329694f6796afd5ed878c325ff1e2cce97230842a0e48409fd20dc0c36ea6e6"
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 50436864,
+      "payloadOffset": 50436914,
+      "size": 4576,
+      "sha1": "2f434fd7a30da8a5166eb13d6c81385b7c316385",
+      "sha256": "7c20ef302097f1c49762fa3e7d54a0372e6ddf77727cd68e1342f9d5e5414911"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1024000,
+      "payloadOffset": 1024050,
+      "size": 1096,
+      "sha1": "df6edcd8b0bfc3feaeb611795c08aa9c2c5ac723",
+      "sha256": "ab975fedbb612df2d8a3f6d3728de005628a32c1b08cc2f3a8d4146d1d5ea4a9"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1025146,
+      "payloadOffset": 1025196,
+      "size": 88,
+      "sha1": "bce2934c49c8504c832c6591e4102e7395a3618b",
+      "sha256": "47856c1b97ae70f97839fe4045f076715b7dcb4b54544b01a1b93cc9ddc1b7a6"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1333248,
+      "payloadOffset": 1333298,
+      "size": 1157,
+      "sha1": "53d105dca0438122d52cdcfb9b0cb8daf101f2a7",
+      "sha256": "c78b73d48ca499e25431ef7207a9595e3ec9eb74e1299040789a31fb296f0a82"
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 1334455,
+      "payloadOffset": 1334505,
+      "size": 117,
+      "sha1": "afb6d8307c1fce9884aba26f548843b5b9707714",
+      "sha256": "cd93712bd957e230d0534a708c62062d3338a6f5ab53304c6aa23083e0430aca"
+    },
+    "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 11751424,
+      "payloadOffset": 11751474,
+      "size": 1042,
+      "sha1": "14771a213fb3a05ff0ca1310ac08e1e3de9d6a8f",
+      "sha256": "1cf2fd67d5357917bb46fbbc7b6466a33c0cdff462107055e7a6b2fd21c088fa"
+    },
+    "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 11752516,
+      "payloadOffset": 11752566,
+      "size": 88,
+      "sha1": "a60a38710a179e5364c5efdb8f9fa7896e2288d7",
+      "sha256": "8d78960813dcda7f7a6ede3fe2457e5149e0d92a312ccbc7442d0a930695c56f"
+    },
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 1042886656,
+      "payloadOffset": 1042886706,
+      "size": 391734,
+      "sha1": "0e4104c0b556f3c3cb470e1920de1dbbe2c871c7",
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6"
+    }
+  },
+  "localizedItemTypeIdentities": {
+    "heartstealer": {
+      "key": "Claymore_Unique1",
+      "display": "Heartstealer",
+      "keyRange": [
+        127025,
+        127058
+      ],
+      "stringRange": [
+        320177,
+        320198
+      ]
+    }
+  },
+  "packages": {
+    "heartstealer": {
+      "path": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance",
+      "export": "Default__BP_Claymore_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_ClaymoreInstance_C",
+      "declaredFieldNames": [
+        "ConfiguredAttackVariants",
+        "GearActor",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "PoundSFX",
+        "RemoteRole",
+        "RootComponent",
+        "StabSFX",
+        "SwingSFX",
+        "bAllowTickBeforeBeginPlay",
+        "bCanBeDamaged",
+        "bHidden"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "Claymore_Unique1"
+    },
+    "anima-melee": {
+      "path": "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee",
+      "export": "Default__BP_AnimaConduitMelee_C",
+      "nativeOrBlueprintParent": "AnimaConduitMelee",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    },
+    "anima-ranged": {
+      "path": "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged",
+      "export": "Default__BP_AnimaConduitRanged_C",
+      "nativeOrBlueprintParent": "AnimaConduitRanged",
+      "declaredFieldNames": [
+        "HealingPerSoulFactorBase"
+      ],
+      "binaryEquality": true,
+      "factorBaseBits": "3d23d70a"
+    },
+    "leeching": {
+      "path": "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching",
+      "export": "Default__BP_Leeching_C",
+      "nativeOrBlueprintParent": "Leeching",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    }
+  },
+  "nativeBinding": {
+    "sharedSetByCallerKeyRva": "0x4484498",
+    "receiveHealingAttributeRva": "0x4484d30",
+    "healthAttributeRva": "0x4484a88",
+    "customCalculator": "0x7b0090",
+    "healthPreWrite": "0x7cebc0",
+    "floatPropertyWrite": "0x1230d60",
+    "soulAbsorb": {
+      "nameRva": "0x325aad8",
+      "delegateCallbackRva": "0xa2ba60",
+      "delegatePointerWriteRva": "0xa2c5c2"
+    },
+    "heartstealer": {
+      "rawItemType": "Claymore_Unique1",
+      "fixedRecordBits": "0c00000001000000000000000000000002000000",
+      "enchantmentId": 12,
+      "tier": 1,
+      "rarity": 2,
+      "recordWriterInterval": [
+        "0x150b20",
+        "0x150b55"
+      ],
+      "sameRegistrationIdentityRvas": [
+        "0x150bb9",
+        "0x150c80"
+      ],
+      "registeredFixedArrayCallRva": "0x150cd9"
+    },
+    "captureDescriptorFlags": "0x101",
+    "healModifierOperation": {
+      "leeching": 0,
+      "anima": 0
+    },
+    "mxcsr": "1f80",
+    "unicornVersion": "2.1.4"
+  }
+}

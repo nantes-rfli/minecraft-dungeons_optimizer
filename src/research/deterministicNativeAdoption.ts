@@ -10,15 +10,16 @@ interface NativeBuildScope {
 }
 
 export type NativeScope = NativeBuildScope & (
-  | { readonly artifactId: string; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly armorId: string; readonly artifactId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly rangedId: string; readonly artifactId?: never; readonly armorId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly meleeId: string; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly enchantMechanicId: 'enumeration' | 'aggregation' | 'selection'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly emeraldMechanicId: 'selection' | 'quantity' | 'lucky'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly soulMechanicId: 'capture' | 'siphon' | 'gathering' | 'gate' | 'affector'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly cooldownMechanicId: 'level' | 'card' | 'formatter' | 'composition'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly damageMechanicId?: never }
-  | { readonly damageMechanicId: 'coefficient' | 'hit' | 'card' | 'inverse' | 'guardian'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never }
+  | { readonly artifactId: string; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly armorId: string; readonly artifactId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly rangedId: string; readonly artifactId?: never; readonly armorId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly meleeId: string; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly enchantMechanicId: 'enumeration' | 'aggregation' | 'selection'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly emeraldMechanicId: 'selection' | 'quantity' | 'lucky'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly soulMechanicId: 'capture' | 'siphon' | 'gathering' | 'gate' | 'affector'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly cooldownMechanicId: 'level' | 'card' | 'formatter' | 'composition'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly damageMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly damageMechanicId: 'coefficient' | 'hit' | 'card' | 'inverse' | 'guardian'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly recoveryMechanicId?: never }
+  | { readonly recoveryMechanicId: 'request' | 'apply' | 'sequence'; readonly artifactId?: never; readonly armorId?: never; readonly rangedId?: never; readonly meleeId?: never; readonly enchantMechanicId?: never; readonly emeraldMechanicId?: never; readonly soulMechanicId?: never; readonly cooldownMechanicId?: never; readonly damageMechanicId?: never }
 )
 
 export interface NativeContract {
@@ -93,6 +94,7 @@ export interface NativeResult {
   readonly soulMechanicId?: NativeScope['soulMechanicId']
   readonly cooldownMechanicId?: NativeScope['cooldownMechanicId']
   readonly damageMechanicId?: NativeScope['damageMechanicId']
+  readonly recoveryMechanicId?: NativeScope['recoveryMechanicId']
   readonly gameVersion: string
   readonly build: string
   readonly platform: string
@@ -139,6 +141,7 @@ function sameScope(expected: NativeScope, actual: NativeScope) {
     && expected.armorId === actual.armorId && expected.rangedId === actual.rangedId
     && expected.meleeId === actual.meleeId && expected.enchantMechanicId === actual.enchantMechanicId && expected.emeraldMechanicId === actual.emeraldMechanicId
     && expected.soulMechanicId === actual.soulMechanicId && expected.cooldownMechanicId === actual.cooldownMechanicId && expected.damageMechanicId === actual.damageMechanicId
+    && expected.recoveryMechanicId === actual.recoveryMechanicId
     && expected.context === actual.context
 }
 
@@ -162,8 +165,8 @@ export function requireNativeContract(claim: NativeClaim, sources: BuildEvidence
   const contract = claim.contract
   assert(claim.kind === 'deterministic-native' && /^[a-z0-9]+(?:[.-][a-z0-9]+)+$/.test(claim.id) && text(claim.buildSource), 'Invalid Native claim ID, kind or source reference')
   assert(Object.values(contract.scope).length === 5 && Object.values(contract.scope).every(text) && sameRelease(contract.scope, sources), `${claim.id}: source build mismatch`)
-  assert([contract.scope.artifactId, contract.scope.armorId, contract.scope.rangedId, contract.scope.meleeId, contract.scope.enchantMechanicId, contract.scope.emeraldMechanicId, contract.scope.soulMechanicId, contract.scope.cooldownMechanicId, contract.scope.damageMechanicId].filter(text).length === 1,
-    `${claim.id}: one equipment, enchant, Emerald, Soul, cooldown or damage mechanic identity is required`)
+  assert([contract.scope.artifactId, contract.scope.armorId, contract.scope.rangedId, contract.scope.meleeId, contract.scope.enchantMechanicId, contract.scope.emeraldMechanicId, contract.scope.soulMechanicId, contract.scope.cooldownMechanicId, contract.scope.damageMechanicId, contract.scope.recoveryMechanicId].filter(text).length === 1,
+    `${claim.id}: one equipment, enchant, Emerald, Soul, cooldown, damage or recovery mechanic identity is required`)
   assert(Boolean(contract.scope.enchantMechanicId) === (contract.output.format === 'enchant-records-sha256')
     && (contract.scope.enchantMechanicId === undefined
       || ['enumeration', 'aggregation', 'selection'].includes(contract.scope.enchantMechanicId)),
@@ -183,6 +186,9 @@ export function requireNativeContract(claim: NativeClaim, sources: BuildEvidence
   assert((contract.scope.damageMechanicId !== undefined) === (contract.output.format === 'damage-records-sha256')
     && (contract.scope.damageMechanicId === undefined || ['coefficient', 'hit', 'card', 'inverse', 'guardian'].includes(contract.scope.damageMechanicId)),
     `${claim.id}: damage record checksums require an explicit damage scope`)
+  assert((contract.scope.recoveryMechanicId !== undefined) === (contract.output.format === 'recovery-records-sha256')
+    && (contract.scope.recoveryMechanicId === undefined || ['request', 'apply', 'sequence'].includes(contract.scope.recoveryMechanicId)),
+    `${claim.id}: recovery record checksums require an explicit recovery scope`)
   assert(contract.inputs.length && entries(contract.inputs.map((input) => input.name))
     && contract.inputs.every((input) => [input.format, input.unit, input.range].every(text)), `${claim.id}: incomplete input contract`)
   assert(text(contract.terminal) && text(contract.output.format) && text(contract.output.unit)
@@ -246,6 +252,7 @@ export function verifyNativeHoldout(
     && result.soulMechanicId === claim.contract.scope.soulMechanicId
     && result.cooldownMechanicId === claim.contract.scope.cooldownMechanicId
     && result.damageMechanicId === claim.contract.scope.damageMechanicId
+    && result.recoveryMechanicId === claim.contract.scope.recoveryMechanicId
     && claim.contract.scope.context === result.context, `${claim.id}: holdout or oracle scope mismatch`)
   const digests = Object.entries(result.sourceSha256)
     .flatMap(([id, digest]) => typeof digest === 'string' ? [[id, digest] as const] : Object.entries(digest))
@@ -264,7 +271,7 @@ export function verifyNativeHoldout(
     && guardCases.some((row) => row.state === 'unknown') && guardCases.some((row) => row.state === 'unsupported'), `${claim.id}: incomplete holdout across output and boundary cases`)
   for (const row of nativeCases) {
     const output = outputs.find((item) => item.id === row.id)
-    const encoding = ['enchant-records-sha256', 'emerald-records-sha256', 'soul-records-sha256', 'cooldown-records-sha256', 'damage-records-sha256'].includes(claim.contract.output.format) ? sha256 : wordBits
+    const encoding = ['enchant-records-sha256', 'emerald-records-sha256', 'soul-records-sha256', 'cooldown-records-sha256', 'damage-records-sha256', 'recovery-records-sha256'].includes(claim.contract.output.format) ? sha256 : wordBits
     assert(output?.terminal === claim.contract.terminal && encoding.test(output.bits), `${claim.id}/${row.id}: oracle terminal or bits mismatch`)
     assert.deepEqual(evaluate(row.input), { state: 'known', terminal: output.terminal, bits: output.bits }, `${claim.id}/${row.id}: Native output mismatch`)
   }

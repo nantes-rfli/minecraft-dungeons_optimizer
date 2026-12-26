@@ -4,7 +4,7 @@ P3で固定した、parameter / mechanic単位のruntime昇格契約。正本は
 
 ## Current state
 
-Candidate 65 · Eligible 63 · Promoted 63。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
+Candidate 68 · Eligible 66 · Promoted 66。各対象のcoverageはatomic bundleのcoverage成果物で確認する。
 
 | Target | Kind | Adoption | Regression | Eligibility | Reasons | Sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -73,6 +73,9 @@ Candidate 65 · Eligible 63 · Promoted 63。各対象のcoverageはatomic bundl
 | damage.composition.neutral-card | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/61/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/62) |
 | damage.composition.card-inverse | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/62/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/63) |
 | damage.composition.guardian-supercharge | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/63/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/64) |
+| recovery.composition.request | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/64/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/65) |
+| recovery.composition.health-write | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/65/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/66) |
+| recovery.composition.ordered-events | mechanic | accepted | passed | eligible |  | [decision](../research/runtime/deterministic-native-adoption.json#/claims/66/decision) · [regression](../research/runtime/runtime-promotion-regression.json#/targets/67) |
 
 ## Independent gates
 

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "revision": "recovery-composition-v1",
+  "claims": {
+    "request": "recovery.composition.request",
+    "apply": "recovery.composition.health-write",
+    "sequence": "recovery.composition.ordered-events"
+  }
+}
