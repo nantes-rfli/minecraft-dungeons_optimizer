@@ -71,6 +71,11 @@ describe('deterministic Native Evidence gates', () => {
       .toThrow('damage record checksums require an explicit damage scope')
   })
 
+  it('keeps recovery record checksums out of existing scalar contracts', () => {
+    expect(() => requireNativeContract({ ...claim, contract: { ...claim.contract, output: { ...claim.contract.output, format: 'recovery-records-sha256' } } }, dossier))
+      .toThrow('recovery record checksums require an explicit recovery scope')
+  })
+
   it('requires held status for a conflict and preserves the reason', () => {
     const conflicted = { ...claim, decision: { ...claim.decision, conflict: 'open' as const } }
     expect(() => requireNativeContract(conflicted, dossier)).toThrow('accepted with conflict')

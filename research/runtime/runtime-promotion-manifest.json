@@ -1146,6 +1146,57 @@
         "status": "eligible",
         "reasons": []
       }
+    },
+    {
+      "targetId": "recovery.composition.request",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/64/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/65",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/recovery-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "recovery.composition.health-write",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/65/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/66",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/recovery-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
+    },
+    {
+      "targetId": "recovery.composition.ordered-events",
+      "targetKind": "mechanic",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/66/decision",
+      "outcome": "accepted",
+      "gameVersion": "1.17.0.0",
+      "valueStatus": "known",
+      "blockers": [],
+      "regression": "passed",
+      "regressionRef": "research/runtime/runtime-promotion-regression.json#/targets/67",
+      "regressionGameVersion": "1.17.0.0",
+      "regressionSourceRef": "e2e/recovery-composition.spec.ts",
+      "eligibility": {
+        "status": "eligible",
+        "reasons": []
+      }
     }
   ],
   "promotions": [
@@ -3101,11 +3152,104 @@
         "strategy": "revert-commit",
         "note": "Withdraw Damage claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
       }
+    },
+    {
+      "targetId": "recovery.composition.request",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/64/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/recoveryComposition.ts",
+          "sha256": "5d7f1dbb04617c97de1de979eb8f08921f67a919a8db4cdb1b6e58499dc2cdac"
+        },
+        "support-manifest": {
+          "path": "research/runtime/recovery-composition-support.json",
+          "sha256": "a4f8120cbdab6263667d98798e63e5df51fa910e64f002f419870acb21ee12e5"
+        },
+        "explanation": {
+          "path": "docs/recovery-composition.md",
+          "sha256": "a01c8bf42d45d7e8a69fe0b675755ac5c2b58894346cf5cdad404a15848b684b"
+        },
+        "coverage": {
+          "path": "research/runtime/recovery-composition-coverage.json",
+          "sha256": "5b0ff313f5e8c9854900d4cad8295fb613bf55592456228b59fc70bf1eba1aba"
+        },
+        "regression": {
+          "path": "e2e/recovery-composition.spec.ts",
+          "sha256": "ac902e8c0fdbc87984cf1fb88453ef0534daa190ff03f0f9d815a5f0901a8986"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw the three Recovery claims, grants, bundles and dependent ordered comparison together; preserve earlier Inventory compositions and measurements."
+      }
+    },
+    {
+      "targetId": "recovery.composition.health-write",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/65/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/recoveryComposition.ts",
+          "sha256": "5d7f1dbb04617c97de1de979eb8f08921f67a919a8db4cdb1b6e58499dc2cdac"
+        },
+        "support-manifest": {
+          "path": "research/runtime/recovery-composition-support.json",
+          "sha256": "a4f8120cbdab6263667d98798e63e5df51fa910e64f002f419870acb21ee12e5"
+        },
+        "explanation": {
+          "path": "docs/recovery-composition.md",
+          "sha256": "a01c8bf42d45d7e8a69fe0b675755ac5c2b58894346cf5cdad404a15848b684b"
+        },
+        "coverage": {
+          "path": "research/runtime/recovery-composition-coverage.json",
+          "sha256": "5b0ff313f5e8c9854900d4cad8295fb613bf55592456228b59fc70bf1eba1aba"
+        },
+        "regression": {
+          "path": "e2e/recovery-composition.spec.ts",
+          "sha256": "ac902e8c0fdbc87984cf1fb88453ef0534daa190ff03f0f9d815a5f0901a8986"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw the three Recovery claims, grants, bundles and dependent ordered comparison together; preserve earlier Inventory compositions and measurements."
+      }
+    },
+    {
+      "targetId": "recovery.composition.ordered-events",
+      "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/66/decision",
+      "supportLevel": "limited",
+      "artifacts": {
+        "runtime": {
+          "path": "src/core/purpose/recoveryComposition.ts",
+          "sha256": "5d7f1dbb04617c97de1de979eb8f08921f67a919a8db4cdb1b6e58499dc2cdac"
+        },
+        "support-manifest": {
+          "path": "research/runtime/recovery-composition-support.json",
+          "sha256": "a4f8120cbdab6263667d98798e63e5df51fa910e64f002f419870acb21ee12e5"
+        },
+        "explanation": {
+          "path": "docs/recovery-composition.md",
+          "sha256": "a01c8bf42d45d7e8a69fe0b675755ac5c2b58894346cf5cdad404a15848b684b"
+        },
+        "coverage": {
+          "path": "research/runtime/recovery-composition-coverage.json",
+          "sha256": "5b0ff313f5e8c9854900d4cad8295fb613bf55592456228b59fc70bf1eba1aba"
+        },
+        "regression": {
+          "path": "e2e/recovery-composition.spec.ts",
+          "sha256": "ac902e8c0fdbc87984cf1fb88453ef0534daa190ff03f0f9d815a5f0901a8986"
+        }
+      },
+      "rollback": {
+        "strategy": "revert-commit",
+        "note": "Withdraw the three Recovery claims, grants, bundles and dependent ordered comparison together; preserve earlier Inventory compositions and measurements."
+      }
     }
   ],
   "summary": {
-    "candidates": 65,
-    "eligible": 63,
-    "promoted": 63
+    "candidates": 68,
+    "eligible": 66,
+    "promoted": 66
   }
 }

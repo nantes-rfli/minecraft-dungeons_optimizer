@@ -1,0 +1,133 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "originals": {
+    "releaseIndex": {
+      "locator": "https://piston-meta.mojang.com/v1/products/dungeons/f4c685912beb55eb2d5c9e0713fe1195164bba27/windows-x64.json",
+      "sha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "authentication": "Pinned official HTTPS release index."
+    },
+    "manifest": {
+      "locator": "https://piston-meta.mojang.com/v1/packages/be87f824e3d0be9ad76131d649d14c2878d39fa7/manifest.json",
+      "sha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "authentication": "Release index pins this build's manifest size and SHA-1."
+    },
+    "originalExecutable": {
+      "locator": "Dungeons/Binaries/Win64/Dungeons-Win64-Shipping.exe",
+      "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "locator": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3",
+      "authentication": "Official manifest raw size and SHA-1 and pinned SHA-256 verified."
+    }
+  },
+  "derived": {
+    "recoveredImage": {
+      "locator": "Mapped image 12688467:HEAD:cc0cfb975",
+      "sha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "parents": [
+        "originalExecutable"
+      ],
+      "method": "Retained Native reconstruction receipt pins both original and mapped image."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uasset": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uasset from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 50429952",
+      "sha256": "6329694f6796afd5ed878c325ff1e2cce97230842a0e48409fd20dc0c36ea6e6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uexp": {
+      "locator": "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uexp from Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak @ 50436864",
+      "sha256": "7c20ef302097f1c49762fa3e7d54a0372e6ddf77727cd68e1342f9d5e5414911",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1024000",
+      "sha256": "ab975fedbb612df2d8a3f6d3728de005628a32c1b08cc2f3a8d4146d1d5ea4a9",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1025146",
+      "sha256": "47856c1b97ae70f97839fe4045f076715b7dcb4b54544b01a1b93cc9ddc1b7a6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1333248",
+      "sha256": "c78b73d48ca499e25431ef7207a9595e3ec9eb74e1299040789a31fb296f0a82",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 1334455",
+      "sha256": "cd93712bd957e230d0534a708c62062d3338a6f5ab53304c6aa23083e0430aca",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uasset": {
+      "locator": "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uasset from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 11751424",
+      "sha256": "1cf2fd67d5357917bb46fbbc7b6466a33c0cdff462107055e7a6b2fd21c088fa",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uexp": {
+      "locator": "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uexp from Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak @ 11752516",
+      "sha256": "8d78960813dcda7f7a6ede3fe2457e5149e0d92a312ccbc7442d0a930695c56f",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak"
+      ],
+      "method": "Matched publisher manifest-pinned PAK, authenticated stored member and binary digest. Cooked parent/override or English ItemType attribution independently verified."
+    },
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "locator": "Dungeons/Content/Localization/Game/en/Game.locres from Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak @ 1042886656",
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6",
+      "parents": [
+        "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+      ],
+      "method": "Individual stored member header, size and stored SHA-1 verified."
+    }
+  },
+  "records": [
+    {
+      "path": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+      "sha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93"
+    },
+    {
+      "path": "research/native/recovery-composition-adoption/source-proof.json",
+      "sha256": "875a8c41f587930284315419fb9646f5b5b12f67509e52f83639e7152208b7b9"
+    },
+    {
+      "path": "research/native/soul-composition-adoption/oracle.py",
+      "sha256": "e2c5daeb7538564f97256c5c01e10ed1cf02523ff0df3022e2944b8d32b73e41"
+    }
+  ]
+}

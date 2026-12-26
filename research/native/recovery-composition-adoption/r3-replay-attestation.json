@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "nativeExecutor": "Codex /root/recovery_native (Recovery Native verifier)",
+  "frozenCommit": "b110f0c9842d7f0671d7413fcf9c1f1526cc64de",
+  "holdoutFrozenAt": "2026-12-26T04:26:19.923868Z",
+  "startedAt": "2026-12-26T13:23:09.425013Z",
+  "verifiedAt": "2026-12-26T13:23:29.032117Z",
+  "holdoutSha256": "8e6b8fa213af72ee35dbf069680ebdf5569fba8d6872418623f2f8e4dc240982",
+  "oracleSha256": "8b2911b0c5a13a285122e734ccbea9f657274f921636c13ddb3c2402b392aa34",
+  "sourceProofSha256": "875a8c41f587930284315419fb9646f5b5b12f67509e52f83639e7152208b7b9",
+  "oracleResultSha256": "b4680c2d8e12de937009a36d4cf2a4cf1b066c1745ee4c1d6f527335955edcd5",
+  "replay": {
+    "path": "research/native/recovery-composition-adoption/oracle-result.json",
+    "sha256": "b4680c2d8e12de937009a36d4cf2a4cf1b066c1745ee4c1d6f527335955edcd5"
+  }
+}

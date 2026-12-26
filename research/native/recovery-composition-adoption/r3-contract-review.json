@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex /root/independent_merge_reviewer",
+  "reviewedAt": "2026-12-26T13:27:33.889Z",
+  "resultSha256": "652714d63d5f5bd47a42046c17f7681e1094c635af5724496121429bedd40c93",
+  "claims": [
+    {
+      "id": "recovery.composition.request",
+      "contractSha256": "190261e3c789c764b46ee3096b8432c421d5dd7806e001dd28e00e5eb0c72f10"
+    },
+    {
+      "id": "recovery.composition.health-write",
+      "contractSha256": "1ea632914640f86c757035579bf217de2af3fff018e62c3773538b345f6b363f"
+    },
+    {
+      "id": "recovery.composition.ordered-events",
+      "contractSha256": "35ad07b4ea9c2b95e6c2ba6a707e031eb3f417d26dcb6fc30af36bf3b55ec70b"
+    }
+  ]
+}

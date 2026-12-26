@@ -72,6 +72,10 @@
     {
       "path": "research/native/damage-composition-adoption/authenticated-build.json",
       "sha256": "aa81095a46496740375652cc3d7502e3cf05478b6c248c1e014da464751fa225"
+    },
+    {
+      "path": "research/native/recovery-composition-adoption/authenticated-build.json",
+      "sha256": "df50d1cf13db76061787024d0b883c4c5b94eb8c19c51202d258a4bcf743579f"
     }
   ],
   "claims": [
@@ -8554,6 +8558,380 @@
         "contractReview": {
           "path": "research/native/damage-composition-adoption/r3-contract-review.json",
           "sha256": "6da2e0cb3628f1ca1f1b30d5e2b663639d961b46c1847b12cf6a9461acb2f5be"
+        }
+      }
+    },
+    {
+      "id": "recovery.composition.request",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/recovery-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-recovery-composition-ordinary",
+          "recoveryMechanicId": "request"
+        },
+        "inputs": [
+          {
+            "name": "kind",
+            "format": "enum",
+            "unit": "bound recovery object",
+            "range": "leeching ID12, anima-melee ID16, anima-ranged ID61"
+          },
+          {
+            "name": "tier",
+            "format": "integer",
+            "unit": "resolved Tier or aggregate Leeching Level",
+            "range": "1..3"
+          },
+          {
+            "name": "role",
+            "format": "integer",
+            "unit": "same confirmed authority role",
+            "range": "3"
+          },
+          {
+            "name": "ownerCurrent",
+            "format": "finite decimal rounded to normal binary32",
+            "unit": "owner Health",
+            "range": "living, 0 < current <= maximum, positive normal"
+          },
+          {
+            "name": "ownerMax",
+            "format": "finite decimal rounded to normal binary32",
+            "unit": "owner MaxHealth",
+            "range": "positive normal up to 2^30"
+          },
+          {
+            "name": "victimCurrent",
+            "format": "finite signed decimal rounded to binary32",
+            "unit": "same target Health",
+            "range": "Leeching only, -2^30..victimMax, normal or +0"
+          },
+          {
+            "name": "victimMax",
+            "format": "finite decimal rounded to normal binary32",
+            "unit": "same target MaxHealth",
+            "range": "Leeching only, positive normal up to 2^30"
+          }
+        ],
+        "terminal": "recovery-role3-normal-request-setbycaller",
+        "output": {
+          "format": "recovery-records-sha256",
+          "unit": "request-state-and-optional-binary32-health-amounts"
+        },
+        "path": [
+          "Leeching ID12 ctor a53635/a536a6 and empty Cooked CDO; original a67440 is the registered callback; the resolved owner and target lookup is explicit at the a67534 replay entry, and a67540/9a1db0 determines target current <=0. Role3/owner-full changes preapply notify ef2830; both branches rejoin before SetByCaller.",
+          "a675a6/3291b30+10/a7a4f0 gives F(F(0.02f*(effective Level-1))+0.05f). Target MaxHealth multiplies the coefficient, native a675e9/3ca070 writes the same key; exact raw and requested words held.",
+          "Anima IDs16/61 use the confirmed Soul.Absorb binding/owner and normal direct 9890d0 branch. Near full check, positive living role3, explicit same owner MaxHealth. Base coefficient 0.02f melee or Cooked 0.04f ranged, step 0.02f. Native 9891e7..989215 clamps after addition and before subtracting current, then 9893fe writes same key."
+        ],
+        "branches": [
+          "Resolved living Leeching with target current>0 yields no request; full owner remains eligible when target meets the scoped guard. Resolved Anima at full yields no request. Normal Anima clamps F(min(F(current+raw),max)-current); Leeching raw stays unchanged before write.",
+          "Output SHA-256 of UTF-8 JSON.stringify([false]) or [true,rawBits,setByCallerBits]. A true rounded zero requested difference is distinct from no request.",
+          "Published-domain reconstruction is independently compared and excluded from the unused R3 cases. Binary32 words are eight lowercase IEEE754 big-endian hexadecimal digits."
+        ],
+        "externalDependencies": [
+          "Resolved effect registration, owner/target/HealthComponent, matching explicit Tier or within-scope Leeching aggregate and ordinary authority path. Actual event provenance, identity, lookup/lifecycle and request acceptance are explicitly external."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uexp",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp",
+          "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uasset",
+          "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/recoveryComposition.ts",
+          "exportName": "recoveryRequestNative",
+          "resultKey": "request",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing/null owner/current/max/Tier/role/type or required target value; unresolved source/conditions."
+        ],
+        "unsupported": [
+          "Input and rounded value must be normal binary32 or allowed positive zero; reject nonfinite, negative zero, underflow, malformed or foreign fields, other build, unsupported life/owner/source and multiple writers.",
+          "Anima with victim fields, Tier outside 1..3, signed zero, nonnormal/underflow output beyond reviewed scope; other registered callbacks."
+        ]
+      },
+      "holdoutGroup": "recovery-composition-request",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original Windows recovery paths and Cooked identities agree with independently frozen holdouts and exact scoped evaluator, under an independently reviewed Native contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Recovery Product evaluator)",
+        "verifier": "Codex /root/recovery_native (Recovery Native verifier)",
+        "frozenAt": "2026-12-26T04:26:19.923868Z",
+        "evaluator": [
+          {
+            "path": "src/domain/recoveryComposition.ts",
+            "sha256": "526786e11d19c864120ffec363efb68ebea69f6a8e33a36b4f98ace72a2a7ce8"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/recovery-composition-adoption/holdout.json",
+          "sha256": "8e6b8fa213af72ee35dbf069680ebdf5569fba8d6872418623f2f8e4dc240982"
+        },
+        "oracle": {
+          "path": "research/native/recovery-composition-adoption/oracle.py",
+          "sha256": "8b2911b0c5a13a285122e734ccbea9f657274f921636c13ddb3c2402b392aa34"
+        },
+        "result": {
+          "path": "research/native/recovery-composition-adoption/r3-replay-attestation.json",
+          "sha256": "652714d63d5f5bd47a42046c17f7681e1094c635af5724496121429bedd40c93"
+        },
+        "contractReview": {
+          "path": "research/native/recovery-composition-adoption/r3-contract-review.json",
+          "sha256": "6c28dda77d4deb905e62db532871d3e2a421d77dd581a282dc60b6675a50f5dd"
+        }
+      }
+    },
+    {
+      "id": "recovery.composition.health-write",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/recovery-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-recovery-composition-ordinary",
+          "recoveryMechanicId": "apply"
+        },
+        "inputs": [
+          {
+            "name": "ownerCurrent",
+            "format": "finite decimal rounded to normal binary32",
+            "unit": "owner Health",
+            "range": "living, 0 < current <= maximum, positive normal"
+          },
+          {
+            "name": "ownerMax",
+            "format": "finite decimal rounded to normal binary32",
+            "unit": "owner MaxHealth",
+            "range": "positive normal up to 2^30"
+          },
+          {
+            "name": "setByCaller",
+            "format": "finite decimal rounded to binary32",
+            "unit": "bound recovery request amount in Health units",
+            "range": "0..2^30, positive normal or explicit +0"
+          },
+          {
+            "name": "multiplier",
+            "format": "finite decimal rounded to binary32",
+            "unit": "target ReceiveHealingMultiplier snapshot",
+            "range": "0..4, positive normal or explicit +0"
+          }
+        ],
+        "terminal": "recovery-target-snapshot-and-health-write",
+        "output": {
+          "format": "recovery-records-sha256",
+          "unit": "binary32-custom-proposed-and-written-health"
+        },
+        "path": [
+          "Native descriptor 7d0460 and 79eb9c capture the same target ReceiveHealingMultiplier snapshot. Keyed SetByCaller record 4484498 matched by 7b0090, real snapshot capture and F(multiplier * amount) execute.",
+          "3d2510/3d30e0 applies one qualified additive stack to owner Health. 3c9c1f..3c9c4f uses Health descriptor and original 7cebc0 upper clamp, 7ac8b0 to 1230d60 FloatProperty +34 write. Hidden +4c/+6c/limit controls are explicit zero."
+        ],
+        "branches": [
+          "Capture/keyed effect input is explicit and snapshot of same owner; F(setByCaller*multiplier), F(current+custom), then min(proposed,max) and exact Health write. Genuine explicit zero snapshot or zero amount is a supported no-change arithmetic path.",
+          "Output SHA-256 of UTF-8 JSON.stringify([customBits,proposedBits,afterBits]).",
+          "Published-domain reconstruction is independently compared and excluded from the unused R3 cases. Binary32 words are eight lowercase IEEE754 big-endian hexadecimal digits."
+        ],
+        "externalDependencies": [
+          "Same living owner and accepted direct request with exactly one qualified Additive modifier, exclusive Health writer, all other control fields zero. Timing, actual gameplay acceptance and co-writers remain external."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/recoveryComposition.ts",
+          "exportName": "recoveryApplyNative",
+          "resultKey": "apply",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing owner, accepted amount, qualified application or target multiplier snapshot."
+        ],
+        "unsupported": [
+          "Input and rounded value must be normal binary32 or allowed positive zero; reject nonfinite, negative zero, underflow, malformed or foreign fields, other build, unsupported life/owner/source and multiple writers.",
+          "Wrong capture/stack/order, negative or too-large amount or multiplier, positive product rounded to zero or nonnormal."
+        ]
+      },
+      "holdoutGroup": "recovery-composition-apply",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original Windows recovery paths and Cooked identities agree with independently frozen holdouts and exact scoped evaluator, under an independently reviewed Native contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Recovery Product evaluator)",
+        "verifier": "Codex /root/recovery_native (Recovery Native verifier)",
+        "frozenAt": "2026-12-26T04:26:19.923868Z",
+        "evaluator": [
+          {
+            "path": "src/domain/recoveryComposition.ts",
+            "sha256": "526786e11d19c864120ffec363efb68ebea69f6a8e33a36b4f98ace72a2a7ce8"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/recovery-composition-adoption/holdout.json",
+          "sha256": "8e6b8fa213af72ee35dbf069680ebdf5569fba8d6872418623f2f8e4dc240982"
+        },
+        "oracle": {
+          "path": "research/native/recovery-composition-adoption/oracle.py",
+          "sha256": "8b2911b0c5a13a285122e734ccbea9f657274f921636c13ddb3c2402b392aa34"
+        },
+        "result": {
+          "path": "research/native/recovery-composition-adoption/r3-replay-attestation.json",
+          "sha256": "652714d63d5f5bd47a42046c17f7681e1094c635af5724496121429bedd40c93"
+        },
+        "contractReview": {
+          "path": "research/native/recovery-composition-adoption/r3-contract-review.json",
+          "sha256": "6c28dda77d4deb905e62db532871d3e2a421d77dd581a282dc60b6675a50f5dd"
+        }
+      }
+    },
+    {
+      "id": "recovery.composition.ordered-events",
+      "kind": "deterministic-native",
+      "buildSource": "research/native/recovery-composition-adoption/authenticated-build.json",
+      "contract": {
+        "scope": {
+          "gameVersion": "1.17.0.0",
+          "build": "12688467_cert_bugfixpatch1_2022-11-23",
+          "platform": "windows-x64",
+          "context": "windows-x64-recovery-composition-ordinary",
+          "recoveryMechanicId": "sequence"
+        },
+        "inputs": [
+          {
+            "name": "ownerCurrent",
+            "format": "finite decimal rounded to normal binary32",
+            "unit": "owner Health",
+            "range": "living, 0 < current <= maximum, positive normal"
+          },
+          {
+            "name": "ownerMax",
+            "format": "finite decimal rounded to normal binary32",
+            "unit": "owner MaxHealth",
+            "range": "positive normal up to 2^30"
+          },
+          {
+            "name": "events",
+            "format": "ordered array of discriminated records",
+            "unit": "explicit distinct effect callbacks or supplied absolute Health observation",
+            "range": "1..32; unique ASCII identifier matching [A-Za-z0-9][A-Za-z0-9._-]{0,63}; recovery record kind/tier/role/multiplier and Leeching-only victim fields required; health-observation current alone post-id/kind"
+          }
+        ],
+        "terminal": "recovery-ordered-conditional-health-writes",
+        "output": {
+          "format": "recovery-records-sha256",
+          "unit": "ordered-request-and-binary32-health-steps"
+        },
+        "path": [
+          "Leeching ID12 ctor a53635/a536a6 and empty Cooked CDO; original a67440 is the registered callback; the resolved owner and target lookup is explicit at the a67534 replay entry, and a67540/9a1db0 determines target current <=0. Role3/owner-full changes preapply notify ef2830; both branches rejoin before SetByCaller.",
+          "a675a6/3291b30+10/a7a4f0 gives F(F(0.02f*(effective Level-1))+0.05f). Target MaxHealth multiplies the coefficient, native a675e9/3ca070 writes the same key; exact raw and requested words held.",
+          "Anima IDs16/61 use the confirmed Soul.Absorb binding/owner and normal direct 9890d0 branch. Near full check, positive living role3, explicit same owner MaxHealth. Base coefficient 0.02f melee or Cooked 0.04f ranged, step 0.02f. Native 9891e7..989215 clamps after addition and before subtracting current, then 9893fe writes same key.",
+          "Native descriptor 7d0460 and 79eb9c capture the same target ReceiveHealingMultiplier snapshot. Keyed SetByCaller record 4484498 matched by 7b0090, real snapshot capture and F(multiplier * amount) execute.",
+          "3d2510/3d30e0 applies one qualified additive stack to owner Health. 3c9c1f..3c9c4f uses Health descriptor and original 7cebc0 upper clamp, 7ac8b0 to 1230d60 FloatProperty +34 write. Hidden +4c/+6c/limit controls are explicit zero.",
+          "Each independently specified ordered callback replays the scoped request from current owner Health and the subject inputs, followed by the original conditional write if requested. The accepted written word is the next input. Health observation is assigned from supplied explicit absolute state and does not invoke Native write."
+        ],
+        "branches": [
+          "No causal link or timing is inferred from event IDs; duplicate input identifiers rejected. A skipped request retains previous input, a supplied observation sets exactly the declared value, real writes propagate exact binary32 words.",
+          "SHA-256 of UTF-8 JSON.stringify([orderedRows,afterBits]); each row [id,false,afterBits] or [id,true,rawBits,setByCallerBits,customBits,proposedBits,afterBits].",
+          "Published-domain reconstruction is independently compared and excluded from the unused R3 cases. Binary32 words are eight lowercase IEEE754 big-endian hexadecimal digits."
+        ],
+        "externalDependencies": [
+          "Known explicit callbacks and single-writer ordering on identical owner and stable max; each snapshot supplied independently. Observed update is an external input applied to all compared configurations. Full combat/Health timelines and same-Soul callback count/order are separate evidence."
+        ],
+        "sources": [
+          "releaseIndex",
+          "manifest",
+          "originalExecutable",
+          "recoveredImage",
+          "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+          "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uasset",
+          "Dungeons/Content/Actors/Equipment/MeleeWeapons/Claymore_Unique1/BP_Claymore_Unique1Instance.uexp",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uasset",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitMelee/BP_AnimaConduitMelee.uexp",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uasset",
+          "Dungeons/Content/Components/Enchantments/AnimaConduitRanged/BP_AnimaConduitRanged.uexp",
+          "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uasset",
+          "Dungeons/Content/Components/Enchantments/Leeching/BP_Leeching.uexp",
+          "Dungeons/Content/Localization/Game/en/Game.locres"
+        ],
+        "consumer": {
+          "module": "src/core/purpose/recoveryComposition.ts",
+          "exportName": "recoverySequenceNative",
+          "resultKey": "sequence",
+          "surface": "/purpose/inventory"
+        },
+        "unknown": [
+          "Missing/null owner or event list, event ID/kind, individual Tier/role, matching snapshot/target or observation."
+        ],
+        "unsupported": [
+          "Input and rounded value must be normal binary32 or allowed positive zero; reject nonfinite, negative zero, underflow, malformed or foreign fields, other build, unsupported life/owner/source and multiple writers.",
+          "Out-of-range/malformed event list, duplicate/invalid ID, invalid record shape or context, owner not living, actual defensive Health/DPS/kill/Soul attribution."
+        ]
+      },
+      "holdoutGroup": "recovery-composition-sequence",
+      "decision": {
+        "outcome": "accepted",
+        "blockers": [],
+        "conflict": "clear",
+        "basis": "Authenticated original Windows recovery paths and Cooked identities agree with independently frozen holdouts and exact scoped evaluator, under an independently reviewed Native contract."
+      },
+      "evidence": {
+        "method": "native-oracle",
+        "implementer": "Codex /root (Recovery Product evaluator)",
+        "verifier": "Codex /root/recovery_native (Recovery Native verifier)",
+        "frozenAt": "2026-12-26T04:26:19.923868Z",
+        "evaluator": [
+          {
+            "path": "src/domain/recoveryComposition.ts",
+            "sha256": "526786e11d19c864120ffec363efb68ebea69f6a8e33a36b4f98ace72a2a7ce8"
+          }
+        ],
+        "holdout": {
+          "path": "research/native/recovery-composition-adoption/holdout.json",
+          "sha256": "8e6b8fa213af72ee35dbf069680ebdf5569fba8d6872418623f2f8e4dc240982"
+        },
+        "oracle": {
+          "path": "research/native/recovery-composition-adoption/oracle.py",
+          "sha256": "8b2911b0c5a13a285122e734ccbea9f657274f921636c13ddb3c2402b392aa34"
+        },
+        "result": {
+          "path": "research/native/recovery-composition-adoption/r3-replay-attestation.json",
+          "sha256": "652714d63d5f5bd47a42046c17f7681e1094c635af5724496121429bedd40c93"
+        },
+        "contractReview": {
+          "path": "research/native/recovery-composition-adoption/r3-contract-review.json",
+          "sha256": "6c28dda77d4deb905e62db532871d3e2a421d77dd581a282dc60b6675a50f5dd"
         }
       }
     }

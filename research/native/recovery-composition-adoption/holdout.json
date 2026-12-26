@@ -1,0 +1,2497 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2026-12-26T04:26:19.923868Z",
+  "author": "Codex /root/recovery_native (Recovery Native verifier)",
+  "baseline": "05fe4b79d320f2982a6aaa549fceedb4572c1573",
+  "scope": {
+    "gameVersion": "1.17.0.0",
+    "build": "12688467_cert_bugfixpatch1_2022-11-23",
+    "platform": "windows-x64",
+    "request": "Role 3 living resolved owner, Leeching target current and MaxHealth or explicit melee/ranged Anima Soul.Absorb callback, Tier I–III and normal binary32 or allowed positive zero. Original request gating and same-key SetByCaller.",
+    "apply": "Single qualifying positive direct recovery modifier and explicit ReceiveHealingMultiplier target snapshot (0–4) on same living owner, normal binary32 or allowed positive zero. Original Custom magnitude, additive candidate, exact Health attribute write under zero other control limits.",
+    "sequence": "One to 32 explicit, separately identified ordered synthetic events and optional independently supplied living Health observations, no other writers. Invoke same original terminals in order; compare exact eight-lowercase-hex binary32 big-endian words.",
+    "classification": "Pre-frozen expected status. Missing/null required fields unknown; foreign fields/paths, duplicate IDs, invalid binary32/domain, or nonnormal nonzero real arithmetic unsupported. Known no-op or explicit zero snapshot/true round-to-no-change remains known."
+  },
+  "cases": {
+    "request": [
+      {
+        "id": "published-leeching-1",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "leeching",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000,
+          "victimCurrent": 0,
+          "victimMax": 2000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-leeching-2",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000,
+          "victimCurrent": 0,
+          "victimMax": 2000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-leeching-3",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "leeching",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000,
+          "victimCurrent": 0,
+          "victimMax": 2000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-anima-melee-1",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-anima-melee-2",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-anima-melee-3",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-anima-ranged-1",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-anima-ranged-2",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-anima-ranged-3",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 100,
+          "ownerMax": 1000
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-fractional-i",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 23.375,
+          "ownerMax": 71.875,
+          "victimCurrent": -6.0234375,
+          "victimMax": 137.1171875
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-fractional-ii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 811.23828125,
+          "ownerMax": 935.828125,
+          "victimCurrent": 0,
+          "victimMax": 715.234375
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-fractional-iii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 1574.32621,
+          "ownerMax": 1678.25923,
+          "victimCurrent": -0.0877,
+          "victimMax": 823.034
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-exact-live-boundary",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 201.25,
+          "ownerMax": 601.25,
+          "victimCurrent": 601.25,
+          "victimMax": 601.25
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-positive-low-target",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 4.082,
+          "ownerMax": 76.5,
+          "victimCurrent": 1.1754943508222875e-38,
+          "victimMax": 9.7213
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-negative-low-target",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 4.082,
+          "ownerMax": 76.5,
+          "victimCurrent": -1.1754943508222875e-38,
+          "victimMax": 9.7213
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-owner-full",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 173.4375,
+          "ownerMax": 173.4375,
+          "victimCurrent": 0,
+          "victimMax": 951.125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-owner-just-below-full",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 381.9999694824219,
+          "ownerMax": 382.0,
+          "victimCurrent": -2,
+          "victimMax": 45.125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-large-victim-small-owner",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 1.140625,
+          "ownerMax": 2.125,
+          "victimCurrent": 0,
+          "victimMax": 1073741824
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "leech-small-victim-large-owner",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 452384.25,
+          "ownerMax": 710171.5,
+          "victimCurrent": -1073741824,
+          "victimMax": 0.00341796875
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-far-i",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 311.1732,
+          "ownerMax": 729.2698
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-far-ii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 79.3125,
+          "ownerMax": 1638.1171875
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-far-iii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 253.123,
+          "ownerMax": 739.31337
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-near-i",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 627.875,
+          "ownerMax": 635.125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-near-ii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 638.127,
+          "ownerMax": 638.3137
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-near-iii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 889.8671875,
+          "ownerMax": 917.125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-just-below",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 381.9999694824219,
+          "ownerMax": 382.0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-full-small",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 0.9375,
+          "ownerMax": 0.9375
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-full-large",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 685.38524,
+          "ownerMax": 685.38524
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-high-maximum",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 760071727,
+          "ownerMax": 1073741824
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-tiny-normal",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 0.0001829,
+          "ownerMax": 0.0007743
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-melee-rounded-full",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 63.9999999,
+          "ownerMax": 64
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-far-i",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 311.1732,
+          "ownerMax": 729.2698
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-far-ii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 79.3125,
+          "ownerMax": 1638.1171875
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-far-iii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 253.123,
+          "ownerMax": 739.31337
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-near-i",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 627.875,
+          "ownerMax": 635.125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-near-ii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 638.127,
+          "ownerMax": 638.3137
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-near-iii",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 889.8671875,
+          "ownerMax": 917.125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-just-below",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 381.9999694824219,
+          "ownerMax": 382.0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-full-small",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 0.9375,
+          "ownerMax": 0.9375
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-full-large",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 685.38524,
+          "ownerMax": 685.38524
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-high-maximum",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 3,
+          "role": 3,
+          "ownerCurrent": 760071727,
+          "ownerMax": 1073741824
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-tiny-normal",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 0.0001829,
+          "ownerMax": 0.0007743
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "anima-ranged-rounded-full",
+        "group": "independent-holdout",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 63.9999999,
+          "ownerMax": 64
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "request-missing-kind",
+        "group": "contract-guard",
+        "input": {
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "request-null-tier",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": null,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "request-no-owner-current",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "request-null-owner-max",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": null,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "request-missing-victim",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "request-null-victim-current",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": null,
+          "victimMax": 800
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "request-role2",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 2,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-foreign-kind",
+        "group": "contract-guard",
+        "input": {
+          "kind": "life-steal",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-tier-zero",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 0,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-tier-four",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 4,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-negative-zero",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -0.0,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-owner-dead",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 0,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-max-too-big",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 1073742080,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-over-max",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 83.00000000001,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-victim-over-max",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": 801,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-victim-low",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -1073741952,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-victim-subnormal",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -1.1754942106924411e-38,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-positive-underflow",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 1e-80,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-false-current",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": false,
+          "victimMax": 800
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-foreign-field",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 77,
+          "ownerMax": 83,
+          "victimCurrent": -7,
+          "victimMax": 800,
+          "damage": 100
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-anima-victim-field",
+        "group": "contract-guard",
+        "input": {
+          "kind": "anima-melee",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 1,
+          "ownerMax": 2,
+          "victimMax": null
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-anima-dead",
+        "group": "contract-guard",
+        "input": {
+          "kind": "anima-ranged",
+          "tier": 2,
+          "role": 3,
+          "ownerCurrent": 0,
+          "ownerMax": 500
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-non-normal-raw",
+        "group": "contract-guard",
+        "input": {
+          "kind": "leeching",
+          "tier": 1,
+          "role": 3,
+          "ownerCurrent": 1,
+          "ownerMax": 2,
+          "victimCurrent": 0,
+          "victimMax": 1.1754943508222875e-38
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "request-not-object",
+        "group": "contract-guard",
+        "input": [],
+        "expectedStatus": "unsupported"
+      }
+    ],
+    "apply": [
+      {
+        "id": "published-cap-leeching",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "ownerCurrent": 970,
+          "ownerMax": 1000,
+          "setByCaller": 60,
+          "multiplier": 0.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-precap-anima",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "ownerCurrent": 970,
+          "ownerMax": 1000,
+          "setByCaller": 30,
+          "multiplier": 0.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-fractional-below",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 121.375,
+          "ownerMax": 812.75,
+          "setByCaller": 27.373731,
+          "multiplier": 0.83127
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-fractional-above",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 516.171875,
+          "ownerMax": 781.436,
+          "setByCaller": 93.1207,
+          "multiplier": 1.7213
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-clamp-over-max",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 641.8125,
+          "ownerMax": 641.875,
+          "setByCaller": 79.6875,
+          "multiplier": 1.50390625
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-exact-full",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 119.25,
+          "ownerMax": 462.5,
+          "setByCaller": 686.5,
+          "multiplier": 0.5
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-already-full",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 73.953125,
+          "ownerMax": 73.953125,
+          "setByCaller": 97.0375,
+          "multiplier": 3.25
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-zero-sbc",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 527.25,
+          "ownerMax": 581.375,
+          "setByCaller": 0,
+          "multiplier": 0.7452
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-zero-receive",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 13.03125,
+          "ownerMax": 18.376,
+          "setByCaller": 3.234375,
+          "multiplier": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-zero-both",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 634.2,
+          "ownerMax": 831.3,
+          "setByCaller": 0,
+          "multiplier": 0
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-max-bounds",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 1073741568,
+          "ownerMax": 1073741824,
+          "setByCaller": 1073741824,
+          "multiplier": 4
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-night-snapshot",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 9.134,
+          "ownerMax": 9.239,
+          "setByCaller": 0.99873,
+          "multiplier": 0.0009123
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-no-change-via-ulp",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 862811.25,
+          "ownerMax": 913876.625,
+          "setByCaller": 0.0009,
+          "multiplier": 0.3125
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-above-half-ulp",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 2359296.0,
+          "ownerMax": 2359300.0,
+          "setByCaller": 0.07,
+          "multiplier": 2
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-below-half-ulp",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 2359296.0,
+          "ownerMax": 2359300.0,
+          "setByCaller": 0.06,
+          "multiplier": 2
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-exact-half-ulp-to-even",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 2359296.0,
+          "ownerMax": 2359300.0,
+          "setByCaller": 0.0625,
+          "multiplier": 2
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-exact-half-ulp-to-odd-neighbor",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 2359296.25,
+          "ownerMax": 2359300.0,
+          "setByCaller": 0.03125,
+          "multiplier": 4
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-minimum-normal-scaled",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 1.1754943508222875e-38,
+          "ownerMax": 1.1756019705443477e-38,
+          "setByCaller": 1.1754943508222875e-38,
+          "multiplier": 1
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-minimum-snapshot-normal-aware",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 41.15,
+          "ownerMax": 233.7,
+          "setByCaller": 1.75,
+          "multiplier": 1.1754943508222875e-38
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-fractional-cap",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 437.3,
+          "ownerMax": 478.8,
+          "setByCaller": 53.7,
+          "multiplier": 0.8
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-fractional-below-cap",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 437.3,
+          "ownerMax": 478.8,
+          "setByCaller": 53.7,
+          "multiplier": 0.7
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-between-two-neighbor-limits",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 381.9999694824219,
+          "ownerMax": 382.0000305175781,
+          "setByCaller": 3.7e-05,
+          "multiplier": 1
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "apply-null-current",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": null,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "apply-missing-multiplier",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "apply-null-sbc",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": null,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "apply-extras",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8,
+          "multiplier": 0.91,
+          "role": 3
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-zero-health",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 0,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-negative-sbc",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": -1,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-negative-zero",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": -0.0,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-negative-multiplier",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8,
+          "multiplier": -0.1
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-snapshot-above-bound",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8,
+          "multiplier": 4.00000001
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-no-max",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 0,
+          "setByCaller": 51.8,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-health-above",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 214,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-input-subnormal",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": 1.1754942106924411e-38,
+          "multiplier": 0.91
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-multiply-subnormal",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 1,
+          "ownerMax": 2,
+          "setByCaller": 1.1754943508222875e-38,
+          "multiplier": 0.5
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-multiply-underflow",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 1,
+          "ownerMax": 2,
+          "setByCaller": 1.1754943508222875e-38,
+          "multiplier": 1.1754943508222875e-38
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "apply-untyped-snapshot",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 188.3,
+          "ownerMax": 213.5,
+          "setByCaller": 51.8,
+          "multiplier": "0.5"
+        },
+        "expectedStatus": "unsupported"
+      }
+    ],
+    "sequence": [
+      {
+        "id": "published-leech-first",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "ownerCurrent": 940,
+          "ownerMax": 1000,
+          "events": [
+            {
+              "id": "l",
+              "kind": "leeching",
+              "tier": 3,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 400,
+              "multiplier": 0.5
+            },
+            {
+              "id": "m",
+              "kind": "anima-melee",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.5
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "published-anima-first",
+        "group": "required-domain-reconstruction",
+        "input": {
+          "ownerCurrent": 940,
+          "ownerMax": 1000,
+          "events": [
+            {
+              "id": "m",
+              "kind": "anima-melee",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.5
+            },
+            {
+              "id": "l",
+              "kind": "leeching",
+              "tier": 3,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 400,
+              "multiplier": 0.5
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-left-forward",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 711.375,
+          "ownerMax": 763.625,
+          "events": [
+            {
+              "id": "hit-51",
+              "kind": "leeching",
+              "tier": 3,
+              "role": 3,
+              "victimCurrent": -1,
+              "victimMax": 249.625,
+              "multiplier": 0.63
+            },
+            {
+              "id": "soul-72",
+              "kind": "anima-melee",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.63
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-left-reversed",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 711.375,
+          "ownerMax": 763.625,
+          "events": [
+            {
+              "id": "soul-72",
+              "kind": "anima-melee",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.63
+            },
+            {
+              "id": "hit-51",
+              "kind": "leeching",
+              "tier": 3,
+              "role": 3,
+              "victimCurrent": -1,
+              "victimMax": 249.625,
+              "multiplier": 0.63
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-ranged-forward",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 1061.1875,
+          "ownerMax": 1137.875,
+          "events": [
+            {
+              "id": "kill-7",
+              "kind": "leeching",
+              "tier": 2,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 681.125,
+              "multiplier": 0.428
+            },
+            {
+              "id": "r-1",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.71
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-ranged-reversed",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 1061.1875,
+          "ownerMax": 1137.875,
+          "events": [
+            {
+              "id": "r-1",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.71
+            },
+            {
+              "id": "kill-7",
+              "kind": "leeching",
+              "tier": 2,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 681.125,
+              "multiplier": 0.428
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-three-ordered",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 352.1289,
+          "ownerMax": 410.7246,
+          "events": [
+            {
+              "id": "r-17",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.4
+            },
+            {
+              "id": "A.0",
+              "kind": "leeching",
+              "tier": 1,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 701.5625,
+              "multiplier": 0.27
+            },
+            {
+              "id": "m_9",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.83
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-triple-reversed",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 352.1289,
+          "ownerMax": 410.7246,
+          "events": [
+            {
+              "id": "m_9",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.83
+            },
+            {
+              "id": "A.0",
+              "kind": "leeching",
+              "tier": 1,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 701.5625,
+              "multiplier": 0.27
+            },
+            {
+              "id": "r-17",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.4
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-live-victim-then-ranged",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 102.7148,
+          "ownerMax": 156.9492,
+          "events": [
+            {
+              "id": "hit",
+              "kind": "leeching",
+              "tier": 1,
+              "role": 3,
+              "victimCurrent": 0.078,
+              "victimMax": 109.6,
+              "multiplier": 1.225
+            },
+            {
+              "id": "soul",
+              "kind": "anima-ranged",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 1.25
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-zero-snapshot-then-leech",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 137.23,
+          "ownerMax": 156.373,
+          "events": [
+            {
+              "id": "m",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0
+            },
+            {
+              "id": "l",
+              "kind": "leeching",
+              "tier": 2,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 95.3,
+              "multiplier": 1
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-after-observed-hit",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 782.375,
+          "ownerMax": 815.125,
+          "events": [
+            {
+              "id": "m",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.88
+            },
+            {
+              "id": "incoming-1",
+              "kind": "health-observation",
+              "current": 781.625
+            },
+            {
+              "id": "l",
+              "kind": "leeching",
+              "tier": 3,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 371.5,
+              "multiplier": 0.53
+            },
+            {
+              "id": "r",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 1.19
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-full-owner-then-damage",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 678.234,
+          "ownerMax": 678.234,
+          "events": [
+            {
+              "id": "r",
+              "kind": "anima-ranged",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 1
+            },
+            {
+              "id": "a",
+              "kind": "leeching",
+              "tier": 1,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 71.32,
+              "multiplier": 1.37
+            },
+            {
+              "id": "external",
+              "kind": "health-observation",
+              "current": 636.871
+            },
+            {
+              "id": "m",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.428
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-exact-high-order",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 381.9999694824219,
+          "ownerMax": 382.0,
+          "events": [
+            {
+              "id": "m",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.5
+            },
+            {
+              "id": "r",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 3.9
+            },
+            {
+              "id": "l",
+              "kind": "leeching",
+              "tier": 1,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 77.7,
+              "multiplier": 0.01
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-only-observation",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 81.23,
+          "ownerMax": 125.391,
+          "events": [
+            {
+              "id": "snapshot",
+              "kind": "health-observation",
+              "current": 45.19
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-separated-soul-events",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 538.913,
+          "ownerMax": 591.67,
+          "events": [
+            {
+              "id": "a",
+              "kind": "anima-melee",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.26
+            },
+            {
+              "id": "b",
+              "kind": "anima-melee",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.26
+            },
+            {
+              "id": "c",
+              "kind": "anima-ranged",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.315
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-clamped-then-full",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 700.18,
+          "ownerMax": 705.733,
+          "events": [
+            {
+              "id": "s",
+              "kind": "leeching",
+              "tier": 3,
+              "role": 3,
+              "victimCurrent": 0,
+              "victimMax": 264.31,
+              "multiplier": 1.9
+            },
+            {
+              "id": "m",
+              "kind": "anima-melee",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.43
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-last-event-observation",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 376.28125,
+          "ownerMax": 403.5,
+          "events": [
+            {
+              "id": "a",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.42
+            },
+            {
+              "id": "b",
+              "kind": "health-observation",
+              "current": 380.671875
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-upper-event-count",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 171.125,
+          "ownerMax": 286.375,
+          "events": [
+            {
+              "id": "e0",
+              "kind": "health-observation",
+              "current": 158.8125
+            },
+            {
+              "id": "e1",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.22325581395348837
+            },
+            {
+              "id": "e2",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.24651162790697675
+            },
+            {
+              "id": "e3",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.26976744186046514
+            },
+            {
+              "id": "e4",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.2930232558139535
+            },
+            {
+              "id": "e5",
+              "kind": "health-observation",
+              "current": 159.4375
+            },
+            {
+              "id": "e6",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.3395348837209302
+            },
+            {
+              "id": "e7",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.3627906976744186
+            },
+            {
+              "id": "e8",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.386046511627907
+            },
+            {
+              "id": "e9",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.40930232558139534
+            },
+            {
+              "id": "e10",
+              "kind": "health-observation",
+              "current": 160.0625
+            },
+            {
+              "id": "e11",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.4558139534883721
+            },
+            {
+              "id": "e12",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.4790697674418605
+            },
+            {
+              "id": "e13",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.5023255813953489
+            },
+            {
+              "id": "e14",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.5255813953488373
+            },
+            {
+              "id": "e15",
+              "kind": "health-observation",
+              "current": 160.6875
+            },
+            {
+              "id": "e16",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.5720930232558139
+            },
+            {
+              "id": "e17",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.5953488372093023
+            },
+            {
+              "id": "e18",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.6186046511627907
+            },
+            {
+              "id": "e19",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.6418604651162791
+            },
+            {
+              "id": "e20",
+              "kind": "health-observation",
+              "current": 161.3125
+            },
+            {
+              "id": "e21",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.6883720930232557
+            },
+            {
+              "id": "e22",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.7116279069767442
+            },
+            {
+              "id": "e23",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.7348837209302326
+            },
+            {
+              "id": "e24",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.758139534883721
+            },
+            {
+              "id": "e25",
+              "kind": "health-observation",
+              "current": 161.9375
+            },
+            {
+              "id": "e26",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.8046511627906976
+            },
+            {
+              "id": "e27",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.827906976744186
+            },
+            {
+              "id": "e28",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.8511627906976744
+            },
+            {
+              "id": "e29",
+              "kind": "anima-ranged",
+              "tier": 3,
+              "role": 3,
+              "multiplier": 0.8744186046511628
+            },
+            {
+              "id": "e30",
+              "kind": "health-observation",
+              "current": 162.5625
+            },
+            {
+              "id": "e31",
+              "kind": "anima-ranged",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.9209302325581394
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-max-id-length",
+        "group": "independent-holdout",
+        "input": {
+          "ownerCurrent": 544.7,
+          "ownerMax": 583.6,
+          "events": [
+            {
+              "id": "A.a_-Z0.a_-Z0.a_-Z0.a_-Z0.a_-Z0.a_-Z0.a_-Z0.a_-Z0.a_-Z0.a_-Z0000",
+              "kind": "anima-melee",
+              "tier": 1,
+              "role": 3,
+              "multiplier": 0.34
+            }
+          ]
+        },
+        "expectedStatus": "known"
+      },
+      {
+        "id": "seq-null-events",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 1,
+          "ownerMax": 2,
+          "events": null
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "seq-null-event",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            null
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "seq-missing-event-id",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72
+            }
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "seq-missing-multiplier",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "a",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3
+            }
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "seq-missing-observation",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "obs",
+              "kind": "health-observation"
+            }
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "seq-null-nested-victim",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "k",
+              "kind": "leeching",
+              "tier": 3,
+              "role": 3,
+              "victimCurrent": null,
+              "victimMax": 4,
+              "multiplier": 1
+            }
+          ]
+        },
+        "expectedStatus": "unknown"
+      },
+      {
+        "id": "seq-no-events",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": []
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-too-many-events",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "e0",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e1",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e2",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e3",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e4",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e5",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e6",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e7",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e8",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e9",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e10",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e11",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e12",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e13",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e14",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e15",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e16",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e17",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e18",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e19",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e20",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e21",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e22",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e23",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e24",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e25",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e26",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e27",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e28",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e29",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e30",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e31",
+              "kind": "health-observation",
+              "current": 3
+            },
+            {
+              "id": "e32",
+              "kind": "health-observation",
+              "current": 3
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-duplicate-id",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "a",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72
+            },
+            {
+              "id": "a",
+              "kind": "health-observation",
+              "current": 4
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-empty-id",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-id-too-long",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-id-foreign",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "吸収",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-invalid-after-observation",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "a",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72
+            },
+            {
+              "id": "obs",
+              "kind": "health-observation",
+              "current": 6
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-dead-after-observation",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "death",
+              "kind": "health-observation",
+              "current": 0
+            },
+            {
+              "id": "a",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-mismatched-event-path",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "a",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 3,
+              "multiplier": 0.72,
+              "victimMax": 1
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-foreign-event-role",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "a",
+              "kind": "anima-melee",
+              "tier": 2,
+              "role": 2,
+              "multiplier": 0.72
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-negative-current-observation",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "o",
+              "kind": "health-observation",
+              "current": -0.0
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      },
+      {
+        "id": "seq-other-current-writer",
+        "group": "contract-guard",
+        "input": {
+          "ownerCurrent": 3,
+          "ownerMax": 5,
+          "events": [
+            {
+              "id": "dmg",
+              "kind": "damage",
+              "value": 1
+            }
+          ]
+        },
+        "expectedStatus": "unsupported"
+      }
+    ]
+  }
+}
