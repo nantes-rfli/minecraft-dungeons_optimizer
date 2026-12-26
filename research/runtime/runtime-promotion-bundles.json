@@ -1796,5 +1796,160 @@
       "strategy": "revert-commit",
       "note": "Withdraw Cooldown claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
     }
+  },
+  {
+    "targetId": "damage.composition.coefficient",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/59/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/damageComposition.ts",
+        "sha256": "ed2790322cd5d49c1c14ff5dd0cd0500c34c631456d9314e9b73c3ed31d60419"
+      },
+      "support-manifest": {
+        "path": "research/runtime/damage-composition-support.json",
+        "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
+      },
+      "explanation": {
+        "path": "docs/damage-composition.md",
+        "sha256": "d0b5b51b7ea189e1d82769ac8536a76a422b1253481ced7ef809166856578120"
+      },
+      "coverage": {
+        "path": "research/runtime/damage-composition-coverage.json",
+        "sha256": "f7d8bf43bfcd048af2e025c244d42ae3c55ee3dd985eb7d9fe1434e4bd6a5ec7"
+      },
+      "regression": {
+        "path": "e2e/damage-composition.spec.ts",
+        "sha256": "9a4e5df2c8b5e3d959c7565d8b571de2690d2d7c51bbabb3634ec6ef2522e60f"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Damage claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
+  },
+  {
+    "targetId": "damage.composition.signed-hit",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/60/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/damageComposition.ts",
+        "sha256": "ed2790322cd5d49c1c14ff5dd0cd0500c34c631456d9314e9b73c3ed31d60419"
+      },
+      "support-manifest": {
+        "path": "research/runtime/damage-composition-support.json",
+        "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
+      },
+      "explanation": {
+        "path": "docs/damage-composition.md",
+        "sha256": "d0b5b51b7ea189e1d82769ac8536a76a422b1253481ced7ef809166856578120"
+      },
+      "coverage": {
+        "path": "research/runtime/damage-composition-coverage.json",
+        "sha256": "f7d8bf43bfcd048af2e025c244d42ae3c55ee3dd985eb7d9fe1434e4bd6a5ec7"
+      },
+      "regression": {
+        "path": "e2e/damage-composition.spec.ts",
+        "sha256": "9a4e5df2c8b5e3d959c7565d8b571de2690d2d7c51bbabb3634ec6ef2522e60f"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Damage claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
+  },
+  {
+    "targetId": "damage.composition.neutral-card",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/61/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/damageComposition.ts",
+        "sha256": "ed2790322cd5d49c1c14ff5dd0cd0500c34c631456d9314e9b73c3ed31d60419"
+      },
+      "support-manifest": {
+        "path": "research/runtime/damage-composition-support.json",
+        "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
+      },
+      "explanation": {
+        "path": "docs/damage-composition.md",
+        "sha256": "d0b5b51b7ea189e1d82769ac8536a76a422b1253481ced7ef809166856578120"
+      },
+      "coverage": {
+        "path": "research/runtime/damage-composition-coverage.json",
+        "sha256": "f7d8bf43bfcd048af2e025c244d42ae3c55ee3dd985eb7d9fe1434e4bd6a5ec7"
+      },
+      "regression": {
+        "path": "e2e/damage-composition.spec.ts",
+        "sha256": "9a4e5df2c8b5e3d959c7565d8b571de2690d2d7c51bbabb3634ec6ef2522e60f"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Damage claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
+  },
+  {
+    "targetId": "damage.composition.card-inverse",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/62/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/damageComposition.ts",
+        "sha256": "ed2790322cd5d49c1c14ff5dd0cd0500c34c631456d9314e9b73c3ed31d60419"
+      },
+      "support-manifest": {
+        "path": "research/runtime/damage-composition-support.json",
+        "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
+      },
+      "explanation": {
+        "path": "docs/damage-composition.md",
+        "sha256": "d0b5b51b7ea189e1d82769ac8536a76a422b1253481ced7ef809166856578120"
+      },
+      "coverage": {
+        "path": "research/runtime/damage-composition-coverage.json",
+        "sha256": "f7d8bf43bfcd048af2e025c244d42ae3c55ee3dd985eb7d9fe1434e4bd6a5ec7"
+      },
+      "regression": {
+        "path": "e2e/damage-composition.spec.ts",
+        "sha256": "9a4e5df2c8b5e3d959c7565d8b571de2690d2d7c51bbabb3634ec6ef2522e60f"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Damage claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
+  },
+  {
+    "targetId": "damage.composition.guardian-supercharge",
+    "decisionRef": "research/runtime/deterministic-native-adoption.json#/claims/63/decision",
+    "supportLevel": "limited",
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/damageComposition.ts",
+        "sha256": "ed2790322cd5d49c1c14ff5dd0cd0500c34c631456d9314e9b73c3ed31d60419"
+      },
+      "support-manifest": {
+        "path": "research/runtime/damage-composition-support.json",
+        "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
+      },
+      "explanation": {
+        "path": "docs/damage-composition.md",
+        "sha256": "d0b5b51b7ea189e1d82769ac8536a76a422b1253481ced7ef809166856578120"
+      },
+      "coverage": {
+        "path": "research/runtime/damage-composition-coverage.json",
+        "sha256": "f7d8bf43bfcd048af2e025c244d42ae3c55ee3dd985eb7d9fe1434e4bd6a5ec7"
+      },
+      "regression": {
+        "path": "e2e/damage-composition.spec.ts",
+        "sha256": "9a4e5df2c8b5e3d959c7565d8b571de2690d2d7c51bbabb3634ec6ef2522e60f"
+      }
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Withdraw Damage claims, grants, purpose equipment coverage and dependent bundles together; preserve existing Enchant, Emerald and Soul comparisons."
+    }
   }
 ]

@@ -67,6 +67,10 @@ import {
   cooldownCompositionGrants, cooldownCompositionModule, evaluateCooldownCompositionEvidence, normalizeCooldownEvidence, requireCooldownCompositionGrant,
 } from './cooldown-composition-promotion.ts'
 
+import {
+  damageCompositionGrants, damageCompositionModule, evaluateDamageCompositionEvidence, normalizeDamageEvidence, requireDamageCompositionGrant,
+} from './damage-composition-promotion.ts'
+
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)))
 export const nativeRegistryPath = 'research/runtime/deterministic-native-adoption.json'
 const bootsModule = 'src/core/bootsNativeTiming.ts'
@@ -93,6 +97,15 @@ const gongSearchRadiusSupportPath = 'research/runtime/gong-search-radius-support
 const shadowManualCancelSupportPath = 'research/runtime/shadow-manual-cancel-support.json'
 const tomeDistanceReleaseSupportPath = 'research/runtime/tome-distance-release-support.json'
 const referenceFiles = ['src/domain/artifactNativeTiming.ts', 'research/domain/artifact-native-timing.json']
+const damageInventoryDependencies = [
+  'src/core/purpose/damageCompositionSupport.ts', 'src/core/purpose/enchantComposition.ts',
+  'src/core/purpose/enchantCompositionSupport.ts', 'src/domain/enchantComposition.ts',
+  'research/runtime/enchant-composition-support.json', 'src/core/purpose/purposeLoadouts.ts',
+  'src/core/purpose/inventoryPurpose.ts', 'src/core/purpose/inventoryPurposeSupport.ts',
+  'src/screens/InventoryDamageComposition.tsx', 'src/screens/InventoryPurposePage.tsx', 'src/screens/cardPurposePresentation.ts',
+  'src/data/enchantmentCatalog.ts', 'src/data/equipmentCatalog.ts', 'src/domain/equipmentCardEffects.ts',
+  'src/inventory/storage.ts', 'src/inventory/gridPresentation.ts',
+]
 const cooldownInventoryDependencies = [
   'src/core/purpose/cooldownCompositionSupport.ts', 'src/core/purpose/enchantComposition.ts',
   'src/core/purpose/enchantCompositionSupport.ts', 'src/domain/enchantComposition.ts',
@@ -570,6 +583,11 @@ function requireTomeDistanceReleaseGrant(claim: NativeClaim, bundle: PromotionBu
 }
 
 const adapters = new Map([
+  [damageCompositionModule, {
+    evaluate: evaluateDamageCompositionEvidence,
+    evaluatorFiles: ['src/domain/damageComposition.ts'],
+    requireGrant: (claim: NativeClaim, bundle: PromotionBundle) => requireDamageCompositionGrant(claim, bundle, requireConditionalCoverage),
+  }],
   [cooldownCompositionModule, {
     evaluate: evaluateCooldownCompositionEvidence,
     evaluatorFiles: ['src/domain/cooldownComposition.ts'],
@@ -719,7 +737,7 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
   }] : []
   const grants = [
     ...activeBootsGrants, ...additionalGrants, ...armorGrants, ...dodgeGrants, ...maxHealthGrants,
-    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants, ...tomeGrants, ...enchantCompositionGrants(), ...emeraldCompositionGrants(), ...soulCompositionGrants(), ...cooldownCompositionGrants(),
+    ...qualifiedCooldownGrants, ...rangedGrants, ...meleeGrants, ...shadowGrants, ...gongGrants, ...tomeGrants, ...enchantCompositionGrants(), ...emeraldCompositionGrants(), ...soulCompositionGrants(), ...cooldownCompositionGrants(), ...damageCompositionGrants(),
   ]
   for (const { resultKey, id, module, identity, key } of grants) {
     assert(registry.claims.some((claim) => claim.id === id && claim.contract.consumer.resultKey === resultKey
@@ -754,7 +772,8 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
         : adapter.evaluate === evaluateEmeraldComposition ? normalizeEmeraldEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
           : adapter.evaluate === evaluateSoulCompositionEvidence ? normalizeSoulEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
             : adapter.evaluate === evaluateCooldownCompositionEvidence ? normalizeCooldownEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
-              : { holdout: JSON.parse(holdoutBytes.toString()) as NativeHoldout, result: JSON.parse(resultBytes.toString()) as NativeResult }
+              : adapter.evaluate === evaluateDamageCompositionEvidence ? normalizeDamageEvidence(claim, holdoutBytes, resultBytes, readPromotionPin)
+                : { holdout: JSON.parse(holdoutBytes.toString()) as NativeHoldout, result: JSON.parse(resultBytes.toString()) as NativeResult }
       if (adapter.evaluate === evaluateAdditionalArtifact || adapter.evaluate === evaluateShadowManualCancel
         || adapter.evaluate === evaluateGongSearchRadius || adapter.evaluate === evaluateTomeDistanceRelease) {
         assert(result.artifactId === scope.artifactId, `${claim.id}: missing or mismatched artifact in Native result`)
@@ -772,6 +791,10 @@ export function loadNativeAdoptions(regressions: readonly ProductRegression[], p
     if (bundle) {
       assert(adapter, `${claim.id}: missing Product adapter`)
       adapter.requireGrant(claim, bundle)
+      if (adapter.evaluate === evaluateDamageCompositionEvidence) {
+        assert(damageInventoryDependencies.every((path) => regression.native?.testedArtifacts.some((pin) => pin.path === path)),
+          `${claim.id}: missing damage Inventory dependencies in Product regression`)
+      }
       if (adapter.evaluate === evaluateCooldownCompositionEvidence) {
         assert(cooldownInventoryDependencies.every((path) => regression.native?.testedArtifacts.some((pin) => pin.path === path)),
           `${claim.id}: missing cooldown Inventory dependencies in Product regression`)

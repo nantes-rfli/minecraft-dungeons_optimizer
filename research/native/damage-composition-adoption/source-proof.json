@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "platform": "windows-x64",
+  "authenticatedBuildPath": "research/native/melee-soul-knife-adoption/authenticated-build.json",
+  "authenticatedBuildSha256": "d2f23c245dcbd385c0308f511c6c797b29bc7dab7705f772600de04e1a2e5b93",
+  "releaseIndexSha256": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+  "manifestSha256": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+  "originalExecutable": {
+    "size": 37613072,
+    "sha1": "ea0a48f392a871f3d891122dba66a908ae9846ae",
+    "sha256": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8"
+  },
+  "mappedImageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "reconstructionReceiptSha256": "6e8f165c019b9e29ff4284e52a452b570257cc364dc293d12cb75ec283533a38",
+  "pakIndexSha256": "79503c4ba296fbd02bab113461529e4e54a66205825fae6f795eb74a5ea3d224",
+  "originalPaks": {
+    "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak": {
+      "size": 1191551442,
+      "sha1": "9bf0e2f29719af1ef88e2bcfdbe9800266baf70c",
+      "sha256": "2b7d2687f57f79eff9a3dc6620e9060d695b6d3d1585247e989fdfae8dc7227a"
+    },
+    "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": {
+      "size": 1324896477,
+      "sha1": "772868b3e364d0f864c0e34d22a6a008263bdf3f",
+      "sha256": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72"
+    },
+    "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak": {
+      "size": 23461827,
+      "sha1": "7256c770f701da59fce3a70dc3220a4b96e8282a",
+      "sha256": "1a6ce545804cce926253dea96966cfe6a3d4cfd293cfdc093936ff7a980787d3"
+    }
+  },
+  "members": {
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 19150848,
+      "payloadOffset": 19150898,
+      "size": 3149,
+      "sha1": "7958a3bca6a528db4b1c7e09b29eb3de5c376f0a",
+      "sha256": "df628e072cbd987571036700f12a098b378fdb8f5e20b09596d06a68048fa341"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 19154047,
+      "payloadOffset": 19154097,
+      "size": 556,
+      "sha1": "26bd84e26436c390e019ddaa51a664ee82097394",
+      "sha256": "7daa9297e9c5e652ea5a0ba6088582f4aee3ec6a41df4ea87323ed7d4a428627"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 19789824,
+      "payloadOffset": 19789874,
+      "size": 3579,
+      "sha1": "bd37c8a182fdb85fe1153e79554fb3bf86e77a42",
+      "sha256": "a7fcb762e87cc4911193455c9003323c1aa55262d86b6f242aa8d50669f6f34b"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 19793453,
+      "payloadOffset": 19793503,
+      "size": 556,
+      "sha1": "0e59a78b5507f3e54a19025599c38e5694ffd208",
+      "sha256": "03fe951cabbabd518d0f73be0fc77b2e05c597f2b671d2e8ac85fe8362054a2e"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor/BP_PhantomArmorInstance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 36204544,
+      "payloadOffset": 36204594,
+      "size": 3206,
+      "sha1": "b542c88ce52a2762547ec4b8e43ddc18c561dd00",
+      "sha256": "cdf364b2856a4c53ca0c3e7125e80a09ebd6e13c0c056a28499e77f98247e28f"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor/BP_PhantomArmorInstance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 36207800,
+      "payloadOffset": 36207850,
+      "size": 556,
+      "sha1": "1e74f2388b9a26b842001619628bac1d911a7948",
+      "sha256": "db97cee149003dba80fee8fd449f5a797aafe0c79418db989bfdf5a2574ce27f"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor_Unique1/BP_PhantomArmor_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 36904960,
+      "payloadOffset": 36905010,
+      "size": 3524,
+      "sha1": "87fecc04f4d2ea91c866171068b3d492b13713c8",
+      "sha256": "1090f55af385022e2dd120d65cfdda958941be4eba14c86ebcc674a087224837"
+    },
+    "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor_Unique1/BP_PhantomArmor_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 36908534,
+      "payloadOffset": 36908584,
+      "size": 556,
+      "sha1": "92c54c6068257326e9d1da8c0164561aec1806ac",
+      "sha256": "bc18164db1a245fe2201d1f0aca46e7fa9f7cb171b007b7743344acebabb7ad4"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Arrow.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 100147200,
+      "payloadOffset": 100147250,
+      "size": 5477,
+      "sha1": "05fbe8faed0d6ff663594191c6b1405dcada95e8",
+      "sha256": "27ecb479a23122279fc466afd9b9e7acfe93483b473144b6f3b9a1725cb4695d"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Arrow.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 100152727,
+      "payloadOffset": 100152777,
+      "size": 2328,
+      "sha1": "19d1bb13b1ba1ab8fc75d02dc08130ed04121c7e",
+      "sha256": "b35efda992235d8110ae8a0f4382216a3b467f857c6751cf481eb7fdda012097"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Instance.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 100155392,
+      "payloadOffset": 100155442,
+      "size": 5630,
+      "sha1": "97f7d3197654ed3dd39abc0e0690b233ac6658e6",
+      "sha256": "772741b99badf46f1a1a36f182679b35e21a4e174985a7d26f06ff7ebf77aab9"
+    },
+    "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Instance.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak",
+      "headerOffset": 100161072,
+      "payloadOffset": 100161122,
+      "size": 1724,
+      "sha1": "caf4e72a317a4bd8a43c6064a399d81b5248ed4a",
+      "sha256": "db6d3e6fd76e43760327faf51630ac5372063cc87660951032a744564ff708c2"
+    },
+    "Dungeons/Content/Components/ArmorProperties/RangedDamageBoost/BP_RangedDamageBoost.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 202752,
+      "payloadOffset": 202802,
+      "size": 1236,
+      "sha1": "7c563fba187e65404e25d2fc5d6c801737e41f36",
+      "sha256": "c99948d42e6752120ebbdfad5dbf61ea3048d1e221a4a28cebf3d4ea4de76a60"
+    },
+    "Dungeons/Content/Components/ArmorProperties/RangedDamageBoost/BP_RangedDamageBoost.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 204038,
+      "payloadOffset": 204088,
+      "size": 268,
+      "sha1": "6517c8b24745bb1b812ef3e32ea7ba87f241ef70",
+      "sha256": "d3e456dcb48bed756f0bacbada4a803e561773c6a49046577264b90834913b5c"
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 3870720,
+      "payloadOffset": 3870770,
+      "size": 1048,
+      "sha1": "79187fef50982ff457fa4ea343ad6ea72a6f7a01",
+      "sha256": "d217e6e58bc954d99f79c014edd570f0a64075abaade0574eb8efd569a2f710b"
+    },
+    "Dungeons/Content/Components/Enchantments/Committed/BP_Committed.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 3871818,
+      "payloadOffset": 3871868,
+      "size": 88,
+      "sha1": "9228f0330adb1a67316b578ab2388989ccd380cc",
+      "sha256": "38bcd057d0a0022b6a201bee460599e8d221c6f3752c7a245898fd22d0cda6a7"
+    },
+    "Dungeons/Content/Components/Enchantments/Power/BP_Power.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 13412352,
+      "payloadOffset": 13412402,
+      "size": 1024,
+      "sha1": "1984e83df5e1e5173ae1f5ce7ee3f95d8ca80ca3",
+      "sha256": "85b91c64a59ed1515272061d71f8e769211d822288912903c7c800e328f738c6"
+    },
+    "Dungeons/Content/Components/Enchantments/Power/BP_Power.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 13413426,
+      "payloadOffset": 13413476,
+      "size": 88,
+      "sha1": "4c189197fa84227541f598c4ed1e8981346bc9be",
+      "sha256": "74182f5096f988d67e876f1af9fbf10e9e16f2749d62a0a9a6c5533c5d59ae8f"
+    },
+    "Dungeons/Content/Components/Enchantments/Sharpness/BP_Sharpness.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 17049600,
+      "payloadOffset": 17049650,
+      "size": 1048,
+      "sha1": "cb11ad17be9f48c392a7a3dbe5f39d237010edb4",
+      "sha256": "29f1676452f3fc2914395d79a00bd5d103da308813535e72e26def694947770f"
+    },
+    "Dungeons/Content/Components/Enchantments/Sharpness/BP_Sharpness.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 17050698,
+      "payloadOffset": 17050748,
+      "size": 88,
+      "sha1": "4c189197fa84227541f598c4ed1e8981346bc9be",
+      "sha256": "74182f5096f988d67e876f1af9fbf10e9e16f2749d62a0a9a6c5533c5d59ae8f"
+    },
+    "Dungeons/Content/Components/Enchantments/Supercharge/BP_Supercharge.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 19714048,
+      "payloadOffset": 19714098,
+      "size": 1060,
+      "sha1": "ec2cbf13efc8ba5e498c9f524ed478a90f5bdc1b",
+      "sha256": "2b143b50565f48467daab47a64812718541c825c82958fdd42c3198e9fbf8c81"
+    },
+    "Dungeons/Content/Components/Enchantments/Supercharge/BP_Supercharge.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 19715158,
+      "payloadOffset": 19715208,
+      "size": 88,
+      "sha1": "4c189197fa84227541f598c4ed1e8981346bc9be",
+      "sha256": "74182f5096f988d67e876f1af9fbf10e9e16f2749d62a0a9a6c5533c5d59ae8f"
+    },
+    "Dungeons/Content/Components/Enchantments/Unchanting/BP_Unchanting.uasset": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 21936128,
+      "payloadOffset": 21936178,
+      "size": 1054,
+      "sha1": "b02635ef1dc788169186f9077aedbeaf7d9aa165",
+      "sha256": "f0e68a16f715bffd3c45b9743a08815e959d80054f639a1d87382fd6a52e1686"
+    },
+    "Dungeons/Content/Components/Enchantments/Unchanting/BP_Unchanting.uexp": {
+      "pak": "Dungeons/Content/Paks/pakchunk5-WindowsNoEditor.pak",
+      "headerOffset": 21937232,
+      "payloadOffset": 21937282,
+      "size": 88,
+      "sha1": "4c189197fa84227541f598c4ed1e8981346bc9be",
+      "sha256": "74182f5096f988d67e876f1af9fbf10e9e16f2749d62a0a9a6c5533c5d59ae8f"
+    },
+    "Dungeons/Content/Localization/Game/en/Game.locres": {
+      "pak": "Dungeons/Content/Paks/pakchunk0-WindowsNoEditor.pak",
+      "headerOffset": 1042886656,
+      "payloadOffset": 1042886706,
+      "size": 391734,
+      "sha1": "0e4104c0b556f3c3cb470e1920de1dbbe2c871c7",
+      "sha256": "ad2c5866665bc87a6267b234a9cc5c373c5f4376f230abfe3638826134d7b5f6"
+    }
+  },
+  "localizedItemTypeIdentities": {
+    "hunter-s-armor": {
+      "key": "ArchersStrappings",
+      "display": "Hunter's Armor",
+      "keyRange": [
+        127480,
+        127514
+      ],
+      "stringRange": [
+        320601,
+        320624
+      ]
+    },
+    "archer-s-armor": {
+      "key": "ArchersStrappings_Unique1",
+      "display": "Archer's Armor",
+      "keyRange": [
+        116939,
+        116981
+      ],
+      "stringRange": [
+        308510,
+        308533
+      ]
+    },
+    "phantom-armor": {
+      "key": "PhantomArmor",
+      "display": "Phantom Armor",
+      "keyRange": [
+        131075,
+        131104
+      ],
+      "stringRange": [
+        325806,
+        325828
+      ]
+    },
+    "frost-bite": {
+      "key": "PhantomArmor_Unique1",
+      "display": "Frost Bite",
+      "keyRange": [
+        124235,
+        124272
+      ],
+      "stringRange": [
+        316881,
+        316900
+      ]
+    },
+    "guardian-bow": {
+      "key": "Longbow_Unique1",
+      "display": "Guardian Bow",
+      "keyRange": [
+        126282,
+        126314
+      ],
+      "stringRange": [
+        319352,
+        319373
+      ]
+    }
+  },
+  "packages": {
+    "hunter-s-armor": {
+      "path": "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings/BP_ArchersStrappingsInstance",
+      "export": "Default__BP_ArchersStrappingsInstance_C",
+      "nativeOrBlueprintParent": "ArmorGearItemInstance",
+      "declaredFieldNames": [
+        "GearActor",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "ArchersStrappings"
+    },
+    "archer-s-armor": {
+      "path": "Dungeons/Content/Actors/Equipment/Armor/ArchersStrappings_Unique1/BP_ArchersStrappings_Unique1Instance",
+      "export": "Default__BP_ArchersStrappings_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_ArchersStrappingsInstance_C",
+      "declaredFieldNames": [
+        "GearActor",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "ArchersStrappings_Unique1"
+    },
+    "phantom-armor": {
+      "path": "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor/BP_PhantomArmorInstance",
+      "export": "Default__BP_PhantomArmorInstance_C",
+      "nativeOrBlueprintParent": "ArmorGearItemInstance",
+      "declaredFieldNames": [
+        "GearActor",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "PhantomArmor"
+    },
+    "frost-bite": {
+      "path": "Dungeons/Content/Actors/Equipment/Armor/PhantomArmor_Unique1/BP_PhantomArmor_Unique1Instance",
+      "export": "Default__BP_PhantomArmor_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_PhantomArmorInstance_C",
+      "declaredFieldNames": [
+        "GearActor",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "PhantomArmor_Unique1"
+    },
+    "guardian-arrow": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Arrow",
+      "export": "Default__BP_Longbow_Unique1Arrow_C",
+      "nativeOrBlueprintParent": "BP_LongBowArrow_C",
+      "declaredFieldNames": [
+        "ChargedWooshSound",
+        "ImpactActionHandler",
+        "NormalWooshSound",
+        "ProjectileMovementComponent"
+      ],
+      "binaryEquality": true
+    },
+    "guardian-bow": {
+      "path": "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow_Unique1/BP_Longbow_Unique1Instance",
+      "export": "Default__BP_Longbow_Unique1Instance_C",
+      "nativeOrBlueprintParent": "BP_LongbowInstance_C",
+      "declaredFieldNames": [
+        "AnimNotifyStateData",
+        "AttackDefintion",
+        "GearActor",
+        "InventoryDropSound",
+        "ItemId",
+        "ItemIdName",
+        "RootComponent"
+      ],
+      "binaryEquality": true,
+      "rawItemType": "Longbow_Unique1",
+      "projectileBinding": {
+        "projectileClass": "BP_Longbow_Unique1Arrow_C",
+        "projectileCount": 1,
+        "declaredAttackFields": [
+          "ProjectileDefinition"
+        ]
+      }
+    },
+    "ranged-armor": {
+      "path": "Dungeons/Content/Components/ArmorProperties/RangedDamageBoost/BP_RangedDamageBoost",
+      "export": "Default__BP_RangedDamageBoost_C",
+      "nativeOrBlueprintParent": "RangedDamageBoost",
+      "declaredFieldNames": [
+        "Multiplier",
+        "PropertyColorPrio"
+      ],
+      "binaryEquality": true,
+      "multiplierBits": "3fa66666"
+    },
+    "committed": {
+      "path": "Dungeons/Content/Components/Enchantments/Committed/BP_Committed",
+      "export": "Default__BP_Committed_C",
+      "nativeOrBlueprintParent": "Committed",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    },
+    "power": {
+      "path": "Dungeons/Content/Components/Enchantments/Power/BP_Power",
+      "export": "Default__BP_Power_C",
+      "nativeOrBlueprintParent": "Power",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    },
+    "sharpness": {
+      "path": "Dungeons/Content/Components/Enchantments/Sharpness/BP_Sharpness",
+      "export": "Default__BP_Sharpness_C",
+      "nativeOrBlueprintParent": "Sharpness",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    },
+    "supercharge": {
+      "path": "Dungeons/Content/Components/Enchantments/Supercharge/BP_Supercharge",
+      "export": "Default__BP_Supercharge_C",
+      "nativeOrBlueprintParent": "Supercharge",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    },
+    "unchanting": {
+      "path": "Dungeons/Content/Components/Enchantments/Unchanting/BP_Unchanting",
+      "export": "Default__BP_Unchanting_C",
+      "nativeOrBlueprintParent": "Unchanting",
+      "declaredFieldNames": [],
+      "binaryEquality": true
+    }
+  },
+  "readerSha256": {
+    "Probe.dll": "8bf9a1137079397b126eef26c6118933feb1b24ca7cc3f0dd7dad812ecb43df2",
+    "UAssetAPI.dll": "4048337707660c7c3d810b37747049c85c228d0ed602112685098047bd59dbab"
+  },
+  "rangedSourceReader": {
+    "path": "research/native/ranged-custom-magnitude-adoption/ranged-magnitude-sources.py",
+    "sha256": "7f3d8b3d86496b39e9487a4c9f4ad7ddcdd20c2a3d3c8214e2247d72737f7745",
+    "rawEvidenceSha256": "3bb7561ef594dee747f21a3f1e4c0f760867934687aedb5256258346b28c1ddf",
+    "receiptSha256": "08b0986529763cbb9ba9276c89b773a4fcf8062ea2d622d41520efe9c83265c0",
+    "verifiedSourcePins": {
+      "releaseIndex": "7da7ab5f24489b1e6028d9e6fa76bbd2f89da234d588a5dd1fb6a7287af6643b",
+      "manifest": "06d1340bf9f5818c3336e6e8c7718a3bda2426ab6778f19ee389a05cdca5232e",
+      "originalExecutable": "eab80a0ba0c3c4c1bbae6e0e40ed8ada5dc26bf3008b7385579168b793bf0eb8",
+      "Dungeons/Content/Paks/pakchunk4-WindowsNoEditor.pak": "2d83bbdc8d0408d035fcd9b63ed207f21be0067c262dd9c396da67c0d12cca72",
+      "referenceUcrt": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+      "referenceCrtForwarder": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+      "recoveredImage": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uasset": "dae14e2aadda482116821f94a8fd2577d065abb1181871810f02ec35e02750dc",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/BP_ArrowBaseRangedWeapon.uexp": "c881c282b17305e742ba6ce0e4c663f743591eafc9c60e24ffcc38d28d6c15d5",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uasset": "76868e5d9cc842842f8a45f5b9f4012027d4cc3e90b649876cf6385da733b3a1",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_Bow.uexp": "da74f42c2199caa98a52eff60d3ae74817cb8f52695d5d5fd39316ee46c991f6",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uasset": "5eb412f6940fe0164c30862faa1c432a79c561d95e81208a612ed650895b068f",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow.uexp": "f1443404e67e0669901a8fef94b8a137d28067a8d998adc1cb4f6e60ca56b472",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uasset": "d76b0406234db03a8ba2759358329c656d97fe310657ebacb50a66ae4663712b",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowInstance.uexp": "cdadefb52493639c71bf00591268897c85573df496449aa648d575b3c283fe7b",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uasset": "68470a4cc22ff43dfef8500f10b9198ba73645654d1f82a31baacbabdc1d8248",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow.uexp": "d1e8accf6f947a292d9a542cb1a2ab6e7db3559fc223b1c3ca3ebc300c5ac305",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uasset": "5ffcee2d6b1ac92b8b480aa58de7e899e83526d9669c3606ffabeca6b1eb396b",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbowInstance.uexp": "eb02271dfbc78833ec01c68b704d431866d3b1b8ea09ef99798e788e4ebf9d6c",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uasset": "c023c3b862d6ea994cb6550f1c7aafa310fe27c06e28f07aff14fb4fd800d764",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow.uexp": "e70d8c2da591c11d20cef3d1dcfb8c04ccbe5fa1acf79cf6c8bf2fcd4b53a84d",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uasset": "bfc175cbda3704cc9830b0fe8d26d97d634cc5dc7eec2e4e036dcb6f07682338",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow.uexp": "7124f89c9f05ca8b4e6b4ee08d9e07c7f3f7b17e7f34e9baf5f4d48aadad9bd0",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uasset": "92e5ba9af4d22e3b9aedbd5a413193b1fc6b44a015b729b78ccd36c14a85b7d1",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_Longbow.uexp": "78d7f23a155b2e3b90c0000c4e4d394fe0a5512740df0fb79f2f8553ad86196c",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uasset": "35ed5c2cf1a851cb226d4fe0a8e81fe9a0778f0f8be95a724ac285701c13dbf8",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongbowInstance.uexp": "9e301fbb386d5c7ec672771a7d1fdb44b89e6ce1f3635080fdd5bc95a1ad0e3c",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uasset": "2cca316b434af772010b12c82f4a8da9ac3692940e56e2d6e183cd5700f7d7bd",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeFastNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uasset": "8be7c089f812c16deebbd764dc5834efe0a263d38faa8bf7d1539fb7b528df49",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uasset": "e4d022416dd50db0da7f35f396b585b9f67cf14c329227eeba24f4935a0722e7",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowChargeShotNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uasset": "f11bdc6d798c7cd5db2d6025d561e0c8aaf5b65f25c86cc9dfb9c1c6ee514743",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowFireNotifyState.uexp": "e667895fe267004c58791b9e42b0abc079bdd873d1ec6f091f265eed90540bf5",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uasset": "f9d0be9be0a14fa6c8b7d6f8b77f3c4911e43bdf66245d5eff8c037401b39227",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Notifies/Bow/BP_BowLoadNotifyState.uexp": "5293846243419e100575b07c9f3db8e5f2b1197420adf4880249174ecb306768",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uasset": "79da09fcadf5c385fa6677b5ff1c748a671f67808ad0481ec0fe951cf3e3138f",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow.uexp": "9798e97b83cc68734b18c38e4d87d13505c2c99720e8c1ae7a83bed1df00a70b",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uasset": "618d7f76032e2de9c26556545486e7691d7d1bf9ee3b585c5b377d1fc020c190",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBow.uexp": "55a23b7844a30f563af7e1e3afa30a11e05cdc6c62a6e655472dcf21f6a9c65a",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uasset": "8d457d96ca0b9f70c2ee2cf9238c7c019528f4092519ad9eef830f08eef9dc47",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PowerBowInstance.uexp": "3030daf3131f8e60555c9a27830cf2e4654b3091a45b19b4e7f85603ec31e9eb",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uasset": "90818f21c0d5b642247aa06473d17f576fe84e6a4b2a66a096027434f3eda15e",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow.uexp": "2a2d8bbe7f270806dde44b55d35a87d5715c2d9821ea041207bfc94ad4b1ab85",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uasset": "0623465c17404986b0024593c02586de3787152b1ca0bc45b95d5073a5160c4b",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_Shortbow.uexp": "9add58f724b131496cc72574ab4626be20bcdfd48d6fd35c26ae14ab1b5a2ac4",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uasset": "2df3cf0aff60747ebdc05af619127bfb8f07cb4d9fbce206df38c8c75d8eddc6",
+      "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortbowInstance.uexp": "880121870e6275f0852c66304f9953058944c08bdb8bf9e2244d34204e4d619b",
+      "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uasset": "2c9220047c60d2b3b4fcdd439b8c602d02a4a14f03a3675b891dcc59b1fbd984",
+      "Dungeons/Content/Actors/Items/Arrow/BP_Arrow.uexp": "3a0e168cc5da88f721f139ec817ed08630665c3d5cffd2d52af5c2a5c9c4389c",
+      "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uasset": "731416c11cf17b20894d591c557c142a940d299d8f2beb9f1d85101efe702846",
+      "Dungeons/Content/Actors/Items/Arrow/BP_Projectile.uexp": "34a70c62a46602d49ec9761242f6f5e5053d875a8fb078d95f5d4f49fab8e520"
+    },
+    "parameters": {
+      "bow": {
+        "projectileBaseBits": "42480000",
+        "projectileFactorBits": "3f800000",
+        "chargeMultiplierBits": "40200000",
+        "chargeTimeBits": "3eb33333",
+        "ordinaryModes": [
+          "uncharged",
+          "charged"
+        ],
+        "projectileCount": 1,
+        "condition": "normal projectile, explosion no greater than direct base, no selected projectile-class override",
+        "noCookedExplosionOverrideChain": [
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile"
+        ]
+      },
+      "shortbow": {
+        "projectileBaseBits": "42480000",
+        "projectileFactorBits": "3f400000",
+        "chargeMultiplierBits": "3fd33333",
+        "chargeTimeBits": "3e000000",
+        "ordinaryModes": [
+          "uncharged",
+          "charged"
+        ],
+        "projectileCount": 1,
+        "condition": "normal projectile, explosion no greater than direct base, no selected projectile-class override",
+        "noCookedExplosionOverrideChain": [
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Shortbow/BP_ShortBow_Arrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile"
+        ]
+      },
+      "longbow": {
+        "projectileBaseBits": "42480000",
+        "projectileFactorBits": "3f99999a",
+        "chargeMultiplierBits": "40400000",
+        "chargeTimeBits": "3eb33333",
+        "ordinaryModes": [
+          "uncharged",
+          "charged"
+        ],
+        "projectileCount": 1,
+        "condition": "normal projectile, explosion no greater than direct base, no selected projectile-class override",
+        "noCookedExplosionOverrideChain": [
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/LongBow/BP_LongBowArrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile"
+        ]
+      },
+      "power-bow": {
+        "projectileBaseBits": "42480000",
+        "projectileFactorBits": "40000000",
+        "chargeMultiplierBits": "40400000",
+        "chargeTimeBits": "3eb33333",
+        "ordinaryModes": [
+          "uncharged",
+          "charged"
+        ],
+        "projectileCount": 1,
+        "condition": "normal projectile, explosion no greater than direct base, no selected projectile-class override",
+        "noCookedExplosionOverrideChain": [
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/PowerBow/BP_PlayerPowerBowArrow",
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/Bow/BP_BowArrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile"
+        ]
+      },
+      "heavy-crossbow": {
+        "projectileBaseBits": "42480000",
+        "projectileFactorBits": "402ccccd",
+        "chargeMultiplierBits": "3f800000",
+        "chargeTimeBits": "00000000",
+        "ordinaryModes": [
+          "single"
+        ],
+        "projectileCount": 1,
+        "condition": "normal projectile, explosion no greater than direct base, no selected projectile-class override",
+        "noCookedExplosionOverrideChain": [
+          "Dungeons/Content/Actors/Equipment/RangedWeapons/HeavyCrossbow/BP_HeavyCrossbow_Arrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Arrow",
+          "Dungeons/Content/Actors/Items/Arrow/BP_Projectile"
+        ]
+      }
+    }
+  },
+  "referenceUcrt": {
+    "sha256": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+    "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/ucrtbase.dll",
+    "powfExportRva": "0x34630"
+  },
+  "referenceCrtForwarder": {
+    "sha256": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+    "locator": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.22621.1/microsoft.windows.sdk.cpp.10.0.22621.1.nupkg#c/Redist/10.0.22621.0/ucrt/DLLs/x64/api-ms-win-crt-math-l1-1-0.dll",
+    "powfForwardedTo": "ucrtbase.powf"
+  },
+  "referenceSdk": {
+    "ucrtbaseSha256": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+    "forwarderSha256": "6ea15153e8948e7fc9e0aee7cfc5cb7b9b8f872f94e6714bc510b9bc7291ad9b",
+    "readerSha256": "05c657cd5a1f73577fdaaaa6ab25e5fe9bf9070b9cc88970c95095658c6f9a2d",
+    "readerPath": "research/native/ranged-final-20261101/pe_math.py",
+    "powfExportRva": "0x34630",
+    "forwarder": "ucrtbase.powf",
+    "dispatch": "reference SDK 10.0.22621.1 SSE2",
+    "memcpyExportRva": "0x511f0",
+    "gameMemcpyIatRva": "0x3095770"
+  }
+}

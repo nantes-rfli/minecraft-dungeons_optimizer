@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "verifier": "Codex /root/independent_merge_reviewer",
+  "reviewedAt": "2026-12-22T12:39:10.947Z",
+  "resultSha256": "69506519103abf2591030053d12f38f03727f77a28229433147011f62a6a520c",
+  "claims": [
+    {
+      "id": "damage.composition.coefficient",
+      "contractSha256": "8db07e1d43589f62d9d38b524533b0871017213fc0897d73ba6a22741e837a62"
+    },
+    {
+      "id": "damage.composition.signed-hit",
+      "contractSha256": "6b61f09694583ce4b27305134e784c08836f1856b5032caaa3c3583e5f550791"
+    },
+    {
+      "id": "damage.composition.neutral-card",
+      "contractSha256": "e78fa5bf3a10a4cafeac76d5357f5dc42b8bdc4f840c0a14d264c36f60500c33"
+    },
+    {
+      "id": "damage.composition.card-inverse",
+      "contractSha256": "565356309b118aebbb522b8c51cb8febe626b3c400928d77e9dbcbc51d5f69b2"
+    },
+    {
+      "id": "damage.composition.guardian-supercharge",
+      "contractSha256": "da924cd75555c6aa1bca29c3ca7e2c5d0ea7c7fb91c0ee96c2e9babdd4bd3bc1"
+    }
+  ]
+}
