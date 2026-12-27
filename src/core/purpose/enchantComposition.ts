@@ -13,6 +13,7 @@ import { ENCHANT_COMPOSITION_GRANTS } from './enchantCompositionSupport.ts'
 export { ENCHANT_COMPOSITION_GRANTS } from './enchantCompositionSupport.ts'
 
 export type EnchantTarget = keyof typeof NATIVE_SELECTABLE_ENCHANTMENTS
+export const MAX_ENCHANT_POINT_BALANCE = 1_000
 const grantUnavailable = { status: 'unknown', reason: 'grant-unavailable' } as const
 
 export function enumerateNativeEnchantments(input: unknown) {
@@ -33,6 +34,12 @@ const fixedCardEffect = {
 } as const
 
 type Change = { readonly slot: number; readonly from: number; readonly to: number }
+export interface EnchantUpgradeChange extends Change { readonly enchantmentId: EnchantTarget; readonly points: number }
+export interface EnchantUpgradeVariant {
+  readonly slots: InventoryCardCandidate['enchantmentSlots']
+  readonly points: number
+  readonly changes: readonly EnchantUpgradeChange[]
+}
 export interface EnchantPlan {
   readonly points: number
   readonly level: number
@@ -61,12 +68,7 @@ interface EnchantSearch {
   readonly satisfyingLoadouts: bigint
 }
 
-type Variant = {
-  readonly positions: readonly (readonly [number, number, number])[]
-  readonly slots: InventoryCardCandidate['enchantmentSlots']
-  readonly points: number
-  readonly changes: readonly Change[]
-}
+type Variant = EnchantUpgradeVariant & { readonly positions: readonly (readonly [number, number, number])[] }
 
 const toTier = (level: number): EnchantmentTier | undefined => level === 1 || level === 2 || level === 3 ? level : undefined
 const nativeId = (id: EnchantTarget) => NATIVE_SELECTABLE_ENCHANTMENTS[id]
@@ -132,43 +134,54 @@ function targetLevel(variant: Variant, target: EnchantTarget, permanent: readonl
   return active.value.objects[0]?.[1] ?? 0
 }
 
-function itemVariants(item: InventoryCardCandidate, target: EnchantTarget, balance: number): Variant[] {
-  const id = nativeId(target)
-  // Only the requested position's identity affects a transition. Other rows
-  // preserve their real Levels solely for the sibling lock. A nonzero scratch
-  // investment selects the Native incremental branch so spent points can be
-  // recovered as a difference without approximating past investments.
+function itemVariants(item: InventoryCardCandidate, targets: ReadonlySet<EnchantTarget>, balance: number): Variant[] {
+  const advanceable = (id: string): id is EnchantTarget => targets.has(id as EnchantTarget)
+  // Unrelated positions participate in sibling locks only. A scratch investment
+  // selects the incremental branch, exposing the additional point cost without
+  // inferring prior investments for any individual item.
   const positions = item.enchantmentSlots.flatMap(({ candidates, selected }) => candidates.map((candidate) =>
-    [candidate === target ? id : NATIVE_SELECTABLE_ENCHANTMENTS.sharpness, selected?.enchantmentId === candidate ? selected.tier : 0, 1] as const))
+    [advanceable(candidate) ? nativeId(candidate) : NATIVE_SELECTABLE_ENCHANTMENTS.sharpness,
+      selected?.enchantmentId === candidate ? selected.tier : 0, 1] as const))
   let variants: Variant[] = [{ positions, slots: item.enchantmentSlots, points: 0, changes: [] }]
   for (const [slot, { candidates }] of item.enchantmentSlots.entries()) {
-    const candidatePosition = candidates.indexOf(target)
-    if (candidatePosition < 0) continue
-    const position = slot * 3 + candidatePosition
+    const choices = candidates.flatMap((candidate, index) => advanceable(candidate) ? [{ candidate, position: slot * 3 + index }] : [])
+    if (!choices.length) continue
     variants = variants.flatMap((start) => {
-      const from = start.positions[position]![1]
       const next = [start]
-      let previous = start
-      for (let i = from; i < 3; i++) {
-        const advanced = advanceNativeEnchant({
-          position, positions: previous.positions, balance, spent: previous.points, gilded: item.gilded ? 1 : 0, owner: true,
-        })
-        if (advanced.status !== 'known' || !advanced.value.canEnchant) break
-        const [, level, , invested] = advanced.value.rows[position]!
-        const tier = toTier(level)!
-        const points = previous.points + invested - previous.positions[position]![2]
-        const updated = {
-          positions: advanced.value.rows.map(([enchantId, tier, , invested]) => [enchantId, tier, invested] as const),
-          slots: start.slots.map((row, index) => slot === index ? { ...row, selected: { enchantmentId: target, tier } } : row),
-          points, changes: [...start.changes, { slot: slot + 1, from, to: level }],
+      for (const { candidate, position } of choices) {
+        const from = start.positions[position]![1]
+        let previous = start
+        for (let i = from; i < 3; i++) {
+          const advanced = advanceNativeEnchant({
+            position, positions: previous.positions, balance, spent: previous.points, gilded: item.gilded ? 1 : 0, owner: true,
+          })
+          if (advanced.status !== 'known' || !advanced.value.canEnchant) break
+          const [, level, , invested] = advanced.value.rows[position]!
+          const tier = toTier(level)!
+          const points = previous.points + invested - previous.positions[position]![2]
+          const updated: Variant = {
+            positions: advanced.value.rows.map(([enchantId, tier, , invested]) => [enchantId, tier, invested] as const),
+            slots: start.slots.map((row, index) => slot === index ? { ...row, selected: { enchantmentId: candidate, tier } } : row),
+            points, changes: [...start.changes, { slot: slot + 1, from, to: level, enchantmentId: candidate, points: points - start.points }],
+          }
+          next.push(updated)
+          previous = updated
         }
-        next.push(updated)
-        previous = updated
       }
       return next
     })
   }
   return variants
+}
+
+/** Legality and exact position transitions for a caller-attested, current card. */
+export function enumerateEnchantUpgrades(item: InventoryGridItem, targets: ReadonlySet<EnchantTarget>, balance: number): readonly EnchantUpgradeVariant[] | undefined {
+  if (!ENCHANT_COMPOSITION_GRANTS.selection || !Number.isInteger(balance) || balance < 0 || balance > MAX_ENCHANT_POINT_BALANCE
+    || [...targets].some((target) => !Object.hasOwn(NATIVE_SELECTABLE_ENCHANTMENTS, target))
+    || !hasCompleteEnchantPositions(item) || item.gilded && !item.gildedEnchantment) return
+  const owned = asLoadoutItem(item)
+  if (loadoutEquipmentIssue(owned)) return
+  return itemVariants(owned, targets, balance).filter(({ slots }) => !loadoutEquipmentIssue({ ...owned, enchantmentSlots: slots }))
 }
 
 export function searchEnchantComposition(inventory: readonly InventoryGridItem[], options: {
@@ -181,7 +194,7 @@ export function searchEnchantComposition(inventory: readonly InventoryGridItem[]
   if (Object.values(ENCHANT_COMPOSITION_GRANTS).some((claim) => claim === undefined)) return { status: 'unknown', reason: 'grant' }
   const { target, balance, minimumLevel, confirmed, confirmedItems } = options
   if (!confirmed || balance === undefined || minimumLevel === undefined) return { status: 'unknown', reason: 'conditions' }
-  if (!Object.hasOwn(NATIVE_SELECTABLE_ENCHANTMENTS, target) || !Number.isInteger(balance) || balance < 0 || balance > 1000
+  if (!Object.hasOwn(NATIVE_SELECTABLE_ENCHANTMENTS, target) || !Number.isInteger(balance) || balance < 0 || balance > MAX_ENCHANT_POINT_BALANCE
     || !Number.isInteger(minimumLevel) || minimumLevel < 1 || minimumLevel > 12) return { status: 'unsupported', reason: 'range' }
 
   const duplicateIds = duplicateLoadoutIds(inventory)
@@ -213,9 +226,9 @@ export function searchEnchantComposition(inventory: readonly InventoryGridItem[]
       continue
     }
     const gold = owned.gilded?.enchantmentId === target ? owned.gilded.tier : undefined
-    const variants = itemVariants(owned, target, balance)
+    const variants = itemVariants(owned, new Set([target]), balance)
       .filter(({ slots }) => !loadoutEquipmentIssue({ ...owned, enchantmentSlots: slots }))
-      .map((variant) => ({ points: variant.points, changes: variant.changes, level: targetLevel(variant, target, permanent, gold) }))
+      .map((variant) => ({ points: variant.points, changes: variant.changes.map(({ slot, from, to }) => ({ slot, from, to })), level: targetLevel(variant, target, permanent, gold) }))
     if (variants.length === 0 || variants.some(({ level }) => level === undefined)) {
       held.push({ item, reason: 'projection' })
       continue

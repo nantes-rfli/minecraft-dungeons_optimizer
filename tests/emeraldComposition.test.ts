@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { searchEmeraldComposition, type EmeraldUpgradeOptions } from '../src/core/purpose/emeraldComposition'
 import {
   emeraldQuantityNative, expectedEmeraldUnits, luckyExplorerNative, selectEmeraldDropNative,
 } from '../src/domain/emeraldComposition'
@@ -75,5 +76,20 @@ describe('conditioned Emerald outcomes', () => {
     expect(luckyExplorerNative({ tier: 2, notifications: [1, 3], draws: [0] })).toMatchObject({ status: 'unknown' })
     expect(expectedEmeraldUnits({ ...context, eligibleDrops: 0, prospector: [], looting: [], history: 'clear' }))
       .toMatchObject({ status: 'known', value: { lowerNumerator: 0n } })
+  })
+})
+
+describe('Emerald point-plan input boundaries', () => {
+  it('withholds missing points and rejects malformed assumptions', () => {
+    const scenario = { eligibleDrops: 1, notifications: 0, profile: [1, 1], history: 'clear' }
+    const confirmed = new Map<string, string>()
+    expect(searchEmeraldComposition([], scenario, true, confirmed, { confirmedItems: confirmed })).toMatchObject({ status: 'unknown' })
+    expect(searchEmeraldComposition([], scenario, true, confirmed, { budget: 1 } as EmeraldUpgradeOptions)).toMatchObject({ status: 'unknown' })
+    expect(searchEmeraldComposition([], scenario, true, confirmed, { budget: 0, confirmedItems: {} } as EmeraldUpgradeOptions)).toMatchObject({ status: 'unsupported' })
+    expect(searchEmeraldComposition([], scenario, true, confirmed, { budget: -0, confirmedItems: confirmed })).toMatchObject({ status: 'unsupported' })
+    const foreign = { budget: 0, confirmedItems: confirmed, resetOccupiedSlot: true }
+    expect(searchEmeraldComposition([], scenario, true, confirmed, foreign)).toMatchObject({ status: 'unsupported' })
+    const assumedEffect = { ...scenario, prospector: [3] }
+    expect(searchEmeraldComposition([], assumedEffect, true, confirmed)).toMatchObject({ status: 'unsupported' })
   })
 })

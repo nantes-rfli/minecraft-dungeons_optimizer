@@ -3382,9 +3382,9 @@
       "sourceRef": "e2e/enchant-composition.spec.ts",
       "native": {
         "claimContractSha256": "e3dbbe3c7437c6b3378771da4eef0c8d30ddc1d0cd72619dc7dd9b6265be0998",
-        "author": "/root/enchant_product_regression",
+        "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-18T01:18:14.408Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/enchant-composition.spec.ts",
@@ -3425,7 +3425,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/domain/enchantComposition.ts",
@@ -3457,9 +3457,9 @@
       "sourceRef": "e2e/enchant-composition.spec.ts",
       "native": {
         "claimContractSha256": "7801b3b3ef1829426955173c29688cf704427b8b5503b195bade8f2c8d4e80ce",
-        "author": "/root/enchant_product_regression",
+        "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-18T01:18:14.408Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/enchant-composition.spec.ts",
@@ -3500,7 +3500,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/domain/enchantComposition.ts",
@@ -3532,9 +3532,9 @@
       "sourceRef": "e2e/enchant-composition.spec.ts",
       "native": {
         "claimContractSha256": "93043df48a61bde199b0c489eb49306753e1f231005d944bddbad0479d5ca8da",
-        "author": "/root/enchant_product_regression",
+        "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-18T01:18:14.408Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 5,
         "spec": {
           "path": "e2e/enchant-composition.spec.ts",
@@ -3575,7 +3575,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/domain/enchantComposition.ts",
@@ -3609,11 +3609,11 @@
         "claimContractSha256": "1183a3f7f1cef955eb4b65e928de7f31a311265206087c814d339826873adad9",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
-        "testsPassed": 6,
+        "passedAt": "2026-12-27T01:46:31.865Z",
+        "testsPassed": 12,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
-          "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+          "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
         },
         "testedArtifacts": [
           {
@@ -3622,7 +3622,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -3638,15 +3638,15 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -3674,7 +3674,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
@@ -3703,6 +3703,10 @@
           {
             "path": "src/inventory/gridPresentation.ts",
             "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -3716,11 +3720,11 @@
         "claimContractSha256": "13fdaacc4bb6f965992bef8334233016d2c3948e9d3138951291cad61fc12fee",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
-        "testsPassed": 6,
+        "passedAt": "2026-12-27T01:46:31.865Z",
+        "testsPassed": 12,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
-          "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+          "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
         },
         "testedArtifacts": [
           {
@@ -3729,7 +3733,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -3745,15 +3749,15 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -3781,7 +3785,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
@@ -3810,6 +3814,10 @@
           {
             "path": "src/inventory/gridPresentation.ts",
             "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -3823,11 +3831,11 @@
         "claimContractSha256": "58fa8c4d3ca1fb08cbb63fdeb76fb97f767dd927d473b364d79b5f26863208dd",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
-        "testsPassed": 6,
+        "passedAt": "2026-12-27T01:46:31.865Z",
+        "testsPassed": 12,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
-          "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+          "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
         },
         "testedArtifacts": [
           {
@@ -3836,7 +3844,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -3852,15 +3860,15 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -3888,7 +3896,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
@@ -3917,6 +3925,10 @@
           {
             "path": "src/inventory/gridPresentation.ts",
             "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -3930,7 +3942,7 @@
         "claimContractSha256": "e790890624b7937d218b587ccafbf108c89997d0c03f74d8ed69801979dc2e40",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -3939,7 +3951,7 @@
         "testedArtifacts": [
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -3955,7 +3967,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -4035,7 +4047,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -4043,7 +4055,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -4107,7 +4119,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -4128,6 +4140,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -4141,7 +4157,7 @@
         "claimContractSha256": "ef370318ae7e4b4cfe0f630d769a93449a7482056cd03ec863edc9a06d8394dc",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4150,7 +4166,7 @@
         "testedArtifacts": [
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -4166,7 +4182,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -4246,7 +4262,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -4254,7 +4270,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -4318,7 +4334,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -4339,6 +4355,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -4352,7 +4372,7 @@
         "claimContractSha256": "6c8bb4902f3568ed65aa03cebd2fc3f655399a308889151481fffcf4c4bd9437",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4361,7 +4381,7 @@
         "testedArtifacts": [
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -4377,7 +4397,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -4457,7 +4477,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -4465,7 +4485,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -4529,7 +4549,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -4550,6 +4570,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -4563,7 +4587,7 @@
         "claimContractSha256": "578138b257fd979bcd5da23f88d9638f8804af32b2c21e27a0a11dec3146a922",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4572,7 +4596,7 @@
         "testedArtifacts": [
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -4588,7 +4612,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -4668,7 +4692,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -4676,7 +4700,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -4740,7 +4764,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -4761,6 +4785,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -4774,7 +4802,7 @@
         "claimContractSha256": "bfb7787ae0af71e171b298232a1d09081ae945414b5e1f057cfb143cd68bedf1",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4783,7 +4811,7 @@
         "testedArtifacts": [
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -4799,7 +4827,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -4879,7 +4907,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -4887,7 +4915,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -4951,7 +4979,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -4972,6 +5000,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -4985,7 +5017,7 @@
         "claimContractSha256": "8724e2825340ea25cfe376d90b1bbb8bb7cb95ecf855ff9184b9f72a5fd3c6ca",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -4998,7 +5030,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -5018,7 +5050,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -5114,7 +5146,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -5122,7 +5154,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -5194,7 +5226,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -5215,6 +5247,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -5228,7 +5264,7 @@
         "claimContractSha256": "534bdc42638bfe1ad0d872ff02adc795ea23335fe7b14f0206cffffca44a5f2d",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -5241,7 +5277,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -5261,7 +5297,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -5357,7 +5393,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -5365,7 +5401,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -5437,7 +5473,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -5458,6 +5494,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -5471,7 +5511,7 @@
         "claimContractSha256": "e7f02f92027e4b4b65e18f9e098a848cdb51e7eb2c851b9e302aae9c49f8cefe",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -5484,7 +5524,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -5504,7 +5544,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -5600,7 +5640,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -5608,7 +5648,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -5680,7 +5720,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -5701,6 +5741,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -5714,7 +5758,7 @@
         "claimContractSha256": "6a2e254af8f7648eef19cb9a3fee626a6236a6ed851268e5b8067dd0ac0cb058",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -5727,7 +5771,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -5747,7 +5791,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -5843,7 +5887,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -5851,7 +5895,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -5923,7 +5967,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -5944,6 +5988,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -5957,7 +6005,7 @@
         "claimContractSha256": "8db07e1d43589f62d9d38b524533b0871017213fc0897d73ba6a22741e837a62",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -5974,7 +6022,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -5998,7 +6046,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -6110,7 +6158,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -6118,7 +6166,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -6198,7 +6246,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -6219,6 +6267,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -6232,7 +6284,7 @@
         "claimContractSha256": "6b61f09694583ce4b27305134e784c08836f1856b5032caaa3c3583e5f550791",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -6249,7 +6301,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -6273,7 +6325,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -6385,7 +6437,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -6393,7 +6445,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -6473,7 +6525,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -6494,6 +6546,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -6507,7 +6563,7 @@
         "claimContractSha256": "e78fa5bf3a10a4cafeac76d5357f5dc42b8bdc4f840c0a14d264c36f60500c33",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -6524,7 +6580,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -6548,7 +6604,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -6660,7 +6716,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -6668,7 +6724,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -6748,7 +6804,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -6769,6 +6825,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -6782,7 +6842,7 @@
         "claimContractSha256": "565356309b118aebbb522b8c51cb8febe626b3c400928d77e9dbcbc51d5f69b2",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -6799,7 +6859,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -6823,7 +6883,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -6935,7 +6995,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -6943,7 +7003,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -7023,7 +7083,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -7044,6 +7104,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -7057,7 +7121,7 @@
         "claimContractSha256": "da924cd75555c6aa1bca29c3ca7e2c5d0ea7c7fb91c0ee96c2e9babdd4bd3bc1",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -7074,7 +7138,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -7098,7 +7162,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -7210,7 +7274,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -7218,7 +7282,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -7298,7 +7362,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -7319,6 +7383,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -7332,7 +7400,7 @@
         "claimContractSha256": "190261e3c789c764b46ee3096b8432c421d5dd7806e001dd28e00e5eb0c72f10",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/recovery-composition.spec.ts",
@@ -7349,7 +7417,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -7377,7 +7445,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -7501,7 +7569,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -7509,7 +7577,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -7601,7 +7669,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -7626,6 +7694,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -7639,7 +7711,7 @@
         "claimContractSha256": "1ea632914640f86c757035579bf217de2af3fff018e62c3773538b345f6b363f",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/recovery-composition.spec.ts",
@@ -7656,7 +7728,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -7684,7 +7756,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -7808,7 +7880,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -7816,7 +7888,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -7908,7 +7980,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -7933,6 +8005,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
@@ -7946,7 +8022,7 @@
         "claimContractSha256": "35ad07b4ea9c2b95e6c2ba6a707e031eb3f417d26dcb6fc30af36bf3b55ec70b",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-26T13:23:42.223Z",
+        "passedAt": "2026-12-27T01:46:31.865Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/recovery-composition.spec.ts",
@@ -7963,7 +8039,7 @@
           },
           {
             "path": "docs/emerald-composition.md",
-            "sha256": "94009b3f58e743f41e2cf3ad967504bf0f6cd40a7eeaaa2482e4d479f099068e"
+            "sha256": "54c506aa089683c24de0074a8ceab11859767ca865493dc8b8568703bfef5b52"
           },
           {
             "path": "docs/inventory-purpose.md",
@@ -7991,7 +8067,7 @@
           },
           {
             "path": "e2e/emerald-composition.spec.ts",
-            "sha256": "0b37eb776cb10630c3734631b3f973842220245bc0d85ec353f5c68ec5f5d9ce"
+            "sha256": "d2c7af442483e3358d6adf5e6840bf60a82515c108627cd167b4800e3c6072b2"
           },
           {
             "path": "e2e/inventory-purpose.spec.ts",
@@ -8115,7 +8191,7 @@
           },
           {
             "path": "src/core/purpose/emeraldComposition.ts",
-            "sha256": "fc65cb96a6bb32000b12493563a4c4dc454940312746ba442d2fda6be99601f8"
+            "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
           },
           {
             "path": "src/core/purpose/emeraldCompositionSupport.ts",
@@ -8123,7 +8199,7 @@
           },
           {
             "path": "src/core/purpose/enchantComposition.ts",
-            "sha256": "52023855f54962546604cdc66502e8a6e2a68c04fc580acc74243b20a28dd827"
+            "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
           },
           {
             "path": "src/core/purpose/enchantCompositionSupport.ts",
@@ -8215,7 +8291,7 @@
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
-            "sha256": "c7ceac2526a790cc6f7068cdf13252d1854cbb9e7dc3b8dbce8149398bd3dd94"
+            "sha256": "7c45fcb32cadf469cb3690cf4963a36e52c9126bc61fbb0a8d7a3b2ff19fe10b"
           },
           {
             "path": "src/screens/InventoryLoadoutPanel.tsx",
@@ -8240,6 +8316,10 @@
           {
             "path": "src/screens/cardPurposePresentation.ts",
             "sha256": "ee77df56318a16b83fd23e46fb66410f6cbfbba725afb9d2e5f694ec66cfba24"
+          },
+          {
+            "path": "e2e/emerald-upgrade-composition.cases.ts",
+            "sha256": "4e620de4a73e713472f1ac154674aa281ee19395c4f0359c520ccf3c78080760"
           }
         ]
       }
