@@ -145,6 +145,7 @@ const emeraldInventoryDependencies = [
   'src/screens/InventoryEmeraldComposition.tsx', 'src/screens/InventoryPurposePage.tsx', 'src/screens/cardPurposePresentation.ts',
   'src/data/enchantmentCatalog.ts', 'src/data/equipmentCatalog.ts', 'src/domain/equipmentCardEffects.ts',
   'src/inventory/storage.ts', 'src/inventory/gridPresentation.ts',
+  'e2e/emerald-upgrade-composition.cases.ts',
 ]
 const enchantInventoryDependencies = [
   'src/core/purpose/enchantCompositionSupport.ts', 'src/core/purpose/purposeLoadouts.ts',

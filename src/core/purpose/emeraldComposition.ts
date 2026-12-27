@@ -5,7 +5,8 @@ import {
   expectedEmeraldUnits, type EmeraldExpectationInput, type EmeraldExpectation,
 } from '../../domain/emeraldComposition'
 import type { InventoryGridItem } from '../../inventory/gridPresentation'
-import { enumerateNativeEnchantments, aggregateNativeEnchantments } from './enchantComposition'
+import { enumerateNativeEnchantments, aggregateNativeEnchantments, enumerateEnchantUpgrades, hasCompleteEnchantPositions, MAX_ENCHANT_POINT_BALANCE,
+  type EnchantTarget, type EnchantUpgradeChange, type EnchantUpgradeVariant } from './enchantComposition'
 import { ENCHANT_COMPOSITION_GRANTS } from './enchantCompositionSupport'
 import { EMERALD_COMPOSITION_GRANTS } from './emeraldCompositionSupport'
 import type { InventoryCardCandidate } from './inventoryPurpose'
@@ -53,6 +54,7 @@ export interface EmeraldLoadout {
   readonly items: readonly EmeraldCandidate[]
   readonly exact: EmeraldExpectation
   readonly possibleBest: boolean
+  readonly upgrade?: { readonly points: number; readonly items: readonly (readonly EnchantUpgradeChange[])[] }
 }
 export interface EmeraldSearchResult {
   readonly status: 'evaluated'
@@ -65,10 +67,28 @@ export interface EmeraldSearchResult {
   readonly results: readonly EmeraldLoadout[]
   readonly retained: ReadonlyMap<string, EmeraldLoadout>
   readonly heldItems: readonly EmeraldCandidate[]
+  readonly upgrades?: { readonly affordableCount: bigint; readonly held: ReadonlyMap<string, EmeraldUpgradeHold> }
 }
 
 export const MAX_EMERALD_LOADOUTS = 50_000
 export const MAX_EMERALD_EXAMPLES = 24
+export const MAX_EMERALD_POINT_BUDGET = MAX_ENCHANT_POINT_BALANCE
+const MAX_EMERALD_UPGRADE_VARIANTS = 50_000
+const upgradeTargets = new Set<EnchantTarget>(['prospector', 'looting'])
+type EmeraldUpgradeHold = 'positions' | 'confirmation' | 'limit'
+export interface EmeraldUpgradeOptions { readonly budget?: number; readonly confirmedItems: ReadonlyMap<string, string> }
+
+/** A complete attested card with an open or advanceable selected target position. */
+export function emeraldCanUpgrade(candidate: EmeraldCandidate): boolean {
+  if (!ENCHANT_COMPOSITION_GRANTS.selection || candidate.reason || !candidate.projection || !hasCompleteEnchantPositions(candidate.item)) return false
+  const { enchantmentSlots: slots } = ownedCandidate(candidate.item)
+  return slots.some(({ candidates, selected }) => candidates.some((id) => upgradeTargets.has(id as EnchantTarget)
+    && (!selected || selected.enchantmentId === id && selected.tier < 3)))
+}
+
+export function emeraldUpgradeConfirmation(candidate: EmeraldCandidate): string {
+  return JSON.stringify(['prospector-looting-upgrade', candidate.signature])
+}
 
 function ownedCandidate(item: InventoryGridItem): InventoryCardCandidate {
   return canonicalLoadoutSeats({
@@ -146,14 +166,66 @@ export function emeraldCandidates(inventory: readonly InventoryGridItem[]): Emer
 }
 
 type Scenario = Omit<EmeraldExpectationInput, 'prospector' | 'looting' | 'luckyTier'>
+function hasOnlyFields(value: unknown, fields: readonly string[]): boolean {
+  return typeof value === 'object' && value !== null && (Object.getPrototypeOf(value) === Object.prototype || Object.getPrototypeOf(value) === null)
+    && Reflect.ownKeys(value).every((key) => typeof key === 'string' && fields.includes(key))
+}
+interface PlannedCandidate extends EnchantUpgradeVariant { readonly base: EmeraldCandidate }
+function plannedGroups(groups: readonly (readonly EmeraldCandidate[])[], plan: EmeraldUpgradeOptions | undefined, budget: number) {
+  const held = new Map<string, EmeraldUpgradeHold>()
+  let capacity = MAX_EMERALD_UPGRADE_VARIANTS
+  const variants = groups.map((group) => group.flatMap((candidate): PlannedCandidate[] => {
+    const base: PlannedCandidate = { base: candidate, points: 0, changes: [], slots: candidate.item.enchantmentSlots }
+    if (!plan || budget === 0) return [base]
+    const { instanceId } = candidate.item
+    if (!hasCompleteEnchantPositions(candidate.item)) { held.set(instanceId, 'positions'); return [base] }
+    if (!emeraldCanUpgrade(candidate)) return [base]
+    if (plan.confirmedItems.get(instanceId) !== emeraldUpgradeConfirmation(candidate)) { held.set(instanceId, 'confirmation'); return [base] }
+    if (capacity === 0) { held.set(instanceId, 'limit'); return [base] }
+    const all = enumerateEnchantUpgrades(candidate.item, upgradeTargets, budget)
+    if (!all) { held.set(instanceId, 'positions'); return [base] }
+    const added = all.filter(({ points }) => points > 0)
+    if (added.length > capacity) held.set(instanceId, 'limit')
+    const admitted = added.slice(0, capacity)
+    capacity -= admitted.length
+    return [base, ...admitted.map((entry) => ({ ...entry, base: candidate }))]
+  }).sort((a, b) => a.points - b.points))
+  return { variants, held }
+}
+function countAffordable(groups: readonly (readonly PlannedCandidate[])[], budget: number) {
+  let totals = new Map([[0, 1n]])
+  for (const group of groups) {
+    const histogram = new Map<number, bigint>()
+    for (const { points } of group) histogram.set(points, (histogram.get(points) ?? 0n) + 1n)
+    const next = new Map<number, bigint>()
+    for (const [point, count] of totals) for (const [cost, choices] of histogram) {
+      const total = point + cost
+      if (total <= budget) next.set(total, (next.get(total) ?? 0n) + count * choices)
+    }
+    totals = next
+  }
+  return [...totals.values()].reduce((sum, count) => sum + count, 0n)
+}
 export function searchEmeraldComposition(
   inventory: readonly EmeraldCandidate[], scenario: Scenario, confirmed: boolean, confirmations: ReadonlyMap<string, string>,
+  plan?: EmeraldUpgradeOptions,
 ): EmeraldSearchResult | { readonly status: 'unknown' | 'unsupported'; readonly reason: string } {
   if (Object.values(EMERALD_COMPOSITION_GRANTS).some((claim) => !claim)
-    || !ENCHANT_COMPOSITION_GRANTS.enumeration || !ENCHANT_COMPOSITION_GRANTS.aggregation) return grantUnavailable
+    || !ENCHANT_COMPOSITION_GRANTS.enumeration || !ENCHANT_COMPOSITION_GRANTS.aggregation
+    || plan && !ENCHANT_COMPOSITION_GRANTS.selection) return grantUnavailable
   if (!confirmed) return { status: 'unknown', reason: 'scenario-unconfirmed' }
-  // The explicit empty contribution lists validate common scenario inputs;
-  // no score from this check is used for an owned item or an unknown effect.
+  if (scenario === undefined || scenario === null) return { status: 'unknown', reason: 'missing-scenario' }
+  if (!hasOnlyFields(scenario, ['eligibleDrops', 'notifications', 'profile', 'history'])) return { status: 'unsupported', reason: 'scenario-fields' }
+  if (plan !== undefined) {
+    if (!hasOnlyFields(plan, ['budget', 'confirmedItems'])) return { status: 'unsupported', reason: 'point-plan-input' }
+    if (plan.budget === undefined || plan.budget === null || plan.confirmedItems === undefined || plan.confirmedItems === null)
+      return { status: 'unknown', reason: 'missing-point-plan-input' }
+    if (!(plan.confirmedItems instanceof Map)) return { status: 'unsupported', reason: 'point-plan-input' }
+  }
+  const budget = plan?.budget ?? 0
+  if (!Number.isInteger(budget) || budget < 0 || budget > MAX_EMERALD_POINT_BUDGET || Object.is(budget, -0))
+    return { status: 'unsupported', reason: 'point-budget-range' }
+  // Explicitly empty contributions validate scenario fields only.
   const validated = expectedEmeraldUnits({ ...scenario, prospector: [], looting: [], luckyTier: 0 })
   if (validated.status !== 'known') return validated
   const assessed = inventory.map((candidate): EmeraldCandidate =>
@@ -164,33 +236,48 @@ export function searchEmeraldComposition(
   const multiply = (sets: readonly (readonly EmeraldCandidate[])[]) => sets.reduce((total, group) => total * BigInt(group.length), 1n)
   const legalCount = multiply(groups)
   const confirmedCount = multiply(confirmedGroups)
-  const scored: { items: readonly EmeraldCandidate[]; exact: EmeraldExpectation }[] = []
-  const cache = new Map<string, EmeraldExpectation>()
+  const { variants, held } = plannedGroups(confirmedGroups, plan, budget)
+  const affordableCount = plan ? countAffordable(variants, budget) : confirmedCount
+  const scored: Omit<EmeraldLoadout, 'possibleBest'>[] = []
+  const expectations = new Map<string, EmeraldExpectation>()
+  const projected = new Map<PlannedCandidate, EmeraldCandidate>()
+  function candidateFor(variant: PlannedCandidate): EmeraldCandidate {
+    if (variant.points === 0) return variant.base
+    const cached = projected.get(variant)
+    if (cached) return cached
+    const [candidate] = emeraldCandidates([{ ...variant.base.item, enchantmentSlots: variant.slots }])
+    projected.set(variant, candidate!)
+    return candidate!
+  }
   let visited = 0n
   let outOfScopeCount = 0n
-  search: for (const melee of confirmedGroups[0]!) {
-    for (const ranged of confirmedGroups[1]!) {
-      for (const armor of confirmedGroups[2]!) {
+  const hasCompleteLoadout = variants.every((group) => group.length > 0)
+  search: for (const melee of hasCompleteLoadout ? variants[0]! : []) {
+    for (const ranged of variants[1]!) {
+      if (melee.points + ranged.points > budget) break
+      for (const armor of variants[2]!) {
+        const points = melee.points + ranged.points + armor.points
+        if (points > budget) break
         if (visited >= BigInt(MAX_EMERALD_LOADOUTS)) break search
         ++visited
-        const items = [melee, ranged, armor]
-        const contributions = items.map((entry) => entry.projection!)
-        // Each item's verified merged effect is a separate draw. An explicitly
-        // absent effect contributes no draw. Multiple Looting objects or
-        // multiple Lucky objects lie outside the reviewed scenario.
+        const pairings = [melee, ranged, armor]
+        const items = pairings.map(candidateFor)
+        const contributions = items.flatMap(({ projection, reason }) => projection && !reason ? [projection] : [])
+        if (contributions.length !== REQUIRED_SLOTS.length) { ++outOfScopeCount; continue }
+        // Per-item grouped levels are independent objects across equipment.
         const prospector = contributions.map((entry) => entry.prospector).filter((tier) => tier > 0)
         const looting = contributions.map((entry) => entry.looting).filter((tier) => tier > 0)
         const lucky = contributions.map((entry) => entry.lucky).filter((tier) => tier > 0)
         if (looting.length > 1 || lucky.length > 1) { ++outOfScopeCount; continue }
         const signature = JSON.stringify([prospector, looting, lucky])
-        let exact = cache.get(signature)
+        let exact = expectations.get(signature)
         if (!exact) {
           const result = expectedEmeraldUnits({ ...scenario, prospector, looting, luckyTier: lucky[0] ?? 0 })
           if (result.status !== 'known') { ++outOfScopeCount; continue }
           exact = result.value
-          cache.set(signature, exact)
+          expectations.set(signature, exact)
         }
-        scored.push({ items, exact })
+        scored.push({ items, exact, ...(plan ? { upgrade: { points, items: pairings.map(({ changes }) => changes) } } : {}) })
       }
     }
   }
@@ -199,7 +286,7 @@ export function searchEmeraldComposition(
     .sort((a, b) => {
       if (a.exact.lowerNumerator !== b.exact.lowerNumerator) return a.exact.lowerNumerator > b.exact.lowerNumerator ? -1 : 1
       if (a.exact.upperNumerator !== b.exact.upperNumerator) return a.exact.upperNumerator > b.exact.upperNumerator ? -1 : 1
-      return 0
+      return (a.upgrade?.points ?? 0) - (b.upgrade?.points ?? 0)
     })
   const retained = new Map<string, EmeraldLoadout>()
   for (const row of ranked.filter((entry) => entry.possibleBest)) for (const { item } of row.items) {
@@ -207,8 +294,9 @@ export function searchEmeraldComposition(
   }
   return {
     status: 'evaluated', legalCount, evaluatedCount: BigInt(scored.length), heldCount: legalCount - confirmedCount,
-    outOfScopeCount, uncheckedCount: confirmedCount - visited,
+    outOfScopeCount, uncheckedCount: affordableCount - visited,
     possibleBestCount: BigInt(ranked.filter((entry) => entry.possibleBest).length),
     results: ranked.slice(0, MAX_EMERALD_EXAMPLES), retained, heldItems: assessed.filter((item) => item.reason),
+    ...(plan ? { upgrades: { affordableCount, held } } : {}),
   }
 }

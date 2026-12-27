@@ -1,5 +1,6 @@
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import type { EnchantmentTier, Inventory } from '../src/core/types'
+import './emerald-upgrade-composition.cases'
 
 const inventoryKey = 'minecraft-dungeons-optimizer.inventory.v1'
 const panelTitle = 'エメラルド獲得の構成比較'
