@@ -16,6 +16,7 @@ import { enchantCompositionGrants } from './enchant-composition-promotion.ts'
 import { requireCardEffectPurposePromotion } from './card-effect-purpose-promotion.ts'
 import { requireInventoryPurposePromotion } from './inventory-purpose-promotion.ts'
 import { requireLoadoutPurposePromotion } from './loadout-purpose-promotion.ts'
+import { requireSharpnessPlanPromotion } from './sharpness-plan-promotion.ts'
 import { requirePurposeEvaluationPromotions } from './purpose-evaluation-promotion.ts'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
@@ -70,6 +71,7 @@ const purposeGrants = requirePurposeEvaluationPromotions() + enchantCompositionG
 const cardEffectGrants = requireCardEffectPurposePromotion()
 const inventoryPurposeGrants = requireInventoryPurposePromotion()
 const loadoutPurposeGrants = requireLoadoutPurposePromotion()
+requireSharpnessPlanPromotion(manifest)
 const manifestText = `${JSON.stringify(manifest, null, 2)}\n`
 const reportText = report(manifest)
 const outputs = new Map([
