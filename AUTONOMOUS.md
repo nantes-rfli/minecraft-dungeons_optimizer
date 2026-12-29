@@ -24,6 +24,8 @@ Applicationが信頼して利用できるGame Domainをsource-backed / fail-clos
 
 初期missionは、Game Domain breadthをApplicationに必要な境界まで効率よく進めつつ、既に利用可能なruntime範囲ではOptimizer / recommendation qualityも並行して前進させること。reusable foundationと安全なbatch populationを優先するが、具体的なValue・説明・比較・推薦改善への経路がないFormal作業や、隣接する補助toolingだけを連鎖的に増やす作業は後順位にする。Research全体の完了をProduct改善の開始条件にしない。ただしroadmapのparameter単位の依存とPromotion gateは維持する。
 
+Architecture再評価後の進め方は[ROADMAPの段階的な統合](ROADMAP.md#段階的な統合)に従う。Codex内で対象決定、実装、独立検証、統合と次候補の再評価を行う。通常計画・実装はSol Medium〜High、設計と契約審査はAstra High〜XHighを目安とする。Ultra / Persistentは停止条件が明確な難しいNative研究に絞る。独立検証では担当と入力の由来を分離し、作業が中断したら同じPR記録に検証済みSHA、残件、次の作業を残す。再開時はその記録から影響差分を確認する。
+
 固定ローテーション、層ごとのquota、一定回数ごとの強制切替は設けない。同じ層・同じTrack・同じ補助作業が続くことは停止条件ではなく **stagnation signal** とする。signalが出たiterationでは、継続候補と少なくとも1つのApplication / Optimizer候補、1つのcross-layer blocker候補を比較し、それでも継続がcompletion frontier上の最短経路なら続けてよい。逆に、単に「前回の続き」「currentだから」「安全に追加できるから」は継続理由にしない。
 
 毎iterationでRelation breadthの継続／freezeを判断する。残るRelation候補が単独family専用で、具体的なconsumerやValue解禁への効果を説明できない場合、その候補群をfreezeし、既知のValueやApplication payoffを比較対象へ移す。freezeはunknownの解決でも全体完了でもない。新Evidence・consumer・再利用可能foundationが現れたら再評価する。domain名・件数・PR番号をmissionへ固定しない。
@@ -122,7 +124,7 @@ default Work Unitは **1 reusable foundation + そのfoundationで安全に処�
 | TypeScript / schema / migration | 関連testとtype/lint、互換性・round-trip・旧形式復旧。履歴baselineを読めるcheckoutを使用 |
 | UI / 配信成果物 | 関連test/build、必要なbrowser/E2E。Siteへの反映可否はAGENTSに従いmerge後に判定し、merge gateに含めない |
 
-PRの最終headではfull Validate成功を必須とする。現行CIは `push: main` と `workflow_dispatch` で動き、PR作成だけでは動かない。commitをbranchへpush後、以下の手順で検証する（placeholderは実際の値へ置換）:
+PRの最終headではfull Validate成功を必須とする。現行CIは `pull_request`、`push: main`、`workflow_dispatch` で動く。PRで同じheadの実行があれば先に確認し、E2Eを含む全必須検証が実行されるrunを使う。適格な実行がない場合は以下で手動起動する（placeholderは実際の値へ置換）:
 
 ```sh
 gh workflow run ci.yml --ref <branch>

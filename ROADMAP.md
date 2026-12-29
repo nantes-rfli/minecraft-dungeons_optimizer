@@ -6,6 +6,17 @@
 
 旧Phase 0〜8と旧将来計画は[Historical Roadmap](./docs/historical-roadmap.md)へ凍結した。旧Phase番号・旧チェック数・旧percentageはCurrent / Next判断や現行進捗の分母に使用しない。
 
+### 段階的な統合
+
+2026年12月29日のArchitecture再評価に基づき、個体の保持理由、用途別構成、Enchantのポイント配分を製品の中心にする。Raw、Game Domain、Applicationの信頼境界を維持し、実際の機能に必要な個体投影、合法性、予算、条件、結果説明を順に共有する。
+
+1. 既存のカード転記値から同型の所持個体を比べ、総合の成立条件と同点理由を案内する。
+2. 採用済みの強化遷移と性能計算の適用範囲が重なる対象で費用と効果を比較する。Sharpnessと条件付き近接単発を最初の候補にする。
+3. 複数用途で確認できた共通処理を使い、仮追加・個体必須・集合除外と構成・予算の比較へ広げる。保存形式の変更は個別に判断する。
+4. Evidenceと独立実行記録の同一参照を共有し、検証結果と撤回が等価な部分から簡素化する。実測した負担と利用価値で時期を決める。
+
+採用・保存互換性・独立回帰・Full Validateを維持する。新しい実効終端の研究は、具体的な用途の成立か入力削減に必要な証拠を優先する。次の着手は各段階の依存と現行mainで判定する。
+
 ## Current State
 
 Work UnitのTrack・status・dependency・completion condition・next actionは `src/data/roadmap.ts` を正本とし、下のWork Unitsへ自動反映する。ROADMAP.md側では同じ進捗情報を手書きで重複管理しない。
@@ -105,10 +116,10 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
 
 #### Current
 
-- **P5 — Recommendation / Optimizer Quality**: available runtime scope内でobjective、scoring、推薦品質、説明を改善する。Researchやruntime coverage全体の完了は待たない。
+- **P5 — Recommendation / Optimizer Quality**: 所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。
   - Depends on: P2
-  - Completion: 変更した目的・順位・説明を代表fixtureと回帰で検証でき、現在の対応範囲だけでも利用者の装備判断が改善する。
-  - Next: 現行Full / Limited範囲で、比較・推薦・残す価値の判断を妨げる最大の不足を再評価し、最小の検証可能な改善を選ぶ。
+  - Completion: 合法な構成と費用、使える条件、保留理由を示し、仮追加・個体必須・同時除外・旧保存を代表事例と独立回帰で検証できる。
+  - Next: 同型所持品のカード値差に続き、総合Optimizerの成立条件と同点理由を案内する。効果・費用の両方が採用済みの組から強化を比較する。
 
 #### Next
 
@@ -126,7 +137,7 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
 ### Future Candidates
 
 - **Optimizer Engine Generalization**: Dungeons 1で実証後、必要になった境界だけを段階的に分離する。
-- **New Drop Comparison / Keep-Salvage**: 新しく拾った装備を仮追加し、現在Bestとの差と残す価値を判断する。
+- **用途別の個体価値と代替**: 共通の所持個体・条件・予算と既存の仮追加・集合除外を用途に接続し、比較可能な範囲の代替を示す。
 - **Public Availability**: 本人実利用でCoverageとUXが十分に有用だと確認できた時点で再判断する。
 - **Minecraft Dungeons II / other future game support**: 新しいゲーム要件が具体化した時点でResearchまたはProductへ正式移行する。
 <!-- roadmap-data:end -->

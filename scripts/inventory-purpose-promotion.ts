@@ -3,7 +3,7 @@ import bundleRecord from '../research/runtime/inventory-purpose-bundle.json' wit
 import coverage from '../research/runtime/inventory-purpose-coverage.json' with { type: 'json' }
 import support from '../research/runtime/inventory-purpose-support.json' with { type: 'json' }
 import { CARD_COMPARISON_EFFECTS, CARD_SINGLE_SEAT_EFFECTS } from '../src/core/purpose/cardEffectSupport.ts'
-import { INVENTORY_PURPOSE_EFFECTS, INVENTORY_PURPOSE_REVISION, INVENTORY_PURPOSE_SURFACE } from '../src/core/purpose/inventoryPurposeSupport.ts'
+import { INVENTORY_PURPOSE_EFFECTS, INVENTORY_PURPOSE_REVISION, INVENTORY_PURPOSE_SURFACE, OWNED_CARD_DIFFERENCE_EFFECTS, OWNED_CARD_DIFFERENCE_REVISION } from '../src/core/purpose/inventoryPurposeSupport.ts'
 import { CARD_EFFECT_GAME_VERSION, equipmentCardCoverage } from '../src/domain/equipmentCardEffects.ts'
 import { PROMOTION_ARTIFACT_KINDS, type PromotionArtifact } from '../src/research/runtimePromotion.ts'
 import { readPromotionPin } from './runtime-native-promotion.ts'
@@ -15,6 +15,8 @@ const paths = {
   coverage: 'research/runtime/inventory-purpose-coverage.json',
   regression: 'e2e/inventory-purpose.spec.ts',
 } as const
+
+const differencePaths = { ...paths, regression: 'e2e/owned-card-difference.spec.ts' } as const
 
 const dependencies = [
   'src/domain/equipmentCardEffects.ts',
@@ -65,6 +67,10 @@ function verifyInventoryPurposePins(pins: readonly PromotionArtifact[], expected
 
 export function requireInventoryPurposePromotion() {
   const effects = INVENTORY_PURPOSE_EFFECTS
+  const differenceEffects = OWNED_CARD_DIFFERENCE_EFFECTS
+  const differenceGrant = (support as { cardDifference?: unknown }).cardDifference
+  const differenceCoverage = differenceEffects.length ? { revision: OWNED_CARD_DIFFERENCE_REVISION, effectIds: differenceEffects } : undefined
+  assert.deepEqual(differenceGrant, differenceCoverage, 'Owned card difference grant differs from its approved parent scope')
   assert.equal(support.schemaVersion, 1, 'Unknown Inventory purpose support schema')
   assert.equal(support.revision, INVENTORY_PURPOSE_REVISION, 'Inventory purpose support revision drift')
   assert.deepEqual(sorted(support.effectIds), sorted(effects), 'Inventory purposes cannot activate effects beyond their parent grants')
@@ -75,15 +81,28 @@ export function requireInventoryPurposePromotion() {
     ...equipmentCardCoverage(effects),
     comparisonEffectIds: effects.filter((id) => CARD_COMPARISON_EFFECTS.includes(id)),
     singleSeatEffectIds: effects.filter((id) => CARD_SINGLE_SEAT_EFFECTS.includes(id)),
+    ...(differenceCoverage ? { cardDifference: differenceCoverage } : {}),
   }, 'Inventory purpose coverage drift')
 
   assert.equal(bundleRecord.schemaVersion, 1, 'Unknown Inventory purpose bundle schema')
-  const bundle = bundleRecord.bundle as Bundle | null
+  const { bundle, cardDifference } = bundleRecord as { bundle: Bundle | null; cardDifference?: Bundle }
+  if (differenceCoverage) {
+    requireInventoryBundle(cardDifference, differenceEffects, OWNED_CARD_DIFFERENCE_REVISION, differencePaths,
+      [...productPaths.filter((file) => file !== paths.regression), differencePaths.regression])
+  } else {
+    assert.equal(cardDifference, undefined, 'Withdraw the owned card difference bundle with its grant')
+  }
   if (!effects.length) {
     assert.equal(bundle, null, 'Withdraw the Inventory purpose bundle with the grant')
     return 0
   }
-  assert.ok(bundle && bundle.revision === INVENTORY_PURPOSE_REVISION && bundle.surface === INVENTORY_PURPOSE_SURFACE
+  requireInventoryBundle(bundle, effects, INVENTORY_PURPOSE_REVISION, paths, productPaths)
+  return effects.length
+}
+
+function requireInventoryBundle(bundle: Bundle | null | undefined, effects: readonly string[], revision: string,
+  bundlePaths: Readonly<Record<keyof typeof paths, string>>, requiredProductPaths: readonly string[]) {
+  assert.ok(bundle && bundle.revision === revision && bundle.surface === INVENTORY_PURPOSE_SURFACE
     && bundle.rollback.strategy === 'revert-commit' && bundle.rollback.note.trim(), 'Inventory purpose grants require an atomic bundle')
   assert.deepEqual(sorted(bundle.effectIds), sorted(effects), 'Inventory purpose grants and bundle differ')
 
@@ -91,10 +110,10 @@ export function requireInventoryPurposePromotion() {
   assert.ok(review.decision === 'accepted' && review.gameVersion === CARD_EFFECT_GAME_VERSION
     && review.reviewer.trim() && review.implementer.trim() && review.reviewer !== review.implementer
     && Number.isFinite(Date.parse(review.reviewedAt)), 'Independent Inventory purpose R3 decision required')
-  verifyInventoryPurposePins(review.evidence, [paths.runtime, paths.explanation, ...dependencies])
+  verifyInventoryPurposePins(review.evidence, [bundlePaths.runtime, bundlePaths.explanation, ...dependencies])
   for (const kind of PROMOTION_ARTIFACT_KINDS) {
     const pin: PromotionArtifact = bundle.artifacts[kind]
-    assert.equal(pin.path, paths[kind], 'Inventory purpose promotion artifact path drift')
+    assert.equal(pin.path, bundlePaths[kind], 'Inventory purpose promotion artifact path drift')
     readPromotionPin(pin)
   }
   assert.ok(regression.harness === 'playwright-chromium' && regression.author.trim() && regression.runner.trim()
@@ -102,6 +121,5 @@ export function requireInventoryPurposePromotion() {
     && ![review.reviewer, review.implementer].includes(regression.runner)
     && Number.isFinite(Date.parse(regression.passedAt)) && Number.isSafeInteger(regression.testsPassed)
     && regression.testsPassed > 0, 'Independent Inventory purpose Product regression required')
-  verifyInventoryPurposePins(regression.testedArtifacts, productPaths)
-  return effects.length
+  verifyInventoryPurposePins(regression.testedArtifacts, requiredProductPaths)
 }

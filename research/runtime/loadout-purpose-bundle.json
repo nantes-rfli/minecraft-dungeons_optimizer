@@ -69,9 +69,9 @@
     "review": {
       "gameVersion": "1.17.0.0",
       "decision": "accepted",
-      "reviewer": "Codex /root/independent_merge_reviewer",
+      "reviewer": "Codex /root/card_review",
       "implementer": "Codex loadout_implementer",
-      "reviewedAt": "2026-12-26T13:25:47.216Z",
+      "reviewedAt": "2026-12-29T08:52:10Z",
       "evidence": [
         {
           "path": "src/core/purpose/purposeLoadouts.ts",
@@ -83,11 +83,11 @@
         },
         {
           "path": "src/core/purpose/inventoryPurpose.ts",
-          "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+          "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
         },
         {
           "path": "src/core/purpose/inventoryPurposeSupport.ts",
-          "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+          "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
         },
         {
           "path": "src/core/purpose/cardEffects.ts",
@@ -111,19 +111,19 @@
         },
         {
           "path": "research/runtime/inventory-purpose-support.json",
-          "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+          "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
         },
         {
           "path": "research/runtime/inventory-purpose-bundle.json",
-          "sha256": "a998da706ef4e7b869ba7d56bde4c4f73b0da0b8db6a060348250380dbdd6b66"
+          "sha256": "785609fb67e0330dc648723eabd43621940e595520e1a95c92aace8c1b514d26"
         }
       ]
     },
     "regression": {
       "author": "Codex loadout_product_regression",
-      "runner": "/root/recovery_product",
+      "runner": "Codex /root/card_runner",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-26T13:23:42.223Z",
+      "passedAt": "2026-12-29T15:27:41.474Z",
       "testsPassed": 9,
       "testedArtifacts": [
         {
@@ -148,11 +148,11 @@
         },
         {
           "path": "src/core/purpose/inventoryPurpose.ts",
-          "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+          "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
         },
         {
           "path": "src/core/purpose/inventoryPurposeSupport.ts",
-          "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+          "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
         },
         {
           "path": "src/core/purpose/cardEffects.ts",
@@ -176,7 +176,7 @@
         },
         {
           "path": "research/runtime/inventory-purpose-support.json",
-          "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+          "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
         },
         {
           "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -188,7 +188,7 @@
         },
         {
           "path": "src/screens/InventoryPurposePage.tsx",
-          "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+          "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
         },
         {
           "path": "src/screens/cardPurposePresentation.ts",

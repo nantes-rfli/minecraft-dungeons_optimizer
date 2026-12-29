@@ -28,6 +28,7 @@ const PURPOSES = (Object.keys(purposeLabels) as CardEffectPurpose[])
   .filter((goal) => INVENTORY_PURPOSE_EFFECTS.some((id) => CARD_EFFECTS[id].purpose === goal))
 const INITIAL_PURPOSE = PURPOSES[0] ?? 'emeralds'
 const DISPLAY_STEP = 20
+const hpDifferenceFormat = new Intl.NumberFormat('ja-JP', { maximumSignificantDigits: 15 })
 const CATEGORY_LABELS = { melee: '近接', ranged: '遠距離', armor: '防具', artifact: 'Artifact' }
 const TRIAL_OPTIONS = EQUIPMENT_CATALOG.filter(({ category, id }) => cardEquipmentIsObtainable(category, id))
 const NOT_KNOWN: Record<Extract<CardEffectResult, { state: 'unknown' | 'unsupported' }>['reason'], string> = {
@@ -203,7 +204,7 @@ export function InventoryPurposePage() {
     }
   }, [snapshot.storedJson, snapshot.error])
 
-  const evaluated = useMemo(() => evaluateInventoryPurpose(candidates, purpose, INVENTORY_PURPOSE_EFFECTS, trial),
+  const evaluated = useMemo(() => evaluateInventoryPurpose(candidates, purpose, INVENTORY_PURPOSE_EFFECTS, trial, undefined, true),
     [candidates, purpose, trial])
   const retention = useMemo(() => {
     const byItem = new Map<string, { goal: CardEffectPurpose; readings: InventoryPurposeItem['readings'] }[]>()
@@ -265,6 +266,23 @@ export function InventoryPurposePage() {
         <p role="status">所持 {items.length}個体 · この用途で確認値あり {withKnown}個体 · 比較成立 {evaluated.comparablePairs}組 / 照合 {evaluated.checkedPairs}組
           {incomplete && ' · 上限に達したため ' + (evaluated.totalPairs - evaluated.checkedPairs) + '組は未探索'}</p>
         <p>同じ装備カテゴリ・遠距離の発射方式・確認済み指標で照合します。同値と指標ごとに長短がある候補も残します。Artifactの基準クールダウンは装備ごとの参考値です。</p>
+        {!!evaluated.cardDifferences?.count && <section aria-label="同型所持品のカード値の差">
+          <h3>同型所持品のカード値の差</h3>
+          <p>照合した範囲で {evaluated.cardDifferences.count}組。表示した値についての比較です。装備全体の推薦や実戦性能は別に判定します。</p>
+          <ul>
+            {evaluated.cardDifferences.examples.map(({ leftId, rightId, effectId, left, right, higher, difference }) => {
+              const label = (value: typeof left) => value.displayedDamage
+                ? displayWeaponReading(value.displayedDamage) : formatValue(effectId, value.value)
+              return <li key={JSON.stringify([leftId, rightId])}>
+                {itemName(leftId)}（{label(left)}）と {itemName(rightId)}（{label(right)}）
+                {difference === undefined ? 'は同じ' : <> · {itemName(higher === 'left' ? leftId : rightId)}の表示値が高い（{left.displayedDamage?.format === 'range' ? '最小差' : '差'} {effectId === OBSERVED_ARMOR_CARD_HEALTH && !Number.isInteger(difference)
+                    ? '約' + hpDifferenceFormat.format(difference) + ' HP' : formatValue(effectId, difference)}）</>}
+              </li>
+            })}
+          </ul>
+          {evaluated.cardDifferences.count > evaluated.cardDifferences.examples.length
+            && <p>{evaluated.cardDifferences.examples.length}組の例を表示しています。</p>}
+        </section>}
         {!items.length && <p>所持装備を登録すると、{PURPOSES.length}用途を自動で確認できます。</p>}
         {!!items.length && !filtered.length && <p>表示条件に合う装備がありません。</p>}
         <ul className={styles.candidates}>{filtered.slice(0, visibleLimit).map((entry) => {
