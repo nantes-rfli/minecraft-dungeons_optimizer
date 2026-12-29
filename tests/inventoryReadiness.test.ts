@@ -20,6 +20,36 @@ describe('Inventory readiness shares runtime evaluation and exclusions', () => {
     expect(report.equipment.filter((entry) => entry.status === 'evaluated').map((entry) => entry.instanceId).sort()).toEqual([...optimizeWithMetadata(inventory, scenario).evaluatedInstanceIds].sort())
   })
 
+  it('shows the observed melee target constraint before asking for a combo observation', () => {
+    const combo: Inventory['weapons'][number] = { instanceId: 'combo', weaponId: 'coral-blade', powerLevel: 251, enchantmentSlots: [{ candidates: ['critical-hit'] }] }
+    const inventory: Inventory = { weapons: [combo], artifacts: [] }
+    const multiTarget = inspectInventoryReadiness(inventory, { ...scenario, averageTargetsInReach: 2 })
+    expect(multiTarget.error).toContain('射程内の敵を1に設定してください。')
+    expect(multiTarget.error).not.toContain('観測ダメージ合計が必要')
+    expect(multiTarget.equipment[0]).toEqual({
+      instanceId: 'combo', status: 'constrained', issues: [{ kind: 'constrained', target: 'scenario',
+        message: '完全コンボの評価は単体対象に限ります。射程内の敵を1に設定してください。' }],
+    })
+    expect(statusFor(inventory, 'combo', { ...scenario, averageTargetsInReach: 1 }))
+      .toMatchObject({ status: 'input-required', issues: [{ kind: 'input-required', target: 'equipment' }] })
+    const withObservation = { ...inventory, weapons: [{ ...combo, observedComboDamage: { powerLevel: 251, total: 1200 } }] }
+    expect(statusFor(withObservation, 'combo', { ...scenario, averageTargetsInReach: 2 })).toMatchObject({ status: 'constrained' })
+    expect(statusFor(withObservation, 'combo', { ...scenario, averageTargetsInReach: 1 })).toMatchObject({ status: 'evaluated' })
+  })
+
+  it('keeps other input guidance when the search also lacks Armor HP', () => {
+    const inventory: Inventory = {
+      ...readinessMelee,
+      weapons: [...readinessMelee.weapons, { instanceId: 'combo', weaponId: 'coral-blade', powerLevel: 251, enchantmentSlots: [{ candidates: ['critical-hit'] }] }],
+      armors: [{ instanceId: 'no-hp', armorId: 'scale-mail', powerLevel: 251, enchantmentSlots: [{ candidates: ['health-synergy'] }] }],
+    }
+    const report = inspectInventoryReadiness(inventory, { ...scenario, averageTargetsInReach: 2 })
+    expect(report.error).toContain('No supported Armor candidates')
+    expect(report.error).toContain('射程内の敵を1に設定してください。')
+    expect(report.error).not.toContain('観測ダメージ合計が必要')
+    expect(report.equipment.find(({ instanceId }) => instanceId === 'no-hp')).toMatchObject({ status: 'input-required' })
+  })
+
   it.each(Object.keys(RANGED_WEAPONS))('makes existing Limited %s usable after the correct observations are entered', (id) => {
     const ranged = readinessRanged(id)
     const before: Inventory = { ...readinessMelee, rangedWeapons: [{ ...ranged, observation: undefined }] }

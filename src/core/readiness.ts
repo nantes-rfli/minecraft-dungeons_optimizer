@@ -13,7 +13,11 @@ export interface InventoryReadiness {
 export class ExclusionLog extends Set<string> {
   readonly issues = new Map<string, ReadinessIssue[]>()
   private readonly candidateIssues = new Map<string, ReadinessIssue[]>()
+  constructor(private readonly includeIssue?: (instanceId: string, issue: ReadinessIssue) => boolean) {
+    super()
+  }
   candidate(instanceId: string, issue: ReadinessIssue): void {
+    if (this.includeIssue && !this.includeIssue(instanceId, issue)) return
     this.add(`${instanceId}: ${issue.message}`)
     const entries = this.candidateIssues.get(instanceId) ?? []
     if (!entries.some((entry) => JSON.stringify(entry) === JSON.stringify(issue))) entries.push(issue)
@@ -26,6 +30,7 @@ export class ExclusionLog extends Set<string> {
     this.candidateIssues.clear()
   }
   record(instanceId: string, issue: ReadinessIssue, legacyMessage = issue.message): void {
+    if (this.includeIssue && !this.includeIssue(instanceId, issue)) return
     this.add(`${instanceId}: ${legacyMessage}`)
     const existing = this.issues.get(instanceId) ?? []
     if (!existing.some((entry) => JSON.stringify(entry) === JSON.stringify(issue))) existing.push(issue)

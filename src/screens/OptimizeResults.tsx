@@ -29,8 +29,20 @@ export interface OptimizeResultsProps {
   readonly showRecommendationMinimums?: boolean
 }
 
+function equalScoreHealthAlternative(result: OptimizationResult) {
+  const { best } = result
+  if (!Number.isFinite(best.objectiveScore) || !Number.isFinite(best.defense.effectiveHealth)) return
+  return [...result.paretoFrontier, ...result.alternatives].find((entry) =>
+    entry.objectiveScore === best.objectiveScore && Number.isFinite(entry.defense.effectiveHealth)
+      && entry.defense.effectiveHealth !== best.defense.effectiveHealth)
+}
+
 export function OptimizeResults({ weights, error, result, status, evidencePolicy = 'include-estimated', showRecommendationMinimums }: OptimizeResultsProps) {
   const estimatedParameters = result ? estimatedParametersForBuild(result.best.build) : []
+  const tiedHealth = result && equalScoreHealthAlternative(result)
+  const tiedHealthFormat = result && tiedHealth
+    && numberFormat.format(result.best.defense.effectiveHealth) === numberFormat.format(tiedHealth.defense.effectiveHealth)
+    ? minimumFormat : numberFormat
   const minimums = showRecommendationMinimums ? result?.recommendationMinimums : undefined
   return <section className="results optimize-results" aria-label="最適化結果">
     {error && <div className="error-panel" role="alert">{error}</div>}
@@ -42,6 +54,18 @@ export function OptimizeResults({ weights, error, result, status, evidencePolicy
       <div className="result-meta"><span>{result.evaluatedBuildCount}通りを全探索</span><span>Evidence coverage {Math.round(result.best.confidence.coverageScore * 100)} / 100（{CONFIDENCE_LABELS[result.best.confidence.label]}）</span></div>
       <RecommendedBuild evaluation={result.best} weights={weights} />
       <section className="result-reasons" aria-labelledby="result-reasons-title"><h3 id="result-reasons-title">選ばれた理由</h3><ul>{result.best.reasons.map((reason) => <li key={reason}>{reason}</li>)}</ul></section>
+      {tiedHealth && <section className="result-reasons" aria-labelledby="tied-build-metrics-title">
+        <h3 id="tied-build-metrics-title">同点の構成と指標の違い</h3>
+        <p>現在の評価で総合スコアが同じ構成でも、実効HPに差があります。</p>
+        <ul>
+          <li>通常の1位{result.best.build.armor && `（${result.best.build.armor.instanceId}）`} · 実効HP {tiedHealthFormat.format(result.best.defense.effectiveHealth)}</li>
+          <li>同点の構成例{tiedHealth.build.armor && `（${tiedHealth.build.armor.instanceId}）`} · 実効HP {tiedHealthFormat.format(tiedHealth.defense.effectiveHealth)}</li>
+        </ul>
+        <p>総合スコアの防御項目には被ダメージ倍率を使います。
+          {result.best.defense.damageTakenMultiplier === tiedHealth.defense.damageTakenMultiplier
+            && ' この2構成は被ダメージ倍率が同じため、防御項目の点数は同じです。'}
+          実効HPを条件にする場合は、推薦の下限を指定できます。</p>
+      </section>}
       {minimums && <section className="result-reasons" aria-labelledby="recommendation-minimums-title">
         <h3 id="recommendation-minimums-title">下限を満たす最良構成</h3>
         <p>{[
