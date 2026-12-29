@@ -149,10 +149,10 @@ export const ROADMAP_WORK_UNITS: readonly RoadmapWorkUnit[] = [
     track: 'product',
     title: 'Recommendation / Optimizer Quality',
     status: 'current',
-    goal: 'available runtime scope内でobjective、scoring、推薦品質、説明を改善する。Researchやruntime coverage全体の完了は待たない。',
+    goal: '所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。',
     dependsOn: ['P2'],
-    completionCriteria: '変更した目的・順位・説明を代表fixtureと回帰で検証でき、現在の対応範囲だけでも利用者の装備判断が改善する。',
-    nextAction: '現行Full / Limited範囲で、比較・推薦・残す価値の判断を妨げる最大の不足を再評価し、最小の検証可能な改善を選ぶ。',
+    completionCriteria: '合法な構成と費用、使える条件、保留理由を示し、仮追加・個体必須・同時除外・旧保存を代表事例と独立回帰で検証できる。',
+    nextAction: '同型所持品のカード値差に続き、総合Optimizerの成立条件と同点理由を案内する。効果・費用の両方が採用済みの組から強化を比較する。',
   },
   {
     id: 'P6',
@@ -167,7 +167,7 @@ export const ROADMAP_WORK_UNITS: readonly RoadmapWorkUnit[] = [
 
 export const FUTURE_CANDIDATES: readonly FutureCandidate[] = [
   { id: 'generalization', title: 'Optimizer Engine Generalization', goal: 'Dungeons 1で実証後、必要になった境界だけを段階的に分離する。' },
-  { id: 'new-drop-comparison', title: 'New Drop Comparison / Keep-Salvage', goal: '新しく拾った装備を仮追加し、現在Bestとの差と残す価値を判断する。' },
+  { id: 'purpose-inventory-impact', title: '用途別の個体価値と代替', goal: '共通の所持個体・条件・予算と既存の仮追加・集合除外を用途に接続し、比較可能な範囲の代替を示す。' },
   { id: 'public-availability', title: 'Public Availability', goal: '本人実利用でCoverageとUXが十分に有用だと確認できた時点で再判断する。' },
   { id: 'future-games', title: 'Minecraft Dungeons II / other future game support', goal: '新しいゲーム要件が具体化した時点でResearchまたはProductへ正式移行する。' },
 ] as const

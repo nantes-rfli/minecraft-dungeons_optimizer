@@ -41,5 +41,9 @@
     "power-arrow-damage-bonus",
     "critical-hit-trigger-chance",
     "unchanting-eligible-damage-bonus"
-  ]
+  ],
+  "cardDifference": {
+    "revision": "owned-card-difference-v1",
+    "effectIds": ["melee-card-damage", "ranged-card-damage", "observed-armor-card-health"]
+  }
 }

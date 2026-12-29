@@ -3609,7 +3609,7 @@
         "claimContractSha256": "1183a3f7f1cef955eb4b65e928de7f31a311265206087c814d339826873adad9",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 12,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
@@ -3666,11 +3666,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
@@ -3678,7 +3678,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/cardPurposePresentation.ts",
@@ -3720,7 +3720,7 @@
         "claimContractSha256": "13fdaacc4bb6f965992bef8334233016d2c3948e9d3138951291cad61fc12fee",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 12,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
@@ -3777,11 +3777,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
@@ -3789,7 +3789,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/cardPurposePresentation.ts",
@@ -3831,7 +3831,7 @@
         "claimContractSha256": "58fa8c4d3ca1fb08cbb63fdeb76fb97f767dd927d473b364d79b5f26863208dd",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 12,
         "spec": {
           "path": "e2e/emerald-composition.spec.ts",
@@ -3888,11 +3888,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/screens/InventoryEmeraldComposition.tsx",
@@ -3900,7 +3900,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/cardPurposePresentation.ts",
@@ -3942,7 +3942,7 @@
         "claimContractSha256": "e790890624b7937d218b587ccafbf108c89997d0c03f74d8ed69801979dc2e40",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -3955,7 +3955,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -4007,11 +4007,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -4063,11 +4063,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -4127,7 +4127,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4157,7 +4157,7 @@
         "claimContractSha256": "ef370318ae7e4b4cfe0f630d769a93449a7482056cd03ec863edc9a06d8394dc",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4170,7 +4170,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -4222,11 +4222,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -4278,11 +4278,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -4342,7 +4342,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4372,7 +4372,7 @@
         "claimContractSha256": "6c8bb4902f3568ed65aa03cebd2fc3f655399a308889151481fffcf4c4bd9437",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4385,7 +4385,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -4437,11 +4437,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -4493,11 +4493,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -4557,7 +4557,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4587,7 +4587,7 @@
         "claimContractSha256": "578138b257fd979bcd5da23f88d9638f8804af32b2c21e27a0a11dec3146a922",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4600,7 +4600,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -4652,11 +4652,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -4708,11 +4708,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -4772,7 +4772,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -4802,7 +4802,7 @@
         "claimContractSha256": "bfb7787ae0af71e171b298232a1d09081ae945414b5e1f057cfb143cd68bedf1",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/soul-composition.spec.ts",
@@ -4815,7 +4815,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -4867,11 +4867,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -4923,11 +4923,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -4987,7 +4987,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -5017,7 +5017,7 @@
         "claimContractSha256": "8724e2825340ea25cfe376d90b1bbb8bb7cb95ecf855ff9184b9f72a5fd3c6ca",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -5034,7 +5034,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -5098,11 +5098,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -5162,11 +5162,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -5234,7 +5234,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -5264,7 +5264,7 @@
         "claimContractSha256": "534bdc42638bfe1ad0d872ff02adc795ea23335fe7b14f0206cffffca44a5f2d",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -5281,7 +5281,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -5345,11 +5345,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -5409,11 +5409,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -5481,7 +5481,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -5511,7 +5511,7 @@
         "claimContractSha256": "e7f02f92027e4b4b65e18f9e098a848cdb51e7eb2c851b9e302aae9c49f8cefe",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -5528,7 +5528,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -5592,11 +5592,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -5656,11 +5656,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -5728,7 +5728,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -5758,7 +5758,7 @@
         "claimContractSha256": "6a2e254af8f7648eef19cb9a3fee626a6236a6ed851268e5b8067dd0ac0cb058",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/cooldown-composition.spec.ts",
@@ -5775,7 +5775,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -5839,11 +5839,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -5903,11 +5903,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -5975,7 +5975,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -6005,7 +6005,7 @@
         "claimContractSha256": "8db07e1d43589f62d9d38b524533b0871017213fc0897d73ba6a22741e837a62",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -6026,7 +6026,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -6102,11 +6102,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -6174,11 +6174,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -6254,7 +6254,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -6284,7 +6284,7 @@
         "claimContractSha256": "6b61f09694583ce4b27305134e784c08836f1856b5032caaa3c3583e5f550791",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -6305,7 +6305,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -6381,11 +6381,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -6453,11 +6453,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -6533,7 +6533,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -6563,7 +6563,7 @@
         "claimContractSha256": "e78fa5bf3a10a4cafeac76d5357f5dc42b8bdc4f840c0a14d264c36f60500c33",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -6584,7 +6584,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -6660,11 +6660,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -6732,11 +6732,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -6812,7 +6812,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -6842,7 +6842,7 @@
         "claimContractSha256": "565356309b118aebbb522b8c51cb8febe626b3c400928d77e9dbcbc51d5f69b2",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -6863,7 +6863,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -6939,11 +6939,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -7011,11 +7011,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -7091,7 +7091,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -7121,7 +7121,7 @@
         "claimContractSha256": "da924cd75555c6aa1bca29c3ca7e2c5d0ea7c7fb91c0ee96c2e9babdd4bd3bc1",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/damage-composition.spec.ts",
@@ -7142,7 +7142,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -7218,11 +7218,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -7290,11 +7290,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -7370,7 +7370,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventorySoulComposition.tsx",
@@ -7400,7 +7400,7 @@
         "claimContractSha256": "190261e3c789c764b46ee3096b8432c421d5dd7806e001dd28e00e5eb0c72f10",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/recovery-composition.spec.ts",
@@ -7421,7 +7421,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -7505,11 +7505,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -7585,11 +7585,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -7677,7 +7677,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventoryRecoveryComposition.tsx",
@@ -7711,7 +7711,7 @@
         "claimContractSha256": "1ea632914640f86c757035579bf217de2af3fff018e62c3773538b345f6b363f",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/recovery-composition.spec.ts",
@@ -7732,7 +7732,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -7816,11 +7816,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -7896,11 +7896,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -7988,7 +7988,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventoryRecoveryComposition.tsx",
@@ -8022,7 +8022,7 @@
         "claimContractSha256": "35ad07b4ea9c2b95e6c2ba6a707e031eb3f417d26dcb6fc30af36bf3b55ec70b",
         "author": "/root/recovery_product",
         "harness": "playwright",
-        "passedAt": "2026-12-27T01:46:31.865Z",
+        "passedAt": "2026-12-29T15:27:41.474Z",
         "testsPassed": 7,
         "spec": {
           "path": "e2e/recovery-composition.spec.ts",
@@ -8043,7 +8043,7 @@
           },
           {
             "path": "docs/inventory-purpose.md",
-            "sha256": "79eec12d7e65c09c4ffcc8c2983fed0d27522abd4df787d757a764e7f7d48ca5"
+            "sha256": "dc58903f1feaad67116e096eaab5c969cbeb0754134589544298ace7bb94dfe9"
           },
           {
             "path": "docs/loadout-purpose.md",
@@ -8127,11 +8127,11 @@
           },
           {
             "path": "research/runtime/inventory-purpose-coverage.json",
-            "sha256": "c1d68e42d4d286331dc38a7ba337d24c26974638ce4bfb9f7867223bc5949539"
+            "sha256": "3bad6be9ef9e108fc3a0ad9b7e76c134982a3e00499d39cfea5f5b3c707d8030"
           },
           {
             "path": "research/runtime/inventory-purpose-support.json",
-            "sha256": "e57727db8f8b416e1b19877884fc955e731e045c3bc689c3448dfaf66d12c787"
+            "sha256": "42ed8597a9c572f3fb9d5053f5d88534618e5e5145a94e20a12b260754a86e9c"
           },
           {
             "path": "research/runtime/loadout-purpose-coverage.json",
@@ -8207,11 +8207,11 @@
           },
           {
             "path": "src/core/purpose/inventoryPurpose.ts",
-            "sha256": "5d79cfbb88b842289aaa519546d822bd0ff60ba4de2c78f2ef31513bf30b5586"
+            "sha256": "6e31e698d2efb58153fcc820e0a9f53272af0f3eb0601779a02a82ce7d5e1050"
           },
           {
             "path": "src/core/purpose/inventoryPurposeSupport.ts",
-            "sha256": "1961b55541129ac9b579298be03670ea7dc0bc2347135cf81984c333b3fc62b7"
+            "sha256": "b23bab345c91d84a92fc2b48b378f0872fa10c815113c95df14603c81527591c"
           },
           {
             "path": "src/core/purpose/loadoutPurposeSupport.ts",
@@ -8299,7 +8299,7 @@
           },
           {
             "path": "src/screens/InventoryPurposePage.tsx",
-            "sha256": "8e393e71846783274b056982e29e1a4057d96445fab7ab9d3ba90b6472a2ec0c"
+            "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
           },
           {
             "path": "src/screens/InventoryRecoveryComposition.tsx",
