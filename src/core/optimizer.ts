@@ -1,7 +1,7 @@
 import { fixedObservedMeleeComboEnchantments } from '../data/fixedObservedMeleeCombo'
 import { isolatedChainsScenarioIssue } from './isolatedChainsReuse'
 import { isObservedMeleeComboId } from '../data/observedMeleeCombo'
-import { observedMeleeComboPreparationIssue, observedMeleeComboUnsupportedReason } from './observedMeleeComboReuse'
+import { fixedRadianceInputIssue, hasObservedMeleeComboGrant, observedMeleeComboInputIssue, observedMeleeComboPreparationIssue, observedMeleeComboRollIssue, observedMeleeComboTargetIssue, observedMeleeComboUnsupportedReason } from './observedMeleeComboReuse'
 import { fixedMeleeEnchantments } from '../data/fixedMeleeEnchantments'
 import { builtinProcMeleeUnsupportedReason } from './builtinProcMeleeReuse'
 import { artifactPowerIssue } from './artifactReadiness'
@@ -569,7 +569,23 @@ function recordMissingDamageScale(log: ExclusionLog, missing: readonly string[])
 
 /** Diagnose legal builds under the current inventory and search condition. */
 export function inspectInventoryReadiness(inventory: Inventory, scenario: Scenario): InventoryReadiness {
-  const log = new ExclusionLog()
+  const comboTargets = new Map(inventory.weapons.flatMap((weapon) => {
+    const targetIssue = hasObservedMeleeComboGrant(weapon.weaponId) && Number.isFinite(scenario.averageTargetsInReach)
+      && scenario.averageTargetsInReach >= 1 && observedMeleeComboTargetIssue(weapon, scenario)
+    return targetIssue ? [[weapon.instanceId, { targetIssue, rollIssue: observedMeleeComboRollIssue(weapon), observationMessages: [
+      observedMeleeComboInputIssue(weapon)?.message, fixedRadianceInputIssue(weapon)?.message,
+    ] }] as const] : []
+  }))
+  // Keep the diagnostic scoped to readiness, including messages aggregated
+  // by errors in later stages of the search.
+  const log = new ExclusionLog((instanceId, issue) => {
+    const target = comboTargets.get(instanceId)
+    return !target || (!target.observationMessages.includes(issue.message) && !issue.message.startsWith('UNSUPPORTED_COMBO_TARGETS:'))
+  })
+  for (const [id, { targetIssue, rollIssue }] of comboTargets) {
+    log.record(id, targetIssue)
+    if (rollIssue) log.record(id, rollIssue)
+  }
   const instances = [...inventory.weapons, ...(inventory.armors ?? []), ...(inventory.rangedWeapons ?? []), ...inventory.artifacts, ...(inventory.catalogItems ?? [])]
   let evaluated = new Set<string>()
   let errorMessage: string | undefined
@@ -622,7 +638,7 @@ export function inspectInventoryReadiness(inventory: Inventory, scenario: Scenar
     // An unsupported intrinsic/Gilded cannot be repaired by filling observations.
     const status = issues.some((issue) => issue.kind === 'failed') ? 'failed'
       : issues.some((issue) => issue.kind === 'unsupported') ? 'unsupported'
-      : issues.some((issue) => issue.kind === 'input-required') ? 'input-required' : 'constrained'
+      : !comboTargets.has(instanceId) && issues.some((issue) => issue.kind === 'input-required') ? 'input-required' : 'constrained'
     return { instanceId, status, issues }
   }), ...(errorMessage ? { error: errorMessage } : {}) }
 }

@@ -318,13 +318,21 @@ export function fixedPoisonCloudPowerIssue(weapon: OwnedWeapon): ReadinessIssue 
   return { kind: 'unsupported', target: 'equipment', message: `固定「毒の雲 I」はPower ${min}–${max}のみ対応（現在${weapon.powerLevel}）。範囲外は外挿しません。` }
 }
 
+export function observedMeleeComboTargetIssue(weapon: OwnedWeapon, scenario: Scenario): ReadinessIssue | undefined {
+  if (!isObservedMeleeComboId(weapon.weaponId) || scenario.averageTargetsInReach === 1) return
+  return {
+    kind: 'constrained', target: 'scenario',
+    message: '完全コンボの評価は単体対象に限ります。射程内の敵を1に設定してください。',
+  }
+}
+
 export function observedMeleeComboUnsupportedReason(build: Build, scenario?: Scenario): string | undefined {
   if (!isObservedMeleeComboId(build.weapon.weaponId)) return undefined
   if (!hasObservedMeleeComboGrant(build.weapon.weaponId)) return 'UNSUPPORTED_COMBO_SOURCE: 対象のIdentity・ヒット列・固有効果のEvidenceが一致しません。'
   const powerIssue = fixedPoisonCloudPowerIssue(build.weapon)
   if (powerIssue) return `UNSUPPORTED_COMBO_POWER: ${powerIssue.message}`
-  if (scenario && scenario.averageTargetsInReach !== 1) return 'UNSUPPORTED_COMBO_TARGETS: 射程内の敵を1に設定してください。'
   if (scenario) {
+    if (observedMeleeComboTargetIssue(build.weapon, scenario)) return 'UNSUPPORTED_COMBO_TARGETS: 射程内の敵を1に設定してください。'
     const isolationIssue = isolatedChainsScenarioIssue(build.weapon, scenario)
     if (isolationIssue) return isolationIssue.message
   }

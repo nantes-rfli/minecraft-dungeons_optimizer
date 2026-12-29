@@ -10,6 +10,8 @@ PR #222後のmain `7a9e5742bedddae1d261c66012ac5b9669dd69b0` を基準とする�
 4. 数値を補完・適用すると古い結果を直ちに隠し、350ms後に再確認する。条件の変更でも再確認する。確認は中止・再試行でき、既存Workerの時間上限と探索上限25,000通りを共有する。
 5. 「最適化・装備比較へ進む」から最適化、用途別評価、個体必須構成とスコア差を確認する。
 
+完全コンボの観測を使う近接武器は単体対象の条件だけで評価できます。現在の射程内の敵数が1以外なら、個体欄に条件制約を先に示します。観測ダメージと固定「輝き I」の入力案内は、単体を対象とする条件を選んでから表示します。条件へのリンクで開くのは設定画面です。使用する条件は利用者が選びます。
+
 確認のためにInventory・保存条件を書き換えたり、装備を黙って取り除いた別Inventoryを作らない。評価可能は、**現在の所持品全体の探索が完了し、その個体を含む構成の数値評価が成功したこと**。ある必須カテゴリが全滅・入力不正・計算失敗等で全探索が完了しなければ、他の装備も「全体の探索未完了による制約」として未確認を保持する。単体性能や任意の相手との組み合わせの成功を保証しない。
 
 ## 判定と分類
@@ -40,7 +42,7 @@ Rangedの0本の矢、Armorの+HP=0等、既存契約が認める既知の0は�
 
 近接35種、Armor 13種、Artifact 3種も対応条件の範囲で利用できる。うち近接24種は、[コンボ全段の観測ダメージ合計](./observed-melee-combo-reuse.md)が必要。Sun’s Grace は固定「輝き I」1回の自己回復量も同じPowerで記録する。Nightmare’s Bite と Venom Glaive は毒の継続ダメージを観測合計から除き、固定「毒の雲 I」の計算はPower 184〜251に対応する。Truthseeker は満タンHPの敵への通常初撃を記録する。入力前は入力不足として表示される。 [Sun’s Grace](./observed-radiance-combo-reuse.md) · [Frost Scythe / Skull Scythe](./observed-freezing-scythe-reuse.md) · [Nightmare’s Bite / Venom Glaive](./observed-poison-cloud-melee-reuse.md) · [Nameless Blade](./observed-weakening-blade-reuse.md) · [Truthseeker](./observed-committed-knife-reuse.md) · [Eternal Knife / Soul Siphon](./observed-soul-siphon-knife-reuse.md)
 
-既存の合成ソフトウェアfixtureでは旧6種それぞれについて、未観測→必要項目表示→個体観測を適用→evaluate/optimize成功を検証する。ブラウザでは同名Bowを区別して編集し、評価可能2件→3件・入力不足1件→0件になり、保存後に最適化と用途別装備比較へ進めることを検証する。これは実ゲーム観測や本人の全Inventoryの評価件数ではない。本人のデータが提供されていないため、その改善件数は実行時のInventory上で確認する。
+既存の合成ソフトウェアfixtureでは旧遠距離6種それぞれについて、未観測→必要項目表示→個体観測を適用→evaluate/optimize成功を検証する。ブラウザでは同名Bowを区別して編集し、評価可能2件→3件・入力不足1件→0件になり、保存後に最適化と用途別装備比較へ進めることを検証する。これは実ゲーム観測や本人の全Inventoryの評価件数ではない。本人のデータが提供されていないため、その改善件数は実行時のInventory上で確認する。
 
 **新しい式の対応装備 +0 / 効果 +0。入力導線の改善は既存6種すべてを対象とする。** #221/#222の条件付きNative数値はDPS/装備スコアへ接続せず、HP loss/DPS unknown・runtimeEligible=false、Runtime Promotionのeligible/promotedを維持する。
 

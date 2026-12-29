@@ -65,4 +65,35 @@ describe('candidate-local Evidence disclosure', () => {
     expect(strictHtml).not.toContain('melee-enchantment:guarding-strike / activation-coverage-model')
     expect(strictHtml).toContain('0点として採用しません')
   })
+
+  it('explains different effective health only for exact score ties and preserves the current best', () => {
+    const scoreScenario = { ...scenario, evidencePolicy: 'include-estimated' as const }
+    const source: Inventory = {
+      weapons: [{ instanceId: 'axe', weaponId: 'double-axe', powerLevel: 251, enchantmentSlots: [{ candidates: ['critical-hit'] }] }],
+      artifacts: [],
+      armors: [
+        { instanceId: 'hp-low', armorId: 'scale-mail', powerLevel: 200, observedHealthBonus: 100, enchantmentSlots: [{ candidates: ['health-synergy'] }] },
+        { instanceId: 'hp-high', armorId: 'scale-mail', powerLevel: 251, observedHealthBonus: 300, enchantmentSlots: [{ candidates: ['health-synergy'] }] },
+      ],
+    }
+    const result = optimize(source, scoreScenario)
+    const alternate = result.paretoFrontier.find((entry) => entry.build.armor?.instanceId === 'hp-high')!
+    expect(result.best.build.armor?.instanceId).toBe('hp-low')
+    expect(alternate.objectiveScore).toBe(result.best.objectiveScore)
+    const render = (value: typeof result) =>
+      renderToStaticMarkup(<OptimizeResults weights={scoreScenario.weights} result={value} error={null} status="complete" />)
+    const html = render(result)
+    expect(html).toContain('同点の構成と指標の違い')
+    expect(html).toContain('通常の1位（hp-low）')
+    expect(html).toContain('同点の構成例（hp-high）')
+    const reversed = optimize({ ...source, armors: [...source.armors!].reverse() }, scoreScenario)
+    expect(reversed.best.build.armor?.instanceId).toBe('hp-high')
+    expect(render(reversed)).toContain('同点の構成例（hp-low）')
+    const tinyHealthDifference = result.best.defense.effectiveHealth + 0.000001
+    const closeHealth = { ...alternate, defense: { ...alternate.defense, effectiveHealth: tinyHealthDifference } }
+    expect(render({ ...result, alternatives: [closeHealth], paretoFrontier: [] })).toContain(new Intl.NumberFormat('ja-JP', { maximumSignificantDigits: 17 }).format(tinyHealthDifference))
+    const near = { ...alternate, objectiveScore: alternate.objectiveScore - 0.000001 }
+    expect(render({ ...result, alternatives: [near], paretoFrontier: [near] })).not.toContain('同点の構成と指標の違い')
+  })
+
 })
