@@ -127,7 +127,7 @@
       "author": "Codex /root/card_runner",
       "runner": "Codex /root/card_runner",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-30T15:00:20.845Z",
+      "passedAt": "2026-12-30T22:35:55.436Z",
       "testsPassed": 2,
       "testedArtifacts": [
         {
@@ -324,7 +324,7 @@
         },
         {
           "path": "src/screens/purposeEvaluation.module.css",
-          "sha256": "a7b19693078bc38544f438850d696c33f31faa5d49124df1bb89e8e138e6823f"
+          "sha256": "cd313181a8c038d962bc3e01658e508cca1705bf59726fe591c0b4dea1fb7df8"
         },
         {
           "path": "vite.config.ts",

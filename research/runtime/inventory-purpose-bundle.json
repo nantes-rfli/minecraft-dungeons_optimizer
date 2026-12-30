@@ -70,7 +70,7 @@
       "gameVersion": "1.17.0.0",
       "reviewer": "Codex /root/card_review",
       "implementer": "Codex inventory_implementer",
-      "reviewedAt": "2026-12-29T08:52:10Z",
+      "reviewedAt": "2026-12-30T22:39:46Z",
       "decision": "accepted",
       "evidence": [
         {
@@ -103,7 +103,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         }
       ]
     },
@@ -111,7 +111,7 @@
       "harness": "playwright-chromium",
       "author": "Codex inventory_product_regression",
       "runner": "Codex /root/card_runner",
-      "passedAt": "2026-12-29T15:27:41.474Z",
+      "passedAt": "2026-12-30T22:39:38.627Z",
       "testsPassed": 6,
       "testedArtifacts": [
         {
@@ -156,7 +156,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         },
         {
           "path": "src/core/purpose/inventoryPurposeSupport.ts",
@@ -239,7 +239,7 @@
       "gameVersion": "1.17.0.0",
       "reviewer": "Codex /root/card_review",
       "implementer": "Codex /root",
-      "reviewedAt": "2026-12-29T08:52:10Z",
+      "reviewedAt": "2026-12-30T22:39:46Z",
       "decision": "accepted",
       "evidence": [
         {
@@ -272,7 +272,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         }
       ]
     },
@@ -280,7 +280,7 @@
       "harness": "playwright-chromium",
       "author": "card_product (independent Codex agent)",
       "runner": "Codex /root/card_runner",
-      "passedAt": "2026-12-29T15:27:41.474Z",
+      "passedAt": "2026-12-30T22:39:38.627Z",
       "testsPassed": 4,
       "testedArtifacts": [
         {
@@ -325,7 +325,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         },
         {
           "path": "src/core/purpose/inventoryPurposeSupport.ts",

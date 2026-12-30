@@ -39,7 +39,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-15T14:56:11.947Z",
+        "passedAt": "2026-12-30T22:35:55.436Z",
         "testsPassed": 5,
         "testedArtifacts": [
           {
@@ -76,7 +76,7 @@
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
-            "sha256": "a7b19693078bc38544f438850d696c33f31faa5d49124df1bb89e8e138e6823f"
+            "sha256": "cd313181a8c038d962bc3e01658e508cca1705bf59726fe591c0b4dea1fb7df8"
           },
           {
             "path": "src/app/AppShell.tsx",
@@ -87,7 +87,7 @@
             "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
           }
         ],
-        "runner": "Codex inventory_product_regression"
+        "runner": "Codex /root/card_runner"
       }
     },
     {
@@ -127,7 +127,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-15T14:56:11.947Z",
+        "passedAt": "2026-12-30T22:35:55.436Z",
         "testsPassed": 6,
         "testedArtifacts": [
           {
@@ -176,7 +176,7 @@
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
-            "sha256": "a7b19693078bc38544f438850d696c33f31faa5d49124df1bb89e8e138e6823f"
+            "sha256": "cd313181a8c038d962bc3e01658e508cca1705bf59726fe591c0b4dea1fb7df8"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -191,7 +191,7 @@
             "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
           }
         ],
-        "runner": "Codex inventory_product_regression"
+        "runner": "Codex /root/card_runner"
       }
     },
     {
@@ -232,7 +232,7 @@
       "regression": {
         "author": "Codex purpose_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-18T01:18:14.408Z",
+        "passedAt": "2026-12-30T22:35:55.436Z",
         "testsPassed": 6,
         "testedArtifacts": [
           {
@@ -277,7 +277,7 @@
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
-            "sha256": "a7b19693078bc38544f438850d696c33f31faa5d49124df1bb89e8e138e6823f"
+            "sha256": "cd313181a8c038d962bc3e01658e508cca1705bf59726fe591c0b4dea1fb7df8"
           },
           {
             "path": "src/app/AppShell.tsx",
@@ -304,7 +304,7 @@
             "sha256": "c9a7bd69eabf4f5211dea79566d2d044e36eaefc624c430e60e823c61549cf01"
           }
         ],
-        "runner": "/root/enchant_product_regression"
+        "runner": "Codex /root/card_runner"
       }
     },
     {
@@ -348,7 +348,7 @@
       "regression": {
         "author": "Codex artifact_product_regression",
         "harness": "playwright-chromium",
-        "passedAt": "2026-12-15T14:56:11.947Z",
+        "passedAt": "2026-12-30T22:35:55.436Z",
         "testsPassed": 5,
         "testedArtifacts": [
           {
@@ -397,7 +397,7 @@
           },
           {
             "path": "src/screens/purposeEvaluation.module.css",
-            "sha256": "a7b19693078bc38544f438850d696c33f31faa5d49124df1bb89e8e138e6823f"
+            "sha256": "cd313181a8c038d962bc3e01658e508cca1705bf59726fe591c0b4dea1fb7df8"
           },
           {
             "path": "src/views/nativeTimingPresentation.ts",
@@ -412,7 +412,7 @@
             "sha256": "e39654d02e800b441afc3c5fb767f9c50af2b9b808ff38bb24f1c0e91fa7852a"
           }
         ],
-        "runner": "Codex inventory_product_regression"
+        "runner": "Codex /root/card_runner"
       }
     }
   ]
