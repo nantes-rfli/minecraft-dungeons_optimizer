@@ -2,7 +2,9 @@ import { useMemo, useState } from 'react'
 import { damageCandidates, damageCandidateReason, searchDamageComposition, guardianRecordValue, type DamageCandidate, type DamageBuild, type DamageReading,
   MAX_DAMAGE_COMBINATIONS } from '../core/purpose/damageComposition'
 import { resolveDamageEquipmentScope, type RequiredDamageEquipment } from '../core/purpose/damageEquipmentScope'
+import { DAMAGE_TRIAL_ENABLED } from '../core/purpose/damageTrialSupport'
 import { SHARPNESS_PLAN_ENABLED } from '../core/purpose/sharpnessPlan'
+import { InventoryDamageTrial } from './InventoryDamageTrial'
 import { InventoryDamageExclusion } from './InventoryDamageExclusion'
 import { damageItemLabel as label, formatDamageNumber as number, formatDamageExtent as extent } from './damagePresentation'
 import { InventorySharpnessPlan } from './InventorySharpnessPlan'
@@ -174,6 +176,10 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
     {scoped && report?.status === 'evaluated' && report.results.length > 0 && <InventoryDamageExclusion
       baseline={report} candidates={scoped} attack={attack} scenario={scenario} confirmed={confirmed}
       confirmations={confirmations ?? new Map()} armorConfirmations={armorConfirmations ?? new Map()} cardReadings={cardReadings} />}
+    {DAMAGE_TRIAL_ENABLED && attack === 'melee' && required?.weaponId === undefined && report?.status === 'evaluated'
+      && report.results[0] && <InventoryDamageTrial
+      items={items} example={report.results[0]} required={required} scenario={scenario} confirmed={confirmed}
+      confirmations={confirmations ?? new Map()} armorConfirmations={armorConfirmations ?? new Map()} />}
     {SHARPNESS_PLAN_ENABLED && attack === 'melee' && report?.status === 'evaluated'
       && (!required || report.results.length > 0) && <InventorySharpnessPlan
       items={items} candidates={candidates} scenario={scenario} confirmed={confirmed} initialEquipment={required}

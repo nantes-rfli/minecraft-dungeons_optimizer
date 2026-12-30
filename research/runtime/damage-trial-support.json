@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "revision": "primary-lunge-trial-v1",
+  "surface": "/purpose/inventory",
+  "equipmentIds": ["soul-knife", "eternal-knife", "truthseeker"],
+  "claims": [
+    "enchant.equipment.enumerated-records",
+    "enchant.equipment.normal-context-aggregation",
+    "damage.composition.coefficient",
+    "damage.composition.signed-hit",
+    "melee.soul-knife.ordinary-primary-lunge-custom-magnitude",
+    "melee.eternal-knife.ordinary-primary-lunge-custom-magnitude",
+    "melee.truthseeker.ordinary-primary-lunge-custom-magnitude"
+  ]
+}
