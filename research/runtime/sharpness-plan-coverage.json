@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "revision": "sharpness-single-hit-plan-v1",
+  "surface": "/purpose/inventory",
+  "equipmentIds": ["soul-knife", "eternal-knife", "truthseeker"],
+  "comparison": "one confirmed owned weapon and one confirmed armor under the same primary Lunge scenario",
+  "enchant": "sharpness",
+  "positionCount": 9,
+  "extraPointBudget": [0, 1000],
+  "catalogEquipmentAdded": 0,
+  "nativeClaimsAdded": 0,
+  "savedFieldsAdded": 0
+}

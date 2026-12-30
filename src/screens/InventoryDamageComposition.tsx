@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react'
 import { damageCandidates, damageCandidateReason, searchDamageComposition, guardianRecordValue, type DamageCandidate, type DamageBuild, type DamageReading,
   MAX_DAMAGE_COMBINATIONS } from '../core/purpose/damageComposition'
+import { SHARPNESS_PLAN_ENABLED } from '../core/purpose/sharpnessPlan'
+import { InventorySharpnessPlan } from './InventorySharpnessPlan'
 import { DAMAGE_COMPOSITION_SCOPE, damageFromBits } from '../domain/damageComposition'
 import type { InventoryGridItem } from '../inventory/gridPresentation'
 import styles from './purposeEvaluation.module.css'
@@ -43,11 +45,13 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
     const item = items.find((item) => item.instanceId === id)
     return [id, { signature: draft.signature, confirmed: draft.confirmed, readings: item?.catalogId === 'heavy-crossbow' ? [read(draft.low)] : [read(draft.low),read(draft.high)] }]
   })), [cards,items])
-  const report = useMemo(() => searched === items ? searchDamageComposition(candidates, { attack, mode: attack === 'ranged' ? mode || undefined : undefined,
+  const scenario = useMemo(() => ({ attack, mode: attack === 'ranged' ? mode || undefined : undefined,
     enchanted: enchanted ? enchanted === 'enchanted' : undefined, increase: read(increase), m: attack === 'melee' ? read(m) : undefined,
-    current: attack === 'melee' ? read(current) : undefined, maximum: attack === 'melee' ? read(maximum) : undefined, order: order || undefined, directCue }, confirmed,
-  confirmations ?? new Map(), armorConfirmations ?? new Map(), cardReadings) : undefined,
-  [searched,items,candidates,attack,mode,enchanted,increase,m,current,maximum,order,directCue,confirmed,confirmations,armorConfirmations,cardReadings])
+    current: attack === 'melee' ? read(current) : undefined, maximum: attack === 'melee' ? read(maximum) : undefined, order: order || undefined, directCue }),
+  [attack,mode,enchanted,increase,m,current,maximum,order,directCue])
+  const report = useMemo(() => searched === items ? searchDamageComposition(candidates, scenario, confirmed,
+    confirmations ?? new Map(), armorConfirmations ?? new Map(), cardReadings) : undefined,
+  [searched,items,candidates,scenario,confirmed,confirmations,armorConfirmations,cardReadings])
   function change(setter: (value: string) => void, value: string) { setter(value); setSearched(undefined) }
   function attest(candidate: DamageCandidate, checked: boolean, armor = false) {
     setAttested((previous) => {
@@ -129,5 +133,8 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
       <ul className={styles.candidates}>{report.results.map((row) => <Result key={JSON.stringify(row.items.map(({item})=>item.instanceId))} row={row} />)}</ul>
       {report.heldItems.length > 0 && <details open><summary>保留・除外の個体</summary><ul>{report.heldItems.map((entry,index) => <li key={entry.item.instanceId+':'+index} data-damage-held={entry.item.instanceId}>{label(entry.item)} · {entry.reason ? reasonNames[entry.reason] : reasonNames.confirmation}</li>)}</ul></details>}
     </>}
+    {SHARPNESS_PLAN_ENABLED && attack === 'melee' && report?.status === 'evaluated' && <InventorySharpnessPlan
+      items={items} candidates={candidates} scenario={scenario} confirmed={confirmed}
+      confirmations={confirmations ?? new Map()} armorConfirmations={armorConfirmations ?? new Map()} />}
   </section>
 }

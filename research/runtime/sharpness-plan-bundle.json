@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "bundle": {
+    "revision": "sharpness-single-hit-plan-v1",
+    "surface": "/purpose/inventory",
+    "claims": [
+      "enchant.equipment.enumerated-records",
+      "enchant.equipment.normal-context-aggregation",
+      "enchant.selection.next-normal-tier",
+      "damage.composition.coefficient",
+      "damage.composition.signed-hit"
+    ],
+    "artifacts": {
+      "runtime": {
+        "path": "src/core/purpose/sharpnessPlan.ts",
+        "sha256": "b2acff36b4b09cdcd6fd76e590b84afa2694dd59de9bcd0be1362fc48c0b346a"
+      },
+      "support-manifest": {
+        "path": "research/runtime/sharpness-plan-support.json",
+        "sha256": "eb8732a4efab9d179bdf44fd4e15e9b467b0e78f8ffc0f203dcaedcc60a20930"
+      },
+      "explanation": {
+        "path": "docs/sharpness-single-hit-plan.md",
+        "sha256": "48ac692bc171b6caa6f77369a0c672d48ad136d2b56bee6d7943090cf64ea777"
+      },
+      "coverage": {
+        "path": "research/runtime/sharpness-plan-coverage.json",
+        "sha256": "1aceb92a00a18c45dc2de48273a9eef56a40a56f1bf7aea47c9bf23f59c64573"
+      },
+      "regression": {
+        "path": "e2e/sharpness-plan.spec.ts",
+        "sha256": "e6a74978c012828b69b44ae506fb8094f2e7c57eb2c54a1a496c2de377ce3de1"
+      }
+    },
+    "review": {
+      "decision": "accepted",
+      "reviewer": "Codex /root/card_review",
+      "implementer": "Codex /root",
+      "reviewedAt": "2026-12-29T23:05:16Z",
+      "scope": {
+        "gameVersion": "1.17.0.0",
+        "build": "12688467_cert_bugfixpatch1_2022-11-23",
+        "platform": "windows-x64"
+      },
+      "evidence": [
+        {
+          "path": "src/core/purpose/sharpnessPlan.ts",
+          "sha256": "b2acff36b4b09cdcd6fd76e590b84afa2694dd59de9bcd0be1362fc48c0b346a"
+        },
+        {
+          "path": "docs/sharpness-single-hit-plan.md",
+          "sha256": "48ac692bc171b6caa6f77369a0c672d48ad136d2b56bee6d7943090cf64ea777"
+        },
+        {
+          "path": "research/runtime/sharpness-plan-support.json",
+          "sha256": "eb8732a4efab9d179bdf44fd4e15e9b467b0e78f8ffc0f203dcaedcc60a20930"
+        },
+        {
+          "path": "src/core/purpose/sharpnessPlanSupport.ts",
+          "sha256": "9865871e4ae26e08e72747eac20acf71de982259ef8ec76ce874d18c394435f1"
+        },
+        {
+          "path": "src/core/purpose/damageComposition.ts",
+          "sha256": "ed2790322cd5d49c1c14ff5dd0cd0500c34c631456d9314e9b73c3ed31d60419"
+        },
+        {
+          "path": "src/core/purpose/damageCompositionSupport.ts",
+          "sha256": "853d19d5181bf86f794faa61704717949e6d2ba593229327ee3a224ed266401e"
+        },
+        {
+          "path": "src/core/purpose/enchantComposition.ts",
+          "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
+        },
+        {
+          "path": "src/core/purpose/enchantCompositionSupport.ts",
+          "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+        },
+        {
+          "path": "src/domain/damageComposition.ts",
+          "sha256": "7ca3cf4db46c1d750880557d2d567fa62a4ca9c1aa13b3a78b9308c3be7e2d8e"
+        },
+        {
+          "path": "src/domain/enchantComposition.ts",
+          "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+        },
+        {
+          "path": "research/runtime/damage-composition-support.json",
+          "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
+        },
+        {
+          "path": "research/runtime/enchant-composition-support.json",
+          "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+        }
+      ]
+    },
+    "regression": {
+      "author": "Codex /root/card_runner",
+      "runner": "Codex /root/card_runner",
+      "harness": "playwright-chromium",
+      "passedAt": "2026-12-29T23:12:24.106Z",
+      "testsPassed": 2,
+      "testedArtifacts": [
+        {
+          "path": "e2e/damage-composition.spec.ts",
+          "sha256": "9a4e5df2c8b5e3d959c7565d8b571de2690d2d7c51bbabb3634ec6ef2522e60f"
+        },
+        {
+          "path": "e2e/recovery-composition.spec.ts",
+          "sha256": "ac902e8c0fdbc87984cf1fb88453ef0534daa190ff03f0f9d815a5f0901a8986"
+        },
+        {
+          "path": "e2e/sharpness-plan.spec.ts",
+          "sha256": "e6a74978c012828b69b44ae506fb8094f2e7c57eb2c54a1a496c2de377ce3de1"
+        },
+        {
+          "path": "playwright.config.ts",
+          "sha256": "c4e9038117f142c0dcaac6ca88791df23ab16f9869cf839022e31b0997ea9969"
+        },
+        {
+          "path": "research/runtime/damage-composition-support.json",
+          "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
+        },
+        {
+          "path": "research/runtime/recovery-composition-support.json",
+          "sha256": "a4f8120cbdab6263667d98798e63e5df51fa910e64f002f419870acb21ee12e5"
+        },
+        {
+          "path": "research/runtime/sharpness-plan-support.json",
+          "sha256": "eb8732a4efab9d179bdf44fd4e15e9b467b0e78f8ffc0f203dcaedcc60a20930"
+        },
+        {
+          "path": "src/core/purpose/damageComposition.ts",
+          "sha256": "ed2790322cd5d49c1c14ff5dd0cd0500c34c631456d9314e9b73c3ed31d60419"
+        },
+        {
+          "path": "src/core/purpose/damageCompositionSupport.ts",
+          "sha256": "853d19d5181bf86f794faa61704717949e6d2ba593229327ee3a224ed266401e"
+        },
+        {
+          "path": "src/core/purpose/emeraldComposition.ts",
+          "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
+        },
+        {
+          "path": "src/core/purpose/enchantComposition.ts",
+          "sha256": "248e163dbd7f92e0f6b3d6f1e7642dfc6f3d4c9891bfbdfec866215e9b4ab5ed"
+        },
+        {
+          "path": "src/core/purpose/enchantCompositionSupport.ts",
+          "sha256": "fee45e34c8c798abd071674bc1d4c0050fbca4b9d7f78f697428c6234d0290b1"
+        },
+        {
+          "path": "src/core/purpose/purposeLoadouts.ts",
+          "sha256": "abe50bf17e07755453ae825e4606b9ab8115e29d8c750364fb57ad4b51d2347f"
+        },
+        {
+          "path": "src/core/purpose/recoveryComposition.ts",
+          "sha256": "5d7f1dbb04617c97de1de979eb8f08921f67a919a8db4cdb1b6e58499dc2cdac"
+        },
+        {
+          "path": "src/core/purpose/recoveryCompositionSupport.ts",
+          "sha256": "6e98853f405bc96f705fb3ed07520959707a31b03b8ef7e436b267ee787bc2cd"
+        },
+        {
+          "path": "src/core/purpose/sharpnessPlan.ts",
+          "sha256": "b2acff36b4b09cdcd6fd76e590b84afa2694dd59de9bcd0be1362fc48c0b346a"
+        },
+        {
+          "path": "src/core/purpose/sharpnessPlanSupport.ts",
+          "sha256": "9865871e4ae26e08e72747eac20acf71de982259ef8ec76ce874d18c394435f1"
+        },
+        {
+          "path": "src/domain/damageComposition.ts",
+          "sha256": "7ca3cf4db46c1d750880557d2d567fa62a4ca9c1aa13b3a78b9308c3be7e2d8e"
+        },
+        {
+          "path": "src/domain/enchantComposition.ts",
+          "sha256": "ff44cb8e102ddd47ee32ec61d2c7ae6abcb953f95a3d5bd2c8d25a9a193f564e"
+        },
+        {
+          "path": "src/domain/recoveryComposition.ts",
+          "sha256": "526786e11d19c864120ffec363efb68ebea69f6a8e33a36b4f98ace72a2a7ce8"
+        },
+        {
+          "path": "src/inventory/gridPresentation.ts",
+          "sha256": "9cd8cee02acef2f2a87954d46cd6167ec439fe7be2abc41813bda79e88c66cfd"
+        },
+        {
+          "path": "src/screens/InventoryDamageComposition.tsx",
+          "sha256": "6553d0974dcba2be214293e98bb65d0534fc909b9ad04ca122fe773f814b1fed"
+        },
+        {
+          "path": "src/screens/InventoryPurposePage.tsx",
+          "sha256": "244f7c2a28654d592953dc7da8b5c5978a9e341e79d30cab1872362d5421f2c1"
+        },
+        {
+          "path": "src/screens/InventoryRecoveryComposition.tsx",
+          "sha256": "a694a6bf3250f3c5fdaa1f5eba0672f6d0e7ce666b1884a730fea4749feb80e2"
+        },
+        {
+          "path": "src/screens/InventorySharpnessPlan.tsx",
+          "sha256": "30307ec5a8891d78af89414f77282b280f352ed587141e170e0faa1ca2558dde"
+        },
+        {
+          "path": "src/screens/purposeEvaluation.module.css",
+          "sha256": "a7b19693078bc38544f438850d696c33f31faa5d49124df1bb89e8e138e6823f"
+        }
+      ]
+    },
+    "rollback": {
+      "strategy": "revert-commit",
+      "note": "Revert the Sharpness plan consumer, its scope and its Product re-attestation together. Preserve parent calculation grants and owned data."
+    }
+  }
+}

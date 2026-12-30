@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": "sharpness-single-hit-plan-v1",
+  "surface": "/purpose/inventory",
+  "claims": [
+    "enchant.equipment.enumerated-records",
+    "enchant.equipment.normal-context-aggregation",
+    "enchant.selection.next-normal-tier",
+    "damage.composition.coefficient",
+    "damage.composition.signed-hit"
+  ],
+  "equipmentIds": [
+    "soul-knife",
+    "eternal-knife",
+    "truthseeker"
+  ]
+}

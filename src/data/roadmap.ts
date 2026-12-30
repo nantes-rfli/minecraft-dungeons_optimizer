@@ -152,7 +152,7 @@ export const ROADMAP_WORK_UNITS: readonly RoadmapWorkUnit[] = [
     goal: '所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。',
     dependsOn: ['P2'],
     completionCriteria: '合法な構成と費用、使える条件、保留理由を示し、仮追加・個体必須・同時除外・旧保存を代表事例と独立回帰で検証できる。',
-    nextAction: '同型所持品のカード値差と総合の条件・同点説明を保全し、効果と費用が採用済みのSharpnessと条件付き近接単発の接続を審査する。',
+    nextAction: '条件付き近接単発のSharpness予算比較を保全し、個体・条件確認・探索結果の共通化を進める。依存pinの重複解消は検証能力が等価な箇所から行う。',
   },
   {
     id: 'P6',
