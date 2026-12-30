@@ -13,7 +13,7 @@
     "artifacts": {
       "runtime": {
         "path": "src/core/purpose/sharpnessPlan.ts",
-        "sha256": "b2acff36b4b09cdcd6fd76e590b84afa2694dd59de9bcd0be1362fc48c0b346a"
+        "sha256": "c65c945ffe44db2eb5e76e96a7a6ba43a3f2538447f5f15d3e221aaced932a21"
       },
       "support-manifest": {
         "path": "research/runtime/sharpness-plan-support.json",
@@ -21,7 +21,7 @@
       },
       "explanation": {
         "path": "docs/sharpness-single-hit-plan.md",
-        "sha256": "48ac692bc171b6caa6f77369a0c672d48ad136d2b56bee6d7943090cf64ea777"
+        "sha256": "7f301cff67088f4ca9a0ff504ba3eebe6b4751b46d980686269f80a0b777af78"
       },
       "coverage": {
         "path": "research/runtime/sharpness-plan-coverage.json",
@@ -36,7 +36,7 @@
       "decision": "accepted",
       "reviewer": "Codex /root/card_review",
       "implementer": "Codex /root",
-      "reviewedAt": "2026-12-29T23:05:16Z",
+      "reviewedAt": "2026-12-30T04:41:30Z",
       "scope": {
         "gameVersion": "1.17.0.0",
         "build": "12688467_cert_bugfixpatch1_2022-11-23",
@@ -45,11 +45,11 @@
       "evidence": [
         {
           "path": "src/core/purpose/sharpnessPlan.ts",
-          "sha256": "b2acff36b4b09cdcd6fd76e590b84afa2694dd59de9bcd0be1362fc48c0b346a"
+          "sha256": "c65c945ffe44db2eb5e76e96a7a6ba43a3f2538447f5f15d3e221aaced932a21"
         },
         {
           "path": "docs/sharpness-single-hit-plan.md",
-          "sha256": "48ac692bc171b6caa6f77369a0c672d48ad136d2b56bee6d7943090cf64ea777"
+          "sha256": "7f301cff67088f4ca9a0ff504ba3eebe6b4751b46d980686269f80a0b777af78"
         },
         {
           "path": "research/runtime/sharpness-plan-support.json",
@@ -90,6 +90,10 @@
         {
           "path": "research/runtime/enchant-composition-support.json",
           "sha256": "765f2b9ac2c9e878120cae00cb4bb758f4ac9762040c01e72d72739b9caf2e7a"
+        },
+        {
+          "path": "src/core/purpose/damageEquipmentScope.ts",
+          "sha256": "b106d6cb712b10fa9a852976692d59c04c10d69ad119f0d02b0acb98a1166e0f"
         }
       ]
     },
@@ -97,7 +101,7 @@
       "author": "Codex /root/card_runner",
       "runner": "Codex /root/card_runner",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-29T23:12:24.106Z",
+      "passedAt": "2026-12-30T04:44:22.349Z",
       "testsPassed": 2,
       "testedArtifacts": [
         {
@@ -107,6 +111,10 @@
         {
           "path": "e2e/recovery-composition.spec.ts",
           "sha256": "ac902e8c0fdbc87984cf1fb88453ef0534daa190ff03f0f9d815a5f0901a8986"
+        },
+        {
+          "path": "e2e/required-damage-equipment.spec.ts",
+          "sha256": "1f3a3c7271c6cb47c869c173917304e9e7661947c656cbc423583b71559c456b"
         },
         {
           "path": "e2e/sharpness-plan.spec.ts",
@@ -137,6 +145,10 @@
           "sha256": "853d19d5181bf86f794faa61704717949e6d2ba593229327ee3a224ed266401e"
         },
         {
+          "path": "src/core/purpose/damageEquipmentScope.ts",
+          "sha256": "b106d6cb712b10fa9a852976692d59c04c10d69ad119f0d02b0acb98a1166e0f"
+        },
+        {
           "path": "src/core/purpose/emeraldComposition.ts",
           "sha256": "8237b1ccebb66d2c71ee75362c6e94598fd678cb4f32af860668b02d8762cc44"
         },
@@ -162,7 +174,7 @@
         },
         {
           "path": "src/core/purpose/sharpnessPlan.ts",
-          "sha256": "b2acff36b4b09cdcd6fd76e590b84afa2694dd59de9bcd0be1362fc48c0b346a"
+          "sha256": "c65c945ffe44db2eb5e76e96a7a6ba43a3f2538447f5f15d3e221aaced932a21"
         },
         {
           "path": "src/core/purpose/sharpnessPlanSupport.ts",
@@ -186,7 +198,7 @@
         },
         {
           "path": "src/screens/InventoryDamageComposition.tsx",
-          "sha256": "6553d0974dcba2be214293e98bb65d0534fc909b9ad04ca122fe773f814b1fed"
+          "sha256": "3feb69b30da513f991db9288a1ac2b9956681f6929ab620bf9c1f30a53d21642"
         },
         {
           "path": "src/screens/InventoryPurposePage.tsx",
@@ -198,7 +210,7 @@
         },
         {
           "path": "src/screens/InventorySharpnessPlan.tsx",
-          "sha256": "30307ec5a8891d78af89414f77282b280f352ed587141e170e0faa1ca2558dde"
+          "sha256": "d7794bfe50d5aba8c3e0783e0d0679023358191bbd9a6d943a8d133b4d823186"
         },
         {
           "path": "src/screens/purposeEvaluation.module.css",

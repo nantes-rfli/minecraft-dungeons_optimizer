@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { compareSharpnessPlan, isSharpnessPlanWeapon } from '../core/purpose/sharpnessPlan'
+import type { RequiredDamageEquipment } from '../core/purpose/damageEquipmentScope'
 import { damageCandidateReason, type DamageBuild, type DamageCandidate, type DamageScenario } from '../core/purpose/damageComposition'
 import { MAX_ENCHANT_POINT_BALANCE } from '../core/purpose/enchantComposition'
 import { resolveEnchantment } from '../data/enchantmentCatalog'
@@ -25,24 +26,24 @@ function Hit({ after, before }: { after: DamageBuild; before?: DamageBuild }) {
   </dl>
 }
 
-export function InventorySharpnessPlan({ items, candidates, scenario, confirmed, confirmations, armorConfirmations }: {
+export function InventorySharpnessPlan({ items, candidates, scenario, confirmed, confirmations, armorConfirmations, initialEquipment }: {
   readonly items: readonly InventoryGridItem[]
   readonly candidates: readonly DamageCandidate[]
   readonly scenario: DamageScenario
   readonly confirmed: boolean
   readonly confirmations: ReadonlyMap<string, string>
   readonly armorConfirmations: ReadonlyMap<string, string>
+  readonly initialEquipment?: RequiredDamageEquipment
 }) {
-  const [weaponId, setWeaponId] = useState('')
-  const [armorId, setArmorId] = useState('')
-  const [budget, setBudget] = useState('')
-  const [checked, setChecked] = useState(false)
-  const [result, setResult] = useState<Report>()
-
   const confirmedCandidates = candidates.filter((candidate) => candidate.legal && !damageCandidateReason(candidate, 'melee')
     && confirmations.get(candidate.item.instanceId) === candidate.signature)
   const weapons = confirmedCandidates.filter(({ item }) => isSharpnessPlanWeapon(item))
   const armors = confirmedCandidates.filter(({ item, signature }) => item.category === 'armor' && armorConfirmations.get(item.instanceId) === signature)
+  const [weaponId, setWeaponId] = useState(() => weapons.find(({ item }) => item.instanceId === initialEquipment?.weaponId)?.item.instanceId ?? '')
+  const [armorId, setArmorId] = useState(() => armors.find(({ item }) => item.instanceId === initialEquipment?.armorId)?.item.instanceId ?? '')
+  const [budget, setBudget] = useState('')
+  const [checked, setChecked] = useState(false)
+  const [result, setResult] = useState<Report>()
   const weapon = weapons.find(({ item }) => item.instanceId === weaponId)?.item
   const change = (setter: (value: string) => void, value: string) => {
     setter(value)
