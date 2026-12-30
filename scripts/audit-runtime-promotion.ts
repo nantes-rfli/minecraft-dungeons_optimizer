@@ -5,7 +5,8 @@ import { fileURLToPath } from 'node:url'
 import phase8c from '../research/runtime/phase8c-limited-dr-validation.json' with { type: 'json' }
 import regressionArtifact from '../research/runtime/runtime-promotion-regression.json' with { type: 'json' }
 import bundleArtifact from '../research/runtime/runtime-promotion-bundles.json' with { type: 'json' }
-import { buildRuntimePromotionManifest, collectRuntimePromotionErrors, collectRuntimePromotionRegressionSourceErrors, PROMOTION_ARTIFACT_KINDS, type PromotionBundle, type PromotionRegressionResult, type RuntimePromotionRegressionArtifact } from '../src/research/runtimePromotion.ts'
+import { buildRuntimePromotionManifest, collectRuntimePromotionErrors, collectRuntimePromotionRegressionSourceErrors, PROMOTION_ARTIFACT_KINDS, type PromotionBundle } from '../src/research/runtimePromotion.ts'
+import { resolveNativeProductRegressions, type NativeProductRegressionArtifact } from './native-product-regression-runs.ts'
 import { loadNativeAdoptions, readPromotionPin } from './runtime-native-promotion.ts'
 import { recoveryCompositionGrants } from './recovery-composition-promotion.ts'
 import { damageCompositionGrants } from './damage-composition-promotion.ts'
@@ -25,7 +26,7 @@ const regressionArtifactPath = 'research/runtime/runtime-promotion-regression.js
 
 export function buildCurrentRuntimePromotionManifest() {
   const decision = phase8c.adoptionDecision
-  const regressions = regressionArtifact.targets as readonly PromotionRegressionResult[]
+  const regressions = resolveNativeProductRegressions(regressionArtifact as NativeProductRegressionArtifact)
   const promotions = bundleArtifact as readonly PromotionBundle[]
   const candidates = [{
     targetId: 'defense.damage-taken-composition',
@@ -79,7 +80,7 @@ const outputs = new Map([
   ['docs/runtime-promotion-pipeline.md', reportText],
 ])
 assert.deepEqual(collectRuntimePromotionErrors(manifest), [])
-assert.deepEqual(collectRuntimePromotionRegressionSourceErrors(manifest, regressionArtifact as RuntimePromotionRegressionArtifact, regressionArtifactPath), [])
+assert.deepEqual(collectRuntimePromotionRegressionSourceErrors(manifest, regressionArtifact as NativeProductRegressionArtifact, regressionArtifactPath), [])
 for (const promotion of manifest.promotions) for (const kind of PROMOTION_ARTIFACT_KINDS) {
   readPromotionPin(promotion.artifacts[kind])
 }

@@ -101,6 +101,7 @@ Current scripts use literal repository paths extensively. Examples include:
 - game-data reconciliation and Model Alignment outputs are split by semantic role: normalized mappings under `research/domain/`, gap/alignment decisions under `research/analysis/`
 - Phase 8 reads the aligned gap disposition from `research/analysis/`, while its Phase 7 handoff uses the canonical `research/workflow/` path
 - Runtime Promotion imports its regression source from `research/runtime/` and embeds canonical research paths in its manifest; future moves must update both code and stored refs
+- In `runtime/runtime-promotion-regression.json`, keep the claim contract hash and run ID on the target. Put the recorded author, timestamp, spec, test count and tested pins in `nativeRuns`. Share a run only when those fields match. When only part of a run's claim set is revalidated, use a new run ID for that part. Keep the target order so existing `#/targets/…` references resolve. The audit expands each link and validates that claim against its own contract and atomic bundle.
 
 Therefore directory moves are **code changes**, not cosmetic Git moves.
 

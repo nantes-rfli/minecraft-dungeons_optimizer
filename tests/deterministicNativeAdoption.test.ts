@@ -6,6 +6,7 @@ import nativeContractReview from '../research/native/boots-timing-adoption/boots
 import registry from '../research/runtime/deterministic-native-adoption.json'
 import bundles from '../research/runtime/runtime-promotion-bundles.json'
 import regressions from '../research/runtime/runtime-promotion-regression.json'
+import { resolveNativeProductRegressions, type NativeProductRegressionArtifact } from '../scripts/native-product-regression-runs'
 import { readPromotionPin, requireNativeProductRegression } from '../scripts/runtime-native-promotion'
 import {
   requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
@@ -18,7 +19,7 @@ const holdout = fixture as NativeHoldout
 const result = nativeRun as NativeResult
 const review = nativeContractReview as NativeContractReview
 const bundle = bundles[0]! as PromotionBundle
-const regression = regressions.targets[1]! as Parameters<typeof requireNativeProductRegression>[1]
+const regression = resolveNativeProductRegressions(regressions as NativeProductRegressionArtifact).find(({ targetId }) => targetId === claim.id)!
 const evaluate = () => { throw new Error('The mismatched evidence reached the evaluator') }
 
 describe('deterministic Native Evidence gates', () => {

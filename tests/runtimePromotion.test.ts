@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { buildCurrentRuntimePromotionManifest } from '../scripts/audit-runtime-promotion'
+import { resolveNativeProductRegressions, type NativeProductRegressionArtifact } from '../scripts/native-product-regression-runs'
 import regressionArtifact from '../research/runtime/runtime-promotion-regression.json'
 import { buildRuntimePromotionManifest, collectRuntimePromotionErrors, collectRuntimePromotionRegressionSourceErrors, PROMOTION_ARTIFACT_KINDS, type PromotionBundle, type PromotionCandidateInput, type RuntimePromotionRegressionArtifact } from '../src/research/runtimePromotion'
 
@@ -69,5 +70,40 @@ describe('P3 runtime promotion pipeline', () => {
       }],
     }
     expect(collectRuntimePromotionErrors(mutated)).toContain('fixture.damage: invalid coverage hash')
+  })
+})
+
+describe('shared Native Product run provenance', () => {
+  const source = regressionArtifact as NativeProductRegressionArtifact
+  const first = source.targets.find(({ native }) => native)!
+  const runId = first.native!.runId
+  const run = source.nativeRuns[runId]!
+
+  it('keeps target order and resolves each original contract against its exact Product run', () => {
+    const resolved = resolveNativeProductRegressions(source)
+    expect(resolved.map(({ targetId }) => targetId)).toEqual(source.targets.map(({ targetId }) => targetId))
+    for (const [index, { native, ...base }] of source.targets.entries()) {
+      expect(resolved[index]).toEqual(native ? {
+        ...base, native: { claimContractSha256: native.claimContractSha256, ...source.nativeRuns[native.runId] },
+      } : base)
+    }
+  })
+
+  it('fails closed on missing, inherited, malformed or unused run records', () => {
+    const inherited = Object.create({ [runId]: run }) as typeof source.nativeRuns
+    expect(() => resolveNativeProductRegressions({ ...source, targets: [first], nativeRuns: inherited })).toThrow('missing Native Product run')
+    expect(() => resolveNativeProductRegressions({ ...source, nativeRuns: {} })).toThrow('missing Native Product run')
+    expect(() => resolveNativeProductRegressions({ ...source, nativeRuns: {
+      ...source.nativeRuns, extra: run,
+    } })).toThrow('Orphan Native Product run')
+    expect(() => resolveNativeProductRegressions({ ...source, nativeRuns: {
+      ...source.nativeRuns, [runId]: { ...run, testedArtifacts: undefined as unknown as typeof run.testedArtifacts },
+    } })).toThrow('Invalid Native Product run')
+  })
+
+  it('rejects an unpassed target or inline evidence alongside a run link', () => {
+    expect(() => resolveNativeProductRegressions({ ...source, targets: [{ ...first, status: 'failed' }] })).toThrow('invalid Native Product run link')
+    const mixed = { ...first, native: { ...first.native!, ...run } }
+    expect(() => resolveNativeProductRegressions({ ...source, targets: [mixed] })).toThrow('invalid Native Product run link')
   })
 })

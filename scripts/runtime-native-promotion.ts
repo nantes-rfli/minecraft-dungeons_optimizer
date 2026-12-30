@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import type { ProductRegression } from './native-product-regression-runs.ts'
 import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -49,7 +50,7 @@ import {
   nativeContractSha256, requireConsistentBuildSources, requireNativeContract, verifyNativeHoldout,
   type BuildEvidence, type NativeClaim, type NativeContractReview, type NativeHoldout, type NativeResult, type ObservedNativeOutput,
 } from '../src/research/deterministicNativeAdoption.ts'
-import type { PromotionArtifact, PromotionBundle, PromotionRegressionResult } from '../src/research/runtimePromotion.ts'
+import type { PromotionArtifact, PromotionBundle } from '../src/research/runtimePromotion.ts'
 
 import {
   enchantCompositionGrants, enchantCompositionModule, evaluateEnchantComposition, normalizeEnchantEvidence, requireEnchantCompositionGrant,
@@ -158,18 +159,6 @@ interface NativeAdoptionRegistry {
   readonly schemaVersion: 1
   readonly builds: readonly PromotionArtifact[]
   readonly claims: readonly NativeClaim[]
-}
-
-interface ProductRegression extends PromotionRegressionResult {
-  readonly native?: {
-    readonly claimContractSha256: string
-    readonly author: string
-    readonly harness: 'playwright'
-    readonly passedAt: string
-    readonly testsPassed: number
-    readonly spec: PromotionArtifact
-    readonly testedArtifacts: readonly PromotionArtifact[]
-  }
 }
 
 export function readPromotionPin(pin: PromotionArtifact): Buffer {
