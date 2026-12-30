@@ -11,8 +11,10 @@ export interface PromotionRegressionResult {
   readonly sourceRef: string | null
 }
 
+export const RUNTIME_PROMOTION_REGRESSION_SCHEMA_VERSION = 2
+
 export interface RuntimePromotionRegressionArtifact {
-  readonly schemaVersion: 1
+  readonly schemaVersion: typeof RUNTIME_PROMOTION_REGRESSION_SCHEMA_VERSION
   readonly gameVersion: string
   readonly targets: readonly PromotionRegressionResult[]
 }
@@ -88,7 +90,7 @@ export function collectRuntimePromotionRegressionSourceErrors(
 ): string[] {
   const errors: string[] = []
   const check = (condition: unknown, message: string) => { if (!condition) errors.push(message) }
-  check(regressionArtifact.schemaVersion === 1, 'regression source schemaVersion must be 1')
+  check(regressionArtifact.schemaVersion === RUNTIME_PROMOTION_REGRESSION_SCHEMA_VERSION, 'regression source schemaVersion mismatch')
   check(regressionArtifact.gameVersion === manifest.gameVersion, 'regression source gameVersion mismatch')
   const targetIds = new Set<string>()
   for (const result of regressionArtifact.targets) {
