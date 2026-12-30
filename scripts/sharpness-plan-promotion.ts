@@ -16,7 +16,7 @@ const paths = {
   regression: 'e2e/sharpness-plan.spec.ts',
 } as const
 const dependencies = [
-  'src/core/purpose/sharpnessPlanSupport.ts', 'src/core/purpose/damageEquipmentScope.ts',
+  'src/core/purpose/sharpnessPlanSupport.ts', 'src/core/purpose/damageEquipmentScope.ts', 'src/screens/damagePresentation.ts',
   'src/core/purpose/damageComposition.ts', 'src/core/purpose/damageCompositionSupport.ts',
   'src/core/purpose/enchantComposition.ts', 'src/core/purpose/enchantCompositionSupport.ts',
   'src/domain/damageComposition.ts', 'src/domain/enchantComposition.ts',
@@ -27,9 +27,9 @@ const productPaths = [
   paths.runtime, paths['support-manifest'], paths.regression,
   ...dependencies.filter((path) => path !== 'research/runtime/enchant-composition-support.json'),
   'src/core/purpose/purposeLoadouts.ts',
-  'src/screens/InventorySharpnessPlan.tsx', 'src/screens/InventoryDamageComposition.tsx', 'src/screens/InventoryPurposePage.tsx',
+  'src/screens/InventorySharpnessPlan.tsx', 'src/screens/InventoryDamageComposition.tsx', 'src/screens/InventoryDamageExclusion.tsx', 'src/screens/InventoryPurposePage.tsx',
   'src/inventory/gridPresentation.ts', 'playwright.config.ts',
-  'e2e/damage-composition.spec.ts', 'e2e/recovery-composition.spec.ts', 'e2e/required-damage-equipment.spec.ts',
+  'e2e/damage-composition.spec.ts', 'e2e/recovery-composition.spec.ts', 'e2e/required-damage-equipment.spec.ts', 'e2e/damage-exclusion-comparison.spec.ts',
 ]
 
 function validatePins(pins: readonly PromotionArtifact[], expected: readonly string[]) {

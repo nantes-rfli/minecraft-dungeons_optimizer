@@ -38,7 +38,7 @@ Melee / Armor / Artifactのruntime support manifestでは、Melee enchantmentは
 Architecture上はLayer 2のGame Domainを、具体的なApplication payoffへつながる単位で前進させることが中心です。同時にroadmap上のCurrent workは次です。
 
 - **R2 — Evidence Acquisition**: Personal Research Quest、独立raw trace、Measure / Experimentを優先度順に取得する。 次: Limited DRの8条件を別runとして取得する。
-- **P5 — Recommendation / Optimizer Quality**: 所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。 次: 単発構成の武器・防具固定とSharpnessの個体選択を保全し、確認済み条件での仮追加・同時除外へ広げる。候補範囲と保留理由を明示する。
+- **P5 — Recommendation / Optimizer Quality**: 所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。 次: 単発構成での個体固定・同時除外とSharpnessの個体選択を保全し、同じ条件で採用範囲を明示できる仮追加を検討する。
 
 Formal breadthだけを独立目的にせず、既存DomainのApplication利用、必要なEvidence acquisition、blocker解消を同じcurrent stateから比較して選びます。
 
