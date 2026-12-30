@@ -13,7 +13,7 @@
     "artifacts": {
       "runtime": {
         "path": "src/core/purpose/sharpnessPlan.ts",
-        "sha256": "c65c945ffe44db2eb5e76e96a7a6ba43a3f2538447f5f15d3e221aaced932a21"
+        "sha256": "b08b360a28d125568443ed091357e077e19ef9eca80e49036686039d31d289fb"
       },
       "support-manifest": {
         "path": "research/runtime/sharpness-plan-support.json",
@@ -21,11 +21,11 @@
       },
       "explanation": {
         "path": "docs/sharpness-single-hit-plan.md",
-        "sha256": "b47fd50420b3bfb13987e681a21a3ecdae6e3273cffcfbd3a5c743141219517b"
+        "sha256": "40cfb2ead146af9255c410fdb7fcb80cb238b427b7fa1d19a8f9421cd8bb8a32"
       },
       "coverage": {
         "path": "research/runtime/sharpness-plan-coverage.json",
-        "sha256": "1aceb92a00a18c45dc2de48273a9eef56a40a56f1bf7aea47c9bf23f59c64573"
+        "sha256": "474394b558e7498472437942367f4cd57052eddbdd8e66cecb55834f3462c0c9"
       },
       "regression": {
         "path": "e2e/sharpness-plan.spec.ts",
@@ -36,7 +36,7 @@
       "decision": "accepted",
       "reviewer": "Codex /root/card_review",
       "implementer": "Codex /root",
-      "reviewedAt": "2026-12-30T10:14:36Z",
+      "reviewedAt": "2026-12-30T15:00:58Z",
       "scope": {
         "gameVersion": "1.17.0.0",
         "build": "12688467_cert_bugfixpatch1_2022-11-23",
@@ -45,11 +45,11 @@
       "evidence": [
         {
           "path": "src/core/purpose/sharpnessPlan.ts",
-          "sha256": "c65c945ffe44db2eb5e76e96a7a6ba43a3f2538447f5f15d3e221aaced932a21"
+          "sha256": "b08b360a28d125568443ed091357e077e19ef9eca80e49036686039d31d289fb"
         },
         {
           "path": "docs/sharpness-single-hit-plan.md",
-          "sha256": "b47fd50420b3bfb13987e681a21a3ecdae6e3273cffcfbd3a5c743141219517b"
+          "sha256": "40cfb2ead146af9255c410fdb7fcb80cb238b427b7fa1d19a8f9421cd8bb8a32"
         },
         {
           "path": "research/runtime/sharpness-plan-support.json",
@@ -101,7 +101,7 @@
         },
         {
           "path": "src/screens/InventorySharpnessPlan.tsx",
-          "sha256": "0da29b7711e3fce1dbd750e9f7555869a410867401bdf494a5293a699bfa5109"
+          "sha256": "edbcf8fda94321dd16e8686f5ec1ab79518ef02aebb6f453646dc36748631e27"
         },
         {
           "path": "src/screens/InventoryDamageExclusion.tsx",
@@ -110,6 +110,14 @@
         {
           "path": "src/screens/damagePresentation.ts",
           "sha256": "65c211e185595f28e7aee93a2f3758b55cb680c1cf82fc7ddfc66587e2ff0f80"
+        },
+        {
+          "path": "src/screens/InventorySharpnessTarget.tsx",
+          "sha256": "4061b5d6b29827e5333a3fc6956a7292814d7049a1bb0b29cebf04cc17ab26ed"
+        },
+        {
+          "path": "src/screens/SharpnessCardSlots.tsx",
+          "sha256": "22959abed1d7fb8b5c7e91bae9dc670248098b3a723ebdab2301f4b739eb3c20"
         }
       ]
     },
@@ -117,7 +125,7 @@
       "author": "Codex /root/card_runner",
       "runner": "Codex /root/card_runner",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-30T10:15:00.456Z",
+      "passedAt": "2026-12-30T15:00:20.845Z",
       "testsPassed": 2,
       "testedArtifacts": [
         {
@@ -139,6 +147,10 @@
         {
           "path": "e2e/required-damage-equipment.spec.ts",
           "sha256": "1f3a3c7271c6cb47c869c173917304e9e7661947c656cbc423583b71559c456b"
+        },
+        {
+          "path": "e2e/sharpness-budget-target.spec.ts",
+          "sha256": "5e5cacd08c28b0492420b06d1eabea34a0f652781dbe935ec45a5c295c785b68"
         },
         {
           "path": "e2e/sharpness-plan.spec.ts",
@@ -210,7 +222,7 @@
         },
         {
           "path": "src/core/purpose/sharpnessPlan.ts",
-          "sha256": "c65c945ffe44db2eb5e76e96a7a6ba43a3f2538447f5f15d3e221aaced932a21"
+          "sha256": "b08b360a28d125568443ed091357e077e19ef9eca80e49036686039d31d289fb"
         },
         {
           "path": "src/core/purpose/sharpnessPlanSupport.ts",
@@ -254,7 +266,15 @@
         },
         {
           "path": "src/screens/InventorySharpnessPlan.tsx",
-          "sha256": "0da29b7711e3fce1dbd750e9f7555869a410867401bdf494a5293a699bfa5109"
+          "sha256": "edbcf8fda94321dd16e8686f5ec1ab79518ef02aebb6f453646dc36748631e27"
+        },
+        {
+          "path": "src/screens/InventorySharpnessTarget.tsx",
+          "sha256": "4061b5d6b29827e5333a3fc6956a7292814d7049a1bb0b29cebf04cc17ab26ed"
+        },
+        {
+          "path": "src/screens/SharpnessCardSlots.tsx",
+          "sha256": "22959abed1d7fb8b5c7e91bae9dc670248098b3a723ebdab2301f4b739eb3c20"
         },
         {
           "path": "src/screens/damagePresentation.ts",
