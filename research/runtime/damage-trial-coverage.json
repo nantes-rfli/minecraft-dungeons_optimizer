@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "revision": "primary-lunge-trial-v1",
+  "surface": "/purpose/inventory",
+  "equipmentIds": ["soul-knife", "eternal-knife", "truthseeker"],
+  "trial": "ungilded primary Lunge with explicit no normal choice or one normal Sharpness tier",
+  "comparison": "one evaluated melee pair and the same confirmed armor under the same primary Lunge scenario",
+  "sharpnessTiers": [0, 1, 2, 3],
+  "catalogEquipmentAdded": 0,
+  "nativeClaimsAdded": 0,
+  "savedFieldsAdded": 0
+}

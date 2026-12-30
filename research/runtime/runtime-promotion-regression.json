@@ -2139,7 +2139,7 @@
     "damage-composition": {
       "author": "/root/recovery_product",
       "harness": "playwright",
-      "passedAt": "2026-12-30T09:47:42.528Z",
+      "passedAt": "2026-12-30T10:15:00.456Z",
       "testsPassed": 7,
       "spec": {
         "path": "e2e/damage-composition.spec.ts",
@@ -2376,7 +2376,7 @@
         },
         {
           "path": "src/screens/InventoryDamageComposition.tsx",
-          "sha256": "6564437a3a128ec069194f8e5bf26807b5bd28cc7a82c3fe777bd22be40c89dd"
+          "sha256": "b818e01587dbb728e7afcdc6da378bb8d8381b85c962f5e41663038c36b1f80d"
         },
         {
           "path": "src/screens/InventoryEmeraldComposition.tsx",
@@ -2433,13 +2433,29 @@
         {
           "path": "src/screens/damagePresentation.ts",
           "sha256": "65c211e185595f28e7aee93a2f3758b55cb680c1cf82fc7ddfc66587e2ff0f80"
+        },
+        {
+          "path": "src/screens/InventoryDamageTrial.tsx",
+          "sha256": "b680abc13109fbb61b3b22ffe72061382c6c162a1363dad5bd4390374862ed9b"
+        },
+        {
+          "path": "src/core/purpose/damageTrial.ts",
+          "sha256": "cc14f44f75274f651db4605645bad42e4ffbed9b6dc5951e54a220e644f115d1"
+        },
+        {
+          "path": "src/core/purpose/damageTrialSupport.ts",
+          "sha256": "3e815f4caef4efdaf02673302ecfbcf3d8ee1db9d841a3d2c544cd7be0159cc3"
+        },
+        {
+          "path": "research/runtime/damage-trial-support.json",
+          "sha256": "ec37234d548b2fc2261f25f69ce461f58e0ea69cfc2571831b591d49e535cc5f"
         }
       ]
     },
     "recovery-composition": {
       "author": "/root/recovery_product",
       "harness": "playwright",
-      "passedAt": "2026-12-30T09:47:42.528Z",
+      "passedAt": "2026-12-30T10:15:00.456Z",
       "testsPassed": 7,
       "spec": {
         "path": "e2e/recovery-composition.spec.ts",
@@ -2704,7 +2720,7 @@
         },
         {
           "path": "src/screens/InventoryDamageComposition.tsx",
-          "sha256": "6564437a3a128ec069194f8e5bf26807b5bd28cc7a82c3fe777bd22be40c89dd"
+          "sha256": "b818e01587dbb728e7afcdc6da378bb8d8381b85c962f5e41663038c36b1f80d"
         },
         {
           "path": "src/screens/InventoryEmeraldComposition.tsx",
@@ -2765,6 +2781,22 @@
         {
           "path": "src/screens/damagePresentation.ts",
           "sha256": "65c211e185595f28e7aee93a2f3758b55cb680c1cf82fc7ddfc66587e2ff0f80"
+        },
+        {
+          "path": "src/screens/InventoryDamageTrial.tsx",
+          "sha256": "b680abc13109fbb61b3b22ffe72061382c6c162a1363dad5bd4390374862ed9b"
+        },
+        {
+          "path": "src/core/purpose/damageTrial.ts",
+          "sha256": "cc14f44f75274f651db4605645bad42e4ffbed9b6dc5951e54a220e644f115d1"
+        },
+        {
+          "path": "src/core/purpose/damageTrialSupport.ts",
+          "sha256": "3e815f4caef4efdaf02673302ecfbcf3d8ee1db9d841a3d2c544cd7be0159cc3"
+        },
+        {
+          "path": "research/runtime/damage-trial-support.json",
+          "sha256": "ec37234d548b2fc2261f25f69ce461f58e0ea69cfc2571831b591d49e535cc5f"
         }
       ]
     }

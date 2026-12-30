@@ -36,7 +36,7 @@
       "decision": "accepted",
       "reviewer": "Codex /root/card_review",
       "implementer": "Codex /root",
-      "reviewedAt": "2026-12-30T05:06:47Z",
+      "reviewedAt": "2026-12-30T10:14:36Z",
       "scope": {
         "gameVersion": "1.17.0.0",
         "build": "12688467_cert_bugfixpatch1_2022-11-23",
@@ -97,7 +97,7 @@
         },
         {
           "path": "src/screens/InventoryDamageComposition.tsx",
-          "sha256": "6564437a3a128ec069194f8e5bf26807b5bd28cc7a82c3fe777bd22be40c89dd"
+          "sha256": "b818e01587dbb728e7afcdc6da378bb8d8381b85c962f5e41663038c36b1f80d"
         },
         {
           "path": "src/screens/InventorySharpnessPlan.tsx",
@@ -117,7 +117,7 @@
       "author": "Codex /root/card_runner",
       "runner": "Codex /root/card_runner",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-30T09:47:42.528Z",
+      "passedAt": "2026-12-30T10:15:00.456Z",
       "testsPassed": 2,
       "testedArtifacts": [
         {
@@ -127,6 +127,10 @@
         {
           "path": "e2e/damage-exclusion-comparison.spec.ts",
           "sha256": "a76b9b1f3444fd87e84635ef8d44a2f82c0744e8c745bcafaa00299cb409cf96"
+        },
+        {
+          "path": "e2e/damage-trial.spec.ts",
+          "sha256": "cb49fe44effd738beddef4a41bfc739c6382767f3491fb2aa3d652ef9e4e3904"
         },
         {
           "path": "e2e/recovery-composition.spec.ts",
@@ -149,6 +153,10 @@
           "sha256": "caa6dd7fc486bfa024a3aad36a3705ed5d6cd069b81b90cfc846eb62a918da21"
         },
         {
+          "path": "research/runtime/damage-trial-support.json",
+          "sha256": "ec37234d548b2fc2261f25f69ce461f58e0ea69cfc2571831b591d49e535cc5f"
+        },
+        {
           "path": "research/runtime/recovery-composition-support.json",
           "sha256": "a4f8120cbdab6263667d98798e63e5df51fa910e64f002f419870acb21ee12e5"
         },
@@ -167,6 +175,14 @@
         {
           "path": "src/core/purpose/damageEquipmentScope.ts",
           "sha256": "8db2e835e4cd5a594024bf2aa6a17459d080203633058808c172b1397fa5af3b"
+        },
+        {
+          "path": "src/core/purpose/damageTrial.ts",
+          "sha256": "cc14f44f75274f651db4605645bad42e4ffbed9b6dc5951e54a220e644f115d1"
+        },
+        {
+          "path": "src/core/purpose/damageTrialSupport.ts",
+          "sha256": "3e815f4caef4efdaf02673302ecfbcf3d8ee1db9d841a3d2c544cd7be0159cc3"
         },
         {
           "path": "src/core/purpose/emeraldComposition.ts",
@@ -218,11 +234,15 @@
         },
         {
           "path": "src/screens/InventoryDamageComposition.tsx",
-          "sha256": "6564437a3a128ec069194f8e5bf26807b5bd28cc7a82c3fe777bd22be40c89dd"
+          "sha256": "b818e01587dbb728e7afcdc6da378bb8d8381b85c962f5e41663038c36b1f80d"
         },
         {
           "path": "src/screens/InventoryDamageExclusion.tsx",
           "sha256": "60b856c70416438778abbab2c54543af9f74a36c338e3c894d00a2b68d30f75b"
+        },
+        {
+          "path": "src/screens/InventoryDamageTrial.tsx",
+          "sha256": "b680abc13109fbb61b3b22ffe72061382c6c162a1363dad5bd4390374862ed9b"
         },
         {
           "path": "src/screens/InventoryPurposePage.tsx",

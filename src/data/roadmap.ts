@@ -152,7 +152,7 @@ export const ROADMAP_WORK_UNITS: readonly RoadmapWorkUnit[] = [
     goal: '所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。',
     dependsOn: ['P2'],
     completionCriteria: '合法な構成と費用、使える条件、保留理由を示し、仮追加・個体必須・同時除外・旧保存を代表事例と独立回帰で検証できる。',
-    nextAction: '単発構成での個体固定・同時除外とSharpnessの個体選択を保全し、同じ条件で採用範囲を明示できる仮追加を検討する。',
+    nextAction: '単発構成での固定・同時除外・入手候補の試算を保全し、採用済みの条件で構成とポイント配分を一緒に探索できる範囲を確かめる。',
   },
   {
     id: 'P6',
