@@ -1,5 +1,6 @@
 import type { InventoryGridItem } from '../../inventory/gridPresentation'
 import { damageCandidates, searchDamageComposition, type DamageBuild, type DamageScenario } from './damageComposition'
+import { resolveDamageEquipmentScope } from './damageEquipmentScope'
 import { enumerateEnchantUpgrades, MAX_ENCHANT_POINT_BALANCE, type EnchantTarget, type EnchantUpgradeVariant } from './enchantComposition'
 
 import { SHARPNESS_PLAN_ENABLED, SHARPNESS_PLAN_WEAPONS } from './sharpnessPlanSupport'
@@ -36,10 +37,9 @@ export function compareSharpnessPlan(items: readonly InventoryGridItem[], input:
 
   // Use the original inventory so a hypothetical copy cannot bypass duplicate,
   // identity, effect, or exact-card confirmation checks on the owned item.
-  const candidates = damageCandidates(items)
-  const weapon = candidates.find(({ item }) => item.instanceId === input.weaponId && isSharpnessPlanWeapon(item))
-  const armor = candidates.find(({ item }) => item.instanceId === input.armorId && item.category === 'armor')
-  if (!weapon || !armor) return { status: 'held', reason: 'scope' }
+  const { candidates, weapon, armor } = resolveDamageEquipmentScope(damageCandidates(items), 'melee', input)
+  if (!weapon || !armor || !isSharpnessPlanWeapon(weapon.item)) return { status: 'held', reason: 'scope' }
+  if (!candidates) return { status: 'held', reason: 'baseline' }
   const score = (candidate: typeof weapon, attested: ReadonlyMap<string, string>) => {
     const result = searchDamageComposition([candidate, armor], scenario, confirmedScenario, attested, armorConfirmations, new Map())
     return result.status === 'evaluated' ? result.results[0] : undefined

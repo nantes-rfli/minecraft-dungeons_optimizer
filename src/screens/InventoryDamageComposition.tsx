@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { damageCandidates, damageCandidateReason, searchDamageComposition, guardianRecordValue, type DamageCandidate, type DamageBuild, type DamageReading,
   MAX_DAMAGE_COMBINATIONS } from '../core/purpose/damageComposition'
+import { resolveDamageEquipmentScope, type RequiredDamageEquipment } from '../core/purpose/damageEquipmentScope'
 import { SHARPNESS_PLAN_ENABLED } from '../core/purpose/sharpnessPlan'
 import { InventorySharpnessPlan } from './InventorySharpnessPlan'
 import { DAMAGE_COMPOSITION_SCOPE, damageFromBits } from '../domain/damageComposition'
@@ -32,11 +33,12 @@ function Result({ row }: { row: DamageBuild }) {
 }
 export function InventoryDamageComposition({ items }: { readonly items: readonly InventoryGridItem[] }) {
   const candidates = useMemo(() => damageCandidates(items), [items])
-  const [attack,setAttack] = useState('ranged'), [mode,setMode] = useState(''), [enchanted,setEnchanted] = useState('')
+  const [attack,setAttack] = useState<'ranged' | 'melee'>('ranged'), [mode,setMode] = useState(''), [enchanted,setEnchanted] = useState('')
   const [increase,setIncrease] = useState(''), [m,setM] = useState(''), [current,setCurrent] = useState(''), [maximum,setMaximum] = useState('')
   const [order,setOrder] = useState(''), [directCue,setDirectCue] = useState(false), [confirmed,setConfirmed] = useState(false)
   const [attested,setAttested] = useState<{ readonly items: readonly InventoryGridItem[]; readonly values: ReadonlyMap<string,string>; readonly armors: ReadonlyMap<string,string> }>()
   const [observed,setObserved] = useState<{ readonly items: readonly InventoryGridItem[]; readonly values: ReadonlyMap<string,CardDraft> }>()
+  const [fixed, setFixed] = useState<{ readonly items: readonly InventoryGridItem[]; readonly required: RequiredDamageEquipment }>()
   const [searched,setSearched] = useState<readonly InventoryGridItem[]>()
   const confirmations = attested?.items === items ? attested.values : undefined
   const armorConfirmations = attested?.items === items ? attested.armors : undefined
@@ -49,9 +51,24 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
     enchanted: enchanted ? enchanted === 'enchanted' : undefined, increase: read(increase), m: attack === 'melee' ? read(m) : undefined,
     current: attack === 'melee' ? read(current) : undefined, maximum: attack === 'melee' ? read(maximum) : undefined, order: order || undefined, directCue }),
   [attack,mode,enchanted,increase,m,current,maximum,order,directCue])
-  const report = useMemo(() => searched === items ? searchDamageComposition(candidates, scenario, confirmed,
+  const fixedStale = fixed !== undefined && fixed.items !== items
+  const required = fixedStale ? undefined : fixed?.required
+  const scoped = useMemo(() => fixedStale ? undefined : resolveDamageEquipmentScope(candidates, attack, required).candidates,
+    [fixedStale, candidates, attack, required])
+  const report = useMemo(() => searched === items && scoped ? searchDamageComposition(scoped, scenario, confirmed,
     confirmations ?? new Map(), armorConfirmations ?? new Map(), cardReadings) : undefined,
-  [searched,items,candidates,scenario,confirmed,confirmations,armorConfirmations,cardReadings])
+  [searched,items,scoped,scenario,confirmed,confirmations,armorConfirmations,cardReadings])
+  function fix(slot: keyof RequiredDamageEquipment, value: string) {
+    setFixed((previous) => {
+      const required = { ...(previous?.items === items ? previous.required : undefined), [slot]: value || undefined }
+      return required.weaponId || required.armorId ? { items, required } : undefined
+    })
+    setSearched(undefined)
+  }
+  function clearFixed() {
+    setFixed(undefined)
+    setSearched(undefined)
+  }
   function change(setter: (value: string) => void, value: string) { setter(value); setSearched(undefined) }
   function attest(candidate: DamageCandidate, checked: boolean, armor = false) {
     setAttested((previous) => {
@@ -69,13 +86,15 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
     }); setSearched(undefined)
   }
   const relevant = candidates.filter(({ item }) => item.category === attack || item.category === 'armor')
+  const selectable = relevant.filter(({ legal }) => legal)
+  const visibleCandidates = required && scoped ? scoped.filter(({ item }) => item.category === attack || item.category === 'armor') : relevant
   const guardian = guardianRecordValue()
   return <section className="panel method-card" aria-labelledby="damage-composition-title">
     <h2 id="damage-composition-title">単発ダメージの構成比較</h2>
     <p>同じ条件で現在の武器・防具を組み合わせます。遠距離は同一個体・Powerの中立カードを入力して係数Mの全逆像を計算し、近接は指定した同じMで一次Lungeを比較します。</p>
     <form onSubmit={(event) => { event.preventDefault(); setSearched(items) }}>
       <div className={styles.fields}>
-        <label>評価経路<select value={attack} onChange={(event) => { change(setAttack,event.target.value); setConfirmed(false); setAttested(undefined) }}><option value="ranged">遠距離</option><option value="melee">近接</option></select></label>
+        <label>評価経路<select value={attack} onChange={(event) => { setAttack(event.target.value === 'melee' ? 'melee' : 'ranged'); clearFixed(); setConfirmed(false); setAttested(undefined) }}><option value="ranged">遠距離</option><option value="melee">近接</option></select></label>
         {attack === 'ranged' && <label>命中モード<select value={mode} onChange={(event) => change(setMode,event.target.value)}><option value="">指定なし</option><option value="uncharged">非チャージ</option><option value="charged">完全チャージ</option><option value="single">単発Crossbow</option></select></label>}
         <label>対象のEnchant判定<select value={enchanted} onChange={(event) => change(setEnchanted,event.target.value)}><option value="">指定なし</option><option value="enchanted">成立</option><option value="normal">不成立</option></select></label>
         <label>DamageIncrease<input type="number" min={0} max={1000} step="any" value={increase} onChange={(event) => change(setIncrease,event.target.value)} /></label>
@@ -90,8 +109,23 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
         <label><input type="checkbox" checked={confirmed} onChange={(event) => { setConfirmed(event.target.checked);setSearched(undefined) }} />指定した条件で比較する</label>
       </fieldset>
       {(attested && attested.items !== items || observed && observed.items !== items) && <p role="status">所持装備が更新されました。対象効果と中立カードを再確認してください。</p>}
+      <details>
+        <summary>武器・防具を固定する</summary>
+        <div className={styles.fields}>
+          <label>固定する武器<select value={required?.weaponId ?? ''} onChange={(event) => fix('weaponId', event.target.value)}>
+            <option value="">すべての武器</option>
+            {selectable.filter(({ item }) => item.category === attack).map(({ item }) => <option key={item.instanceId} value={item.instanceId}>{label(item)}</option>)}
+          </select></label>
+          <label>固定する防具<select value={required?.armorId ?? ''} onChange={(event) => fix('armorId', event.target.value)}>
+            <option value="">すべての防具</option>
+            {selectable.filter(({ item }) => item.category === 'armor').map(({ item }) => <option key={item.instanceId} value={item.instanceId}>{label(item)}</option>)}
+          </select></label>
+        </div>
+        {fixed && <button type="button" onClick={clearFixed}>固定条件を解除</button>}
+      </details>
+      {fixedStale && <p role="status">所持装備が更新されました。固定する装備を選び直してください。</p>}
       <h3>所持装備の攻撃効果を確認</h3>
-      <ul className={styles.candidates}>{relevant.map((candidate,index) => {
+      <ul className={styles.candidates}>{visibleCandidates.map((candidate,index) => {
         const { item } = candidate, witness = report?.status === 'evaluated' ? report.retained.get(item.instanceId) : undefined
         const draft = cards?.get(item.instanceId)
         const reason = damageCandidateReason(candidate, attack)
@@ -118,9 +152,13 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
     </form>
     <p>指定条件のsigned Custom magnitudeの絶対値と、明示した直接Cue一致時のHUD整数を表示します。実際のHealth差・攻撃周期・DPS・処分判断は別の評価です。保存データは更新しません。</p>
     {report?.status === 'unknown' && <p role="status">条件を入力して確認してください。単発比較は保留です。</p>}
+    {searched === items && !fixedStale && !scoped && <p role="status">固定した装備を確認できないため、単発比較は保留です。</p>}
     {report?.status === 'unsupported' && <p role="status">入力が条件付きモデルの範囲外です。単発比較は保留です。</p>}
     {report?.status === 'evaluated' && <>
-      <h3>比較結果</h3><dl className="readiness-counts" aria-label="単発構成比較件数">
+      <h3>比較結果</h3>
+      {required && <p>固定した装備 {selectable.filter(({ item }) => item.instanceId === required.weaponId || item.instanceId === required.armorId)
+        .map(({ item }) => label(item)).join(' / ')}</p>}
+      <dl className="readiness-counts" aria-label="単発構成比較件数">
         <div><dt>合法な装備組み合わせ</dt><dd>{count.format(report.legalCount)}</dd></div><div><dt>比較した構成</dt><dd>{count.format(report.evaluatedCount)}</dd></div>
         <div><dt>保留した所持個体</dt><dd>{count.format(report.heldItems.length)}</dd></div><div><dt>条件不足の構成</dt><dd>{count.format(report.heldCount)}</dd></div>
         <div><dt>複合効果の範囲外</dt><dd>{count.format(report.outOfScopeCount)}</dd></div><div><dt>未探索の構成</dt><dd>{count.format(report.uncheckedCount)}</dd></div>
@@ -129,12 +167,14 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
       {report.uncheckedCount > 0n && <p role="status">探索上限 {count.format(MAX_DAMAGE_COMBINATIONS)} 通りに達しました。全体の最良は保留です。</p>}
       {(report.heldItems.length > 0 || report.outOfScopeCount > 0n) && <p>条件不足・逆像なし・別モードなど確認範囲外が残ります。比較済み構成についての推薦です。</p>}
       <p>値の下端が他の上端を超える場合に厳密な優越を判定し、区間の重なる構成を残します。直接Cue一致時は条件付きHUD、それ以外はCustom magnitudeで順位を出します。</p>
-      {!report.results.length && <p role="status">比較できる構成がありません。</p>}
+      {!report.results.length && <p role="status">{required
+        ? '固定した装備を含む構成を比較できません。装備の効果と対象条件を確認してください。' : '比較できる構成がありません。'}</p>}
       <ul className={styles.candidates}>{report.results.map((row) => <Result key={JSON.stringify(row.items.map(({item})=>item.instanceId))} row={row} />)}</ul>
       {report.heldItems.length > 0 && <details open><summary>保留・除外の個体</summary><ul>{report.heldItems.map((entry,index) => <li key={entry.item.instanceId+':'+index} data-damage-held={entry.item.instanceId}>{label(entry.item)} · {entry.reason ? reasonNames[entry.reason] : reasonNames.confirmation}</li>)}</ul></details>}
     </>}
-    {SHARPNESS_PLAN_ENABLED && attack === 'melee' && report?.status === 'evaluated' && <InventorySharpnessPlan
-      items={items} candidates={candidates} scenario={scenario} confirmed={confirmed}
+    {SHARPNESS_PLAN_ENABLED && attack === 'melee' && report?.status === 'evaluated'
+      && (!required || report.results.length > 0) && <InventorySharpnessPlan
+      items={items} candidates={candidates} scenario={scenario} confirmed={confirmed} initialEquipment={required}
       confirmations={confirmations ?? new Map()} armorConfirmations={armorConfirmations ?? new Map()} />}
   </section>
 }
