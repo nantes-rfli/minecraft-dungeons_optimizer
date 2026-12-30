@@ -15,7 +15,7 @@ const paths = {
   regression: 'e2e/sharpness-plan.spec.ts',
 } as const
 const dependencies = [
-  'src/core/purpose/sharpnessPlanSupport.ts', 'src/core/purpose/damageEquipmentScope.ts', 'src/screens/damagePresentation.ts',
+  'src/core/purpose/sharpnessPlanSupport.ts', 'src/core/purpose/damageEquipmentScope.ts', 'src/screens/damagePresentation.ts', 'src/screens/SharpnessCardSlots.tsx', 'src/screens/InventorySharpnessTarget.tsx',
   'src/core/purpose/damageComposition.ts', 'src/core/purpose/damageCompositionSupport.ts',
   'src/core/purpose/enchantComposition.ts', 'src/core/purpose/enchantCompositionSupport.ts',
   'src/domain/damageComposition.ts', 'src/domain/enchantComposition.ts',
@@ -28,7 +28,7 @@ const productPaths = [
   'src/core/purpose/purposeLoadouts.ts',
   'src/screens/InventorySharpnessPlan.tsx', 'src/screens/InventoryDamageComposition.tsx', 'src/screens/InventoryDamageExclusion.tsx', 'src/screens/InventoryPurposePage.tsx',
   'src/inventory/gridPresentation.ts', 'playwright.config.ts',
-  'e2e/damage-composition.spec.ts', 'e2e/recovery-composition.spec.ts', 'e2e/required-damage-equipment.spec.ts', 'e2e/damage-exclusion-comparison.spec.ts',
+  'e2e/damage-composition.spec.ts', 'e2e/recovery-composition.spec.ts', 'e2e/required-damage-equipment.spec.ts', 'e2e/damage-exclusion-comparison.spec.ts', 'e2e/sharpness-budget-target.spec.ts',
 ]
 
 export function requireSharpnessPlanPromotion(manifest: RuntimePromotionManifest) {
@@ -36,6 +36,7 @@ export function requireSharpnessPlanPromotion(manifest: RuntimePromotionManifest
   assert.deepEqual(coverage, {
     schemaVersion: 1, revision: SHARPNESS_PLAN_REVISION, surface: SHARPNESS_PLAN_SURFACE, equipmentIds: SHARPNESS_PLAN_WEAPONS,
     comparison: 'one confirmed owned weapon and one confirmed armor under the same primary Lunge scenario',
+    targetSearch: { sameConfirmedArmor: true, maxWeapons: 781, maxExamples: 24, guarantee: 'lower-endpoint-at-least-target' },
     enchant: 'sharpness', positionCount: 9, extraPointBudget: [0, 1000], catalogEquipmentAdded: 0, nativeClaimsAdded: 0, savedFieldsAdded: 0,
   }, 'Sharpness plan coverage drift')
   requireLimitedDamageCompositionBundle(manifest, bundleRecord, {

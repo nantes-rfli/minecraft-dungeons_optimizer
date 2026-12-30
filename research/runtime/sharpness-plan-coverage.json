@@ -7,6 +7,7 @@
   "enchant": "sharpness",
   "positionCount": 9,
   "extraPointBudget": [0, 1000],
+  "targetSearch": {"sameConfirmedArmor": true, "maxWeapons": 781, "maxExamples": 24, "guarantee": "lower-endpoint-at-least-target"},
   "catalogEquipmentAdded": 0,
   "nativeClaimsAdded": 0,
   "savedFieldsAdded": 0

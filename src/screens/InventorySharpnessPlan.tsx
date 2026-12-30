@@ -3,13 +3,13 @@ import { compareSharpnessPlan, isSharpnessPlanWeapon } from '../core/purpose/sha
 import type { RequiredDamageEquipment } from '../core/purpose/damageEquipmentScope'
 import { damageCandidateReason, type DamageBuild, type DamageCandidate, type DamageScenario } from '../core/purpose/damageComposition'
 import { MAX_ENCHANT_POINT_BALANCE } from '../core/purpose/enchantComposition'
-import { resolveEnchantment } from '../data/enchantmentCatalog'
 import type { InventoryGridItem } from '../inventory/gridPresentation'
 import { damageItemLabel as label, formatDamageExtent as extent } from './damagePresentation'
+import { InventorySharpnessTarget } from './InventorySharpnessTarget'
+import { SharpnessCardSlots } from './SharpnessCardSlots'
 import styles from './purposeEvaluation.module.css'
 
 type Report = ReturnType<typeof compareSharpnessPlan>
-const name = (id: string) => resolveEnchantment(id)?.name.ja ?? id
 const pending = {
   budget: '使用可能なポイントを0〜1,000の整数で指定してください。',
   confirmation: '候補枠・現在の選択・金色枠と予算の確認待ちです。',
@@ -73,10 +73,7 @@ export function InventorySharpnessPlan({ items, candidates, scenario, confirmed,
           value={budget} onChange={(event) => change(setBudget, event.target.value)} /></label>
       </div>
       {weapon && <fieldset className={styles.assumptions}><legend>武器の現在の枠</legend>
-        <ul>{weapon.enchantmentSlots.map(({ candidates: choices, selected }, index) => <li key={index}>
-          枠 {index + 1} · {choices.map(name).join(' / ')} · {selected ? `${name(selected.enchantmentId)} Tier ${selected.tier}` : '選択なし'}
-        </li>)}</ul>
-        <p>{weapon.gildedEnchantment ? `金色枠 ${name(weapon.gildedEnchantment.enchantmentId)} Tier ${weapon.gildedEnchantment.tier}` : '金色枠なし'}</p>
+        <SharpnessCardSlots weapon={weapon} />
         <label><input type="checkbox" checked={checked} onChange={(event) => { setChecked(event.target.checked); setResult(undefined) }} />
           候補枠・選択済みTier・金色枠と、使用できるポイントを確認した</label>
       </fieldset>}
@@ -98,5 +95,8 @@ export function InventorySharpnessPlan({ items, candidates, scenario, confirmed,
       {!result.pending && !result.paid.length && !result.heldCount && <p role="status">予算内で追加できるSharpness強化はありません。</p>}
       {result.uncheckedCount > 0 && <p role="status">探索上限に達したため、比較できた案のみを表示します。</p>}
     </>}
+    {initialEquipment?.weaponId === undefined && weapons.length > 0 && armors.length > 0 && <InventorySharpnessTarget
+      items={items} weapons={weapons} armors={armors} fixedArmorId={initialEquipment?.armorId}
+      scenario={scenario} confirmed={confirmed} confirmations={confirmations} armorConfirmations={armorConfirmations} />}
   </section>
 }
