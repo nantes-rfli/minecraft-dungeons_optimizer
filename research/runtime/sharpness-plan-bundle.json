@@ -21,7 +21,7 @@
       },
       "explanation": {
         "path": "docs/sharpness-single-hit-plan.md",
-        "sha256": "7f301cff67088f4ca9a0ff504ba3eebe6b4751b46d980686269f80a0b777af78"
+        "sha256": "b47fd50420b3bfb13987e681a21a3ecdae6e3273cffcfbd3a5c743141219517b"
       },
       "coverage": {
         "path": "research/runtime/sharpness-plan-coverage.json",
@@ -36,7 +36,7 @@
       "decision": "accepted",
       "reviewer": "Codex /root/card_review",
       "implementer": "Codex /root",
-      "reviewedAt": "2026-12-30T04:41:30Z",
+      "reviewedAt": "2026-12-30T05:06:47Z",
       "scope": {
         "gameVersion": "1.17.0.0",
         "build": "12688467_cert_bugfixpatch1_2022-11-23",
@@ -49,7 +49,7 @@
         },
         {
           "path": "docs/sharpness-single-hit-plan.md",
-          "sha256": "7f301cff67088f4ca9a0ff504ba3eebe6b4751b46d980686269f80a0b777af78"
+          "sha256": "b47fd50420b3bfb13987e681a21a3ecdae6e3273cffcfbd3a5c743141219517b"
         },
         {
           "path": "research/runtime/sharpness-plan-support.json",
@@ -93,7 +93,23 @@
         },
         {
           "path": "src/core/purpose/damageEquipmentScope.ts",
-          "sha256": "b106d6cb712b10fa9a852976692d59c04c10d69ad119f0d02b0acb98a1166e0f"
+          "sha256": "8db2e835e4cd5a594024bf2aa6a17459d080203633058808c172b1397fa5af3b"
+        },
+        {
+          "path": "src/screens/InventoryDamageComposition.tsx",
+          "sha256": "6564437a3a128ec069194f8e5bf26807b5bd28cc7a82c3fe777bd22be40c89dd"
+        },
+        {
+          "path": "src/screens/InventorySharpnessPlan.tsx",
+          "sha256": "0da29b7711e3fce1dbd750e9f7555869a410867401bdf494a5293a699bfa5109"
+        },
+        {
+          "path": "src/screens/InventoryDamageExclusion.tsx",
+          "sha256": "60b856c70416438778abbab2c54543af9f74a36c338e3c894d00a2b68d30f75b"
+        },
+        {
+          "path": "src/screens/damagePresentation.ts",
+          "sha256": "65c211e185595f28e7aee93a2f3758b55cb680c1cf82fc7ddfc66587e2ff0f80"
         }
       ]
     },
@@ -101,12 +117,16 @@
       "author": "Codex /root/card_runner",
       "runner": "Codex /root/card_runner",
       "harness": "playwright-chromium",
-      "passedAt": "2026-12-30T04:44:22.349Z",
+      "passedAt": "2026-12-30T09:47:42.528Z",
       "testsPassed": 2,
       "testedArtifacts": [
         {
           "path": "e2e/damage-composition.spec.ts",
           "sha256": "9a4e5df2c8b5e3d959c7565d8b571de2690d2d7c51bbabb3634ec6ef2522e60f"
+        },
+        {
+          "path": "e2e/damage-exclusion-comparison.spec.ts",
+          "sha256": "a76b9b1f3444fd87e84635ef8d44a2f82c0744e8c745bcafaa00299cb409cf96"
         },
         {
           "path": "e2e/recovery-composition.spec.ts",
@@ -146,7 +166,7 @@
         },
         {
           "path": "src/core/purpose/damageEquipmentScope.ts",
-          "sha256": "b106d6cb712b10fa9a852976692d59c04c10d69ad119f0d02b0acb98a1166e0f"
+          "sha256": "8db2e835e4cd5a594024bf2aa6a17459d080203633058808c172b1397fa5af3b"
         },
         {
           "path": "src/core/purpose/emeraldComposition.ts",
@@ -198,7 +218,11 @@
         },
         {
           "path": "src/screens/InventoryDamageComposition.tsx",
-          "sha256": "3feb69b30da513f991db9288a1ac2b9956681f6929ab620bf9c1f30a53d21642"
+          "sha256": "6564437a3a128ec069194f8e5bf26807b5bd28cc7a82c3fe777bd22be40c89dd"
+        },
+        {
+          "path": "src/screens/InventoryDamageExclusion.tsx",
+          "sha256": "60b856c70416438778abbab2c54543af9f74a36c338e3c894d00a2b68d30f75b"
         },
         {
           "path": "src/screens/InventoryPurposePage.tsx",
@@ -210,7 +234,11 @@
         },
         {
           "path": "src/screens/InventorySharpnessPlan.tsx",
-          "sha256": "d7794bfe50d5aba8c3e0783e0d0679023358191bbd9a6d943a8d133b4d823186"
+          "sha256": "0da29b7711e3fce1dbd750e9f7555869a410867401bdf494a5293a699bfa5109"
+        },
+        {
+          "path": "src/screens/damagePresentation.ts",
+          "sha256": "65c211e185595f28e7aee93a2f3758b55cb680c1cf82fc7ddfc66587e2ff0f80"
         },
         {
           "path": "src/screens/purposeEvaluation.module.css",

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { damageCandidates, searchDamageComposition } from '../src/core/purpose/damageComposition'
-import { resolveDamageEquipmentScope } from '../src/core/purpose/damageEquipmentScope'
+import { excludeDamageEquipment, resolveDamageEquipmentScope } from '../src/core/purpose/damageEquipmentScope'
 import { getEquipmentCatalogEntry } from '../src/data/equipmentCatalog'
 import type { InventoryGridItem } from '../src/inventory/gridPresentation'
 
@@ -62,5 +62,41 @@ describe('optional required damage equipment', () => {
     withoutKnife.delete(knife.instanceId)
     const result = searchDamageComposition(scoped.candidates!, scenario, true, withoutKnife, confirmed, new Map())
     expect(result).toMatchObject({ status: 'evaluated', legalCount: 1n, evaluatedCount: 0n, heldCount: 1n, results: [] })
+  })
+})
+
+describe('simultaneous damage equipment exclusions', () => {
+  it('retains a tied comparison after excluding one, then finds the lower remaining pair after excluding both', () => {
+    const same = { ...other, instanceId: 'same' }
+    const full = damageCandidates([other, same, knife, coat])
+    const attested = new Map(full.map(({ item, signature }) => [item.instanceId, signature]))
+    const evaluate = (input: readonly (typeof full)[number][]) => {
+      const result = searchDamageComposition(input, scenario, true, attested, attested, new Map())
+      if (result.status !== 'evaluated') throw new Error(result.reason)
+      return result
+    }
+    const baseline = evaluate(full)
+    const one = evaluate(excludeDamageEquipment(full, 'melee', new Set([other.instanceId]))!)
+    const both = evaluate(excludeDamageEquipment(full, 'melee', new Set([other.instanceId, same.instanceId]))!)
+    expect(baseline.results[0]?.raw).toEqual(one.results[0]?.raw)
+    expect(one.results[0]?.items[0].item).toBe(same)
+    expect(both.results[0]?.items[0].item).toBe(knife)
+    expect(both.results[0]!.raw[1]).toBeLessThan(baseline.results[0]!.raw[0])
+    expect(baseline.legalCount).toBe(3n)
+    expect(both.legalCount).toBe(1n)
+    expect(full).toHaveLength(4)
+  })
+
+  it('refuses ambiguous or foreign exclusions and never reintroduces a fixed companion', () => {
+    expect(excludeDamageEquipment(candidates, 'melee', new Set())).toBe(candidates)
+    expect(excludeDamageEquipment(candidates, 'melee', new Set(['missing']))).toBeUndefined()
+    expect(excludeDamageEquipment(candidates, 'melee', new Set([bow.instanceId]))).toBeUndefined()
+    const ambiguous = [{ ...candidates[0]! }, ...candidates]
+    expect(excludeDamageEquipment(ambiguous, 'melee', new Set([other.instanceId, second.instanceId]))).toBeUndefined()
+    const fixed = resolveDamageEquipmentScope(candidates, 'melee', { armorId: coat.instanceId })
+    const noArmor = excludeDamageEquipment(fixed.candidates!, 'melee', new Set([coat.instanceId]))
+    expect(noArmor?.some(({ item }) => item.category === 'armor')).toBe(false)
+    expect(searchDamageComposition(noArmor!, scenario, true, confirmed, confirmed, new Map()))
+      .toMatchObject({ status: 'evaluated', legalCount: 0n, evaluatedCount: 0n, results: [] })
   })
 })

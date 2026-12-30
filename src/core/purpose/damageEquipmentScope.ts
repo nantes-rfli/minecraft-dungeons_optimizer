@@ -28,3 +28,11 @@ export function resolveDamageEquipmentScope(candidates: readonly DamageCandidate
       && (item.category !== 'armor' || armorId === undefined || item.instanceId === armorId)) : undefined,
   }
 }
+
+export function excludeDamageEquipment(candidates: readonly DamageCandidate[], attack: 'melee' | 'ranged', excluded: ReadonlySet<string>) {
+  if (!excluded.size) return candidates
+  const selected = candidates.filter(({ item }) => excluded.has(item.instanceId))
+  if (selected.length !== excluded.size || new Set(selected.map(({ item }) => item.instanceId)).size !== excluded.size
+    || selected.some(({ item, legal }) => !legal || item.category !== attack && item.category !== 'armor')) return undefined
+  return candidates.filter(({ item }) => !excluded.has(item.instanceId))
+}

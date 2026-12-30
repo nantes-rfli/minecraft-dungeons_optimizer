@@ -3,6 +3,8 @@ import { damageCandidates, damageCandidateReason, searchDamageComposition, guard
   MAX_DAMAGE_COMBINATIONS } from '../core/purpose/damageComposition'
 import { resolveDamageEquipmentScope, type RequiredDamageEquipment } from '../core/purpose/damageEquipmentScope'
 import { SHARPNESS_PLAN_ENABLED } from '../core/purpose/sharpnessPlan'
+import { InventoryDamageExclusion } from './InventoryDamageExclusion'
+import { damageItemLabel as label, formatDamageNumber as number, formatDamageExtent as extent } from './damagePresentation'
 import { InventorySharpnessPlan } from './InventorySharpnessPlan'
 import { DAMAGE_COMPOSITION_SCOPE, damageFromBits } from '../domain/damageComposition'
 import type { InventoryGridItem } from '../inventory/gridPresentation'
@@ -13,11 +15,8 @@ const reasonNames = { identity: '装備の種類または個体IDを確認でき
   profile: '中立カード/基準命中の確認範囲外', effect: '固定または追加効果の組合せが確認範囲外', confirmation: '対象攻撃効果と有効状態の確認待ち', card: '中立カードの入力・確認待ち', health: 'Committedの対象現在/最大Healthが未確認または範囲外' }
 const sourceNames = { normal: '通常枠', 'built-in': '固有', gilded: '金色' }
 const labels = { power: 'Power', sharpness: 'Sharpness', unchanting: 'Unchanting', supercharge: 'Supercharge' }
-const number = (value: number) => Number(value.toPrecision(9)).toString()
-const extent = (range: readonly [number,number]) => range[0] === range[1] ? number(range[0]) : `${number(range[0])} ～ ${number(range[1])}`
 const count = new Intl.NumberFormat('ja-JP')
 const read = (value: string) => value.trim() === '' ? undefined : Number(value)
-const label = (item: InventoryGridItem) => `${item.catalog.name.ja ?? item.catalog.name.en} · Power ${item.powerLevel} · ${item.instanceId}`
 type CardDraft = { readonly signature: string; readonly low: string; readonly high: string; readonly confirmed: boolean }
 function Result({ row }: { row: DamageBuild }) {
   return <li data-damage-build={JSON.stringify(row.items.map(({ item }) => item.instanceId))}>
@@ -172,6 +171,9 @@ export function InventoryDamageComposition({ items }: { readonly items: readonly
       <ul className={styles.candidates}>{report.results.map((row) => <Result key={JSON.stringify(row.items.map(({item})=>item.instanceId))} row={row} />)}</ul>
       {report.heldItems.length > 0 && <details open><summary>保留・除外の個体</summary><ul>{report.heldItems.map((entry,index) => <li key={entry.item.instanceId+':'+index} data-damage-held={entry.item.instanceId}>{label(entry.item)} · {entry.reason ? reasonNames[entry.reason] : reasonNames.confirmation}</li>)}</ul></details>}
     </>}
+    {scoped && report?.status === 'evaluated' && report.results.length > 0 && <InventoryDamageExclusion
+      baseline={report} candidates={scoped} attack={attack} scenario={scenario} confirmed={confirmed}
+      confirmations={confirmations ?? new Map()} armorConfirmations={armorConfirmations ?? new Map()} cardReadings={cardReadings} />}
     {SHARPNESS_PLAN_ENABLED && attack === 'melee' && report?.status === 'evaluated'
       && (!required || report.results.length > 0) && <InventorySharpnessPlan
       items={items} candidates={candidates} scenario={scenario} confirmed={confirmed} initialEquipment={required}

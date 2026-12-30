@@ -5,13 +5,11 @@ import { damageCandidateReason, type DamageBuild, type DamageCandidate, type Dam
 import { MAX_ENCHANT_POINT_BALANCE } from '../core/purpose/enchantComposition'
 import { resolveEnchantment } from '../data/enchantmentCatalog'
 import type { InventoryGridItem } from '../inventory/gridPresentation'
+import { damageItemLabel as label, formatDamageExtent as extent } from './damagePresentation'
 import styles from './purposeEvaluation.module.css'
 
 type Report = ReturnType<typeof compareSharpnessPlan>
-const number = (value: number) => Number(value.toPrecision(9)).toString()
-const extent = ([min, max]: readonly [number, number]) => min === max ? number(min) : `${number(min)} ～ ${number(max)}`
 const name = (id: string) => resolveEnchantment(id)?.name.ja ?? id
-const label = (item: InventoryGridItem) => `${item.catalog.name.ja ?? item.catalog.name.en} · Power ${item.powerLevel} · ${item.instanceId}`
 const pending = {
   budget: '使用可能なポイントを0〜1,000の整数で指定してください。',
   confirmation: '候補枠・現在の選択・金色枠と予算の確認待ちです。',
