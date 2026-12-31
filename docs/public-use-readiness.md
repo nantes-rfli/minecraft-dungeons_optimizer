@@ -53,6 +53,17 @@ axe-coreのWCAG 2 A/AA・2.1 AA対象で主要入力/結果とMethodologyを自�
 
 ## Bundle / Loading
 
+2026-12-31の配信用ビルドでは、総合OptimizerのWorkerに読み込むSource Harvestを、近接4経路が参照する固有効果の78 claim・82 source行に絞り込みました。元資料は完全なまま保存し、`npm run harvest:sources` で同じ順序・重複を保つ抜粋を再生成できます。既存の `npm run audit:source-harvest` は抜粋の欠損と差分も検出します。
+
+| 計測項目 | 変更前 | 変更後 |
+| --- | ---: | ---: |
+| Worker、minify後 | 4,842,219 bytes | 3,786,693 bytes |
+| Worker、同じ設定のgzip | 427,113 bytes | 372,311 bytes |
+| Worker作成から初回の評価可否応答、中央値 | 191.2 ms | 151.2 ms |
+| 同じ応答のp95 | 226.9 ms | 159.4 ms |
+
+架空の所持品1例を使い、キャッシュなしのlocalhost配信とChromiumの新規コンテキストで前後を交互に24回ずつ測定しました。評価可否の応答は全回一致。表示完了までの時間や実機の通信時間はこの測定の範囲外です。
+
 変更前buildでclient chunk >500kB警告を再現しました。MethodologyがCoverage/research詳細を静的importし、OptimizerもUIと同時に読み込まれていました。MethodologyをReact.lazy / Suspenseで遅延読み込みし、探索を独立Worker bundleへ移しました。Evidence削除・validation省略はしていません。共有runtime catalogや入力validationに必要なauditは引き続き利用します。
 
 2026-09-05のローカルbuildでは500kB警告が解消。minify後の主なJavaScriptは以下です（gzip前、chunk名はbuildごとに変化）。

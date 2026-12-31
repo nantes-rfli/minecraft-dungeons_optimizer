@@ -2,7 +2,7 @@ import { isolatedChainsMeleeIsEligible, isolatedChainsScenarioIssue } from './is
 import identities from '../../research/domain/formal/identity-evidence-v1.json' with { type: 'json' }
 import values from '../../research/domain/formal/value-availability-v2.json' with { type: 'json' }
 import profiles from '../../research/melee-attack-profile-audit.json' with { type: 'json' }
-import harvest from '../../research/source-harvest/snapshots/dungeons-tools-2026-09-06.json' with { type: 'json' }
+import harvest from '../../research/source-harvest/melee-intrinsic-ownership.json' with { type: 'json' }
 import approvals from '../../research/runtime/observed-melee-combo-reuse.json' with { type: 'json' }
 import sharpnessApproval from '../../research/runtime/observed-sharpness-combo-reuse.json' with { type: 'json' }
 import radianceApproval from '../../research/runtime/observed-radiance-combo-reuse.json' with { type: 'json' }

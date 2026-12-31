@@ -2,9 +2,18 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createServer } from 'vite'
+import { buildMeleeIntrinsicOwnershipEvidence } from '../src/research/meleeIntrinsicOwnershipEvidence.ts'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const write = process.argv.includes('--write')
+const meleeEvidencePath = path.join(root, 'research/source-harvest/melee-intrinsic-ownership.json')
+const meleeEvidence = `${JSON.stringify(buildMeleeIntrinsicOwnershipEvidence(), null, 2)}\n`
+// Generate the excerpt before the full audit loads the runtime adapters that consume it.
+if (write) fs.writeFileSync(meleeEvidencePath, meleeEvidence)
+else if (!fs.existsSync(meleeEvidencePath) || fs.readFileSync(meleeEvidencePath, 'utf8') !== meleeEvidence) {
+  throw new Error('Melee intrinsic ownership evidence is stale or missing; run npm run harvest:sources')
+}
+
 const server = await createServer({ root, configFile: false, server: { middlewareMode: true, hmr: false, watch: null, ws: false } })
 
 try {

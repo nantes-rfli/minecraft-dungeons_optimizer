@@ -3,7 +3,8 @@ import approvals from '../../research/runtime/builtin-proc-melee-reuse.json' wit
 import snapshot from '../../research/sources/builtin-proc-melee-source-snapshot.json' with { type: 'json' }
 import identities from '../../research/domain/formal/identity-evidence-v1.json' with { type: 'json' }
 import profiles from '../../research/melee-attack-profile-audit.json' with { type: 'json' }
-import harvest from '../../research/source-harvest/snapshots/dungeons-tools-2026-09-06.json' with { type: 'json' }
+import harvest from '../../research/source-harvest/melee-intrinsic-ownership.json' with { type: 'json' }
+import type { MeleeIntrinsicOwnershipEvidence } from '../research/meleeIntrinsicOwnershipEvidence'
 import procAudit from '../../research/damage-event-audit.json' with { type: 'json' }
 import { BUILTIN_PROC_MELEE_FACTS, BUILTIN_PROC_MELEE_IDS, builtinProcMeleeEnchantments, builtinProcProfileSource, builtinProcStatSource, isBuiltinProcMeleeId } from '../data/builtinProcMelee'
 import { WEAPONS } from '../data/weapons'
@@ -15,7 +16,7 @@ const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 const sourceRef = 'research/sources/builtin-proc-melee-source-snapshot.json'
 const rejected = ['multiple melee targets', 'Pain Cycle', 'Dynamo', 'Death Cap Mushroom', 'Rampaging', 'Armor attack-speed effects', 'Void Strike', 'unreviewed built-in or Research effects', 'existing unsupported enchant/armor combinations']
 export const BUILTIN_PROC_MELEE_LIMITATION = 'Limited: 固定Built-in Tier Iを含む単体・基本速度のみ。Void Strike・速度効果・Pain Cycle/Dynamoは未対応。procは既存公開Power表の範囲内のみで、直撃観測値から外挿しません。'
-export interface BuiltinProcMeleeInputs { approvals: typeof approvals; source: typeof snapshot; identities: typeof identities; profiles: typeof profiles; harvest: typeof harvest; procAudit: typeof procAudit; weapons: typeof WEAPONS; runtimeProfiles: typeof ATTACK_PROFILES }
+export interface BuiltinProcMeleeInputs { approvals: typeof approvals; source: typeof snapshot; identities: typeof identities; profiles: typeof profiles; harvest: MeleeIntrinsicOwnershipEvidence; procAudit: typeof procAudit; weapons: typeof WEAPONS; runtimeProfiles: typeof ATTACK_PROFILES }
 const defaults: BuiltinProcMeleeInputs = { approvals, source: snapshot, identities, profiles, harvest, procAudit, weapons: WEAPONS, runtimeProfiles: ATTACK_PROFILES }
 export function builtinProcMeleeReuseIsEligible(id: string, overrides: Partial<BuiltinProcMeleeInputs> = {}): boolean {
   if (!isBuiltinProcMeleeId(id)) return false
