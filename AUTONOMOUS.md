@@ -20,11 +20,11 @@ Applicationが信頼して利用できるGame Domainをsource-backed / fail-clos
 
 最終ゴールは、3層そのものを完成させることではなく、利用者の装備比較・説明・推薦を実用的に改善できるOptimizerを完成させること。3層はそのためのarchitectureであり、Raw件数、Formal件数、Evidence tooling件数、runtime promotion件数のいずれも単独では最適化対象にしない。
 
-各iterationは **completion frontier** を再計算する。completion frontierとは、(1) Applicationが現在できること、(2) 次に実用価値を増やす最小のuser-facing capability、(3) そのcapabilityを止めている最小のbottleneck（Raw / Domain / Evidence / Runtime / Optimizer / UXのどこか）である。Work Unitは原則としてこのbottleneckを解消するものを選ぶ。候補比較では、**既存coverage内の品質向上** と、**追加の実装可能な装備・mechanicをDomain / Evidence / RuntimeからOptimizerへ到達させるcoverage expansionまたは最寄りのcross-layer blocker解消** を必ず同じ表で比較する。coverageを常に優先するのではなく、安全なcoverage-unlock候補が存在しない場合は既存coverage内のP5 / P6改善を選んでよい。逆に、反復可能なmicro-improvementがuser-facingであることだけでは、coverage reachを広げる候補よりtool completionへの前進が大きいとは扱わない。補助toolingやfoundationは、それ自体が便利だからではなく、名前を挙げたcapabilityの解禁・品質向上・blocker除去へ因果的につながる場合に優先する。
+各iterationは **completion frontier** を再計算する。現在評価できる装備・ゲーム効果・複合条件から、次に利用者の判断を変えられる計算と、それを阻む最小の依存を特定する。優先するのは、新しいゲーム効果や複合戦闘性能の計算、採用済みNativeの評価への接続、総合Optimizerの装備・mechanic追加、通常の装備情報からの導出による必須手動観測の削減。主機能の成立を妨げる問題と、これらを直接解禁するArchitecture / Evidence簡素化も比較対象にする。
 
-初期missionは、Game Domain breadthをApplicationに必要な境界まで効率よく進めつつ、既に利用可能なruntime範囲ではOptimizer / recommendation qualityも並行して前進させること。reusable foundationと安全なbatch populationを優先するが、具体的なValue・説明・比較・推薦改善への経路がないFormal作業や、隣接する補助toolingだけを連鎖的に増やす作業は後順位にする。Research全体の完了をProduct改善の開始条件にしない。ただしroadmapのparameter単位の依存とPromotion gateは維持する。
+Evidence不足時は、その計算を解禁する既存資料、対象を絞った追加Native解析、独立した実ゲーム観測の取得経路を優先する。既存機能の微改善、表示修正、軽微な高速化、補助機能追加は、有効な比較・探索などの主機能が成立しない原因を取り除く場合だけ選ぶ。その因果関係を実例と完了条件で示す。重要な計算やその根拠の取得に進めない場合は、微改善への切り替えを行わず停止する。対象ごとの依存が揃った計算は順に接続できる。
 
-Architecture再評価後の進め方は[ROADMAPの段階的な統合](ROADMAP.md#段階的な統合)に従う。Codex内で対象決定、実装、独立検証、統合と次候補の再評価を行う。通常計画・実装はSol Medium〜High、設計と契約審査はAstra High〜XHighを目安とする。Ultra / Persistentは停止条件が明確な難しいNative研究に絞る。独立検証では担当と入力の由来を分離し、作業が中断したら同じPR記録に検証済みSHA、残件、次の作業を残す。再開時はその記録から影響差分を確認する。
+Architecture再評価後の進め方は[ROADMAPの段階的な統合](ROADMAP.md#段階的な統合)に従う。Codex内で対象決定、実装、独立検証、統合と次候補の再評価を行う。通常計画・実装はSol Medium〜High、難しいNative解析・設計判断・契約審査は必要に応じてAstra High〜XHighを目安とする。Ultra / Persistentは停止条件が明確な難しいNative研究に絞る。独立検証では担当と入力の由来を分離し、作業が中断したら同じPR記録に検証済みSHA、残件、次の作業を残す。再開時はその記録から影響差分を確認する。
 
 固定ローテーション、層ごとのquota、一定回数ごとの強制切替は設けない。同じ層・同じTrack・同じ補助作業が続くことは停止条件ではなく **stagnation signal** とする。signalが出たiterationでは、継続候補と少なくとも1つのApplication / Optimizer候補、1つのcross-layer blocker候補を比較し、それでも継続がcompletion frontier上の最短経路なら続けてよい。逆に、単に「前回の続き」「currentだから」「安全に追加できるから」は継続理由にしない。
 
@@ -47,16 +47,17 @@ Architecture再評価後の進め方は[ROADMAPの段階的な統合](ROADMAP.md
 
 1. `git status --short --branch`、`git fetch origin`、`git rev-parse origin/main`で作業状態とbaseline SHAを確認する。fetch失敗時は古いmainをcurrentと呼ばない。他者の未commit変更をreset/stashせず、必要なら分離する。open PRのhead・対象・担当を確認し、open autonomous PRがあれば [PR handoff and resumption](#pr-handoff-and-resumption) の状態別処理へ進み、次のWork Unitを開始しない。無関係なPRは閉じない。新規iterationは、そのbaselineから`codex/` branchを作ったclean checkoutで以下を読む・実行する。fetchしただけで古い作業branchを監査しない。既存PRの修正時はそのheadを使い、mainとの差を記録する。
 2. 上記正本、対象familyの契約・generator・audit・preservation tests、最近のPRを読む。過去の監査はbaselineと入力を確認する。固定SHAを読むcensusを再実行してもcurrentの再計算にはならない。古い監査を改変せず、current artifactとの差分を照合する。
-3. merged mainのApplication / Optimizerを利用者視点で確認し、completion frontierを1つ定義する。「今できること」「次に増やす実用capability」「そのcapabilityを止める最小bottleneck」を記録する。promotion eligibleが0件でも、既存runtime範囲の推薦品質・比較・説明・入力体験などProduct側で前進できる候補を必ず再探索する。逆にProduct案を作るために未確認semanticsを捏造しない。
+3. merged mainで「現行の計算」「増やす計算・候補装備や省く必須観測」「その最小の依存」を記録する。採用済みNativeの用途未接続、総合外でFormal Identity / Value / Relationが揃う装備、単発終端から戦闘性能への不足、通常の装備情報から導出できる入力を確認する。関連する差分と既存調査を使い、前提が同じ調査を繰り返さない。
 4. 選定に関係する既存read-only auditを実行し、committed artifactからcoverage・blocker・未処理populationを再計算する。auditはcompletion frontierのbottleneckを検証するために使い、auditで見つけた作業を自動的に次の仕事へ昇格させない。Game Domain missionではFormal Identity / Value / Relation / integrationとPromotion eligibilityを比較する。countsには意味と分母とsource pathを添える。文書とartifactの差は記録し、推測で件数を埋めない。
-5. foundation単位の候補を列挙する。候補ごとにTrack、source locator、consumer／解禁するValue、completion frontierとの因果関係、対象母集団と除外理由、依存、完了条件、cost、semantic risk、下表のreadinessを記録する。候補表には最低限、(a) 既存coverage内で完結するApplication / Optimizer品質改善と、(b) coverage reachを増やすDomain / Evidence / Runtime候補またはその最寄りcross-layer blockerを含める。Formalだけでなく利用可能なEvidence内のProduct改善、既存runtime範囲で完結するOptimizer改善、必要なEvidence acquisitionを同じ候補表で比較する。
-6. READY候補を **tool completionへの前進量**、benefit、cost、riskで比較する。理由を残し、最上位を1つ選ぶ。補助tooling候補は、名前を挙げたcapabilityのblockerを実際に閉じる場合を除き、隣接する補助toolingの利便性だけでは上位にしない。候補がない場合もその根拠を残す。作業前に対象・除外・関連検証・preservation baselineを固定する。
+5. foundation単位で、既存Evidenceで計算へ接続できる候補と、その最寄りのEvidence取得候補を同じ表で比較する。Evidence不足は、既存資料で検証できる境界、追加Nativeで検証すべき境界、実ゲームでしか確定できない境界に分ける。候補ごとに利用先・増える計算または減る入力、対象と除外、資料、依存、合格条件、取得経路、cost、semantic risk、下表のreadinessを記録する。
+6. READY候補を **計算能力・総合coverage・入力負担への前進量**、cost、riskで比較する。最有力の実装がEvidence待ちなら、その依存を解消する取得作業も評価する。名指しした主機能の障害を解消する場合だけUX・軽量化・補助toolingを選定対象にする。利用枠に見合う候補がなければ根拠と再開条件を記録して停止する。作業前に対象・除外・関連検証・preservation baselineを固定する。
 
 | Readiness | 判定と扱い |
 | --- | --- |
 | `READY_EXISTING_FOUNDATION` | 必要なEvidenceと依存を満たし、既存schema/adapterで完了できる |
 | `READY_SMALL_FOUNDATION` | Evidenceは存在し、限定adapter / typed kind等の追加で完了できる。変更面と全eligible populationを列挙できる |
-| `NEEDS_EVIDENCE` | source、unit、version、independence等が足りない。実装候補から除外し、必要Evidenceと再開条件を記録 |
+| `READY_EVIDENCE_ACQUISITION` | 解禁先と不足している終端、利用可能な取得経路、独立性、成功・打切り条件が具体的。取得作業として選定できる |
+| `NEEDS_EVIDENCE` | source、unit、version、independence等が足りない。semantic実装を保留し、必要Evidence・取得経路・再開条件を記録 |
 | `SEMANTIC_AMBIGUITY` | source-backedな解釈を一意化できない。semantic実装を停止 |
 | `APPLICATION_NOT_USEFUL` | 具体的consumer・Value・説明・optimizer品質への経路を示せない。形式上追加可能でも選ばない |
 
@@ -69,19 +70,19 @@ ROADMAPの依存条件と計画上の優先順位は、次のように扱う:
 - `current / next`以外を選ぶ場合は、Application payoff・依存解消への効果（該当しなければその旨）と、比較したCurrent/Next候補よりcompletion frontier上で優位な理由をiteration recordへ明示する。逆にCurrentを継続する場合も、直近のWork Unitと同じTrack / layer / support familyが続くなら、他TrackのREADY候補を比較したうえで継続理由を残す。statusだけでもROIだけでも選ばない。
 - 選択が継続的な主作業への昇格など恒久的なproject status変更を意味する場合は、同じiterationで`src/data/roadmap.ts`を更新し、既存generatorでROADMAPへ反映する。単発のbounded contributionならstatus変更は必須ではないが、変更しない理由を記録する。
 
-優先するのは、既存foundationで複数domainを処理できる作業、小さなfoundationで複数domainを解禁する作業、Value / Application / explanation / optimizer qualityを直接改善する作業。Identity breadthはそれらの依存を解消する場合に上げる。単独domain専用Relationや利用予定のない構造は低順位。同程度ならsemantic risk、変更範囲、依存解消効果の順で比較し、なお同等なら候補IDの辞書順で選ぶ。固定スコアやFormal件数の最大化は採用しない。
+同等の前進量なら、既存foundationを活用し複数装備へ安全に展開できる候補を優先する。Identity / RelationやEvidence管理の変更は、計算の依存を直接解消する範囲に絞る。同程度ならsemantic risk、変更範囲、依存解消効果の順で比較し、なお同等なら候補IDの辞書順で選ぶ。固定スコアやFormal件数の最大化は採用しない。
 
 default Work Unitは **1 reusable foundation + そのfoundationで安全に処理可能な全population**。全populationとはEvidence・semantic family・preservation境界が共通のeligible集合であり、Raw全件ではない。1件1PRへ分割する場合は、独立semantic family、高いpreservation risk、schema migration、review boundaryのいずれかを具体的に説明する。共通adapterで異なるfamilyを処理しても、各typed guardをgeneric taxonomyへ潰さない。調査中に集合を修正したら根拠と除外を記録する。
 
 同一Track・同一boundaryのmaintenance defectを選ぶ場合、その時点で隣接する同種invariantも横断確認する。同じacceptance boundary・foundation・同程度のsemantic riskで安全に修正できるものは **1 reusable foundation + all safely eligible adjacent fixes** として1 Work Unitへまとめ、対象と除外理由を記録する。PRサイズや変更ファイル数を目的にしない。
 
-直近の複数Work Unitがmaintenanceだった場合だけでなく、Evidence handoff / audit / validator / acquisition-supportなど **user-facing capabilityを直接増やさないWork Unitが続いた場合** もstagnation signalとして扱う。次のselectionではApplication capability、Optimizer / recommendation quality、reusable breadth foundation、cross-layer handoff、current blocker解消、Evidence acquisition / adoptionを明示的に再探索し、readinessとtool completionへの寄与を比較する。同種のsupport workをさらに選ぶのは、現実的なcorrectness riskまたは具体的なcompletion frontier blockerを閉じ、他のREADY候補よりproject payoffが高い場合に限る。「安全に実装できる」「handoffが少し便利になる」「fail-closed defectを見つけた」だけを連続選定の十分な理由にしない。ただし固定回数での強制切替は行わず、同じcritical pathを進む合理性が残る場合は継続できる。
+既存の計算・総合coverage・必須観測が変わらないWork Unitが続くこともstagnation signalとする。次の選定では、直接の計算拡張と、そのためのEvidence取得・採用を再比較する。補助作業を続ける場合は、その変更で解消する主機能の障害と、他の候補より前進が大きい理由を記録する。固定回数による切替は設けず、前進の根拠がある同じcritical pathは継続できる。
 
 ## Continue, defer, stop
 
 上の境界内では、current-state audit、deterministic census、existing schema reuse、小さなsource adapter、狭いschema/kind/typed semantic extension、batch population、tests・fixtures・expected counts・生成物・docs更新、focused validation、CI Validate、self-review、自己変更のfix-up、commit/push、PR作成・更新、次候補選定を追加確認なしで行う。生成物は正本から更新する。新reject条件にはnegative testを追加し、preservation fixtureを失敗隠しのために書き換えない。
 
-次は対象候補を保留し、安全な別候補があれば選定を続ける。選択中のWork Unitで起きた場合は、そのsemantic実装を進めず再選定またはescalationを記録する:
+次は対象候補を保留し、優先条件を満たす安全な別候補があれば選定を続ける。選択中のWork Unitで起きた場合は、そのsemantic実装を進めず再選定またはescalationを記録する:
 
 - source evidenceが存在しない、またはsource-backedに解釈を一意化できない。
 - configured値からruntime / effective semanticsを推測しなければ進めない。
@@ -92,7 +93,7 @@ default Work Unitは **1 reusable foundation + そのfoundationで安全に処�
 - unknownをruntime値・neutralとして扱う、optimizer objective semanticsを変える、broad generic taxonomyを導入する必要がある。
 - destructive migration、scope外への大規模波及、データや既存作業を失う操作が必要。
 - 今回変更外のvalidation failureが、安全な局所修正では解消できない。
-- 選べる候補がEvidence待ち・曖昧・低ROIだけになった。低ROIとはconsumer/依存解消を示せない、またはそのbenefitに対し専用実装・semantic riskが見合わない場合。比較根拠を記録する。
+- 計算能力・総合coverage・必須入力に実質的な前進を出せる候補がなく、必要Evidenceの取得経路も利用できない。既存機能の微改善だけが残る場合は停止し、比較根拠と再開に必要なEvidence・条件を記録する。
 - CI・権限・必須source・履歴baselineが利用できず、検証の完了を確認できない。
 
 小さなadapter、deterministic audit、狭いkind追加、複数domain、自己変更によるtest failure、docs/count/fixtureの正当な更新は停止理由ではない。反復が進展しない場合は、同一原因へのfix-upを3回までとして診断と未解決点を引き継ぐ。新Evidenceもcode差分も得られない再監査を繰り返さない。ユーザー指定の時間・予算・中断があれば従う。

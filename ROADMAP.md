@@ -2,7 +2,7 @@
 
 ## Current Project Goal
 
-利用可能なEvidenceだけを安全な境界でOptimizerへ反映しつつ、parameter / mechanic単位の根拠を継続的に取得・検証する。Research TrackとProduct Trackは並行し、Research全体の完了をProduct改善の開始条件にしない。
+装備の保持・構成・強化を判断できるOptimizerを完成させる。採用済みの根拠を使って計算できるゲーム効果・複合性能と総合Optimizerの対象を広げ、通常の装備情報から導出が証明された入力の再観測を省く。ResearchとProductは対象ごとに接続する。
 
 旧Phase 0〜8と旧将来計画は[Historical Roadmap](./docs/historical-roadmap.md)へ凍結した。旧Phase番号・旧チェック数・旧percentageはCurrent / Next判断や現行進捗の分母に使用しない。
 
@@ -10,12 +10,17 @@
 
 2026年12月29日のArchitecture再評価に基づき、個体の保持理由、用途別構成、Enchantのポイント配分を製品の中心にする。Raw、Game Domain、Applicationの信頼境界を維持し、実際の機能に必要な個体投影、合法性、予算、条件、結果説明を順に共有する。
 
-1. 既存のカード転記値から同型の所持個体を比べ、総合の成立条件と同点理由を案内する。
-2. 採用済みの強化遷移と性能計算の適用範囲が重なる対象で費用と効果を比較する。Sharpnessと条件付き近接単発を最初の候補にする。
-3. 複数用途で確認できた共通処理を使い、仮追加・個体必須・集合除外と構成・予算の比較へ広げる。保存形式の変更は個別に判断する。
-4. Evidenceと独立実行記録の同一参照を共有し、検証結果と撤回が等価な部分から簡素化する。実測した負担と利用価値で時期を決める。
+同型カード比較、条件付き単発、構成・予算を比較する経路を基盤として、計算の拡張を先に進める。
 
-採用・保存互換性・独立回帰・Full Validateを維持する。新しい実効終端の研究は、具体的な用途の成立か入力削減に必要な証拠を優先する。次の着手は各段階の依存と現行mainで判定する。
+| Evidenceの段階 | 優先して確認する計算と境界 |
+| --- | --- |
+| 既存Evidenceの接続 | 採用済み・用途未接続のNativeとその終端を対応づける。単発damage、MaxHealth書込、資格・順序を固定したクールダウン計算は同じ入力・終端に限って再利用候補にする。総合対象外でFormal 3種が揃う装備は、既存Limitedの式、版、条件、固有効果の適用範囲が揃う対象を探す。新しい利用先は既存の採用手続きで審査する。 |
+| 追加Native解析 | 攻撃周期、攻撃補正の実効writerと取得時点、固有効果の発動・消費を、既存の単発や構成計算につながる順で追う。追う終端と候補装備を限定し、採用済みNativeを照合点として再利用する。 |
+| 独立した実ゲーム観測 | 次回攻撃の実受理、矢消費・命中との対応、入力とtick順、押出し後の接触など、実行時の状態に依存する入力を取得する。内部Powerの実個体への対応や実効属性は、利用先の要求する同じ版・個体・条件で照合する。 |
+
+当面は、通常Bowの未チャージ単射で「命中1回」から「次の発射受理・矢消費・命中」までを同じ時刻基準でつなぐ証拠を優先する。[既存の発射・待機ゲート](docs/ranged-native-integration.md)の検証資産を再利用する。実行時の受理が未確定なら、1.17.0.0の同一個体・通常矢・単一対象で二連射の受理・消費・命中を対応づけた独立traceを取得する。入力時刻とtickが結び付かない場合は周期の採用を保留する。近接ではBoneclubとClaymoreの押出し後の接触が、[既存の完全コンボ評価](docs/observed-melee-combo-reuse.md)を拡張するための候補となる。
+
+ArchitectureとEvidence管理の簡素化は、上記の計算・総合coverage・入力導出を直接解禁する範囲を選ぶ。UX・表示・軽微な高速化・補助機能は主機能を妨げる場合だけ扱う。採用・保存互換性・独立回帰・Full Validateと本人限定Site運用を維持する。選定・停止条件は[AUTONOMOUS](AUTONOMOUS.md)に従う。
 
 ## Current State
 
@@ -54,11 +59,11 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
 
 #### Current
 
-- **R2 — Evidence Acquisition**: Personal Research Quest、独立raw trace、Measure / Experimentを優先度順に取得する。
+- **R2 — Evidence Acquisition**: 総合の計算、装備追加、必須観測の削減を止めている終端を確認し、既存資料で検証できる範囲から進める。不足は追加Native解析または独立実ゲーム観測で埋める。
   - Depends on: R1
   - Unlocks: R3
   - Completion: 対象parameterごとにversion・conditions・unit・run identityを備えた独立Evidenceを保存できる。
-  - Next: Limited DRの8条件を別runとして取得する。
+  - Next: 通常Bowの未チャージ単射で、連続2回の発射受理・通常矢消費・命中を同じ時刻基準で束縛できる独立証拠の取得経路を確認する。条件を確定できた場合に既存の単発計算との接続を審査する。
 
 #### Next
 
@@ -67,6 +72,11 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
   - Entry condition: 対象parameter / mechanicについて独立Evidenceが取得済み
   - Unlocks: P3B
   - Completion: accepted / rejected / heldと理由が再現可能で、未検証値を昇格対象にしない。
+
+- **R4 — Targeted Deep Research**: 計算の解禁に必要な攻撃周期、攻撃補正の実効writer、固有効果の発動・消費に対象を絞ってNativeを追加解析する。実行時の状態が必要な終端は独立した実ゲーム証拠へつなぐ。
+  - Depends on: R2, R3
+  - Entry condition: R2 / R3で追加のnative調査が必要と判断された対象に限る
+  - Completion: 対象の問い、停止条件、runtime relevanceを先に固定し、推測値を生成せず結論を記録する。
 
 #### Blocked
 
@@ -78,18 +88,13 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
 
 #### Later
 
-- **R4 — Targeted Deep Research**: 外部観測でも解けないruntime-relevantな問いに限りnative計算・effective timingを追加調査する。
-  - Depends on: R2, R3
-  - Entry condition: R2 / R3で追加のnative調査が必要と判断された対象に限る
-  - Completion: 対象の問い、停止条件、runtime relevanceを先に固定し、推測値を生成せず結論を記録する。
-
 - **R5 — Evidence Maintenance / Version Drift**: source revision、game version、conflict、採用済みEvidenceのdriftを追跡する。
   - Depends on: R1
   - Completion: drift検出と再検証条件がparameter単位で記録される。
 
 ### Product Track
 
-現在利用可能なEvidenceを安全な境界で製品へ反映し、coverage・推薦品質・説明・UXを改善する。Research全体の完了を待たず、eligibleな単位だけを扱う。
+採用可能なEvidenceを計算へ接続し、総合coverageと手動観測なしで成立する評価を広げる。Research全体の完了を待たず、対象ごとの依存が揃った単位を扱う。
 
 #### Done
 
@@ -116,21 +121,22 @@ Optimizerが使用するparameter / mechanicの根拠を取得・検証し、採
 
 #### Current
 
-- **P5 — Recommendation / Optimizer Quality**: 所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。
-  - Depends on: P2
-  - Completion: 合法な構成と費用、使える条件、保留理由を示し、仮追加・個体必須・同時除外・旧保存を代表事例と独立回帰で検証できる。
-  - Next: 代表的な所持品の保持・構成選択・強化の手順とモバイル入力を保全し、本人の実データで確認条件の取得と判断の有用性を確かめる。
+- **P4 — Runtime Coverage Expansion**: 採用済みNativeの新しい評価先への接続、複合性能の計算、総合Optimizerの装備・mechanic拡張を優先する。既存Limitedは対象別Reuse審査で展開する。
+  - Depends on: P3
+  - Entry condition: A（新規式・未採用値・未検証interaction）: 対象のR3 accepted/P3B/独立Product regression/atomic bundle必須。B（既存Limitedモデル再利用）: Identity、対象parameterのsource・version、channel/scope/inheritance、非継承とinteraction拒否、個別Evidence宣言、manifest、正負・保存テストを承認済み。適用範囲外はAに戻す。
+  - Completion: 利用者の構成判断を変えられる計算・新規成立装備・削減入力を確かめる。両経路ともsourceからruntime・support manifest・説明・coverage・regressionを一致させ、Unknown/Unclassifiedを数値化せず、LimitedをVerifiedへ自動変更しない。
+  - Next: 未接続の採用済みNativeとFormal 3種が揃う総合対象外から、同じ終端のまま接続できる計算または最小の追加Evidenceで成立する装備群を選ぶ。単発damage・周期・実効入力の境界ごとに判定する。
 
 #### Next
 
-- **P4 — Runtime Coverage Expansion**: 新規mechanicはP3B通過後に昇格する。既存Limited mechanicはsource-backedな対象別Reuse審査を通った場合に限り、独立した経路で適用装備を拡張する。
-  - Depends on: P3
-  - Entry condition: A（新規式・未採用値・未検証interaction）: 対象のR3 accepted/P3B/独立Product regression/atomic bundle必須。B（既存Limitedモデル再利用）: Identity、対象parameterのsource・version、channel/scope/inheritance、非継承とinteraction拒否、個別Evidence宣言、manifest、正負・保存テストを承認済み。適用範囲外はAに戻す。
-  - Completion: 両経路ともsourceからruntime・support manifest・説明・coverage・regressionを一致させ、Unknown/Unclassifiedを数値化せず、LimitedをVerifiedへ自動変更しない。
+- **P5 — Recommendation / Optimizer Quality**: 所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。
+  - Depends on: P2
+  - Completion: 合法な構成と費用、使える条件、保留理由を示し、仮追加・個体必須・同時除外・旧保存を代表事例と独立回帰で検証できる。
+  - Next: 成立した新しい戦闘性能または通常の装備情報から導ける入力を、所持品の比較・構成選択・強化に接続する。
 
 #### Later
 
-- **P6 — Product UX / Public-use Readiness**: Inventory workflow、UX、performance、regression、本人実利用での有用性を継続改善する。
+- **P6 — Product UX / Public-use Readiness**: 既存UX・表示・軽微な高速化・補助機能は、計算・比較・探索が実利用で成立しない原因を解消する場合に扱う。
   - Depends on: P1, P2
   - Completion: 主要フローがaccessibility・performance・E2E基準を満たし、公開判断は別途明示される。
 
