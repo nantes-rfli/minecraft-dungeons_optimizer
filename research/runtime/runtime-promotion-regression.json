@@ -1691,7 +1691,7 @@
     "soul-composition": {
       "author": "/root/recovery_product",
       "harness": "playwright",
-      "passedAt": "2026-12-29T15:27:41.474Z",
+      "passedAt": "2026-12-30T22:39:38.627Z",
       "testsPassed": 7,
       "spec": {
         "path": "e2e/soul-composition.spec.ts",
@@ -1732,7 +1732,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         },
         {
           "path": "research/runtime/card-effect-purpose-review.json",
@@ -1899,7 +1899,7 @@
     "cooldown-composition": {
       "author": "/root/recovery_product",
       "harness": "playwright",
-      "passedAt": "2026-12-29T15:27:41.474Z",
+      "passedAt": "2026-12-30T22:39:38.627Z",
       "testsPassed": 7,
       "spec": {
         "path": "e2e/cooldown-composition.spec.ts",
@@ -1948,7 +1948,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         },
         {
           "path": "research/runtime/card-effect-purpose-review.json",
@@ -2139,7 +2139,7 @@
     "damage-composition": {
       "author": "/root/recovery_product",
       "harness": "playwright",
-      "passedAt": "2026-12-30T15:00:20.845Z",
+      "passedAt": "2026-12-30T22:39:38.627Z",
       "testsPassed": 7,
       "spec": {
         "path": "e2e/damage-composition.spec.ts",
@@ -2196,7 +2196,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         },
         {
           "path": "research/runtime/card-effect-purpose-review.json",
@@ -2463,7 +2463,7 @@
     "recovery-composition": {
       "author": "/root/recovery_product",
       "harness": "playwright",
-      "passedAt": "2026-12-30T15:00:20.845Z",
+      "passedAt": "2026-12-30T22:39:38.627Z",
       "testsPassed": 7,
       "spec": {
         "path": "e2e/recovery-composition.spec.ts",
@@ -2528,7 +2528,7 @@
         },
         {
           "path": "research/runtime/card-effect-purpose-bundle.json",
-          "sha256": "31c09764928520ad079ce68592641943c1763008a7015399a08a2edeace53f1d"
+          "sha256": "67af2a0ec40842f0d1c748f95c7645d7ecdd28a93d9b1d89abf5d21902ab5aac"
         },
         {
           "path": "research/runtime/card-effect-purpose-review.json",

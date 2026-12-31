@@ -71,7 +71,7 @@
       "decision": "accepted",
       "reviewer": "Codex /root/card_review",
       "implementer": "Codex loadout_implementer",
-      "reviewedAt": "2026-12-29T08:52:10Z",
+      "reviewedAt": "2026-12-30T22:39:46Z",
       "evidence": [
         {
           "path": "src/core/purpose/purposeLoadouts.ts",
@@ -115,7 +115,7 @@
         },
         {
           "path": "research/runtime/inventory-purpose-bundle.json",
-          "sha256": "785609fb67e0330dc648723eabd43621940e595520e1a95c92aace8c1b514d26"
+          "sha256": "bd569ebe0e69f858ebf9eddca18aa1420fedc508c3915ac7f577f344e4d9d6be"
         }
       ]
     },
