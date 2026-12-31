@@ -5,7 +5,7 @@
 
 ## Current Goal
 
-Applicationが信頼して利用できるGame Domainを、source-backed / fail-closedな境界のまま広げることが現在の中心です。RawやFormalの件数最大化そのものを目的にせず、Applicationで比較・説明・推薦に使える意味を優先します。
+採用済みEvidenceから計算できるゲーム効果・複合性能と総合Optimizerの対象を広げます。通常の装備情報から導出が証明できた入力の再観測を省き、source-backed / fail-closedの境界を維持します。
 
 ## Where We Are
 
@@ -17,7 +17,7 @@ Applicationが信頼して利用できるGame Domainを、source-backed / fail-c
 
 ### Layer 2 — Game Domain / Canonical
 
-Raw factsをApplicationが安全に扱える装備・値・関係の意味へ変換する層で、現在の主戦場です。Formal Identity / Value / Relationはこの層の内部contractであり、互いに別の意味を持つため件数を単純合算しません。
+Raw factsをApplicationが安全に扱える装備・値・関係の意味へ変換する層です。Formal Identity / Value / Relationはこの層の内部contractであり、互いに別の意味を持つため件数を単純合算しません。
 
 - Formal Identity: 174 matched domains
 - Formal Value: 62 domains（Melee 31 / Ranged 27 / Artifact 4）
@@ -35,12 +35,12 @@ Melee / Armor / Artifactのruntime support manifestでは、Melee enchantmentは
 
 ## Current Focus
 
-Architecture上はLayer 2のGame Domainを、具体的なApplication payoffへつながる単位で前進させることが中心です。同時にroadmap上のCurrent workは次です。
+計算能力・総合coverage・必須観測の削減に直接つながるWork Unitを優先します。Roadmap上のCurrentは次です。
 
-- **R2 — Evidence Acquisition**: Personal Research Quest、独立raw trace、Measure / Experimentを優先度順に取得する。 次: Limited DRの8条件を別runとして取得する。
-- **P5 — Recommendation / Optimizer Quality**: 所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。 次: 代表的な所持品の保持・構成選択・強化の手順とモバイル入力を保全し、本人の実データで確認条件の取得と判断の有用性を確かめる。
+- **R2 — Evidence Acquisition**: 総合の計算、装備追加、必須観測の削減を止めている終端を確認し、既存資料で検証できる範囲から進める。不足は追加Native解析または独立実ゲーム観測で埋める。 次: 通常Bowの未チャージ単射で、連続2回の発射受理・通常矢消費・命中を同じ時刻基準で束縛できる独立証拠の取得経路を確認する。条件を確定できた場合に既存の単発計算との接続を審査する。
+- **P4 — Runtime Coverage Expansion**: 採用済みNativeの新しい評価先への接続、複合性能の計算、総合Optimizerの装備・mechanic拡張を優先する。既存Limitedは対象別Reuse審査で展開する。 次: 未接続の採用済みNativeとFormal 3種が揃う総合対象外から、同じ終端のまま接続できる計算または最小の追加Evidenceで成立する装備群を選ぶ。単発damage・周期・実効入力の境界ごとに判定する。
 
-Formal breadthだけを独立目的にせず、既存DomainのApplication利用、必要なEvidence acquisition、blocker解消を同じcurrent stateから比較して選びます。
+既存Evidenceで解消できる範囲、追加Native解析、独立した実ゲーム観測を切り分けて選びます。UX・軽量化・補助機能の着手条件はAUTONOMOUSに従います。
 
 ## Current Evidence / Domain Snapshot
 
@@ -74,6 +74,7 @@ Formal breadthだけを独立目的にせず、既存DomainのApplication利用�
 Roadmap上のNextは次です。着手時にはその時点のcanonical stateと依存条件を再評価します。
 
 - **R3 — Evidence Validation / Adoption**: 実ゲーム観測または認証済み決定論的Native Evidenceをsemantic / version / conflict / holdout gateで評価し、claim単位のAdoptionDecisionを確定する。
-- **P4 — Runtime Coverage Expansion**: 新規mechanicはP3B通過後に昇格する。既存Limited mechanicはsource-backedな対象別Reuse審査を通った場合に限り、独立した経路で適用装備を拡張する。
+- **R4 — Targeted Deep Research**: 計算の解禁に必要な攻撃周期、攻撃補正の実効writer、固有効果の発動・消費に対象を絞ってNativeを追加解析する。実行時の状態が必要な終端は独立した実ゲーム証拠へつなぐ。
+- **P5 — Recommendation / Optimizer Quality**: 所持個体の保持判断、目的に合う構成、Enchantのポイント配分を順に改善する。既存の総合得点は承認済み条件の比較に使う。 次: 成立した新しい戦闘性能または通常の装備情報から導ける入力を、所持品の比較・構成選択・強化に接続する。
 
 Layer 2では、既存Formal breadthをApplicationへ安全に接続する価値と、Applicationに必要なDomain gapを埋める価値を比較します。Evidence待ちやsemantic ambiguityがある対象はfail-closedのまま保留します。

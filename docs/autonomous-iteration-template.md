@@ -26,6 +26,8 @@
 
 - Inputs: canonical paths, audit commands/results, source locators, historical baseline reconciliation
 - Coverage/blockers: meaning + denominator + source, without a combined percentage
+- 前進量: 増える計算・総合候補、または削減する必須手動観測。Architecture・Evidence・UX作業では解消する主機能の障害と再現例。
+- Evidence不足: 既存資料で確認できる範囲、追加Nativeが必要な終端、実ゲーム観測が必要な終端、利用可能な取得経路と打切り条件。
 
 | Candidate / Track | Readiness | Evidence / dependency | Consumer / benefit | Cost / semantic risk | Decision |
 | --- | --- | --- | --- | --- | --- |
