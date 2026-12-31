@@ -2,10 +2,33 @@ import { describe, expect, it } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createElement } from 'react'
 import { buildSourceHarvest, collectSourceHarvestErrors, HARVEST_CATEGORIES } from '../src/research/sourceHarvest'
+import { buildMeleeIntrinsicOwnershipEvidence } from '../src/research/meleeIntrinsicOwnershipEvidence'
+import snapshot from '../research/source-harvest/snapshots/dungeons-tools-2026-09-06.json'
 import { DataBrowserPage } from '../src/screens/DataBrowserPage'
 
 describe('Phase 4 Source Harvest', () => {
   const harvest = buildSourceHarvest()
+
+  it('preserves the order, multiplicity and absence of melee ownership evidence', () => {
+    const entityId = 'melee-weapon:cutlass'
+    const sourceId = `external-dungeons-tools:${entityId}`
+    const claim = snapshot.claims.find((row) => row.entityId === entityId && row.property === 'intrinsicMechanicOwnership')!
+    const source = snapshot.sources.find((row) => row.id === sourceId)!
+    const repeatedClaim = { ...claim, sourceLocator: 'A second observation' }
+    const repeatedSource = { ...source, title: 'A second source record' }
+    const input = {
+      schemaVersion: snapshot.schemaVersion,
+      targetGameVersion: snapshot.targetGameVersion,
+      claims: [claim, { ...claim, property: 'identity' }, { ...claim, entityId: 'ranged-weapon:bow' }, repeatedClaim],
+      sources: [source, { ...source, id: 'external-dungeons-tools:ranged-weapon:bow' }, repeatedSource],
+    }
+    expect(buildMeleeIntrinsicOwnershipEvidence(input)).toEqual({
+      ...input, claims: [claim, repeatedClaim], sources: [source, repeatedSource],
+    })
+    expect(buildMeleeIntrinsicOwnershipEvidence({ ...input, claims: [], sources: [] })).toEqual({
+      ...input, claims: [], sources: [],
+    })
+  })
 
   it('covers every reconciled major-category population with traceable provenance', () => {
     expect(collectSourceHarvestErrors(harvest)).toEqual([])

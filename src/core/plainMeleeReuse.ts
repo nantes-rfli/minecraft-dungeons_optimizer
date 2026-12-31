@@ -6,11 +6,12 @@ import grants from '../../research/runtime/plain-melee-reuse.json' with { type: 
 import snapshot from '../../research/sources/plain-melee-source-snapshot.json' with { type: 'json' }
 import identity from '../../research/domain/formal/identity-evidence-v1.json' with { type: 'json' }
 import attackAudit from '../../research/melee-attack-profile-audit.json' with { type: 'json' }
-import harvest from '../../research/source-harvest/snapshots/dungeons-tools-2026-09-06.json' with { type: 'json' }
+import harvest from '../../research/source-harvest/melee-intrinsic-ownership.json' with { type: 'json' }
 import { WEAPONS } from '../data/weapons'
 import { ATTACK_PROFILES } from '../data/attackProfiles'
 import { ARMORS } from '../data/armors'
 import { isPlainMeleeId, PLAIN_MELEE_IDS } from '../data/plainMelee'
+import type { MeleeIntrinsicOwnershipEvidence } from '../research/meleeIntrinsicOwnershipEvidence'
 import type { ArmorId } from './armor'
 import type { AttackProfile, Build, Evidence, Scenario, WeaponDefinition, WeaponId } from './types'
 
@@ -25,7 +26,7 @@ export interface PlainMeleeReuseInputs {
   readonly source: typeof snapshot
   readonly identities: typeof identity
   readonly profiles: typeof attackAudit
-  readonly intrinsicSource: typeof harvest
+  readonly intrinsicSource: MeleeIntrinsicOwnershipEvidence
   readonly weapons: Readonly<Record<WeaponId, WeaponDefinition>>
   readonly runtimeProfiles: Readonly<Record<WeaponId, Evidence<AttackProfile>>>
 }

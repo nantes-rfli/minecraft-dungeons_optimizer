@@ -1,6 +1,6 @@
 import identities from '../../research/domain/formal/identity-evidence-v1.json' with { type: 'json' }
 import profiles from '../../research/melee-attack-profile-audit.json' with { type: 'json' }
-import harvest from '../../research/source-harvest/snapshots/dungeons-tools-2026-09-06.json' with { type: 'json' }
+import harvest from '../../research/source-harvest/melee-intrinsic-ownership.json' with { type: 'json' }
 import approval from '../../research/runtime/observed-isolated-chains-reuse.json' with { type: 'json' }
 import nativeProof from '../../research/native/coverage-integration-20261121/chains-dispatch-proof.json' with { type: 'json' }
 import { ISOLATED_CHAINS_MELEE_COMBO_SOURCE as source, isIsolatedChainsMeleeId } from '../data/fixedObservedMeleeCombo'

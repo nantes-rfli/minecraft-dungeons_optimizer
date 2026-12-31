@@ -1,0 +1,1825 @@
+{
+  "schemaVersion": 1,
+  "targetGameVersion": "1.17.0.0",
+  "claims": [
+    {
+      "entityId": "melee-weapon:anchor",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Slow but powerful",
+        "Absorbs some knockback",
+        "Pulls in enemies"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:anchor",
+      "sourceLocator": "https://www.dungeons.tools/weapons/anchor — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:axe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Spin attack move"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:axe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/axe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:backstabber",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Extra damage on unsuspecting enemies"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:backstabber",
+      "sourceLocator": "https://www.dungeons.tools/weapons/backstabber — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:battlestaff-of-terror",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Stylish combo",
+        "Defeated mobs explode"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:battlestaff-of-terror",
+      "sourceLocator": "https://www.dungeons.tools/weapons/battlestaff-of-terror — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:battlestaff",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Stylish combo"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:battlestaff",
+      "sourceLocator": "https://www.dungeons.tools/weapons/battlestaff — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:bee-stinger",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Fast thrusts",
+        "Chance to summon a bee"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:bee-stinger",
+      "sourceLocator": "https://www.dungeons.tools/weapons/bee-stinger — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:bone-cudgel",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Great pushback",
+        "Extra damage to Illagers"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:bone-cudgel",
+      "sourceLocator": "https://www.dungeons.tools/weapons/bone-cudgel — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:boneclub",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Great pushback"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:boneclub",
+      "sourceLocator": "https://www.dungeons.tools/weapons/boneclub — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:bonehead-hammer",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Great splash",
+        "Pulls in enemies",
+        "Special event item"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:bonehead-hammer",
+      "sourceLocator": "https://www.dungeons.tools/weapons/bonehead-hammer — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:broadsword",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Powerful pushback",
+        "Extra damage"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:broadsword",
+      "sourceLocator": "https://www.dungeons.tools/weapons/broadsword — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:broken-sawblade",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Continuous attacks"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:broken-sawblade",
+      "sourceLocator": "https://www.dungeons.tools/weapons/broken-sawblade — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:cackling-broom",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Longer melee reach",
+        "Extra damage to undead",
+        "Special event item"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:cackling-broom",
+      "sourceLocator": "https://www.dungeons.tools/weapons/cackling-broom — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:chill-gale-knife",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Speed burst after mob defeated",
+        "Slows mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:chill-gale-knife",
+      "sourceLocator": "https://www.dungeons.tools/weapons/chill-gale-knife — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:claymore",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Powerful pushback"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:claymore",
+      "sourceLocator": "https://www.dungeons.tools/weapons/claymore — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:coral-blade",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Rapid slashes"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:coral-blade",
+      "sourceLocator": "https://www.dungeons.tools/weapons/coral-blade — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:cursed-axe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Spin attack",
+        "Defeated mobs explode"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:cursed-axe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/cursed-axe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:cutlass",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Reliable Combo"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:cutlass",
+      "sourceLocator": "https://www.dungeons.tools/weapons/cutlass — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:daggers",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Dual wield"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:daggers",
+      "sourceLocator": "https://www.dungeons.tools/weapons/daggers — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:dancers-sword",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Reliable combo",
+        "Increase attack speed"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:dancers-sword",
+      "sourceLocator": "https://www.dungeons.tools/weapons/dancer-s-sword — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:dark-katana",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Extra damage to undead"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:dark-katana",
+      "sourceLocator": "https://www.dungeons.tools/weapons/dark-katana — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:diamond-pickaxe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Mobs drop more emeralds"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:diamond-pickaxe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/diamond-pickaxe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:diamond-sword",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Extra damage"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:diamond-sword",
+      "sourceLocator": "https://www.dungeons.tools/weapons/diamond-sword — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:double-axe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Spin attack"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:double-axe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/double-axe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:encrusted-anchor",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Slow but powerful",
+        "Absorbs some knockback",
+        "Pulls in enemies",
+        "Inflicts poison"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:encrusted-anchor",
+      "sourceLocator": "https://www.dungeons.tools/weapons/encrusted-anchor — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:eternal-knife",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Thrust attack",
+        "Chance to gain souls",
+        "+2 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:eternal-knife",
+      "sourceLocator": "https://www.dungeons.tools/weapons/eternal-knife — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:fangs-of-frost",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Dual wield",
+        "Slows mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:fangs-of-frost",
+      "sourceLocator": "https://www.dungeons.tools/weapons/fangs-of-frost — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:fighters-bindings",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Turbo punches"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:fighters-bindings",
+      "sourceLocator": "https://www.dungeons.tools/weapons/fighter-s-bindings — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:firebrand",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Spin attack move",
+        "Burns mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:firebrand",
+      "sourceLocator": "https://www.dungeons.tools/weapons/firebrand — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:flail",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Binds and chains enemies"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:flail",
+      "sourceLocator": "https://www.dungeons.tools/weapons/flail — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:fortune-spear",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Long melee reach",
+        "Drop more consumables"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:fortune-spear",
+      "sourceLocator": "https://www.dungeons.tools/weapons/fortune-spear — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:freezing-foil",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Fast thrusts",
+        "Slows mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:freezing-foil",
+      "sourceLocator": "https://www.dungeons.tools/weapons/freezing-foil — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:frost-scythe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Slows mobs",
+        "+1 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:frost-scythe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/frost-scythe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:frost-slayer",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Powerful pushback",
+        "Extra damage",
+        "Special event item"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:frost-slayer",
+      "sourceLocator": "https://www.dungeons.tools/weapons/frost-slayer — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:gauntlets",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Relentless combo"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:gauntlets",
+      "sourceLocator": "https://www.dungeons.tools/weapons/gauntlets — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:glaive",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Longer melee reach"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:glaive",
+      "sourceLocator": "https://www.dungeons.tools/weapons/glaive — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:grave-bane",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Longer melee reach",
+        "Extra damage to undead"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:grave-bane",
+      "sourceLocator": "https://www.dungeons.tools/weapons/grave-bane — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:great-axeblade",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Powerful pushback",
+        "Rolling makes next attack stronger"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:great-axeblade",
+      "sourceLocator": "https://www.dungeons.tools/weapons/great-axeblade — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:great-hammer",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Great splash"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:great-hammer",
+      "sourceLocator": "https://www.dungeons.tools/weapons/great-hammer — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:growing-staff",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Stylish combo",
+        "Increased damage to wounded mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:growing-staff",
+      "sourceLocator": "https://www.dungeons.tools/weapons/growing-staff — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:hammer-of-gravity",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Great splash",
+        "Pulls in enemies"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:hammer-of-gravity",
+      "sourceLocator": "https://www.dungeons.tools/weapons/hammer-of-gravity — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:hawkbrand",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Gives critical hit chance"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:hawkbrand",
+      "sourceLocator": "https://www.dungeons.tools/weapons/hawkbrand — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:heartstealer",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Powerful pushback",
+        "Leeches health from mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:heartstealer",
+      "sourceLocator": "https://www.dungeons.tools/weapons/heartstealer — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:highland-axe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Spin attack move",
+        "Stuns mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:highland-axe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/highland-axe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:jailors-scythe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Binds and chains enemies",
+        "+1 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:jailors-scythe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/jailor-s-scythe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:masters-katana",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Gives critical hit chance"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:masters-katana",
+      "sourceLocator": "https://www.dungeons.tools/weapons/master-s-katana — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:maulers",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Relentless combo",
+        "Increased attack speed"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:maulers",
+      "sourceLocator": "https://www.dungeons.tools/weapons/maulers — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:mechanized-sawblade",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Long continuous attacks"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:mechanized-sawblade",
+      "sourceLocator": "https://www.dungeons.tools/weapons/mechanized-sawblade — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:moon-daggers",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Dual wield",
+        "Souls critical boost",
+        "+2 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:moon-daggers",
+      "sourceLocator": "https://www.dungeons.tools/weapons/moon-daggers — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:nameless-blade",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Reliable combo",
+        "Weakens enemy attacks"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:nameless-blade",
+      "sourceLocator": "https://www.dungeons.tools/weapons/nameless-blade — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:nightmares-bite",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Dual wield",
+        "Spawns poison clouds"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:nightmares-bite",
+      "sourceLocator": "https://www.dungeons.tools/weapons/nightmare-s-bite — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:obsidian-claymore",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Powerful combo"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:obsidian-claymore",
+      "sourceLocator": "https://www.dungeons.tools/weapons/obsidian-claymore — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:rapier",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Fast thrusts"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:rapier",
+      "sourceLocator": "https://www.dungeons.tools/weapons/rapier — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:resolute-tempest-knife",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Speed burst after mob defeated",
+        "Increased damage to wounded mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:resolute-tempest-knife",
+      "sourceLocator": "https://www.dungeons.tools/weapons/resolute-tempest-knife — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:sheer-daggers",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Dual wield",
+        "Last attack deals area damage"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:sheer-daggers",
+      "sourceLocator": "https://www.dungeons.tools/weapons/sheer-daggers — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:sickles",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Dual wield"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:sickles",
+      "sourceLocator": "https://www.dungeons.tools/weapons/sickles — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:sinister-sword",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Gives critical hit chance",
+        "Special event item"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:sinister-sword",
+      "sourceLocator": "https://www.dungeons.tools/weapons/sinister-sword — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:skull-scythe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Slows mobs",
+        "+1 Soul gathering",
+        "Special event item"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:skull-scythe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/skull-scythe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:soul-fists",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Relentless combo",
+        "Souls critical boost",
+        "+2 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:soul-fists",
+      "sourceLocator": "https://www.dungeons.tools/weapons/soul-fists — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:soul-knife",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Thrust attack",
+        "+1 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:soul-knife",
+      "sourceLocator": "https://www.dungeons.tools/weapons/soul-knife — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:soul-scythe",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "+1 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:soul-scythe",
+      "sourceLocator": "https://www.dungeons.tools/weapons/soul-scythe — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:sparkler",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Reliable combo",
+        "Increases attack speed",
+        "Special event item"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:sparkler",
+      "sourceLocator": "https://www.dungeons.tools/weapons/sparkler — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:spear",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Long melee reach"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:spear",
+      "sourceLocator": "https://www.dungeons.tools/weapons/spear — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:spine-chill-spear",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Long melee reach",
+        "Sometimes strikes twice",
+        "Special event item"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:spine-chill-spear",
+      "sourceLocator": "https://www.dungeons.tools/weapons/spine-chill-spear — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:sponge-striker",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Rapid slashes",
+        "Deals absorbed damage during attack combo"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:sponge-striker",
+      "sourceLocator": "https://www.dungeons.tools/weapons/sponge-striker — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:stormlander",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Great splash",
+        "Fires lighting bolts"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:stormlander",
+      "sourceLocator": "https://www.dungeons.tools/weapons/stormlander — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:suns-grace",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Heals allies in the area"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:suns-grace",
+      "sourceLocator": "https://www.dungeons.tools/weapons/sun-s-grace — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:swift-striker",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Extra damage on unsuspecting enemies",
+        "Sometimes strikes twice"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:swift-striker",
+      "sourceLocator": "https://www.dungeons.tools/weapons/swift-striker — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:tempest-knife",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Speed burst after mob defeated"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:tempest-knife",
+      "sourceLocator": "https://www.dungeons.tools/weapons/tempest-knife — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:the-beginning-and-the-end",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Applies rising damage multiplier",
+        "Leeches health from mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:the-beginning-and-the-end",
+      "sourceLocator": "https://www.dungeons.tools/weapons/the-beginning-and-the-end — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:the-last-laugh",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Dual wield",
+        "Mobs drop more emeralds"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:the-last-laugh",
+      "sourceLocator": "https://www.dungeons.tools/weapons/the-last-laugh — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:the-starless-night",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Very powerful combo",
+        "Excess damage hits nearby mobs"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:the-starless-night",
+      "sourceLocator": "https://www.dungeons.tools/weapons/the-starless-night — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:truthseeker",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Thrust attack",
+        "Increased damage to wounded mobs",
+        "+1 Soul gathering"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:truthseeker",
+      "sourceLocator": "https://www.dungeons.tools/weapons/truthseeker — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:venom-glaive",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Longer melee reach",
+        "Spawns poison clouds"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:venom-glaive",
+      "sourceLocator": "https://www.dungeons.tools/weapons/venom-glaive — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:vine-whip",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Longer melee reach",
+        "Inflicts poison"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:vine-whip",
+      "sourceLocator": "https://www.dungeons.tools/weapons/vine-whip — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:void-touched-blades",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Applies rising damage multiplier"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:void-touched-blades",
+      "sourceLocator": "https://www.dungeons.tools/weapons/void-touched-blades — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:whip",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Longer melee reach"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:whip",
+      "sourceLocator": "https://www.dungeons.tools/weapons/whip — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:whirlwind",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Spin attack",
+        "Casts shockwaves"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:whirlwind",
+      "sourceLocator": "https://www.dungeons.tools/weapons/whirlwind — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    },
+    {
+      "entityId": "melee-weapon:whispering-spear",
+      "property": "intrinsicMechanicOwnership",
+      "value": [
+        "Long melee reach",
+        "Sometimes strikes twice"
+      ],
+      "sourceId": "external-dungeons-tools:melee-weapon:whispering-spear",
+      "sourceLocator": "https://www.dungeons.tools/weapons/whispering-spear — Properties and details",
+      "extractedAt": "2026-09-06",
+      "sourceGameVersion": "1.17.0.0 publisher-claimed",
+      "interpretation": "direct"
+    }
+  ],
+  "sources": [
+    {
+      "id": "external-dungeons-tools:melee-weapon:anchor",
+      "sourceType": "game-file",
+      "title": "dungeons.tools anchor",
+      "url": "https://www.dungeons.tools/weapons/anchor",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:axe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools axe",
+      "url": "https://www.dungeons.tools/weapons/axe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:backstabber",
+      "sourceType": "game-file",
+      "title": "dungeons.tools backstabber",
+      "url": "https://www.dungeons.tools/weapons/backstabber",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:battlestaff",
+      "sourceType": "game-file",
+      "title": "dungeons.tools battlestaff",
+      "url": "https://www.dungeons.tools/weapons/battlestaff",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:battlestaff-of-terror",
+      "sourceType": "game-file",
+      "title": "dungeons.tools battlestaff-of-terror",
+      "url": "https://www.dungeons.tools/weapons/battlestaff-of-terror",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:bee-stinger",
+      "sourceType": "game-file",
+      "title": "dungeons.tools bee-stinger",
+      "url": "https://www.dungeons.tools/weapons/bee-stinger",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:bone-cudgel",
+      "sourceType": "game-file",
+      "title": "dungeons.tools bone-cudgel",
+      "url": "https://www.dungeons.tools/weapons/bone-cudgel",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:boneclub",
+      "sourceType": "game-file",
+      "title": "dungeons.tools boneclub",
+      "url": "https://www.dungeons.tools/weapons/boneclub",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:bonehead-hammer",
+      "sourceType": "game-file",
+      "title": "dungeons.tools bonehead-hammer",
+      "url": "https://www.dungeons.tools/weapons/bonehead-hammer",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:broadsword",
+      "sourceType": "game-file",
+      "title": "dungeons.tools broadsword",
+      "url": "https://www.dungeons.tools/weapons/broadsword",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:broken-sawblade",
+      "sourceType": "game-file",
+      "title": "dungeons.tools broken-sawblade",
+      "url": "https://www.dungeons.tools/weapons/broken-sawblade",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:cackling-broom",
+      "sourceType": "game-file",
+      "title": "dungeons.tools cackling-broom",
+      "url": "https://www.dungeons.tools/weapons/cackling-broom",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:chill-gale-knife",
+      "sourceType": "game-file",
+      "title": "dungeons.tools chill-gale-knife",
+      "url": "https://www.dungeons.tools/weapons/chill-gale-knife",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:claymore",
+      "sourceType": "game-file",
+      "title": "dungeons.tools claymore",
+      "url": "https://www.dungeons.tools/weapons/claymore",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:coral-blade",
+      "sourceType": "game-file",
+      "title": "dungeons.tools coral-blade",
+      "url": "https://www.dungeons.tools/weapons/coral-blade",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:cursed-axe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools cursed-axe",
+      "url": "https://www.dungeons.tools/weapons/cursed-axe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:cutlass",
+      "sourceType": "game-file",
+      "title": "dungeons.tools cutlass",
+      "url": "https://www.dungeons.tools/weapons/cutlass",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:daggers",
+      "sourceType": "game-file",
+      "title": "dungeons.tools daggers",
+      "url": "https://www.dungeons.tools/weapons/daggers",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:dancers-sword",
+      "sourceType": "game-file",
+      "title": "dungeons.tools dancers-sword",
+      "url": "https://www.dungeons.tools/weapons/dancer-s-sword",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:dark-katana",
+      "sourceType": "game-file",
+      "title": "dungeons.tools dark-katana",
+      "url": "https://www.dungeons.tools/weapons/dark-katana",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:diamond-pickaxe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools diamond-pickaxe",
+      "url": "https://www.dungeons.tools/weapons/diamond-pickaxe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:diamond-sword",
+      "sourceType": "game-file",
+      "title": "dungeons.tools diamond-sword",
+      "url": "https://www.dungeons.tools/weapons/diamond-sword",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:double-axe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools double-axe",
+      "url": "https://www.dungeons.tools/weapons/double-axe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:encrusted-anchor",
+      "sourceType": "game-file",
+      "title": "dungeons.tools encrusted-anchor",
+      "url": "https://www.dungeons.tools/weapons/encrusted-anchor",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:eternal-knife",
+      "sourceType": "game-file",
+      "title": "dungeons.tools eternal-knife",
+      "url": "https://www.dungeons.tools/weapons/eternal-knife",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:fangs-of-frost",
+      "sourceType": "game-file",
+      "title": "dungeons.tools fangs-of-frost",
+      "url": "https://www.dungeons.tools/weapons/fangs-of-frost",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:fighters-bindings",
+      "sourceType": "game-file",
+      "title": "dungeons.tools fighters-bindings",
+      "url": "https://www.dungeons.tools/weapons/fighter-s-bindings",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:firebrand",
+      "sourceType": "game-file",
+      "title": "dungeons.tools firebrand",
+      "url": "https://www.dungeons.tools/weapons/firebrand",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:flail",
+      "sourceType": "game-file",
+      "title": "dungeons.tools flail",
+      "url": "https://www.dungeons.tools/weapons/flail",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:fortune-spear",
+      "sourceType": "game-file",
+      "title": "dungeons.tools fortune-spear",
+      "url": "https://www.dungeons.tools/weapons/fortune-spear",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:freezing-foil",
+      "sourceType": "game-file",
+      "title": "dungeons.tools freezing-foil",
+      "url": "https://www.dungeons.tools/weapons/freezing-foil",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:frost-scythe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools frost-scythe",
+      "url": "https://www.dungeons.tools/weapons/frost-scythe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:frost-slayer",
+      "sourceType": "game-file",
+      "title": "dungeons.tools frost-slayer",
+      "url": "https://www.dungeons.tools/weapons/frost-slayer",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:gauntlets",
+      "sourceType": "game-file",
+      "title": "dungeons.tools gauntlets",
+      "url": "https://www.dungeons.tools/weapons/gauntlets",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:glaive",
+      "sourceType": "game-file",
+      "title": "dungeons.tools glaive",
+      "url": "https://www.dungeons.tools/weapons/glaive",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:grave-bane",
+      "sourceType": "game-file",
+      "title": "dungeons.tools grave-bane",
+      "url": "https://www.dungeons.tools/weapons/grave-bane",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:great-axeblade",
+      "sourceType": "game-file",
+      "title": "dungeons.tools great-axeblade",
+      "url": "https://www.dungeons.tools/weapons/great-axeblade",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:great-hammer",
+      "sourceType": "game-file",
+      "title": "dungeons.tools great-hammer",
+      "url": "https://www.dungeons.tools/weapons/great-hammer",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:growing-staff",
+      "sourceType": "game-file",
+      "title": "dungeons.tools growing-staff",
+      "url": "https://www.dungeons.tools/weapons/growing-staff",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:hammer-of-gravity",
+      "sourceType": "game-file",
+      "title": "dungeons.tools hammer-of-gravity",
+      "url": "https://www.dungeons.tools/weapons/hammer-of-gravity",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:hawkbrand",
+      "sourceType": "game-file",
+      "title": "dungeons.tools hawkbrand",
+      "url": "https://www.dungeons.tools/weapons/hawkbrand",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:heartstealer",
+      "sourceType": "game-file",
+      "title": "dungeons.tools heartstealer",
+      "url": "https://www.dungeons.tools/weapons/heartstealer",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:highland-axe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools highland-axe",
+      "url": "https://www.dungeons.tools/weapons/highland-axe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:jailors-scythe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools jailors-scythe",
+      "url": "https://www.dungeons.tools/weapons/jailor-s-scythe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:katana",
+      "sourceType": "game-file",
+      "title": "dungeons.tools katana",
+      "url": "https://www.dungeons.tools/weapons/katana",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:mace",
+      "sourceType": "game-file",
+      "title": "dungeons.tools mace",
+      "url": "https://www.dungeons.tools/weapons/mace",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:masters-katana",
+      "sourceType": "game-file",
+      "title": "dungeons.tools masters-katana",
+      "url": "https://www.dungeons.tools/weapons/master-s-katana",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:maulers",
+      "sourceType": "game-file",
+      "title": "dungeons.tools maulers",
+      "url": "https://www.dungeons.tools/weapons/maulers",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:mechanized-sawblade",
+      "sourceType": "game-file",
+      "title": "dungeons.tools mechanized-sawblade",
+      "url": "https://www.dungeons.tools/weapons/mechanized-sawblade",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:moon-daggers",
+      "sourceType": "game-file",
+      "title": "dungeons.tools moon-daggers",
+      "url": "https://www.dungeons.tools/weapons/moon-daggers",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:nameless-blade",
+      "sourceType": "game-file",
+      "title": "dungeons.tools nameless-blade",
+      "url": "https://www.dungeons.tools/weapons/nameless-blade",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:nightmares-bite",
+      "sourceType": "game-file",
+      "title": "dungeons.tools nightmares-bite",
+      "url": "https://www.dungeons.tools/weapons/nightmare-s-bite",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:obsidian-claymore",
+      "sourceType": "game-file",
+      "title": "dungeons.tools obsidian-claymore",
+      "url": "https://www.dungeons.tools/weapons/obsidian-claymore",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:pickaxe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools pickaxe",
+      "url": "https://www.dungeons.tools/weapons/pickaxe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:rapier",
+      "sourceType": "game-file",
+      "title": "dungeons.tools rapier",
+      "url": "https://www.dungeons.tools/weapons/rapier",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:resolute-tempest-knife",
+      "sourceType": "game-file",
+      "title": "dungeons.tools resolute-tempest-knife",
+      "url": "https://www.dungeons.tools/weapons/resolute-tempest-knife",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:sheer-daggers",
+      "sourceType": "game-file",
+      "title": "dungeons.tools sheer-daggers",
+      "url": "https://www.dungeons.tools/weapons/sheer-daggers",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:sickles",
+      "sourceType": "game-file",
+      "title": "dungeons.tools sickles",
+      "url": "https://www.dungeons.tools/weapons/sickles",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:sinister-sword",
+      "sourceType": "game-file",
+      "title": "dungeons.tools sinister-sword",
+      "url": "https://www.dungeons.tools/weapons/sinister-sword",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:skull-scythe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools skull-scythe",
+      "url": "https://www.dungeons.tools/weapons/skull-scythe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:soul-fists",
+      "sourceType": "game-file",
+      "title": "dungeons.tools soul-fists",
+      "url": "https://www.dungeons.tools/weapons/soul-fists",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:soul-knife",
+      "sourceType": "game-file",
+      "title": "dungeons.tools soul-knife",
+      "url": "https://www.dungeons.tools/weapons/soul-knife",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:soul-scythe",
+      "sourceType": "game-file",
+      "title": "dungeons.tools soul-scythe",
+      "url": "https://www.dungeons.tools/weapons/soul-scythe",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:sparkler",
+      "sourceType": "game-file",
+      "title": "dungeons.tools sparkler",
+      "url": "https://www.dungeons.tools/weapons/sparkler",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:spear",
+      "sourceType": "game-file",
+      "title": "dungeons.tools spear",
+      "url": "https://www.dungeons.tools/weapons/spear",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:spine-chill-spear",
+      "sourceType": "game-file",
+      "title": "dungeons.tools spine-chill-spear",
+      "url": "https://www.dungeons.tools/weapons/spine-chill-spear",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:sponge-striker",
+      "sourceType": "game-file",
+      "title": "dungeons.tools sponge-striker",
+      "url": "https://www.dungeons.tools/weapons/sponge-striker",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:stormlander",
+      "sourceType": "game-file",
+      "title": "dungeons.tools stormlander",
+      "url": "https://www.dungeons.tools/weapons/stormlander",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:suns-grace",
+      "sourceType": "game-file",
+      "title": "dungeons.tools suns-grace",
+      "url": "https://www.dungeons.tools/weapons/sun-s-grace",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:swift-striker",
+      "sourceType": "game-file",
+      "title": "dungeons.tools swift-striker",
+      "url": "https://www.dungeons.tools/weapons/swift-striker",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:sword",
+      "sourceType": "game-file",
+      "title": "dungeons.tools sword",
+      "url": "https://www.dungeons.tools/weapons/sword",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:tempest-knife",
+      "sourceType": "game-file",
+      "title": "dungeons.tools tempest-knife",
+      "url": "https://www.dungeons.tools/weapons/tempest-knife",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:the-beginning-and-the-end",
+      "sourceType": "game-file",
+      "title": "dungeons.tools the-beginning-and-the-end",
+      "url": "https://www.dungeons.tools/weapons/the-beginning-and-the-end",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:the-last-laugh",
+      "sourceType": "game-file",
+      "title": "dungeons.tools the-last-laugh",
+      "url": "https://www.dungeons.tools/weapons/the-last-laugh",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:the-starless-night",
+      "sourceType": "game-file",
+      "title": "dungeons.tools the-starless-night",
+      "url": "https://www.dungeons.tools/weapons/the-starless-night",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:truthseeker",
+      "sourceType": "game-file",
+      "title": "dungeons.tools truthseeker",
+      "url": "https://www.dungeons.tools/weapons/truthseeker",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:venom-glaive",
+      "sourceType": "game-file",
+      "title": "dungeons.tools venom-glaive",
+      "url": "https://www.dungeons.tools/weapons/venom-glaive",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:vine-whip",
+      "sourceType": "game-file",
+      "title": "dungeons.tools vine-whip",
+      "url": "https://www.dungeons.tools/weapons/vine-whip",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:void-touched-blades",
+      "sourceType": "game-file",
+      "title": "dungeons.tools void-touched-blades",
+      "url": "https://www.dungeons.tools/weapons/void-touched-blades",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:whip",
+      "sourceType": "game-file",
+      "title": "dungeons.tools whip",
+      "url": "https://www.dungeons.tools/weapons/whip",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:whirlwind",
+      "sourceType": "game-file",
+      "title": "dungeons.tools whirlwind",
+      "url": "https://www.dungeons.tools/weapons/whirlwind",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    },
+    {
+      "id": "external-dungeons-tools:melee-weapon:whispering-spear",
+      "sourceType": "game-file",
+      "title": "dungeons.tools whispering-spear",
+      "url": "https://www.dungeons.tools/weapons/whispering-spear",
+      "gameVersion": "1.17.0.0 publisher-claimed",
+      "versionStatus": "claimed-current",
+      "retrievedAt": "2026-09-06",
+      "notes": "The publisher identifies database stats and assets as 1.17.0.0 game-file-derived. Only displayed fields and restrained normalizations are harvested; guide prose is not treated as a game-file claim, and the version claim is not independent verification."
+    }
+  ]
+}
