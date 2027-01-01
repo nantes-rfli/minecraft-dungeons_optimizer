@@ -1,0 +1,40 @@
+{
+  "gameVersion": "1.17.0.0",
+  "imageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "referenceUcrtSha256": "fbed69a52fdcf571dd37fe4cc63cb86ed3732b5b998807f14968788027c00754",
+  "targetApplicationBinding": {
+    "defaultPlayerSourceAscSlot": "0x588",
+    "defaultPlayerSourceAscEntry": "0x3635a0",
+    "currentTargetAscApplicationCall": "0x363615",
+    "currentTargetAscVirtualSlot": "0x590",
+    "unresolved": "concrete runtime target ASC and effect-application/delegate state"
+  },
+  "scope": "native source aggregator copy and already qualified single-channel multiplication",
+  "runtimePromotion": false,
+  "firstAndSecondCaptureMultiplierBits": {
+    "qualified_at_both_captures": [
+      "41000000",
+      "41000000"
+    ],
+    "modifier_removed_between_captures": [
+      "41000000",
+      "3f800000"
+    ],
+    "modifier_loses_qualification": [
+      "41000000",
+      "3f800000"
+    ],
+    "modifier_magnitude_changes": [
+      "41000000",
+      "40200000"
+    ],
+    "modifier_added_after_first_capture": [
+      "3f800000",
+      "41000000"
+    ]
+  },
+  "unresolved": [
+    "whether the live target application or another callback changes the source Shadow effect",
+    "whether the same Shadow effect handle is eligible at both live captures"
+  ]
+}
