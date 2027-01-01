@@ -10,6 +10,7 @@
     "unresolved": "concrete runtime target ASC and effect-application/delegate state"
   },
   "scope": "native source aggregator copy and already qualified single-channel multiplication",
+  "rounding": "one eligible multiplicative row with base one: binary32(binary32(1 + magnitude) - 1)",
   "runtimePromotion": false,
   "firstAndSecondCaptureMultiplierBits": {
     "qualified_at_both_captures": [
@@ -31,6 +32,10 @@
     "modifier_added_after_first_capture": [
       "3f800000",
       "41000000"
+    ],
+    "adjacent_magnitudes_round_in_channel": [
+      "3f800000",
+      "3f800002"
     ]
   },
   "unresolved": [

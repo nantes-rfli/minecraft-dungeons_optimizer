@@ -65,6 +65,11 @@ def target_application_binding(image):
         (0x3D967C, "mov", "dword ptr [rcx + 0x4c], eax"),
         (0x3D9683, "call", "0x3d0c90"),
         (0x3A4B41, "call", "0x39ecf0"),
+        (0x3D314C, "movss", "xmm4, dword ptr [rip + 0x38ed3f4]"),
+        (0x3D3154, "movaps", "xmm3, xmm4"),
+        (0x3D316A, "addss", "xmm3, dword ptr [rdx + 0x10]"),
+        (0x3D316F, "subss", "xmm3, xmm4"),
+        (0x3D31C6, "mulss", "xmm0, xmm3"),
     ):
         instruction = next(decoder.disasm(image[address:address + 15], address, count=1))
         require((instruction.mnemonic, instruction.op_str) == (operation, operands),
@@ -77,6 +82,8 @@ def target_application_binding(image):
                 f"Unexpected vtable binding at {address:#x}")
     ctor_table = 0xED4890 + struct.unpack_from("<i", image, 0xED488C)[0]
     require(ctor_table == 0x33F5530, "Default ASC constructor vtable drift")
+    require(struct.unpack_from("<I", image, 0x3D3154 + 0x38ED3F4)[0] == ONE,
+            "Native accumulation start is not binary32 one")
     return {
         "defaultPlayerSourceAscSlot": "0x588",
         "defaultPlayerSourceAscEntry": "0x3635a0",
@@ -192,6 +199,7 @@ def main():
         ("modifier_loses_qualification", (EIGHT, True), (EIGHT, False), (EIGHT, ONE)),
         ("modifier_magnitude_changes", (EIGHT, True), (0x40200000, True), (EIGHT, 0x40200000)),
         ("modifier_added_after_first_capture", None, (EIGHT, True), (ONE, EIGHT)),
+        ("adjacent_magnitudes_round_in_channel", (0x3F800001, True), (0x3F800002, True), (ONE, 0x3F800002)),
     )
     results = {}
     for name, first, second, expected in matrix:
@@ -204,6 +212,7 @@ def main():
         "referenceUcrtSha256": REFERENCE_SHA256,
         "targetApplicationBinding": binding,
         "scope": "native source aggregator copy and already qualified single-channel multiplication",
+        "rounding": "one eligible multiplicative row with base one: binary32(binary32(1 + magnitude) - 1)",
         "runtimePromotion": False,
         "firstAndSecondCaptureMultiplierBits": results,
         "unresolved": [
