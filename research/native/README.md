@@ -1,5 +1,9 @@
 # Native Analysis
 
+## Shadow Shifter melee capture boundary
+
+[Ordinary melee target capture review](shadow-melee-capture-review/README.md) follows the Shadow modifier into the source snapshot made by each target's spec and locates the ordinary Invisible removal request after the target loop. Qualification at each capture and intervening callback effects remain open.
+
 ## Armor HP final path after PR #218
 
 [Integration review and next runtime Work Unit](../../docs/native-hp-integration-next-work-unit.md)

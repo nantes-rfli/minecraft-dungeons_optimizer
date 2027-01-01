@@ -1,0 +1,56 @@
+{
+  "gameVersion": "1.17.0.0",
+  "build": "12688467_cert_bugfixpatch1_2022-11-23",
+  "imageSha256": "04a990ccbc67454505724a28043eccc595f613a0a877ae55386a4fa8656434d3",
+  "originalCodeSpans": {
+    "ordinaryMeleeTargetLoop": {
+      "startRva": "0x9cd100",
+      "endExclusiveRva": "0x9cea41",
+      "sha256": "3430b88e2d951789c1ffcebe9d1e871fe8553b542ff34474cf7c69bf065a60ca"
+    },
+    "shadowEffectConstructor": {
+      "startRva": "0xb20f20",
+      "endExclusiveRva": "0xb214e7",
+      "sha256": "0450a0ad11fdd3cba5ba558e900144d201aaaa00211ba793e23dabb158c9b174"
+    },
+    "shadowSelfApply": {
+      "startRva": "0xb43a00",
+      "endExclusiveRva": "0xb43a61",
+      "sha256": "3e8456cf38e9438ee389422bb2791d1e7a800f40dd05bfea7daa877ecf834cc8"
+    },
+    "captureStorageDispatch": {
+      "startRva": "0x3ac0e0",
+      "endExclusiveRva": "0x3ac146",
+      "sha256": "6a94125eeec8ff7262efa32782a5b51f83d60aae5f825ce1c9ca9efec30f1a8f"
+    },
+    "invisibleRemovalRequest": {
+      "startRva": "0x7d1450",
+      "endExclusiveRva": "0x7d14e1",
+      "sha256": "aa00a0cf1655342a168cac11db0ac5f22747d6a67d165fdee6652c3796677d6e"
+    }
+  },
+  "fragmentRuns": [
+    {
+      "snapshotFlag": 1,
+      "callSiteRva": "0x3ac126",
+      "storageAndSourceArguments": "matched"
+    },
+    {
+      "snapshotFlag": 1,
+      "callSiteRva": "0x3ac126",
+      "storageAndSourceArguments": "matched"
+    },
+    {
+      "snapshotFlag": 0,
+      "callSiteRva": "0x3ac136",
+      "storageAndSourceArguments": "matched"
+    }
+  ],
+  "runtimePromotion": false,
+  "scope": "static writer, source capture, loop and cleanup; original storage dispatch to call site only",
+  "unresolved": [
+    "qualified effect state at each target's source capture",
+    "state changes caused by callbacks between target iterations",
+    "actual application, health, HUD, attack rate and profile-level DPS"
+  ]
+}
